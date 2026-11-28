@@ -201,7 +201,6 @@
   "1032441206625600_122118468272633539": "2026-11-28T08:36:37+00:00",
   "1032441206625600_122118499142633539": "2026-11-28T11:45:02+00:00",
   "1032441206625600_122118504602633539": "2026-11-28T14:26:45+00:00",
-  "1041497042386258_122143026944738075": "2026-11-14T14:06:29+00:00",
   "1041497042386258_122143033844738075": "2026-11-14T17:06:16+00:00",
   "1041497042386258_122143086152738075": "2026-11-14T20:00:47+00:00",
   "1041497042386258_122143160840738075": "2026-11-15T11:01:17+00:00",
@@ -460,7 +459,6 @@
   "1091526457386175_122126708499298778": "2026-11-28T08:46:35+00:00",
   "1091526457386175_122126754615298778": "2026-11-28T11:52:34+00:00",
   "1091526457386175_122126762031298778": "2026-11-28T14:36:26+00:00",
-  "1103884436136482_122105321192536887": "2026-11-14T14:06:41+00:00",
   "1103884436136482_122105322764536887": "2026-11-14T17:06:25+00:00",
   "1103884436136482_122105336354536887": "2026-11-14T20:02:53+00:00",
   "1103884436136482_122105354498536887": "2026-11-15T11:01:29+00:00",
@@ -1850,7 +1848,6 @@
   "1250374694822508_122125653327415639": "2026-11-28T08:42:12+00:00",
   "1250374694822508_122125727535415639": "2026-11-28T11:43:15+00:00",
   "1250374694822508_122125739997415639": "2026-11-28T14:32:01+00:00",
-  "1260826840455724_122129090625441679": "2026-11-14T14:06:47+00:00",
   "1260826840455724_122129102643441679": "2026-11-14T17:06:30+00:00",
   "1260826840455724_122129179107441679": "2026-11-14T20:03:13+00:00",
   "1260826840455724_122129288019441679": "2026-11-15T11:01:48+00:00",
@@ -2094,136 +2091,6 @@
   "1483076017295128": "2026-11-26T09:55:15+00:00"
  },
  "slots": {
-  "2026-11-14 18:00": {
-   "langs": {
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1032441206625600": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1041497042386258": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122143026944738075_1857441665443352",
-       "error": null,
-       "last_attempt": "2026-11-14T14:24:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122143026914738075",
-       "post_id": "1041497042386258_122143026944738075",
-       "status": "done"
-      },
-      "1058598924006917": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1079295351933311": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1103884436136482": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105321192536887_2018617008817219",
-       "error": null,
-       "last_attempt": "2026-11-14T14:24:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122105321162536887",
-       "post_id": "1103884436136482_122105321192536887",
-       "status": "done"
-      },
-      "1145306638657445": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1202025962997153": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1250374694822508": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1260826840455724": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129090625441679_2500407363815390",
-       "error": null,
-       "last_attempt": "2026-11-14T14:23:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122129090595441679",
-       "post_id": "1260826840455724_122129090625441679",
-       "status": "done"
-      }
-     },
-     "title": "Je lui ai donné 50 dollars pour la kermesse de son école, et sa maîtresse m'a appelée en larmes : « Venez vite, vous devez voir ce qu'il en a fait",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 319,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "moved_from": "2026-11-14 16:00",
-   "prepared": true,
-   "slot_iso": "2026-11-14T18:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/904379721_1713897146795644_8190802420543744685_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=o64ofO2hAfgQ7kNvwHq6ZhJ&_nc_oc=AdozfYMu8w7XJjgauV58gD9mydXEPHfgFt6-zrmtwBdjLS4ZZac0I3zsDjzNdCbeSpg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=giINWIhSYtFaHBkMvKZfGQ&_nc_tpa=Q5bMBQJDhtNRxYjl27jcJWpYn1-ow8i71_XbHnGBYdsmtpseCs7GzNYQUZm4yx2bzdcGZMIRA22dgDwhtA&oh=00_AQTH_u00oLGeHvBNInPHmNU3gXzCEJN93UHYkWXgWn3JAA&oe=6AFDE8A6",
-    "link": "https://www.facebook.com/share/p/19cub3mcyS/",
-    "origin": "manual",
-    "page_id": "100045261260562",
-    "text": "I gave my eleven-year-old son fifty dollars to enjoy at his school fair. Before the afternoon ended, his teacher called me, crying. “Please come as quickly as you can,” she said. “You need to see what he’s done with that money.” For years, Morgan and I had been a team of two.\n\nHe still hugged me goodbye each morning, then glanced over his shoulder to check whether his friends had caught him being affectionate.\n\nAt dinner, we always shared the best and hardest moments of our day.\n\nMorgan usually tried to sneak in two good ones.\n\n“Those aren’t the rules,” I’d remind him.\n\n“You’re the parent. Make better rules.”\n\nI could never keep a straight face.\n\nFor the past two weeks, his school fair had dominated our conversations.\n\n“Pizza, games, prizes—and enormous cookies, Mom. Not regular cookies. Enormous ones.”\n\n“Clearly an essential part of your education.”\n\n“Probably the most important part.”\n\nThe evening before the fair, I found him on his bedroom floor, carefully counting twelve dollars.\n\nI reached into my wallet and held out a fifty-dollar bill.\n\nHe stopped counting.\n\n“You’re kidding.”\n\n“It’s for you.”\n\n“The whole thing?”\n\n“Every dollar. Spend it on something that makes you happy.”\n\nHe looked from the money to my face.\n\n“What if I buy something ridiculous?”\n\n“Then you’ll have paid fifty dollars for a valuable lesson.”\n\nHe hugged me.\n\n“Best mom ever.”\n\n“You don’t have another one to compare me with.”\n\n“Doesn’t mean I’m wrong.”\n\nThe next morning, he slipped the bill into his backpack with extraordinary care.\n\nAs he climbed out of the car, I called after him.\n\n“Leave some money for things that aren’t cookies!”\n\nHe flashed a grin.\n\n“I’m not making any promises!”\n\nI watched him hurry toward the entrance, then drove to work.\n\nBy lunchtime, the fifty dollars had slipped my mind.\n\nAt 2:18 p.m., my phone rang.\n\nMorgan’s teacher.\n\n“Ms. Khloe?”\n\nHer tone made me straighten in my chair.\n\n“Is my son all right?”\n\n“He’s safe. He’s perfectly fine.”\n\nThen her voice cracked.\n\nShe was crying.\n\nMy pulse quickened.\n\n“What’s happened?”\n\n“Forgive me. I wasn’t prepared for this.”\n\nA brief silence followed.\n\n“Did Morgan bring fifty dollars to the fair?”\n\n“Yes. I gave it to him.”\n\nShe drew an uneven breath.\n\n“Please come to the school as soon as possible. You should see what he chose to do with it.”\n\nTwenty minutes later, I hurried through the school entrance.\n\nHis teacher stood outside the gym, dabbing at her eyes.\n\n“Where is he?” I asked.\n\nShe pointed toward the doors.\n\n“In there.”\n\nI pushed them open.\n\nAnd whatever I had imagined during that drive, it hadn’t prepared me for what I saw. See more in 1st comment 👇",
-    "wp_media_id": 313,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261114-1600-fr.jpg"
-   },
-   "source_key": "post:100045261260562_1713898153462210",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-14 21:00": {
    "langs": {
     "CS": {
