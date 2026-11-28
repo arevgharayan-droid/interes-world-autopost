@@ -47,6 +47,7 @@
   "38d22bd5d73deef50dab": "2026-11-26T13:38:57+00:00",
   "3944404d935075c532ec": "2026-11-21T17:03:58+00:00",
   "399b0797378aa4e1ed79": "2026-11-20T22:45:49+00:00",
+  "3acaaa63d46aa39fe2ab": "2026-11-28T19:39:17+00:00",
   "3c844c0dca99911d235f": "2026-11-25T19:59:45+00:00",
   "3d5720e68e044fdf635c": "2026-11-26T22:37:54+00:00",
   "3db8bd1517b5c6101ae3": "2026-11-20T16:46:35+00:00",
@@ -86,6 +87,7 @@
   "612d573016ec1c5562f3": "2026-11-22T19:48:34+00:00",
   "61e9a832ff287c7af5e7": "2026-11-25T22:46:35+00:00",
   "621d8638ecdca37c7909": "2026-11-15T10:15:20+00:00",
+  "6362ced8792a9d34f52d": "2026-11-28T19:39:17+00:00",
   "6558b42ac1ce244af5a3": "2026-11-26T22:22:32+00:00",
   "6930e2842da0d20b09ee": "2026-11-27T18:38:41+00:00",
   "6af945ecc88d985562e4": "2026-11-17T20:47:52+00:00",
@@ -29431,7 +29433,74 @@
   },
   "2026-11-28 23:37": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Двадцать лет я растила внука, потерявшего всю семью в метель, а потом он протянул мне сложенный листок и прошептал, что та ночь не была несчастным случаем",
+     "warnings": []
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Beş yaşındaki torunumu tek başıma büyüttüm, yirmi yıl sonra elime tuttuşturduğu kâğıt, ailemi alıp götüren kar fırtınasının bir kaza olmadığını gösterdi",
+     "warnings": [
+      "часть 3: 395 слов"
+     ]
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-11-28T23:37:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934714773_1729013021950723_8543091411639275413_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=RgTc0WUFFlgQ7kNvwEum1Ns&_nc_oc=Adr29Qcfd-NMApHKWSQY7v1lcbtn43KoNRIRQzXv2_2_avdOP4vaQadx2Aat-wqNHQE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ai1X2uOQe9YlRZtHyMTleQ&_nc_tpa=Q5bMBQLvp-sEG3LyIJrtyQbpURwkfqVVR7PzEcIvbkoxqEGSrl3ofmr4R3VmQWDEKKNFyNL-D1OOo9AG9A&oh=00_AQUJmexRXIY4fnbGF0tqLshHSy_yFCLW0RhCRMbLROWpRg&oe=6B10EAF9",

@@ -19646,7 +19646,18 @@
      "warnings": [
       "длина текста FB 812 слов (исходник 1151, цель ±10%)",
       "длина статьи 584 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 972,
+     "wp_media_id": 968,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-2337-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -19667,6 +19678,8 @@
      "pages": {},
      "title": "Mi hijo de siete años empezó a llamar a su padre \"señor\"... y cuando mi esposo quiso recuperarnos, ya era demasiado tarde",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 970,
      "wp_media_id": 968,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-2337-fr.jpg",
      "wp_site": {
@@ -19674,7 +19687,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "publish"
     },
     "FR": {
      "backend": "subscription",
@@ -19709,7 +19723,18 @@
      "generated": true,
      "pages": {},
      "title": "Fiul meu a început să-i spună tatălui său „domnule”, iar când soțul meu a vrut să ne recupereze, era deja prea târziu",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 971,
+     "wp_media_id": 968,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-2337-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "RU": {
      "pages": {},
@@ -19724,6 +19749,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-28T23:37:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928225211_1462206486040219_1169604283896204380_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS1sQPOtoUUQ7kNvwE71SJ2&_nc_oc=Adr48SzHvQp9COXKe9rt-n4BeTBHsAgsKHuyg3TgbAQPYTeFDAD3XxIoPupUgBfCnko&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=K17lQxaswCJP5mY04ZA9iQ&_nc_tpa=Q5bMBQJQYH4omRFfV08TTLsmmqR_EhxJE04Da2XdNGaRB8lPMhC84rgowoSYDKVZHioRE20NpRfbx0tVvw&oh=00_AQUo0fETSEjzQRlq1vGiIgDV_lBljSwAxB0cvlO5kR6H1g&oe=6B10F16D",
@@ -19735,7 +19761,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261128-2337-fr.jpg"
    },
    "source_key": "post:100067526447776_1463909572536577",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20575,7 +20601,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-11-28 23:37",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1464820865778781": {
    "fingerprint": "af8a9d6d4f4c5f877a76",
