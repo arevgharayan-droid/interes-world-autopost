@@ -12,7 +12,9 @@
   "14dda820285a59534161": "2026-11-28T11:41:58+00:00",
   "15db7f5bef45fafd3307": "2026-11-19T22:00:40+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
+  "1ba9f6b48348d6e6902a": "2026-11-28T13:39:03+00:00",
   "1fd17475bec6b972056b": "2026-11-22T16:31:51+00:00",
+  "20844c845d821020f2f7": "2026-11-28T13:39:03+00:00",
   "20eeac9f368eb6b6f94d": "2026-11-21T22:45:27+00:00",
   "232a8feecfbdb980abc3": "2026-11-26T22:26:25+00:00",
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
@@ -35,6 +37,7 @@
   "4bc4dacea6526b7a3a41": "2026-11-22T14:04:08+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
   "5ab282188a43a0bea01f": "2026-11-15T10:15:10+00:00",
+  "5bc11f25af91800821dd": "2026-11-28T13:39:03+00:00",
   "5d67279da1e3d48db9cd": "2026-11-16T00:18:23+00:00",
   "60b8bc5d4883ae07228a": "2026-11-26T09:51:07+00:00",
   "63e40831ef6646675ba8": "2026-11-28T11:41:58+00:00",
@@ -46,6 +49,7 @@
   "6ea240ce08a9828f6d3b": "2026-11-21T19:44:46+00:00",
   "6ef6e1fee3c933942094": "2026-11-22T21:17:15+00:00",
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
+  "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
   "77ecc8c93744dda8b4dc": "2026-11-27T18:38:11+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "82514212930f6a077dae": "2026-11-20T16:46:01+00:00",
@@ -18552,7 +18556,124 @@
   },
   "2026-11-28 18:40": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "سخروا من قصرها ثلاثين عامًا، وحين أنجبت طفلتها عرضت عليها حماتها 100 ألف دولار لتتخلى عنها في المستشفى",
+     "warnings": [
+      "длина текста FB 521 слов (исходник 796, цель ±10%)",
+      "длина статьи 565 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 946,
+     "wp_media_id": 943,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-1840-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me burlaron por mi estatura durante 30 años, pero cuando por fin fui madre, mi suegra me ofreció 100.000 dólares por abandonar a mi bebé en el hospital",
+     "warnings": [
+      "длина текста FB 599 слов (исходник 796, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 944,
+     "wp_media_id": 943,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-1840-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma belle-mère m'a offert 100 000 $ pour abandonner mon bébé à l'hôpital, mais le jour de l'accouchement, des cris ont éclaté dans le couloir",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1441,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soacra mi-a oferit 100.000 de dolari să-mi las bebelușul la spital, dar ce s-a întâmplat după naștere ne-a înghețat sângele",
+     "warnings": [
+      "длина текста FB 675 слов (исходник 796, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 945,
+     "wp_media_id": 943,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-1840-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-28T18:40:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932170907_122157118497170576_6228647429698296500_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YhPWpfKb6ZsQ7kNvwHynftW&_nc_oc=Adqp2T7AmMDuN2BTYJqpnq95IHHDIEGZ64bg40fEkowvmJIFmcCDlbwmHC9Vy5fw3DI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Mk37ofaEHvMXCxRc-BDwTg&_nc_tpa=Q5bMBQLcBgggcz6cYj1CEd7nEZTBgGCym-R2AU-hgFVoAUwYrAKCL_3xSo0jcxL-dEHwNa_Zb5-BdZCTGA&oh=00_AQX80Fhsa2Ect7funb26pNqnWRfEAGACAWDpeYUHDZdxyQ&oe=6B10AF09",
@@ -18564,7 +18685,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261128-1840-fr.jpg"
    },
    "source_key": "post:61585117295331_122157118557170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19725,7 +19846,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-11-28 18:40",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586759032853_122141835273225301": {
    "fingerprint": "c5d2f7be97c376b3095e",
