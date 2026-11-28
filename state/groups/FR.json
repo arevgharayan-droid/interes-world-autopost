@@ -201,7 +201,6 @@
   "1032441206625600_122118468272633539": "2026-11-28T08:36:37+00:00",
   "1032441206625600_122118499142633539": "2026-11-28T11:45:02+00:00",
   "1032441206625600_122118504602633539": "2026-11-28T14:26:45+00:00",
-  "1041497042386258_122143033844738075": "2026-11-14T17:06:16+00:00",
   "1041497042386258_122143086152738075": "2026-11-14T20:00:47+00:00",
   "1041497042386258_122143160840738075": "2026-11-15T11:01:17+00:00",
   "1041497042386258_122143197422738075": "2026-11-15T14:19:02+00:00",
@@ -459,7 +458,6 @@
   "1091526457386175_122126708499298778": "2026-11-28T08:46:35+00:00",
   "1091526457386175_122126754615298778": "2026-11-28T11:52:34+00:00",
   "1091526457386175_122126762031298778": "2026-11-28T14:36:26+00:00",
-  "1103884436136482_122105322764536887": "2026-11-14T17:06:25+00:00",
   "1103884436136482_122105336354536887": "2026-11-14T20:02:53+00:00",
   "1103884436136482_122105354498536887": "2026-11-15T11:01:29+00:00",
   "1103884436136482_122105359346536887": "2026-11-15T14:18:52+00:00",
@@ -1848,7 +1846,6 @@
   "1250374694822508_122125653327415639": "2026-11-28T08:42:12+00:00",
   "1250374694822508_122125727535415639": "2026-11-28T11:43:15+00:00",
   "1250374694822508_122125739997415639": "2026-11-28T14:32:01+00:00",
-  "1260826840455724_122129102643441679": "2026-11-14T17:06:30+00:00",
   "1260826840455724_122129179107441679": "2026-11-14T20:03:13+00:00",
   "1260826840455724_122129288019441679": "2026-11-15T11:01:48+00:00",
   "1260826840455724_122129327679441679": "2026-11-15T14:18:40+00:00",
@@ -2091,135 +2088,6 @@
   "1483076017295128": "2026-11-26T09:55:15+00:00"
  },
  "slots": {
-  "2026-11-14 21:00": {
-   "langs": {
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1032441206625600": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1041497042386258": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122143033844738075_1567075453145008",
-       "error": null,
-       "last_attempt": "2026-11-14T15:39:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122143033808738075",
-       "post_id": "1041497042386258_122143033844738075",
-       "status": "done"
-      },
-      "1058598924006917": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1079295351933311": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1103884436136482": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105322764536887_1148243104266493",
-       "error": null,
-       "last_attempt": "2026-11-14T15:39:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122105322722536887",
-       "post_id": "1103884436136482_122105322764536887",
-       "status": "done"
-      },
-      "1145306638657445": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1202025962997153": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1250374694822508": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1260826840455724": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129102643441679_1609623313814909",
-       "error": null,
-       "last_attempt": "2026-11-14T15:39:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122129102613441679",
-       "post_id": "1260826840455724_122129102643441679",
-       "status": "done"
-      }
-     },
-     "title": "Le soir de ses 18 ans, elle a mis ses 3 millions de dollars à l'abri : le lendemain, ses parents lui ont ordonné de quitter la maison avant midi",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 338,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-14T21:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/906380982_1600185955474798_7985866547823647098_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LP0jhSV1yqIQ7kNvwHNYqnv&_nc_oc=AdrW_poBcxBQcr1BiFwbtBJAGv3XHwcFFKPT5JYbH7LyTnwPpmIWhKlvRdbrVAbgiFU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=73pZB0C6z27RThFvBEUpvw&_nc_tpa=Q5bMBQK9cT8VJ5oEAwL2psw4jwAHQYeoTf1bW1dIrPZmt-cve02_EQiHt2siCgA79Us2iLu3lzwvPVwlhg&oh=00_AQQcqu5NzI6EwMH7It7GAzb1WYv0Tv-2uVSDKdtl7ZxJ3g&oe=6AFE22C2",
-    "link": "https://www.facebook.com/share/p/1Hvdxhuu2i/",
-    "origin": "manual",
-    "page_id": "100064502274900",
-    "text": "At my 18th birthday party, I quietly moved my $3 million inheritance into a trust, just in case my family ever tried to touch it. Everyone laughed and said I was being dramatic. But by the next morning, my parents said the words that proved I had just saved my entire future.\nOn the night I turned eighteen, my father raised a crystal glass in the ballroom of the Graystone Hotel and told two hundred guests I was “finally ready to become a woman.”\nEveryone clapped.\nI smiled because that was what Kingsley daughters did in public.\nMy name is Evelyn Kingsley. My grandfather, Robert Hale, had passed away six months earlier and left me a $3 million inheritance in my own name. He had always said, “Money doesn’t make you safe, Evie. Control does.”\nSo two hours before my birthday party, I sat in a lawyer’s office in downtown Chicago with my hands folded over my black dress while Nora Whitman, my grandfather’s old attorney, slid papers across a polished table.\n“You’re sure?” she asked. “Once the trust is executed, neither of your parents can access the principal. Only you and the independent trustee can authorize distributions under the terms we discussed.”\n“I’m sure,” I said.\nBy seven that evening, my inheritance was no longer sitting in an account my parents could pressure me to touch. It was inside the Hale Education and Independence Trust, protected for tuition, housing, medical needs, and future investments. My mother called it dramatic. My father laughed when he heard.\n“At eighteen?” he said, squeezing my shoulder too hard as we posed for photos. “Sweetheart, you’ve been watching too many legal dramas.”\nMy mother, Cynthia, tilted her champagne glass toward me. “You’ve embarrassed us. Nora should know better than to encourage childish paranoia.”\nBut my older brother, Grant, didn’t laugh. He stared at me from across the room like I had locked a door he had been planning to walk through.\nThe party continued. The cake was served. My father gave a speech about family loyalty. My mother cried pretty tears for the cameras. Grant disappeared before midnight with his girlfriend, Paige, who wore my grandmother’s diamond bracelet without asking.\nAt 1:10 a.m., I found my father in the hotel corridor arguing into his phone.\n“She moved it,” he hissed. “All of it. No, I can’t reverse it. It’s locked.”\nHe turned and saw me. His face changed instantly, from panic to performance.\n“Go to bed, Evelyn,” he said.\nThe next morning, I came downstairs to find my parents waiting in the breakfast room. No coffee. No smiles. No servants.\nMy mother’s eyes were red, but not from sadness.\nMy father stood at the head of the table and said the words that proved I had saved my entire future.\n“Since you clearly don’t trust this family,” he said coldly, “you can pack your things and leave this house by noon.”\nComment \"YES\" now and don't forget to LIKE — PART 2 + FULL ENDING is unbelievable!",
-    "wp_media_id": 331,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261114-2100-fr.jpg"
-   },
-   "source_key": "post:100064502274900_1600934388733288",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-15 00:00": {
    "langs": {
     "CS": {
