@@ -725,7 +725,7 @@ def cmd_ops(cfg, args, req=None) -> int:
         out = [f"## Перенос выпуска {a.get('from', '')} → {a.get('to', '')}", ""]
         for g, st in _group_states(cfg).items():
             if a.get("from", "") in st.slots:
-                out.append(f"- {cfg.group_label(g)}: {move_slot(cfg, g, a.get('from', ''), a.get('to', ''))}")
+                out.append(f"- {cfg.group_label(g)}: {move_slot(cfg, g, a.get('from', ''), a.get('to', ''), min_lead=a.get('min_lead', 20))}")
         summary("\n".join(out) + "\n", "previews/move-slot.md", cfg)
         return 0
     if cmd == "reopen-pages":
@@ -1541,7 +1541,7 @@ def repost_now(cfg, g: str, from_key: str, now=None) -> str:
     return f"{from_key} → {to_key}: поставлен" + ("" if r2 == "менять нечего" else f"; {r2}")
 
 
-def move_slot(cfg, g: str, from_key: str, to_key: str, services=None, tokens=None, pace=None) -> str:
+def move_slot(cfg, g: str, from_key: str, to_key: str, services=None, tokens=None, pace=None, min_lead: int = 20) -> str:
     """Подготовленный, ещё не вышедший выпуск переносится на другое (будущее) время: отложенные посты
     получают новое время публикации (без удаления), статьи — новую дату и адрес, тексты — новое место."""
     st = State(config_mod.group_state_path(cfg, g))
@@ -1556,8 +1556,8 @@ def move_slot(cfg, g: str, from_key: str, to_key: str, services=None, tokens=Non
     now = datetime.now(tz)
     if dt_old <= now + timedelta(minutes=12):
         return "до выхода меньше 12 минут — пусть выходит как есть"
-    if dt_new <= now + timedelta(minutes=20):
-        return "новое время слишком близко — нужно хотя бы 20 минут"
+    if dt_new <= now + timedelta(minutes=max(12, int(min_lead))):
+        return f"новое время слишком близко — нужно хотя бы {max(12, int(min_lead))} минут"
     cur = st.slots.get(to_key)
     if cur and (cur.get("prepared") or cur.get("source_key")):
         return f"выпуск {to_key} уже занят"
