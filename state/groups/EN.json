@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:14:35+04:00",
  "output_fps": {
+  "0050b3d3ad1e71299bc5": "2026-11-28T17:29:58+00:00",
   "06a57933ee650667083d": "2026-11-24T09:24:35+00:00",
   "0765758a363af2b0a34f": "2026-11-19T19:58:26+00:00",
   "0a5586a49e89b0788e4a": "2026-11-26T22:24:24+00:00",
@@ -18949,7 +18950,74 @@
   },
   "2026-11-28 21:28": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "At 77, I Dressed Up for My Son's Dinner, but Minutes Before Seven He Texted \"You Weren't Invited.\" The Next Morning, I Canceled 174 Payments, and Then Someone Unexpected Stepped Out of Their Car",
+     "warnings": [
+      "длина текста FB 880 слов (исходник 1037, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1470,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-28T21:28:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935699855_1464329309161270_8590540888471538374_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ee-USSvlfwsQ7kNvwEB101E&_nc_oc=AdonIrcJJeiAJtRc4oNgFpP7e3OvLZcOPHFA-3DoDKBoC8NKpDpllL7YxGV2ftLOAqw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=HJ_NAVv8lFewQdnmW-QpYw&_nc_tpa=Q5bMBQIUPUd9ihox_HOrjMcZTme-Jf8P4IY_pz7NZlF5lCdo-E7n49Cb4TDz8jtdayhmokS3-QR3tVe4-A&oh=00_AQUXd3CDY8kCF_OkanurZsOS3S50IMmh9Lu8VIZVAsngRg&oe=6B10E951",
@@ -18961,7 +19029,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261128-2128-en.jpg"
    },
    "source_key": "post:100067526447776_1464719575788910",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19580,7 +19648,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-11-28 21:28",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1465050725755795": {
    "fingerprint": "c75c8647cac1b93ede87",
