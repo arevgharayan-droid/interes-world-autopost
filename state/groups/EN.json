@@ -19017,21 +19017,25 @@
       },
       "108881571809093": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "1174611271912492_1476525767144760",
        "error": null,
        "last_attempt": "2026-11-28T21:36:46+04:00",
        "mode": "immediate",
        "photo_id": "1174611248579161",
        "post_id": "108881571809093_1174611271912492",
-       "status": "published"
+       "status": "done"
       },
       "1164984823367955": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131558191376826_1540899441212054",
        "error": null,
        "last_attempt": "2026-11-28T21:37:53+04:00",
        "mode": "immediate",
        "photo_id": "122131558167376826",
        "post_id": "1164984823367955_122131558191376826",
-       "status": "published"
+       "status": "done"
       },
       "1165836896614851": {
        "attempts": 1,
@@ -19068,12 +19072,14 @@
       },
       "1210639158790064": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122155124523346409_1560282122600811",
        "error": null,
        "last_attempt": "2026-11-28T21:40:11+04:00",
        "mode": "immediate",
        "photo_id": "122155124499346409",
        "post_id": "1210639158790064_122155124523346409",
-       "status": "published"
+       "status": "done"
       },
       "1235940142932696": {
        "attempts": 1,
@@ -19088,12 +19094,14 @@
       },
       "162144310308183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122263439258093350_1463090498627017",
        "error": null,
        "last_attempt": "2026-11-28T21:36:10+04:00",
        "mode": "immediate",
        "photo_id": "122263439234093350",
        "post_id": "162144310308183_122263439258093350",
-       "status": "published"
+       "status": "done"
       },
       "220697507802568": {
        "attempts": 1,
@@ -19119,39 +19127,47 @@
       },
       "237939756073256": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122358761198234096_1018383000653536",
        "error": null,
        "last_attempt": "2026-11-28T21:37:18+04:00",
        "mode": "immediate",
        "photo_id": "122358761174234096",
        "post_id": "237939756073256_122358761198234096",
-       "status": "published"
+       "status": "done"
       },
       "353293117873308": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122162581694416253_2315145372674629",
        "error": null,
        "last_attempt": "2026-11-28T21:39:03+04:00",
        "mode": "immediate",
        "photo_id": "122162581670416253",
        "post_id": "353293117873308_122162581694416253",
-       "status": "published"
+       "status": "done"
       },
       "621364207735841": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122216108360909607_1140067188921401",
        "error": null,
        "last_attempt": "2026-11-28T21:38:29+04:00",
        "mode": "immediate",
        "photo_id": "122216108336909607",
        "post_id": "621364207735841_122216108360909607",
-       "status": "published"
+       "status": "done"
       },
       "708817825659143": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149979649010869_1711536190602021",
        "error": null,
        "last_attempt": "2026-11-28T21:39:37+04:00",
        "mode": "immediate",
        "photo_id": "122149979625010869",
        "post_id": "708817825659143_122149979649010869",
-       "status": "published"
+       "status": "done"
       },
       "914823471720372": {
        "attempts": 1,
@@ -19249,7 +19265,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261128-2128-en.jpg"
    },
    "source_key": "post:100067526447776_1464719575788910",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
