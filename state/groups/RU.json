@@ -29484,7 +29484,10 @@
      "generated": true,
      "pages": {},
      "title": "Двадцать лет я растила внука, потерявшего всю семью в метель, а потом он протянул мне сложенный листок и прошептал, что та ночь не была несчастным случаем",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 973,
+     "wp_status": "publish"
     },
     "TR": {
      "backend": "subscription",
@@ -29494,13 +29497,17 @@
      "title": "Beş yaşındaki torunumu tek başıma büyüttüm, yirmi yıl sonra elime tuttuşturduğu kâğıt, ailemi alıp götüren kar fırtınasının bir kaza olmadığını gösterdi",
      "warnings": [
       "часть 3: 395 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 974,
+     "wp_status": "publish"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-28T23:37:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934714773_1729013021950723_8543091411639275413_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=RgTc0WUFFlgQ7kNvwEum1Ns&_nc_oc=Adr29Qcfd-NMApHKWSQY7v1lcbtn43KoNRIRQzXv2_2_avdOP4vaQadx2Aat-wqNHQE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ai1X2uOQe9YlRZtHyMTleQ&_nc_tpa=Q5bMBQLvp-sEG3LyIJrtyQbpURwkfqVVR7PzEcIvbkoxqEGSrl3ofmr4R3VmQWDEKKNFyNL-D1OOo9AG9A&oh=00_AQUJmexRXIY4fnbGF0tqLshHSy_yFCLW0RhCRMbLROWpRg&oe=6B10EAF9",
@@ -29512,7 +29519,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-2337-ru.jpg"
    },
    "source_key": "post:100045261260562_1729013045284054",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30094,7 +30101,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-11-28 23:37",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
