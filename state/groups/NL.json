@@ -18735,12 +18735,14 @@
      "pages": {
       "1028186380387490": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122121892521321332_1143690928446593",
        "error": null,
        "last_attempt": "2026-11-28T21:37:41+04:00",
        "mode": "immediate",
        "photo_id": "122121892497321332",
        "post_id": "1028186380387490_122121892521321332",
-       "status": "published"
+       "status": "done"
       },
       "1028964020310052": {
        "attempts": 1,
@@ -18821,21 +18823,25 @@
       },
       "1284638831394976": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127491901430459_2620536811762702",
        "error": null,
        "last_attempt": "2026-11-28T21:38:52+04:00",
        "mode": "immediate",
        "photo_id": "122127491877430459",
        "post_id": "1284638831394976_122127491901430459",
-       "status": "published"
+       "status": "done"
       },
       "1343243972194882": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134932567427348_1859700211845415",
        "error": null,
        "last_attempt": "2026-11-28T21:38:17+04:00",
        "mode": "immediate",
        "photo_id": "122134932543427348",
        "post_id": "1343243972194882_122134932567427348",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Als Mama im Sterben lag, schickte mein Vater uns weg – 15 Jahre später rief er aus dem Krankenhaus an und flehte um Hilfe",
@@ -18973,54 +18979,65 @@
      "pages": {
       "1138572272664180": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130183327306316_1616046287233825",
        "error": null,
        "last_attempt": "2026-11-28T21:40:32+04:00",
        "mode": "immediate",
        "photo_id": "122130183303306316",
        "post_id": "1138572272664180_122130183327306316",
-       "status": "published"
+       "status": "done"
       },
       "1326260617244165": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122122588107498184_1859637538385327",
        "error": null,
        "last_attempt": "2026-11-28T21:41:43+04:00",
        "mode": "immediate",
        "photo_id": "122122588083498184",
        "post_id": "1326260617244165_122122588107498184",
-       "status": "published"
+       "status": "done"
       },
       "1338630212673029": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122121785679471857_1113954498313126",
        "error": null,
        "last_attempt": "2026-11-28T21:40:00+04:00",
        "mode": "immediate",
        "photo_id": "122121785649471857",
        "post_id": "1338630212673029_122121785679471857",
-       "status": "published"
+       "status": "done"
       },
       "1384241228111675": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125314957498229_3023250431358366",
        "error": null,
        "last_attempt": "2026-11-28T21:41:08+04:00",
        "mode": "immediate",
        "photo_id": "122125314933498229",
        "post_id": "1384241228111675_122125314957498229",
-       "status": "published"
+       "status": "done"
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122124351111505599_1643453776724139",
        "error": null,
        "last_attempt": "2026-11-28T21:39:26+04:00",
        "mode": "immediate",
        "photo_id": "122124351087505599",
        "post_id": "1448441201677530_122124351111505599",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Meu pai nos abandonou quando minha mãe estava morrendo de câncer, e 15 anos depois ligou do hospital implorando ajuda, mas minha tia guardava uma pasta que ele nunca imaginou",
      "warnings": [],
      "wp_error": null,
      "wp_id": 959,
+     "wp_live": true,
      "wp_media_id": 958,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261128-2128-nl.jpg",
      "wp_site": {
@@ -19060,7 +19077,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261128-2128-nl.jpg"
    },
    "source_key": "post:100044802900629_1687055842797830",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
