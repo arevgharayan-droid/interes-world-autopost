@@ -1,1 +1,3 @@
-{"id":"move-2811-1840-1825-b","cmd":"move-slot","args":{"from":"2026-11-28 18:40","to":"2026-11-28 18:25","min_lead":12}}
+{"id":"now-2811-2127","cmd":"batch","args":{"steps":[
+ {"cmd":"skip-slot","args":{"slot":"2026-11-28 21:00"}},
+ {"cmd":"start-now","args":{}}]}}
