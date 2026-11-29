@@ -57,6 +57,7 @@
   "d2e6b687f65aba868de9": "2026-11-25T18:00:22+00:00",
   "d72128fee5e08158a9dc": "2026-11-26T13:38:01+00:00",
   "ddf5c634b8dc1bccaf44": "2026-11-24T12:29:09+00:00",
+  "e0613d88b2e3509039ba": "2026-11-29T00:05:19+00:00",
   "eabccf5338dedd3a86a8": "2026-11-25T19:59:38+00:00",
   "eba593e9b8815a78e890": "2026-11-23T13:49:24+00:00",
   "ed1263949be80f9f9314": "2026-11-16T20:28:09+00:00",
@@ -19435,7 +19436,72 @@
    "status": "cancelled"
   },
   "2026-11-29 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Refused to Let Us Celebrate My Dying Mother's 80th Birthday Inside Because of His $9,000 Carpet, So 120 People Showed Up in the Snow",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1493,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/920480042_122217883802841094_53397598492482035_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=w8_Yk0qwINEQ7kNvwGsg4Fy&_nc_oc=Adpw0A_Nu18iF5yS8HvI8baysRJ6C4PaPBVnnP4oYVprn4tfWmgjmS0hlBBMiYsUB9Y&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9z_2x-Gn7DLlHr5OXKmAXA&_nc_tpa=Q5bMBQKyfqLNsfjmtjefh6U5exVJk6Ze5TGR-oBwYeA_anhbHNxsku5VEWEQYlOj2zdGwRc5c6xwDMEuMg&oh=00_AQWNy8wEHqSV_pQkFTIvksLgFHODiAFgMKreg4TWUICHJQ&oe=6B1141AB",
@@ -19447,7 +19513,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261129-1200-en.jpg"
    },
    "source_key": "post:61575232821594_122217883874841094",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20223,7 +20289,7 @@
    "origin": "manual",
    "page_id": "61575232821594",
    "slot": "2026-11-29 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61576792898556_122130239486893096": {
    "fingerprint": "fb840fbe5da96c29997c",
