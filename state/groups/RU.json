@@ -122,6 +122,7 @@
   "9a76a9818995731524e0": "2026-11-16T10:16:47+00:00",
   "9b5897d60cb5df8fd4c3": "2026-11-24T09:25:07+00:00",
   "9b8e5872c3c1d4a10224": "2026-11-18T15:24:43+00:00",
+  "a0787c1201ff955673e3": "2026-11-29T17:23:54+00:00",
   "a21b9dc024828d2ffa55": "2026-11-16T20:28:20+00:00",
   "a37fe01142c5ffe55d2f": "2026-11-22T21:54:31+00:00",
   "a587db723316c918fb61": "2026-11-22T21:36:39+00:00",
@@ -153,6 +154,7 @@
   "ce9b469d5e589f4050b1": "2026-11-22T19:48:34+00:00",
   "cf5d3bf34f83d3b78dea": "2026-11-28T11:41:42+00:00",
   "d3b265356ed39c6b6179": "2026-11-25T09:44:23+00:00",
+  "d48c2dbbcfc95e0d96d6": "2026-11-29T17:23:54+00:00",
   "d5063735eab851ab4b5f": "2026-11-27T22:16:38+00:00",
   "de06c0b792c1e5d87078": "2026-11-20T22:45:49+00:00",
   "dec5e0bd063cc2c57d2d": "2026-11-18T22:20:46+00:00",
@@ -30405,7 +30407,79 @@
   },
   "2026-11-29 21:21": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Бывший муж при гостях заявил, что семь лет ждал от меня ребёнка зря, но когда в сад вбежали двое мальчишек с криком «Мама!», его мать уронила бокал",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1004,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eski kocam hamile karısının baby shower'ında yedi yılımın boşa gittiğini ilan etti, ama kapıdan iki küçük çocuk \"Anne!\" diye koşarak girince bahçe buz kesti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1005,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T21:21:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/931990611_122237054660328214_7830407398008141994_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2QzijewU-UkQ7kNvwHKLzoS&_nc_oc=AdqzIWy1LZyU4FiJc0CtCZ-JqIApPJxww2mkjC5MffBSje7RgPyoWOXFdHH24s2NFeY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=UgiirUw3OmQDo5me7_ePCg&_nc_tpa=Q5bMBQKkF9WHKX7bWworuGp-LtQfV4kqZd0MiTHjzF0HEwQSizFiSVpzGoiEqPdvCFSXRAoIx0ionfbSdg&oh=00_AQVntHeatt6ry8ssnUNPcSGhSK_1O_gEAPJmRb_oQmTFVw&oe=6B124D7F",
@@ -30417,7 +30491,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-2121-ru.jpg"
    },
    "source_key": "post:61559846438723_122237150186328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31411,7 +31485,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-11-29 21:21",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61560353781750_122118837386345126": {
    "fingerprint": "b4c73313043f8644a411",
