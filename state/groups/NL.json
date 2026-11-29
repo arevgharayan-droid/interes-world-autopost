@@ -20,11 +20,13 @@
   "138fd0cf94033d45ace5": "2026-11-20T16:46:47+00:00",
   "15095ba34aab974f6a5e": "2026-11-25T18:00:41+00:00",
   "17a667176c2b4e39c2f0": "2026-11-16T20:28:19+00:00",
+  "191d13153306eb5a73a6": "2026-11-29T17:23:58+00:00",
   "1a2b81e644a3178c5112": "2026-11-22T21:56:46+00:00",
   "1ae2df6170635ea8dab2": "2026-11-20T22:46:03+00:00",
   "1b611cc50216f8888d60": "2026-11-22T21:48:03+00:00",
   "1c395c6ac1633c1bdf48": "2026-11-26T13:38:41+00:00",
   "1c4128882d6fdc456e35": "2026-11-25T22:45:52+00:00",
+  "1e3eefe5f028b5c99382": "2026-11-29T17:23:58+00:00",
   "25859e26b6e422f893cd": "2026-11-25T11:44:43+00:00",
   "25b78f14c93b0017d12c": "2026-11-20T22:46:03+00:00",
   "26accd7fcdfb1572f571": "2026-11-27T21:19:12+00:00",
@@ -110,6 +112,7 @@
   "c036910f5671f8e0661e": "2026-11-22T21:56:46+00:00",
   "c15e234ffa8f454c8fc9": "2026-11-17T10:52:26+00:00",
   "c40926f7bf21fdcb711a": "2026-11-26T19:37:56+00:00",
+  "c54a17434aa2ccb93cde": "2026-11-29T17:23:58+00:00",
   "c745d1c3b1645febfcde": "2026-11-24T16:41:51+00:00",
   "caa5eaf84705d4e68592": "2026-11-17T17:52:09+00:00",
   "cce306c23605b2fd33c0": "2026-11-18T08:52:12+00:00",
@@ -19730,7 +19733,100 @@
   },
   "2026-11-29 21:21": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie gaben das Rollstuhl-Geld meiner behinderten Tochter für einen Gaming-PC aus – ihr Satz „Sein Glück ist wichtiger als deine Behinderung“ kostete sie alles",
+     "warnings": [
+      "длина текста FB 546 слов (исходник 652, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1528,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik gaf mijn ouders €4.200 voor de rolstoel van mijn dochter, maar zij kochten er een gamecomputer voor mijn neefje van – toen zei ik zes woorden waardoor mijn moeder wit wegtrok",
+     "warnings": [
+      "длина текста FB 539 слов (исходник 652, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1527,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dei 4.200 dólares aos meus pais para comprar a cadeira de rodas da minha filha, mas eles gastaram tudo num computador gamer para o meu sobrinho — e o que eu disse depois fez meu pai perder a cor",
+     "warnings": [
+      "длина текста FB 496 слов (исходник 652, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1007,
+     "wp_media_id": 1006,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-2121-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T21:21:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935700228_122237284394328214_2708445956739129435_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6RoLPC3UFXIQ7kNvwFpk4yx&_nc_oc=AdrK6f2g_rcFcfxM2-E6OebxVGhmx6nNxoZ7VSy2Dkb6fYh9zI8LAXEFWSodqi4_2Yw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=4XqHoLXXjYkeUjiIsrVrUQ&_nc_tpa=Q5bMBQKy2zDkaEycOefHgXQdlxKcv5YAx9QxPb9Itko24ofhnvkrlX85gDkPajT2kPH4C6au7J0WxANA9Q&oh=00_AQWvOUVsIwGgUr9Y_iq4gAWBCRIbEXCIPr5x3MIoAo1WOw&oe=6B12275D",
@@ -19742,7 +19838,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261129-2121-nl.jpg"
    },
    "source_key": "post:61559846438723_122237304038328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21165,7 +21261,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-11-29 21:21",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61560353781750_122118713858345126": {
    "fingerprint": "5884cb21f7124cdb4a71",
