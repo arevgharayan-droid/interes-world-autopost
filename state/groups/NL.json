@@ -27,6 +27,7 @@
   "1c395c6ac1633c1bdf48": "2026-11-26T13:38:41+00:00",
   "1c4128882d6fdc456e35": "2026-11-25T22:45:52+00:00",
   "1e3eefe5f028b5c99382": "2026-11-29T17:23:58+00:00",
+  "24c55b2e7e28c5a778c0": "2026-11-29T17:55:56+00:00",
   "25859e26b6e422f893cd": "2026-11-25T11:44:43+00:00",
   "25b78f14c93b0017d12c": "2026-11-20T22:46:03+00:00",
   "26accd7fcdfb1572f571": "2026-11-27T21:19:12+00:00",
@@ -114,6 +115,7 @@
   "c40926f7bf21fdcb711a": "2026-11-26T19:37:56+00:00",
   "c54a17434aa2ccb93cde": "2026-11-29T17:23:58+00:00",
   "c745d1c3b1645febfcde": "2026-11-24T16:41:51+00:00",
+  "c781fc188aef314962b8": "2026-11-29T17:55:56+00:00",
   "caa5eaf84705d4e68592": "2026-11-17T17:52:09+00:00",
   "cce306c23605b2fd33c0": "2026-11-18T08:52:12+00:00",
   "cd39e670f61e621b3317": "2026-11-18T08:52:12+00:00",
@@ -137,6 +139,7 @@
   "e3c72a4c770a4d792577": "2026-11-26T22:17:44+00:00",
   "e3d10d7308b19870ee32": "2026-11-16T16:00:57+00:00",
   "e8013580c18c12f39749": "2026-11-26T13:38:41+00:00",
+  "e8d7e9461145de9a9d0d": "2026-11-29T17:55:56+00:00",
   "ecaa110bf53ef0673dfe": "2026-11-25T18:00:41+00:00",
   "ecd7a0840dd1ae067df4": "2026-11-18T22:49:31+00:00",
   "f0fbd07d1c382f525d2f": "2026-11-28T19:39:06+00:00",
@@ -20159,7 +20162,82 @@
   },
   "2026-11-30 00:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Sohn prügelte sich, weil ein Junge ihn „Bruder“ nannte – doch als ich sein Gesicht sah, gefror mir das Blut in den Adern",
+     "warnings": [
+      "длина текста FB 411 слов (исходник 504, цель ±10%)"
+     ]
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zoon vocht op school omdat een jongen hem zijn \"broer\" bleef noemen, maar toen ik het gezicht van die jongen zag, stolde mijn bloed",
+     "warnings": [
+      "длина текста FB 421 слов (исходник 504, цель ±10%)"
+     ]
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu filho brigou na escola porque um menino insistia em chamá-lo de \"irmão\", mas, quando vi o rosto dele, meu sangue gelou",
+     "warnings": [
+      "длина текста FB 422 слов (исходник 504, цель ±10%)"
+     ]
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-11-30T00:10:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933052136_122105917484536431_3626156776022516294_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IvyzWQ8P04QQ7kNvwEOjZeX&_nc_oc=AdoMz2D08ixxuoFYSMuihSvPqcjNba64ZORQ_O4pbdoeC8o9e_WtPPCZYk3Gh06w1No&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=bM-DZAOX0i3aQBSmK8td2Q&_nc_tpa=Q5bMBQLohO0cVGCcR26RtH5GlksUsLKShouyN3C-1CFzPuzcuorIPFg2n_viC2Yso8se5RFt4xzrS1tnhA&oh=00_AQV66-6K3EsftA0niNXjGAbxNrXZrh9Lrf00TtPLoAFhAA&oe=6B125586",

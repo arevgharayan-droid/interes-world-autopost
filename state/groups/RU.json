@@ -17,12 +17,14 @@
   "102b17db958240009886": "2026-11-27T21:19:36+00:00",
   "120fae17c366708f1b15": "2026-11-18T08:52:36+00:00",
   "12ecfa4926d7c6b5b5e1": "2026-11-25T22:46:35+00:00",
+  "12f0d618a8f66f676e60": "2026-11-29T17:55:54+00:00",
   "131aaa912b9beae262e7": "2026-11-17T12:29:11+00:00",
   "13a340f5c6e650d35e88": "2026-11-19T17:35:44+00:00",
   "16a40eb5e28e6cd1c606": "2026-11-19T22:01:08+00:00",
   "198d5489688a4873e4b6": "2026-11-26T19:37:06+00:00",
   "1a757a28ef17ad6333b8": "2026-11-16T23:52:12+00:00",
   "1aa0e91a6b666d6e0155": "2026-11-21T19:44:41+00:00",
+  "1d69d7146a97f8def963": "2026-11-29T17:55:54+00:00",
   "1e7e0e4813411e51b562": "2026-11-25T19:59:45+00:00",
   "21354b5f5c5131938ef0": "2026-11-16T16:01:05+00:00",
   "21906656fcce609e6170": "2026-11-20T14:41:36+00:00",
@@ -30901,7 +30903,81 @@
   },
   "2026-11-30 00:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Перед пересадкой костного мозга моя шестилетняя дочь попросила о последнем желании, а когда я развернула её рисунок, то упала на колени прямо в больничном коридоре",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1009,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kızım kemik iliği naklinden önce son bir dilek tuttu, bunu duyunca hastane koridorunda dizlerimin üstüne çöktüm ve çizimin arkasındaki numarayı çevirdim",
+     "warnings": [
+      "часть 3: 401 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1010,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T00:10:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/925453933_122204568608461850_7905802278004937396_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=A-uGeMFR0gkQ7kNvwFlB_CQ&_nc_oc=AdpTTAKOrcFttMzTdg29CWzaoP1xynsl7kKskUosqJZ9AWbkWDzANvOftKvsGT7qJ9M&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=hHjnxr077jqS6okA3UIwTA&_nc_tpa=Q5bMBQIgVQ7KqSLksijI2hAIP7xLbL-GyEVjmUExm5adELxxdN06hbPl6PuLDZbRCfkrSXUd8Rizbcsk8Q&oh=00_AQXLx1Z3ValQ5FZioXwnlR3X-ClGukty2KkOEPd5esZCig&oe=6B124870",
@@ -30913,7 +30989,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-0010-ru.jpg"
    },
    "source_key": "post:363312640206172_122204568632461850",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31849,7 +31925,7 @@
    "origin": "manual",
    "page_id": "363312640206172",
    "slot": "2026-11-30 00:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61552132650894_122314143752071088": {
    "fingerprint": "d6a63608a6c16d54ddf1",
