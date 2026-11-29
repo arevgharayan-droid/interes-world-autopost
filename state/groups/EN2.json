@@ -34,6 +34,7 @@
   "754024bf3c63e7110705": "2026-11-19T10:26:31+00:00",
   "760b03a1e5433af18d04": "2026-11-18T22:19:57+00:00",
   "79245b4f7e0906ff72f7": "2026-11-16T19:28:11+00:00",
+  "792876180a4579d638af": "2026-11-29T17:23:21+00:00",
   "7993be78d23f6041e30a": "2026-11-18T15:23:53+00:00",
   "79cf8fa41b4824284387": "2026-11-28T13:38:57+00:00",
   "7d694355ab614d6b31be": "2026-11-21T17:03:39+00:00",
@@ -16882,7 +16883,72 @@
   },
   "2026-11-29 21:21": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son Called Me a Burden, So I Sold the $875,000 Home He Expected to Inherit While He Was on Vacation in Europe",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1525,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T21:21:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/926634162_122237265932328214_5859349998583753034_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wCVE-cjCxLcQ7kNvwF-s1PX&_nc_oc=AdqGSDT43iypxJ2-w2JycwSfEFIWpVPOPbwNHRA3206q5oFDmZ3u0Bw3Gzf-Q8OF04k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=BP4MPD0TNskRs192yvGN6g&_nc_tpa=Q5bMBQLB4-_piuI1Rc4TSkC1abhnDwqAgEr31cE9lwjWdIQHpvjq9tzZZw97E5MuhkAX-dEV44Ys-jP6-Q&oh=00_AQUBoAn3tWA-9rWqyS9dvIIqiGOcMu3YZWZ-ClBna6-yuw&oe=6B123E2B",
@@ -16894,7 +16960,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261129-2121-en2.jpg"
    },
    "source_key": "post:61559846438723_122237266046328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -17553,7 +17619,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-11-29 21:21",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61560353781750_122118934838345126": {
    "fingerprint": "c790a87f13cdf2c8546f",
