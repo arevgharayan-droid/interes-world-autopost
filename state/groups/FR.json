@@ -24,6 +24,7 @@
   "28167400c6c84a4cf8d8": "2026-11-25T22:46:12+00:00",
   "2a22d6839b637f647151": "2026-11-26T19:37:01+00:00",
   "2b9d6c0dd4a76f7a1023": "2026-11-27T21:19:29+00:00",
+  "335cc1e75a3baac08584": "2026-11-29T17:23:28+00:00",
   "33b6fe09ce466510a997": "2026-11-26T16:24:11+00:00",
   "36d00f3b6cb2ff5b7aa3": "2026-11-26T13:38:36+00:00",
   "3a41f959410d6b1fe9d0": "2026-11-26T16:24:11+00:00",
@@ -61,6 +62,7 @@
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
+  "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
   "9c307388c225dd9bd137": "2026-11-25T22:46:12+00:00",
   "9d4957340d3a2da90441": "2026-11-17T10:38:05+00:00",
@@ -72,6 +74,7 @@
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
   "a61727f789dc90904a32": "2026-11-20T14:41:43+00:00",
   "a710265e7eb7797bade3": "2026-11-22T21:49:48+00:00",
+  "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
   "ad130c15729ad1a41316": "2026-11-19T17:17:43+00:00",
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
@@ -87,6 +90,7 @@
   "c299499c8dc5ddf02d46": "2026-11-28T19:39:09+00:00",
   "c338c20baa78f376320d": "2026-11-21T10:17:08+00:00",
   "c6ddd8810031e6a83125": "2026-11-26T22:03:13+00:00",
+  "c8a0f236e297b8ca2855": "2026-11-29T17:23:28+00:00",
   "c8ff8c0eb858300877cd": "2026-11-24T12:29:19+00:00",
   "cb0d51d47267516751a7": "2026-11-24T09:24:37+00:00",
   "cca530d49e29b1ffbcb0": "2026-11-26T13:38:36+00:00",
@@ -21140,7 +21144,119 @@
   },
   "2026-11-29 21:21": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "412 صباحًا دفع فيها فتى في السابعة عشرة ثمن قهوة ممرضة لا يعرفها، وفي صباح واحد لم يأتِ، فسألتني: \"أين ولدي؟",
+     "warnings": [
+      "длина текста FB 679 слов (исходник 857, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1003,
+     "wp_media_id": 1000,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-2121-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante 412 mañanas un chico pagó el café de una enfermera sin decirle quién era, hasta que un día dejó de venir",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1001,
+     "wp_media_id": 1000,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-2121-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pendant 412 matins, un garçon de 17 ans a payé le café d'une infirmière sans jamais se présenter, puis un mardi, il n'est pas venu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1526,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Timp de 412 dimineți, un băiat de 17 ani i-a plătit cafeaua aceleiași asistente. Apoi, într-o zi, nu a mai venit",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1002,
+     "wp_media_id": 1000,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-2121-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T21:21:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932631914_1615292517297475_8936213259382879018_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=nLILsc0V2ugQ7kNvwGEQ_SO&_nc_oc=AdoyrT9bb2xN3uRwnYx_Gag8VaNDEyyCgmoF-lll9SNq1zgmthghGEHntqkaZrg4-1s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xLtQiqeYLyXgajMBs0FEeQ&_nc_tpa=Q5bMBQIOBfaH7pm-GERIYk_a2y5YAqNANZuV72QkuOcpHoEQaQTb2poFN1mlCyffpxJfefiMvap9d0WNfQ&oh=00_AQWfGWL-S6rixcNYyJwLh464gsI-wWTwl3C34R9PdV3HRw&oe=6B1230B5",
@@ -21152,7 +21268,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261129-2121-fr.jpg"
    },
    "source_key": "post:100064502274900_1616280087198718",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21916,7 +22032,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-11-29 21:21",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1616785530481507": {
    "fingerprint": "6cc059d7fb132e75778b",
