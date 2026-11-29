@@ -2285,7 +2285,7 @@
   "975714512286925_122151508647209153": "2026-11-28T14:36:09+00:00",
   "975714512286925_122151525897209153": "2026-11-28T17:33:55+00:00",
   "975714512286925_122151539493209153": "2026-11-28T19:42:22+00:00",
-  "975714512286925_122151555747209153": "2026-11-29T00:08:33+00:00"
+  "975714512286925_122151555747209153": "2026-11-29T08:45:09+00:00"
  },
  "slots": {
   "2026-11-15 12:00": {
@@ -19668,21 +19668,25 @@
       },
       "921611111039858": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146025385200344_1807708357182815",
        "error": null,
        "last_attempt": "2026-11-29T04:07:21+04:00",
        "mode": "schedule",
        "photo_id": "122146025331200344",
        "post_id": "921611111039858_122146025385200344",
-       "status": "published"
+       "status": "done"
       },
       "975714512286925": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151555747209153_1923804632313943",
        "error": null,
        "last_attempt": "2026-11-29T04:08:29+04:00",
        "mode": "schedule",
        "photo_id": "122151555693209153",
        "post_id": "975714512286925_122151555747209153",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "He Refused to Let Us Celebrate My Dying Mother's 80th Birthday Inside Because of His $9,000 Carpet, So 120 People Showed Up in the Snow",
@@ -19745,7 +19749,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261129-1200-en.jpg"
    },
    "source_key": "post:61575232821594_122217883874841094",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
