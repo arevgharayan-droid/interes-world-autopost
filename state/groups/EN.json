@@ -19,6 +19,7 @@
   "2a8601ebfdafb76ab3e8": "2026-11-26T19:36:39+00:00",
   "2cafe86e0d53a56f3a9e": "2026-11-18T15:23:44+00:00",
   "374a6d32f4a0cab0862b": "2026-11-19T17:17:21+00:00",
+  "38055818501158ba6f80": "2026-11-29T11:14:38+00:00",
   "3c1775c1163394ec38af": "2026-11-22T21:28:12+00:00",
   "40a69f5f9521a06200c7": "2026-11-20T16:45:53+00:00",
   "417d32820196171c0629": "2026-11-26T22:14:10+00:00",
@@ -19760,7 +19761,74 @@
   },
   "2026-11-29 15:13": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Overheard My Daughter Planning to Dump Her Kids on Me for My 68th Birthday, So I Quietly Booked a Trip of My Own",
+     "warnings": [
+      "длина текста FB 845 слов (исходник 1295, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1512,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T15:13:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933676670_1686828146153933_1088730676138800355_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QYeMB3GoxsUQ7kNvwGM6pCv&_nc_oc=AdqDtWKt8d7aR1WmBXxBMlBMinE35mAmC3ZFxROZNaW2SLH33LOHMeXVOhuixbNt0IU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-HzPujJvQlDQYpWgCEeRjQ&_nc_tpa=Q5bMBQKE09FRdWEJJKAqUtRHYtMxandJLmiQC7xLaK-7aktZhEaxPSMSnjfAlTMnVOARD_kgqQmcUG0vpg&oh=00_AQX5LT23JgWkKhz-FwD1h3l00Qn_aysHmNps-j75WpEh8Q&oe=6B11F7A1",
@@ -19772,7 +19840,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261129-1513-en.jpg"
    },
    "source_key": "post:100044802900629_1686828316153916",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20108,7 +20176,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-11-29 15:13",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1265458214972875": {
    "fingerprint": "4446b48f10bd4217b706",
