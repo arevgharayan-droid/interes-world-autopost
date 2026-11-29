@@ -5,6 +5,7 @@
   "02cd325c4d9b70480ba6": "2026-11-27T21:19:29+00:00",
   "04136b1f3838f7cbaadf": "2026-11-28T17:30:05+00:00",
   "0558b5c7136e6c324348": "2026-11-22T21:41:49+00:00",
+  "059e56ea3c57981471d2": "2026-11-29T23:49:50+00:00",
   "0ca359f869e904e93d83": "2026-11-27T22:16:32+00:00",
   "0cc919e89bd6281c811b": "2026-11-17T20:47:02+00:00",
   "0da2d24e53bc052c949b": "2026-11-28T17:30:05+00:00",
@@ -34,6 +35,7 @@
   "3e1715c9d1612f9d77ca": "2026-11-29T00:05:37+00:00",
   "3f016791a0afbbb7ef04": "2026-11-18T08:52:10+00:00",
   "3f1eb24da5849a5dbba3": "2026-11-27T21:19:29+00:00",
+  "4060a0b469322b35010c": "2026-11-29T23:49:50+00:00",
   "437393fdc78b86a58315": "2026-11-26T09:51:07+00:00",
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "4a12667ae8855b24c947": "2026-11-19T21:13:15+00:00",
@@ -108,6 +110,7 @@
   "ddf15b9fed337fce91a8": "2026-11-29T17:55:59+00:00",
   "decab325bccbd36f9888": "2026-11-18T18:29:16+00:00",
   "def2335f4cca931c7b05": "2026-11-28T19:39:09+00:00",
+  "e1055ad7c596dbc275fa": "2026-11-29T23:49:50+00:00",
   "e31fa552f6a7750c0f04": "2026-11-26T22:26:25+00:00",
   "e5d0e365065891a04e47": "2026-11-26T22:42:47+00:00",
   "e715d6dafc35b739efb2": "2026-11-28T19:39:09+00:00",
@@ -122,7 +125,8 @@
   "f2325858dc8c0e165c95": "2026-11-28T19:39:09+00:00",
   "f6609e092d39cfe5e936": "2026-11-25T22:46:12+00:00",
   "f86eae272b54f4e0774e": "2026-11-26T22:03:13+00:00",
-  "fa30ae48ea3a0c99640b": "2026-11-26T19:37:01+00:00"
+  "fa30ae48ea3a0c99640b": "2026-11-26T19:37:01+00:00",
+  "fc90d6fb8952a4bb981d": "2026-11-29T23:49:50+00:00"
  },
  "outputs": {
   "1011074408765807_122105564612536431": "2026-11-21T14:16:10+00:00",
@@ -22475,7 +22479,123 @@
    }
   },
   "2026-11-30 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "كانت ابنتي ذات الست سنوات تختفي عشر دقائق كل يوم بعد المدرسة، وعندما طرق ابن جارتنا العجوز بابي غاضبًا، فهمت أخيرًا أين كانت تذهب",
+     "warnings": [
+      "длина текста FB 659 слов (исходник 1018, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1031,
+     "wp_media_id": 1028,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hija de seis años desaparecía diez minutos cada tarde. Cuando el hijo de la vecina golpeó mi puerta, la seguí y encontré a la anciana en el suelo",
+     "warnings": [
+      "длина текста FB 835 слов (исходник 1018, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1029,
+     "wp_media_id": 1028,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma fille de six ans disparaissait dix minutes chaque jour après l'école, jusqu'à ce que le fils de la voisine tambourine à ma porte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1565,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fiica mea de șase ani dispărea zece minute în fiecare zi după școală, până când fiul vecinei a bătut la ușa mea",
+     "warnings": [
+      "длина текста FB 844 слов (исходник 1018, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1030,
+     "wp_media_id": 1028,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/926736591_122130482661442044_3473130384065617836_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yY_Y0dwqDtYQ7kNvwEWbnM1&_nc_oc=AdqI0Ic5MjpPDf7qKVey_M-N0t7laoyf3oXdwJmW3FmLTVm3WPg0ifNmLi35Y3P7IwI&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=tUmTkmXwk7fUtTg5Wph7Xw&_nc_tpa=Q5bMBQKpOOdMw4U6Tu7eHRdGPKoyKdP93sto0ceo_XGL8K3XYTiXHONMra7A9hVrBiYeYmoivp1rgf1T3A&oh=00_AQWt9fU-b7GS2X4-dl94oq7rP30lMt4Xa8v0-kWu2-cR2w&oe=6B12A042",
@@ -22487,7 +22607,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1200-fr.jpg"
    },
    "source_key": "post:61593261335632_122130482841442044",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23895,7 +24015,7 @@
    "origin": "manual",
    "page_id": "61593261335632",
    "slot": "2026-11-30 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61593333781016_122124154641444459": {
    "fingerprint": "131b15c698313081b28e",
