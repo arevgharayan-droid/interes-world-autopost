@@ -30115,7 +30115,10 @@
      "warnings": [
       "длина текста FB 1086 слов (исходник 1279, цель ±10%)",
       "длина статьи 587 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1516,
+     "wp_status": "publish"
     },
     "DE": {
      "pages": {},
@@ -30156,7 +30159,10 @@
      "title": "Po dwudziestu latach wnuk, jedyny ocalały z zimowej nocy, włożył mi do rąk złożoną kartkę i szepnął: „Babciu, to nie był zwykły wypadek…",
      "warnings": [
       "длина текста FB 996 слов (исходник 1279, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1515,
+     "wp_status": "publish"
     },
     "PT": {
      "pages": {},
@@ -30179,6 +30185,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-29T15:13:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937038560_1575037387980606_5791111092981074391_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TuY-p3BgcqMQ7kNvwFBvoD7&_nc_oc=Adqgp6I7ho0p4RPlE-7AJyus2EOJDMO0qHQchBOUtnAOSTFIEbaob11Us7TlHvFx01s&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7rFSKTN-8cJfF1kPYdog5A&_nc_tpa=Q5bMBQI-V6sEEe-yapw59DGZ7AwtBBHBjkleKlxTe3mAIb1uw_57EL3UVsg-Cexqjx-ToQBzW0Z2F8PM9A&oh=00_AQUeFU8tplcRw35Tf_S9B7VjS4B4-EmqI68Tfoot7OZSVg&oe=6B11F3AE",
@@ -30190,7 +30197,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261129-1513-it.jpg"
    },
    "source_key": "post:100064230806326_1575037534647258",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -30710,7 +30717,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-29 15:13",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1614648984028495": {
    "fingerprint": "ee7ffb545c2cdbab26ca",
