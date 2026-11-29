@@ -47,6 +47,7 @@
   "3944404d935075c532ec": "2026-11-21T17:03:58+00:00",
   "399b0797378aa4e1ed79": "2026-11-20T22:45:49+00:00",
   "3acaaa63d46aa39fe2ab": "2026-11-28T19:39:17+00:00",
+  "3ae0fcb2428bb6aef2ca": "2026-11-29T00:05:28+00:00",
   "3c844c0dca99911d235f": "2026-11-25T19:59:45+00:00",
   "3d5720e68e044fdf635c": "2026-11-26T22:37:54+00:00",
   "3db8bd1517b5c6101ae3": "2026-11-20T16:46:35+00:00",
@@ -86,6 +87,7 @@
   "61e9a832ff287c7af5e7": "2026-11-25T22:46:35+00:00",
   "621d8638ecdca37c7909": "2026-11-15T10:15:20+00:00",
   "6362ced8792a9d34f52d": "2026-11-28T19:39:17+00:00",
+  "6496520d4e88736785ed": "2026-11-29T00:05:28+00:00",
   "6558b42ac1ce244af5a3": "2026-11-26T22:22:32+00:00",
   "6930e2842da0d20b09ee": "2026-11-27T18:38:41+00:00",
   "6af945ecc88d985562e4": "2026-11-17T20:47:52+00:00",
@@ -29741,7 +29743,81 @@
    "status": "cancelled"
   },
   "2026-11-29 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Моя золовка сорвала с лысой девятилетней дочери парик перед 22 родственниками, но тут племянница подняла его с травы и сказала матери: «Это мои волосы",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 978,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınbiraderimin karısı dokuz yaşındaki kızımın peruğunu 22 kişinin önünde çekip aldı, ama yeğenim peruğu yerden alıp annesine döndüğünde herkes sustu",
+     "warnings": [
+      "часть 3: 362 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 979,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935788159_1465401705720697_4362421183592098668_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HVwqzzCuYxIQ7kNvwHkuG-A&_nc_oc=Adr4QgwayimoAwBuULn3kAJjC6nWsL0J-2aRj3GqXP_Jt9pZDOZN3-ooX5_I1Zf-l14&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=19MuO5xkqNB2NW2mFyt5wQ&_nc_tpa=Q5bMBQK6bnNx6ZIM4hlT6CnceUbg14PbcJ-xuRL9NCTzeH1UxmnlF9E0N-7zFmiaxrQuztu14l_TmXjBlg&oh=00_AQUzadgI1wdICIINLfB51XRR0V8cqanILirvw97EW4Mgow&oe=6B11550C",
@@ -29753,7 +29829,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-1200-ru.jpg"
    },
    "source_key": "post:100067526447776_1465403015720566",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30610,7 +30686,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-11-29 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
