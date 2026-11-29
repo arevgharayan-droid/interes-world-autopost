@@ -45,10 +45,12 @@
   "60b8bc5d4883ae07228a": "2026-11-26T09:51:07+00:00",
   "63e40831ef6646675ba8": "2026-11-28T11:41:58+00:00",
   "676a53f37d08a3f7dca8": "2026-11-25T22:46:12+00:00",
+  "67edc63c990b3b25205a": "2026-11-29T17:55:59+00:00",
   "68940a483378bb93e2bd": "2026-11-28T11:41:58+00:00",
   "69c3ac847b66c7a0472e": "2026-11-17T17:51:44+00:00",
   "6bc11208f1f5019dd4b9": "2026-11-25T18:00:28+00:00",
   "6d1360b71c35b272374f": "2026-11-21T14:12:53+00:00",
+  "6de00f387405e984eb7e": "2026-11-29T17:55:59+00:00",
   "6ea240ce08a9828f6d3b": "2026-11-21T19:44:46+00:00",
   "6ef6e1fee3c933942094": "2026-11-22T21:17:15+00:00",
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
@@ -74,6 +76,7 @@
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
   "a61727f789dc90904a32": "2026-11-20T14:41:43+00:00",
   "a710265e7eb7797bade3": "2026-11-22T21:49:48+00:00",
+  "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
   "ad130c15729ad1a41316": "2026-11-19T17:17:43+00:00",
@@ -102,6 +105,7 @@
   "dbd1d87aa487c1409cf9": "2026-11-26T16:24:11+00:00",
   "dc9797f22db0fad7ab20": "2026-11-26T19:37:01+00:00",
   "ddc46ce70e368416ae0a": "2026-11-26T22:26:25+00:00",
+  "ddf15b9fed337fce91a8": "2026-11-29T17:55:59+00:00",
   "decab325bccbd36f9888": "2026-11-18T18:29:16+00:00",
   "def2335f4cca931c7b05": "2026-11-28T19:39:09+00:00",
   "e31fa552f6a7750c0f04": "2026-11-26T22:26:25+00:00",
@@ -21812,7 +21816,96 @@
   },
   "2026-11-30 00:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تشاجر ابني في المدرسة لأن صبيًّا ظلّ يناديه «أخي»، وحين رأيتُ وجه ذلك الصبي تجمّد الدم في عروقي",
+     "warnings": [
+      "длина текста FB 344 слов (исходник 504, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo se peleó en el colegio por un niño que lo llamaba «hermano»; al ver su rostro, supe que mi marido me había mentido hace ocho años",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils s'est battu avec un garçon qui prétendait être son frère, puis j'ai vu son visage et j'ai compris ce que mon mari m'avait caché pendant huit ans",
+     "warnings": [
+      "длина статьи 974 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1541,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fiul meu s-a bătut cu un coleg care îi spunea „frate”, dar când i-am văzut fața, am înțeles ce ascunsese soțul meu timp de opt ani",
+     "warnings": [
+      "длина текста FB 412 слов (исходник 504, цель ±10%)",
+      "длина статьи 980 слов"
+     ]
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-11-30T00:10:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/915633238_1148517407937127_1863045387023739851_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=bPlrrItqAn0Q7kNvwEAC87Q&_nc_oc=Adq4Rn9_wz4o8pZ6makq8TGrJyvu3vKyDVVFRU7TdrcNjy4IllSq0VuValgMMyjJ_lI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FTfi05_ZLugaGAbQxZzASw&_nc_tpa=Q5bMBQJnaPOR2o7gcRPUeYgnenU4YuJXs5Mm_SveTyXatn4f6HB_h7SW7g3TrdSkBtwKyDmGYAYXn0Jxow&oh=00_AQU63oKflfQ6Yvyh0p4HxaOqX-xESqYv4-XGqiwbXUCH3w&oe=6B1230FD",

@@ -20179,7 +20179,10 @@
      "title": "Mein Sohn prügelte sich, weil ein Junge ihn „Bruder“ nannte – doch als ich sein Gesicht sah, gefror mir das Blut in den Adern",
      "warnings": [
       "длина текста FB 411 слов (исходник 504, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1540,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -20205,7 +20208,10 @@
      "title": "Mijn zoon vocht op school omdat een jongen hem zijn \"broer\" bleef noemen, maar toen ik het gezicht van die jongen zag, stolde mijn bloed",
      "warnings": [
       "длина текста FB 421 слов (исходник 504, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1539,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -20219,7 +20225,18 @@
      "title": "Meu filho brigou na escola porque um menino insistia em chamá-lo de \"irmão\", mas, quando vi o rosto dele, meu sangue gelou",
      "warnings": [
       "длина текста FB 422 слов (исходник 504, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1012,
+     "wp_media_id": 1011,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-0010-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -20238,6 +20255,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-30T00:10:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933052136_122105917484536431_3626156776022516294_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IvyzWQ8P04QQ7kNvwEOjZeX&_nc_oc=AdoMz2D08ixxuoFYSMuihSvPqcjNba64ZORQ_O4pbdoeC8o9e_WtPPCZYk3Gh06w1No&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=bM-DZAOX0i3aQBSmK8td2Q&_nc_tpa=Q5bMBQLohO0cVGCcR26RtH5GlksUsLKShouyN3C-1CFzPuzcuorIPFg2n_viC2Yso8se5RFt4xzrS1tnhA&oh=00_AQV66-6K3EsftA0niNXjGAbxNrXZrh9Lrf00TtPLoAFhAA&oe=6B125586",
@@ -20249,7 +20267,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-0010-nl.jpg"
    },
    "source_key": "post:1011074408765807_122105917526536431",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21568,7 +21586,7 @@
    "origin": "manual",
    "page_id": "1011074408765807",
    "slot": "2026-11-30 00:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:363312640206172_122202852764461850": {
    "fingerprint": "1712c084a1076b1b985f",

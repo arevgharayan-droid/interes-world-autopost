@@ -6,6 +6,7 @@
   "020b5aec85073f4a0381": "2026-11-25T18:01:07+00:00",
   "02c45daf513c9a8ec932": "2026-11-21T22:45:36+00:00",
   "05691ada2c15180a0929": "2026-11-18T18:29:38+00:00",
+  "076fbf3bd2635236b8c1": "2026-11-29T17:56:01+00:00",
   "0899af47dd13160fe513": "2026-11-22T21:17:32+00:00",
   "08b0488d45dded8d095f": "2026-11-16T00:18:19+00:00",
   "0add5f701a111204ad69": "2026-11-25T19:59:57+00:00",
@@ -47,6 +48,7 @@
   "316757cc420944c1b668": "2026-11-21T17:04:20+00:00",
   "334983ad9f157eb63c47": "2026-11-16T10:16:33+00:00",
   "33b23e888b18caa14bba": "2026-11-22T14:04:30+00:00",
+  "34ec309da368a424534f": "2026-11-29T17:56:01+00:00",
   "35e32650576a3a6fd5c5": "2026-11-26T19:36:51+00:00",
   "38bfd746765ee4a3638e": "2026-11-22T22:13:01+00:00",
   "3b79121acdb58cc4cc71": "2026-11-21T19:44:42+00:00",
@@ -82,6 +84,7 @@
   "6334e17cfa3aea18290c": "2026-11-25T11:44:52+00:00",
   "6381b46ba9ce35422261": "2026-11-21T19:44:42+00:00",
   "660420edeb159b0967b6": "2026-11-23T13:58:44+00:00",
+  "6680a4a75101d71fc4da": "2026-11-29T17:56:01+00:00",
   "66a2647af0e1f8e411ad": "2026-11-17T20:38:41+00:00",
   "6763b65e85eb1fe33006": "2026-11-22T21:35:02+00:00",
   "687b58d7f631c7172828": "2026-11-20T19:26:25+00:00",
@@ -30498,7 +30501,80 @@
   },
   "2026-11-30 00:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Učitelka řekla mé dceři s Downovým syndromem, že malování na obličej je jen pro hezké holky. To, co jsem jí odpověděla, už nikdy nezapomene",
+     "warnings": [
+      "длина текста FB 472 слов (исходник 647, цель ±10%)"
+     ]
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il trucco non serve a te, non sei carina»: la frase della maestra che ha spezzato il cuore di una bambina di sei anni",
+     "warnings": []
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sześcioletnia Victoria wybuchnęła płaczem na szkolnej zabawie. Gdy mama dowiedziała się dlaczego, podeszła do nauczycielki",
+     "warnings": [
+      "длина текста FB 491 слов (исходник 647, цель ±10%)"
+     ]
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-11-30T00:10:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/932943448_122203144652388461_6879522830380369816_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H10AcvctrLoQ7kNvwHLxanO&_nc_oc=Ado9tOCBaGNbHFHluSG1KTTCNhD1fuvw6umgmSzpayTaAUfjIqx6OfkMDuc-ECwjz5c&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=0bisS1KgThhSNXh2BsNfzQ&_nc_tpa=Q5bMBQKOHBrgYNwZoV3ZMx84QNGyahf8gSch5KtrFBHXQLEvKsO10F8iCn4iqp_Dw9ePdGUMjV-9HXEbKw&oh=00_AQWfUmSA7kVdF75o_xJEJIGEV5M2eMYmAP5v2zdQayF-hw&oe=6B122EB7",
