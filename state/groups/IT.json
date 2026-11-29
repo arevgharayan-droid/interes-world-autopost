@@ -93,6 +93,7 @@
   "71b99e63fb8dd44fc384": "2026-11-20T14:41:44+00:00",
   "75900c4b74075115b0dc": "2026-11-15T10:15:15+00:00",
   "760cc6e6abfd9ea2f809": "2026-11-19T17:35:32+00:00",
+  "7712a2168b1fe8f97b15": "2026-11-29T11:15:09+00:00",
   "7725f2cc36d38838ceef": "2026-11-28T11:41:43+00:00",
   "79641c4c501a7a4cbbf6": "2026-11-16T00:18:19+00:00",
   "796f82e95e665b85e80f": "2026-11-20T14:41:44+00:00",
@@ -105,6 +106,8 @@
   "85204f4734af19ee1a54": "2026-11-20T22:45:58+00:00",
   "8552c7ef849f34e97736": "2026-11-16T16:01:05+00:00",
   "85fd39c7b3d760c772ac": "2026-11-18T15:24:10+00:00",
+  "86093904880cf3cad799": "2026-11-29T11:15:09+00:00",
+  "89634b5b85f8d320653a": "2026-11-29T11:15:09+00:00",
   "8b5558dda0b7f4acd1f8": "2026-11-21T14:12:51+00:00",
   "8ce4da47da5cb5603868": "2026-11-17T10:38:47+00:00",
   "8d0246860082a2d95aea": "2026-11-25T09:44:27+00:00",
@@ -30098,7 +30101,84 @@
   },
   "2026-11-29 15:13": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Po dvaceti letech mi vnuk, který jako jediný přežil zimní bouři, vložil do rukou složený papír a zašeptal: „Babi, o té noci ti musím něco říct. Nebyla to jen nehoda…",
+     "warnings": [
+      "длина текста FB 1086 слов (исходник 1279, цель ±10%)",
+      "длина статьи 587 слов"
+     ]
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vent'anni dopo la tempesta che mi portò via figlia e famiglia, mio nipote Mateo mi mise in mano un biglietto: «Nonna, quella notte non fu solo un incidente",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1514,
+     "wp_status": "publish"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Po dwudziestu latach wnuk, jedyny ocalały z zimowej nocy, włożył mi do rąk złożoną kartkę i szepnął: „Babciu, to nie był zwykły wypadek…",
+     "warnings": [
+      "длина текста FB 996 слов (исходник 1279, цель ±10%)"
+     ]
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-11-29T15:13:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937038560_1575037387980606_5791111092981074391_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TuY-p3BgcqMQ7kNvwFBvoD7&_nc_oc=Adqgp6I7ho0p4RPlE-7AJyus2EOJDMO0qHQchBOUtnAOSTFIEbaob11Us7TlHvFx01s&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7rFSKTN-8cJfF1kPYdog5A&_nc_tpa=Q5bMBQI-V6sEEe-yapw59DGZ7AwtBBHBjkleKlxTe3mAIb1uw_57EL3UVsg-Cexqjx-ToQBzW0Z2F8PM9A&oh=00_AQUeFU8tplcRw35Tf_S9B7VjS4B4-EmqI68Tfoot7OZSVg&oe=6B11F3AE",

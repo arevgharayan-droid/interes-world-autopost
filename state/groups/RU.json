@@ -52,6 +52,7 @@
   "3d5720e68e044fdf635c": "2026-11-26T22:37:54+00:00",
   "3db8bd1517b5c6101ae3": "2026-11-20T16:46:35+00:00",
   "3e5bb4cb60a31e85b118": "2026-11-25T18:00:40+00:00",
+  "40da2af78d7bd2522e68": "2026-11-29T11:15:08+00:00",
   "413ee10ec063d906ee37": "2026-11-27T22:16:38+00:00",
   "418a807c55a21247717d": "2026-11-22T21:36:39+00:00",
   "42958ca025f584b844e8": "2026-11-23T13:59:07+00:00",
@@ -65,6 +66,7 @@
   "47efee54144eca0bf8cf": "2026-11-20T19:26:10+00:00",
   "48452786dc1b3a712360": "2026-11-25T19:59:45+00:00",
   "495041b7bf9b15be8fa3": "2026-11-19T17:35:44+00:00",
+  "4bd3043f8258f375a670": "2026-11-29T11:15:08+00:00",
   "4eb137f1b2e39b2c8546": "2026-11-22T22:13:48+00:00",
   "516cde4fc7cf9247b820": "2026-11-19T22:01:08+00:00",
   "51ba57e157b253b5188f": "2026-11-22T22:13:48+00:00",
@@ -30234,7 +30236,81 @@
   },
   "2026-11-29 15:13": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Вернувшись раньше срока, я нашёл жену с новорождённым сыном в ледяной квартире, а мать с сестрой отдыхали на мои деньги, не зная, кем я работаю на самом деле",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 993,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Üç hafta erken dönüp karımı donan evde kanlar içinde ve aç buldum, annem ile kız kardeşim ise 38 bin dolarımla tatildeydi ama gizli kameralar her şeyi kaydetmişti",
+     "warnings": [
+      "часть 3: 412 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 995,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T15:13:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935788985_1464328905827977_3931201770410503272_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=asxAMPIkXl0Q7kNvwHblFLw&_nc_oc=Ado72jMGNYWOPGQ3wMMXv_CGMAjcJaDyBDiFpL98BrURcEAgjfHerPvZFXGnHVsRLao&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=G4cOAwbsegiFeUfDa6GmAQ&_nc_tpa=Q5bMBQL7YB_N8i_AgKrfqxu9FmvCCdQu2XCgVWu8F6xcCOlcMyYsi4eknq_Vz4TVd4DdGog5y91-AXcM8w&oh=00_AQWIKr8iaX01L87olA5qZ7CoWonkFqgKv3vmrc8zOeG_8Q&oe=6B11CDFB",
@@ -30246,7 +30322,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-1513-ru.jpg"
    },
    "source_key": "post:100067526447776_1465250279069173",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31104,7 +31180,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-11-29 15:13",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1465403015720566": {
    "fingerprint": "df6a25d0c047a37a562e",

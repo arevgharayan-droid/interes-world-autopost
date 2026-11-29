@@ -54,6 +54,7 @@
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
   "77ecc8c93744dda8b4dc": "2026-11-27T18:38:11+00:00",
+  "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "82514212930f6a077dae": "2026-11-20T16:46:01+00:00",
   "849eef6b9643b051fdd7": "2026-11-27T22:16:32+00:00",
@@ -91,9 +92,11 @@
   "c8ff8c0eb858300877cd": "2026-11-24T12:29:19+00:00",
   "cb0d51d47267516751a7": "2026-11-24T09:24:37+00:00",
   "cca530d49e29b1ffbcb0": "2026-11-26T13:38:36+00:00",
+  "cdb533a7b4d62a21ea74": "2026-11-29T11:15:04+00:00",
   "d12c2709c825b0d9c8d1": "2026-11-21T17:04:08+00:00",
   "d4fb32bab10e6ad46945": "2026-11-19T10:26:46+00:00",
   "d7f8167190d0b9b93782": "2026-11-18T22:20:27+00:00",
+  "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
   "dbd1d87aa487c1409cf9": "2026-11-26T16:24:11+00:00",
   "dc9797f22db0fad7ab20": "2026-11-26T19:37:01+00:00",
   "ddc46ce70e368416ae0a": "2026-11-26T22:26:25+00:00",
@@ -105,6 +108,7 @@
   "e74c48d9805792066531": "2026-11-23T13:49:24+00:00",
   "e82685e0d4983bf07b71": "2026-11-26T09:51:07+00:00",
   "eabd0063f91781146a3d": "2026-11-16T23:51:06+00:00",
+  "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
   "edc03ecd19e4df47fcac": "2026-11-28T11:41:58+00:00",
   "eedeb2476364b2162ac5": "2026-11-18T22:49:38+00:00",
   "f0de6209bc2c04ae4ddf": "2026-11-22T21:25:14+00:00",
@@ -20786,7 +20790,118 @@
   },
   "2026-11-29 15:13": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "في يوم زفافنا قالت أمي إن زواجنا لن يصمد سنة، وبعد خمس سنوات أرسل لها زوجي طردًا جعل صوتها يرتجف",
+     "warnings": [
+      "длина текста FB 576 слов (исходник 862, цель ±10%)",
+      "длина статьи 505 слов"
+     ],
+     "wp_media_id": 991,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-1513-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi madre dijo en mi boda que no duraríamos ni un año; cinco años después, mi esposo le mandó un paquete que la hizo llamarme llorando",
+     "warnings": [
+      "длина текста FB 705 слов (исходник 862, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 992,
+     "wp_media_id": 991,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-1513-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le jour de mon mariage, ma mère a prédit que notre union ne durerait pas un an. Cinq ans plus tard, mon mari lui a envoyé un colis",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1513,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mama a spus la nunta mea că nu rezistăm un an. Cinci ani mai târziu, soțul meu i-a trimis un colet, iar ea a început să tremure la telefon",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 994,
+     "wp_media_id": 991,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261129-1513-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-11-29T15:13:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932057498_122156766825170576_1657272688032066176_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z2535FdUNWEQ7kNvwGfKE_b&_nc_oc=AdoPwlDfnBzT9-H8oGYkectkK9BSnNFiCnfpYACsponQy4DAasFcFi-3yNqLmhhqPZk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yhYoycYcA1U8KaY961_RHA&_nc_tpa=Q5bMBQJyPVZuTysbM2SRXXr8FZYcZr5reGDsp9rs9wcXpQqNH_dEWcQXp7uYRH9Gdz7gedtFBio-Cjh1Jg&oh=00_AQWayHr8q3xg3Hg_J87iVgNcC5-TApYSxtiCj4oDt4ULiw&oe=6B11F644",
