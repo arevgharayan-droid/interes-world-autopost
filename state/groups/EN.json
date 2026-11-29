@@ -2382,7 +2382,7 @@
   "975714512286925_122151555747209153": "2026-11-29T08:45:09+00:00",
   "975714512286925_122151605997209153": "2026-11-29T11:17:15+00:00",
   "975714512286925_122151631371209153": "2026-11-29T17:25:20+00:00",
-  "975714512286925_122151635337209153": "2026-11-29T17:58:56+00:00"
+  "975714512286925_122151635337209153": "2026-11-29T20:20:35+00:00"
  },
  "slots": {
   "2026-11-16 00:00": {
@@ -20277,21 +20277,25 @@
       },
       "921611111039858": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146116981200344_1923353791969496",
        "error": null,
        "last_attempt": "2026-11-29T21:57:43+04:00",
        "mode": "schedule",
        "photo_id": "122146116951200344",
        "post_id": "921611111039858_122146116981200344",
-       "status": "published"
+       "status": "done"
       },
       "975714512286925": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151635337209153_1492778996123860",
        "error": null,
        "last_attempt": "2026-11-29T21:58:54+04:00",
        "mode": "schedule",
        "photo_id": "122151635307209153",
        "post_id": "975714512286925_122151635337209153",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "They Threw Me Out for Upsetting My Sister, Then I Walked Into Her Wedding as Her Groom's Boss",
@@ -20354,7 +20358,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-0010-en.jpg"
    },
    "source_key": "post:100064230806326_1575402151277463",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
