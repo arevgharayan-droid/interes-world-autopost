@@ -20380,7 +20380,10 @@
      "generated": true,
      "pages": {},
      "title": "My Mom Locked My Bedroom Door Right Before Prom, and What She Told Me About My Best Friend Tobias Changed Everything",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1562,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -20423,6 +20426,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-30T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/922920656_122139705332809007_8937178901254073040_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6ka0_-hFPTIQ7kNvwH7KB-k&_nc_oc=Ado7biSb821oEulb9-zKHUVyXGm9EfArMGFjj85iS_oLildB-uuYqqLpwkYHHUrcoWc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-v3KXWPS4xbT5kSgRRqXbg&_nc_tpa=Q5bMBQIAN_ic5yej9koVdSCnIQtOvaGNbCOiOKXRKbUmslcEGOZGKyioeXRLY7SY_RBBcx0BqcUmVFFPYQ&oh=00_AQWd1y06joHj12LjoNwfESkUgpEc3WMId95zZ17ROpeePA&oe=6B128B6B",
@@ -20434,7 +20438,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1200-en.jpg"
    },
    "source_key": "post:61574270220252_122139705350809007",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21250,7 +21254,7 @@
    "origin": "manual",
    "page_id": "61574270220252",
    "slot": "2026-11-30 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122217333050841094": {
    "fingerprint": "96fca7ca838a339896ab",
