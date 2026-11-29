@@ -21825,7 +21825,18 @@
      "title": "تشاجر ابني في المدرسة لأن صبيًّا ظلّ يناديه «أخي»، وحين رأيتُ وجه ذلك الصبي تجمّد الدم في عروقي",
      "warnings": [
       "длина текста FB 344 слов (исходник 504, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1016,
+     "wp_media_id": 1013,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-0010-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -21846,12 +21857,17 @@
      "pages": {},
      "title": "Mi hijo se peleó en el colegio por un niño que lo llamaba «hermano»; al ver su rostro, supe que mi marido me había mentido hace ocho años",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1014,
+     "wp_media_id": 1013,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-0010-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -21891,7 +21907,18 @@
      "warnings": [
       "длина текста FB 412 слов (исходник 504, цель ±10%)",
       "длина статьи 980 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1015,
+     "wp_media_id": 1013,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-0010-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -21906,6 +21933,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-30T00:10:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/915633238_1148517407937127_1863045387023739851_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=bPlrrItqAn0Q7kNvwEAC87Q&_nc_oc=Adq4Rn9_wz4o8pZ6makq8TGrJyvu3vKyDVVFRU7TdrcNjy4IllSq0VuValgMMyjJ_lI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FTfi05_ZLugaGAbQxZzASw&_nc_tpa=Q5bMBQJnaPOR2o7gcRPUeYgnenU4YuJXs5Mm_SveTyXatn4f6HB_h7SW7g3TrdSkBtwKyDmGYAYXn0Jxow&oh=00_AQU63oKflfQ6Yvyh0p4HxaOqX-xESqYv4-XGqiwbXUCH3w&oe=6B1230FD",
@@ -21917,7 +21945,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-0010-fr.jpg"
    },
    "source_key": "post:100083366355470_1148517454603789",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22815,7 +22843,7 @@
    "origin": "manual",
    "page_id": "100083366355470",
    "slot": "2026-11-30 00:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100083602895430_1099811646148922": {
    "fingerprint": "3b2a219fd1f2d4a9bfa3",
