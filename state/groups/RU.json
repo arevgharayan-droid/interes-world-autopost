@@ -51,6 +51,7 @@
   "3e29fc7533f004e49e4d": "2026-11-29T23:49:34+00:00",
   "3e5bb4cb60a31e85b118": "2026-11-25T18:00:40+00:00",
   "3e83923833a626dca498": "2026-11-30T00:38:05+00:00",
+  "403fa12e75cac8996efe": "2026-11-30T20:08:58+00:00",
   "40da2af78d7bd2522e68": "2026-11-29T11:15:08+00:00",
   "413ee10ec063d906ee37": "2026-11-27T22:16:38+00:00",
   "418a807c55a21247717d": "2026-11-22T21:36:39+00:00",
@@ -32716,16 +32717,25 @@
      "wp_status": "publish"
     },
     "TR": {
+     "backend": "subscription",
      "gen_attempts": 0,
      "gen_error": null,
-     "pages": {}
+     "generated": true,
+     "pages": {},
+     "title": "Beş yaşındaki kızım Şükran Günü hindisini yere düşürünce herkes bana bağırdı, ama o ağlayarak \"Hepinizi kurtardım!\" diye haykırdı",
+     "warnings": [
+      "часть 1: 236 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1100,
+     "wp_status": "publish"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
-   "prepared": false,
+   "prepared": true,
    "slot_iso": "2026-11-30T23:27:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939650762_1467542128839988_3178376918181374863_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=m919_7e9VCMQ7kNvwGw-jjl&_nc_oc=AdrUO4gPy5s9LkW0XfJcDua3Nq611vcjxJFoaH2GJ0XjZn_qj25o2oEuzim-0DJ0l3Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_A9hoJPy9bE08HqLENv7fw&_nc_tpa=Q5bMBQLkcBepo_5Uj32k6Kw3hq95oFkgQBJbSzjtJJjaBG_gVcVD4fauyMkivZU4C2IchLdpmbhvYTZIGA&oh=00_AQWO9PMOX531h9LJgf4imsamcZlriz62fK-CbV5lVQ9QOQ&oe=6B13AE39",
@@ -32737,7 +32747,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2327-ru.jpg"
    },
    "source_key": "post:100067526447776_1467543788839822",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
