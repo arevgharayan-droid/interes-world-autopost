@@ -1545,7 +1545,6 @@
   "1125468037313193_122121010995295429": "2026-11-30T00:10:42+00:00",
   "1125468037313193_122121011511295429": "2026-11-30T00:27:35+00:00",
   "1125468037313193_122121011877295429": "2026-11-30T00:40:22+00:00",
-  "1125676667286378_122140473308737651": "2026-11-16T08:11:30+00:00",
   "1125676667286378_122140530404737651": "2026-11-16T11:06:47+00:00",
   "1125676667286378_122140570988737651": "2026-11-16T16:01:39+00:00",
   "1125676667286378_122140596374737651": "2026-11-16T19:30:49+00:00",
@@ -1616,7 +1615,6 @@
   "1125676667286378_122142653204737651": "2026-11-30T00:08:28+00:00",
   "1125676667286378_122142654536737651": "2026-11-30T00:25:35+00:00",
   "1125676667286378_122142655610737651": "2026-11-30T00:39:06+00:00",
-  "1129620776897151_122127842577311884": "2026-11-16T08:12:10+00:00",
   "1129620776897151_122127876945311884": "2026-11-16T11:06:54+00:00",
   "1129620776897151_122127901437311884": "2026-11-16T16:02:14+00:00",
   "1129620776897151_122127916329311884": "2026-11-16T19:43:11+00:00",
@@ -1825,7 +1823,6 @@
   "1157031800834413_122142569079400989": "2026-11-30T00:22:32+00:00",
   "1157031800834413_122142570909400989": "2026-11-30T00:36:43+00:00",
   "1157031800834413_122142571803400989": "2026-11-30T00:46:19+00:00",
-  "1164575726728296_122127054957307134": "2026-11-16T08:12:43+00:00",
   "1164575726728296_122127094449307134": "2026-11-16T11:07:24+00:00",
   "1164575726728296_122127118929307134": "2026-11-16T16:02:49+00:00",
   "1164575726728296_122127134601307134": "2026-11-16T19:43:35+00:00",
@@ -4083,7 +4080,6 @@
   "122148498291384851": "2026-11-30T00:23:02+00:00",
   "122148500307384851": "2026-11-30T00:37:07+00:00",
   "122148501675384851": "2026-11-30T00:46:36+00:00",
-  "1338630212673029_122117602593471857": "2026-11-16T08:13:18+00:00",
   "1338630212673029_122117742177471857": "2026-11-16T11:08:00+00:00",
   "1338630212673029_122117828937471857": "2026-11-16T16:03:23+00:00",
   "1338630212673029_122117897691471857": "2026-11-16T19:44:50+00:00",
@@ -4248,256 +4244,6 @@
   "988042774402200_122137421846733774": "2026-11-30T00:38:50+00:00"
  },
  "slots": {
-  "2026-11-16 12:00": {
-   "langs": {
-    "AR": {
-     "pages": {}
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {}
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1138572272664180": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1338630212673029": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117602593471857_3031968737236755",
-       "error": null,
-       "last_attempt": "2026-11-16T04:20:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122117602563471857",
-       "post_id": "1338630212673029_122117602593471857",
-       "status": "done"
-      },
-      "1448441201677530": {
-       "attempts": 0,
-       "status": "failed_final"
-      }
-     },
-     "title": "Meu marido bilionário esqueceu meu aniversário de 29 anos, mas a pulseira de hospital escondida no meu casaco revelou o que eu guardava em silêncio",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 221,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {}
-    },
-    "RU": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1008693642337213": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1018759874664543": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1036597159544783": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1038143956055997": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1042837395585806": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1051766924693580": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1066862079844179": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1069814529551887": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1075346445663696": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1075712068960532": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1084212424777390": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1092061600653020": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1097710383424105": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1098718609991464": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1113548795169055": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1117846738074068": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1118090254718709": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1125468037313193": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1125676667286378": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140473308737651_4695919220682476",
-       "error": null,
-       "last_attempt": "2026-11-16T04:19:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122140473278737651",
-       "post_id": "1125676667286378_122140473308737651",
-       "status": "done"
-      },
-      "1146158698570676": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1167733113080371": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "988042774402200": {
-       "attempts": 0,
-       "status": "failed_final"
-      }
-     },
-     "title": "Муж-миллиардер забыл о моём дне рождения, а потом нашёл в моём пальто больничный браслет, и его лицо изменилось",
-     "warnings": [
-      "длина текста FB 528 слов (исходник 637, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 219,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "TR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1083701291497481": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1129620776897151": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127842577311884_1139794765579708",
-       "error": null,
-       "last_attempt": "2026-11-16T04:19:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122127842547311884",
-       "post_id": "1129620776897151_122127842577311884",
-       "status": "done"
-      },
-      "1164575726728296": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127054957307134_1895819868523005",
-       "error": null,
-       "last_attempt": "2026-11-16T04:20:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122127054927307134",
-       "post_id": "1164575726728296_122127054957307134",
-       "status": "done"
-      },
-      "1180583925128715": {
-       "attempts": 0,
-       "status": "failed_final"
-      }
-     },
-     "title": "Doğum Günümde Milyarder Kocam Beni Restoranda Unuttu, Merdivenlerde Bayılınca Cebimdeki Hastane Bilekliğini Buldu",
-     "warnings": [
-      "длина текста FB 431 слов (исходник 637, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 220,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "UK": {
-     "pages": {}
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-16T12:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/886519980_122138764010778778_1550211825528596794_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zfv14_FsTf4Q7kNvwFC9Cpr&_nc_oc=AdpBWkK5U4nyuRmFGGLfhyE1-ICmLguUvfzaFvkJ8nu7YbNF-DLYXIqe9TyAI5bqBW8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nK_FcMlZ9zinhoVEj1UdNw&_nc_tpa=Q5bMBQKjOkTFJvruZtoJWdDyrMnYtZetaG1hSHGV-w0QLUgLAiN2VmOBl2kMC-gALvpeZcA2WB-Uk9O7Fw&oh=00_AQTsnwojVdTzl6DTYY-DC4NGvNQXSfZoFUYUHULgbWwyRQ&oe=6B00298B",
-    "link": "https://www.facebook.com/share/p/1E4ZModwMj/",
-    "origin": "manual",
-    "page_id": "61573363363721",
-    "text": "On my twenty-ninth birthday, my billionaire husband forgot our dinner and left me sitting alone until the restaurant closed. Hours later, after I collapsed on the marble staircase of his mansion, he finally realized how little he knew about the woman he had married. But the hospital wristband hidden inside my coat was only the beginning of what he was about to discover.\n\nMy name is Nora Ferraro, and the day Luca Ferraro underestimated me was the day everything between us began to collapse.\n\n“Mrs. Ferraro, would you like us to box the cake?”\n\nI stared at the small chocolate cake in front of me.\n\nHappy Birthday, Nora.\n\nLuca should have been sitting across from me.\n\nInstead, his chair was empty, his wine untouched, and every call I made went straight to voicemail.\n\n“No,” I whispered. “Thank you.”\n\nI had worn the blue dress he once told me looked beautiful on me. I had ordered his favorite wine.\n\nI didn’t want diamonds.\n\nI didn’t want another expensive gift.\n\nI wanted two hours with my husband.\n\nThat was all.\n\nLuca could negotiate billion-dollar deals without blinking. He could silence an entire boardroom with one look.\n\nBut that morning, when I had waited for him to remember my birthday, he answered a business call and walked away.\n\nBy the time the restaurant closed, freezing rain had begun falling outside.\n\nHis driver offered to take me home.\n\nI refused.\n\nI couldn’t bear another person witnessing how completely I had been forgotten.\n\nSo I walked.\n\nA mile and a half.\n\nMy shoes filled with icy water. My dress clung to my legs, and every step made the dizziness worse.\n\nI had been exhausted for weeks.\n\nThere were doctor appointments Luca knew nothing about.\n\nWarnings I had tried to follow.\n\nAnd a reason for my weakness I still hadn’t found the courage to explain.\n\nWhen I finally reached the mansion, I heard Luca in his office talking about a shipment and the next morning’s board meeting.\n\nHe was home.\n\nHe simply hadn’t come for me.\n\nI turned toward the staircase.\n\nOne step.\n\nThen another.\n\nThe room tilted.\n\nMy fingers slipped from the railing.\n\nEverything went black.\n\n“Nora! Open your eyes!”\n\nWhen I surfaced, Luca was holding me.\n\nHis shirt was soaked from my coat.\n\n“You’re freezing,” he said. “What happened?”\n\n“Just the rain.”\n\n“What rain?”\n\n“The walk.”\n\nHis face changed.\n\n“You walked home?”\n\nI nodded.\n\n“A mile and a half.”\n\nHe went pale.\n\nMinutes later, he carried me upstairs and laid me in my own bedroom.\n\nNot his.\n\nOur marriage had always been strange that way.\n\nSeparate rooms.\n\nSeparate schedules.\n\nSeparate lives.\n\nMore money than I could ever spend.\n\nAnd still, all I had ever wanted was for him to stay.\n\n“Get a doctor here now!” Luca ordered.\n\nFor once, every business call stopped.\n\nHe took my hand.\n\n“Why didn’t you tell me you were sick?”\n\nI looked at him.\n\nHow could I explain months of silence to a man who had never asked where I went?\n\nThen he removed my wet coat.\n\nSomething slipped from the pocket.\n\nA narrow white hospital wristband.\n\nLuca picked it up.\n\nST. BRIDGET’S CHILDREN’S HOSPITAL.\n\nPatient: NORA QUINN.\n\nMy maiden name.\n\nYesterday’s date.\n\nHe stared at the department printed beneath it.\n\nHis hand stopped moving.\n\n“Why were you at a children’s hospital?”\n\nBefore I could answer, Dr. Samuel Mercer entered.\n\nLuca immediately held out the wristband.\n\n“Tell me what this means.”\n\nThe doctor looked at it.\n\nThen at me.\n\nHe didn’t answer.\n\nInstead, he asked Luca one question.\n\n“Mr. Ferraro, does your wife know you found this?”\n\nThe story is too long to post in the caption, so just say you \"Yes\". The full story will be in the comments below.👇👇.",
-    "wp_media_id": 218,
-    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261116-1200-ru.jpg"
-   },
-   "source_key": "post:61573363363721_122138764082778778",
-   "status": "done_with_errors",
-   "wp_site": {
-    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://peakproductions.co",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-16 15:00": {
    "langs": {
     "AR": {
