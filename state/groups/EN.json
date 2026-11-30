@@ -39,6 +39,7 @@
   "6fbf7ee75243c74a7e94": "2026-11-26T22:02:48+00:00",
   "71066fa2d03a9e51ef36": "2026-11-27T22:15:51+00:00",
   "73fa8ade928983b592f6": "2026-11-20T19:25:51+00:00",
+  "7507e1d9ceabd7c0d1f3": "2026-11-30T19:28:25+00:00",
   "7c60aadfcb6e70610f7f": "2026-11-19T22:00:19+00:00",
   "7cae7b76574eee7a1f11": "2026-11-25T22:45:39+00:00",
   "7d049bb82bf1aae6df38": "2026-11-22T16:31:33+00:00",
@@ -21162,7 +21163,72 @@
   },
   "2026-11-30 23:27": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Left Me With a Newborn for His Mistress, and 18 Years Later Pulled Up to Our Son's Graduation in a Porsche Saying Thanks for Raising Him",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1659,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T23:27:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935782410_122142019256778778_180288894892107918_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QTh9LXOAEtMQ7kNvwHqX3UE&_nc_oc=AdpZJqK59MNDHir-gOGb6yz_AdT4rLy5BiJVMOgziy3danIHiPaIB4u3g9STY1KIgew&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=TIS2fk0i1KatImXJuSWEgg&_nc_tpa=Q5bMBQJx1Y0atUN7lt33SEXYXmuk8h3h3ZDShHddcU7vMIVGS-KBcyOjHSeQk8p8ovIpUFlXo7UlezH14Q&oh=00_AQWzA7gh0ZsW25Ap2h2-hQYoRmRuAMdIwpt982SK42GO8g&oe=6B139418",
@@ -21174,7 +21240,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-2327-en.jpg"
    },
    "source_key": "post:61573363363721_122142019334778778",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21997,7 +22063,7 @@
    "origin": "manual",
    "page_id": "61573363363721",
    "slot": "2026-11-30 23:27",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61573369523860_122139819650778984": {
    "fingerprint": "82026b32f43d6931f13c",
