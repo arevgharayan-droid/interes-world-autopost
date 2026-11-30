@@ -26097,7 +26097,18 @@
      "title": "اتصلت ابنتي ذات العشر سنوات وهمست: \"ماما، تعالي حالًا\"، وحين وصلت وجدتها هي وزوجي فاقدَي الوعي، ثم ظهرت أختي وقالت جملة كشفت كل شيء",
      "warnings": [
       "длина текста FB 571 слов (исходник 758, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1107,
+     "wp_media_id": 1103,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261201-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -26118,6 +26129,8 @@
      "pages": {},
      "title": "Mi hija de 10 años me llamó susurrando a las 3:17 y, cuando llegué a casa, mi hermana dijo cinco palabras que lo cambiaron todo",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1105,
      "wp_media_id": 1103,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261201-1200-fr.jpg",
      "wp_site": {
@@ -26125,7 +26138,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -26160,7 +26174,18 @@
      "generated": true,
      "pages": {},
      "title": "Fiica mea de zece ani m-a sunat șoptind: „Mamă, vino acasă acum\". Când am ajuns, am găsit-o inconștientă lângă soțul meu, iar sora mea a spus cinci cuvinte care mi-au înghețat sângele",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1106,
+     "wp_media_id": 1103,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261201-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -26175,6 +26200,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-01T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/840714077_122209418924841094_4297626054825205964_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gIDXCpmqzicQ7kNvwFTB08k&_nc_oc=AdpI6Nqq6tyFUvxbufE-xDvVI35C8bVWmFH0xHQuL1zK30EJeizVQChRxQvEtWSoDc4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gAOhdfvK600seLXCXSZxgQ&_nc_tpa=Q5bMBQJLaEwHgMtRBvhGvGKXUnNswlJf3k8HFqS3pZ58JTYyYjvqmiFva9WDlGiv2iDt9lcjoGBYZhJqQA&oh=00_AQVHxQcDwGsBoq0LeU_dle067rQXEAHcG06Vvm0f-gimVw&oe=6B13F573",
@@ -26186,7 +26212,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261201-1200-fr.jpg"
    },
    "source_key": "post:61575232821594_122209418978841094",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27313,7 +27339,7 @@
    "origin": "manual",
    "page_id": "61575232821594",
    "slot": "2026-12-01 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122217503078841094": {
    "fingerprint": "d6436bf1a5fa245241b8",

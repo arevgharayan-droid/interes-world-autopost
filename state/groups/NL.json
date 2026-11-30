@@ -21920,7 +21920,10 @@
      "title": "Bleib einfach zu Hause, Mama!“ – Sie nahmen die gesamte Verwandtschaft mit auf die Weihnachtsreise, die ich für 12.500 Dollar bezahlt hatte. Dann klickte ich dreimal.",
      "warnings": [
       "длина статьи 598 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1672,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -21944,7 +21947,10 @@
      "generated": true,
      "pages": {},
      "title": "Mijn zoon zei: \"Blijf maar thuis, mam\" – nadat ik de kerstreis van €12.500 had betaald, ontdekte ik dat ze mij hadden weggelaten",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1671,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -21958,7 +21964,13 @@
      "title": "Paguei R$ 12.500 por um Natal em família, mas meu filho me deixou em casa sozinha — e o que fiz depois mudou tudo",
      "warnings": [
       "длина текста FB 575 слов (исходник 744, цель ±10%)"
-     ]
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "RO": {
      "pages": {},
