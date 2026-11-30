@@ -100,6 +100,7 @@
   "72f76b7b820e96c8b960": "2026-11-22T21:17:23+00:00",
   "7339795cbd24430bf250": "2026-11-22T21:17:23+00:00",
   "73d864bb7b93d90f8cd1": "2026-11-18T08:52:36+00:00",
+  "73f636ed859748dbb935": "2026-11-30T17:33:15+00:00",
   "76e6b04d54d754094e2a": "2026-11-21T14:13:00+00:00",
   "7845b9e89cef8e0790f5": "2026-11-25T11:44:31+00:00",
   "7970cd008ee6e52ce2bc": "2026-11-18T22:20:46+00:00",
@@ -139,6 +140,7 @@
   "afba6d3581e5ecf1ee81": "2026-11-17T10:39:05+00:00",
   "b30605de8da0dd54f00f": "2026-11-16T16:01:05+00:00",
   "b58a29091274d9f85dbb": "2026-11-27T21:19:36+00:00",
+  "b6225e1c5b6eac025a4f": "2026-11-30T17:33:15+00:00",
   "b64ba015fba1a1e4199c": "2026-11-19T19:59:16+00:00",
   "bbf91fc3e81dd214569b": "2026-11-17T12:29:11+00:00",
   "bd3dd864aeb563b3def7": "2026-11-17T10:39:05+00:00",
@@ -32843,7 +32845,83 @@
   },
   "2026-11-30 21:31": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Среди ночи сержант полиции сообщил, что моя девятилетняя дочь прошла три мили сквозь метель с тележкой, в которой сидели двое малышей, а потом достала из ботинка мокрый конверт, и сержант велел мне не звонить бывшему мужу",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1086,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gecenin 3'ünde polis çağırdı: dokuz yaşındaki kızım kar fırtınasında market arabasıyla iki küçük çocuğu taşımış, ayakkabısından çıkan zarf ise her şeyi değiştirdi",
+     "warnings": [
+      "часть 1: 277 слов",
+      "часть 2: 274 слов",
+      "часть 3: 370 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1087,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T21:31:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/935906893_1731432788375413_5021946782496787770_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wvXne_Nj-BEQ7kNvwEU3YAZ&_nc_oc=AdplvWWSel0iXUVibLlfP3hOBh3Ft-IYtt6qnFfGBFJFc-cy_pkJivUpY_RX2EuL8zc&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=NfoHOAdF0IqNUna9BMHcNg&_nc_tpa=Q5bMBQLIIf1VG43aM2347tlCQrtQTrONzFYbXdaPfkJ6f2SOBGUYeQlfIy1yVkvCLCMVBafXI_5jg7VIPg&oh=00_AQXtKj99ccpbWn4Cil9sy6LYgdcD5S93fAWmiPj79GUFsg&oe=6B137E70",
@@ -32855,7 +32933,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2131-ru.jpg"
    },
    "source_key": "post:100045261260562_1731606791691346",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33472,7 +33550,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-11-30 21:31",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
