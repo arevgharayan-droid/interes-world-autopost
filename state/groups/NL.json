@@ -27,6 +27,7 @@
   "1c395c6ac1633c1bdf48": "2026-11-26T13:38:41+00:00",
   "1c4128882d6fdc456e35": "2026-11-25T22:45:52+00:00",
   "1e3eefe5f028b5c99382": "2026-11-29T17:23:58+00:00",
+  "20b850b163cc836cd2c4": "2026-11-30T23:44:55+00:00",
   "24c55b2e7e28c5a778c0": "2026-11-29T17:55:56+00:00",
   "25859e26b6e422f893cd": "2026-11-25T11:44:43+00:00",
   "25b78f14c93b0017d12c": "2026-11-20T22:46:03+00:00",
@@ -106,6 +107,7 @@
   "9cccf2b5be38effe7634": "2026-11-22T21:17:16+00:00",
   "9d46e8fea6457743c2b6": "2026-11-22T14:04:34+00:00",
   "9ebaa99cdb5b7bfedbf0": "2026-11-18T18:56:13+00:00",
+  "9ffd03fe0eb02240e9ef": "2026-11-30T23:44:55+00:00",
   "a05041cc410db1a5d901": "2026-11-19T10:26:43+00:00",
   "a0eb1727a9ca195bd10f": "2026-11-24T12:29:41+00:00",
   "a4953f99ea48cffcd22d": "2026-11-26T22:17:44+00:00",
@@ -152,6 +154,7 @@
   "ee1dd140472c39113624": "2026-11-30T00:04:18+00:00",
   "f0fbd07d1c382f525d2f": "2026-11-28T19:39:06+00:00",
   "f1de2b6a7b4cb66798b0": "2026-11-19T22:01:01+00:00",
+  "fabc040ad2c861fb7dfe": "2026-11-30T23:44:55+00:00",
   "fbf81eee0fc65b8472da": "2026-11-28T19:39:06+00:00",
   "fc74f60a0c21296369d2": "2026-11-28T11:41:46+00:00",
   "fdac219c7433d639feec": "2026-11-29T11:15:23+00:00",
@@ -21900,7 +21903,80 @@
    "status": "cancelled"
   },
   "2026-12-01 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Bleib einfach zu Hause, Mama!“ – Sie nahmen die gesamte Verwandtschaft mit auf die Weihnachtsreise, die ich für 12.500 Dollar bezahlt hatte. Dann klickte ich dreimal.",
+     "warnings": [
+      "длина статьи 598 слов"
+     ]
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zoon zei: \"Blijf maar thuis, mam\" – nadat ik de kerstreis van €12.500 had betaald, ontdekte ik dat ze mij hadden weggelaten",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Paguei R$ 12.500 por um Natal em família, mas meu filho me deixou em casa sozinha — e o que fiz depois mudou tudo",
+     "warnings": [
+      "длина текста FB 575 слов (исходник 744, цель ±10%)"
+     ]
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-01T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935788797_1731306555054703_4971200912191203599_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zHvdSMWiuC0Q7kNvwFweDf8&_nc_oc=AdrYDJOcmVjR2hOLXfIDNZJYoOSDAYBZlC-lnzdXi1A8ZEuGulIyUXUfo9CgZltlG6o&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0Asx4QnvytZVAQg-2S_Nwg&_nc_tpa=Q5bMBQJ_aaDa6ChAiFM0-jyZMTI96F0oWh9onB0FD0euGEu6D5JOAewk8DLSPVbJkUTcAlWmfUllbJ8KUA&oh=00_AQWuAvMciWyoYgX_0MN6GLY_oH0fKtfGmAVny6W_1XqN7w&oe=6B13CBB1",

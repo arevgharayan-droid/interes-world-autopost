@@ -68,6 +68,7 @@
   "4eb137f1b2e39b2c8546": "2026-11-22T22:13:48+00:00",
   "516cde4fc7cf9247b820": "2026-11-19T22:01:08+00:00",
   "51ba57e157b253b5188f": "2026-11-22T22:13:48+00:00",
+  "5366c44dda82799d6cb7": "2026-11-30T23:44:53+00:00",
   "53b56a6026d7d16218d9": "2026-11-17T10:39:05+00:00",
   "54baca88079960edc372": "2026-11-25T09:44:23+00:00",
   "55c68668d71f5fde2cc3": "2026-11-17T12:29:11+00:00",
@@ -134,6 +135,7 @@
   "ad57c310e59de94c3f92": "2026-11-30T19:29:54+00:00",
   "af5ee0425deab202345d": "2026-11-30T00:23:53+00:00",
   "afba6d3581e5ecf1ee81": "2026-11-17T10:39:05+00:00",
+  "b1680cdec1912d8e7c7c": "2026-11-30T23:44:53+00:00",
   "b58a29091274d9f85dbb": "2026-11-27T21:19:36+00:00",
   "b6225e1c5b6eac025a4f": "2026-11-30T17:33:15+00:00",
   "b64ba015fba1a1e4199c": "2026-11-19T19:59:16+00:00",
@@ -32377,7 +32379,82 @@
    "status": "cancelled"
   },
   "2026-12-01 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я отменила карту бывшей свекрови сразу после развода, а в 6:42 утра она уже ломилась в мою дверь",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1102,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Boşanma kağıtları imzalandıktan sonra eski kayınvalidemin kredi kartını iptal ettim, ertesi sabah kapıma dayandı",
+     "warnings": [
+      "длина текста FB 352 слов (исходник 486, цель ±10%)",
+      "длина статьи 538 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1104,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/727953497_1020190017536929_8875671405730640111_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=UkQecPyeofQQ7kNvwGhKaZQ&_nc_oc=Adokh3HjKl54bOINRnC5nHRIpqiOai864c05zj70umla8g5aTz4hR3qjP3Vmr2siCvI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=UAS_vkoI1yrTSbnLhkHypw&_nc_tpa=Q5bMBQLxh3LDmc6h0YVQyKRYSNK6lbCga5ALFbzGDOFvqbHaPWpZQMeNblAPul2F98OFhyd1FWbrSCXXUw&oh=00_AQUtdXIKL1CxcrODuLK3QQrpr-r7UZVaj3rHtR61zX5hmA&oe=6B13CF7E",
@@ -32389,7 +32466,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261201-1200-ru.jpg"
    },
    "source_key": "post:100086378217913_971979759024622",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33356,7 +33433,7 @@
    "origin": "manual",
    "page_id": "100086378217913",
    "slot": "2026-12-01 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:1011074408765807_122102285582536431": {
    "fingerprint": "ee49e5bda02151657312",

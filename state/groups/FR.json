@@ -46,6 +46,7 @@
   "4a12667ae8855b24c947": "2026-11-19T21:13:15+00:00",
   "4bc4dacea6526b7a3a41": "2026-11-22T14:04:08+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
+  "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
   "5bc11f25af91800821dd": "2026-11-28T13:39:03+00:00",
   "60b8bc5d4883ae07228a": "2026-11-26T09:51:07+00:00",
@@ -87,6 +88,7 @@
   "a4a4baf53ed1083be5a2": "2026-11-30T00:17:13+00:00",
   "a4aa72c523a52ab5087f": "2026-11-17T12:28:26+00:00",
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
+  "a4feb8e0e4e961583eb8": "2026-11-30T23:44:52+00:00",
   "a61727f789dc90904a32": "2026-11-20T14:41:43+00:00",
   "a710265e7eb7797bade3": "2026-11-22T21:49:48+00:00",
   "a912d5194f0b7c4c4777": "2026-11-30T00:39:39+00:00",
@@ -114,6 +116,7 @@
   "d12c2709c825b0d9c8d1": "2026-11-21T17:04:08+00:00",
   "d4fb32bab10e6ad46945": "2026-11-19T10:26:46+00:00",
   "d7f8167190d0b9b93782": "2026-11-18T22:20:27+00:00",
+  "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
   "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
   "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
   "dbd1d87aa487c1409cf9": "2026-11-26T16:24:11+00:00",
@@ -141,6 +144,7 @@
   "f6609e092d39cfe5e936": "2026-11-25T22:46:12+00:00",
   "f86eae272b54f4e0774e": "2026-11-26T22:03:13+00:00",
   "fa30ae48ea3a0c99640b": "2026-11-26T19:37:01+00:00",
+  "fa3a89f98b5ae5904f16": "2026-11-30T23:44:52+00:00",
   "fc90d6fb8952a4bb981d": "2026-11-29T23:49:50+00:00"
  },
  "outputs": {
@@ -26084,7 +26088,93 @@
    "status": "cancelled"
   },
   "2026-12-01 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "اتصلت ابنتي ذات العشر سنوات وهمست: \"ماما، تعالي حالًا\"، وحين وصلت وجدتها هي وزوجي فاقدَي الوعي، ثم ظهرت أختي وقالت جملة كشفت كل شيء",
+     "warnings": [
+      "длина текста FB 571 слов (исходник 758, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hija de 10 años me llamó susurrando a las 3:17 y, cuando llegué a casa, mi hermana dijo cinco palabras que lo cambiaron todo",
+     "warnings": [],
+     "wp_media_id": 1103,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261201-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma fille de 10 ans m'a appelée en chuchotant : « Maman, rentre vite ». Quand j'ai trouvé mon mari et Chloé inconscients, ma sœur est arrivée avec un aveu glaçant",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1670,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fiica mea de zece ani m-a sunat șoptind: „Mamă, vino acasă acum\". Când am ajuns, am găsit-o inconștientă lângă soțul meu, iar sora mea a spus cinci cuvinte care mi-au înghețat sângele",
+     "warnings": []
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-01T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/840714077_122209418924841094_4297626054825205964_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gIDXCpmqzicQ7kNvwFTB08k&_nc_oc=AdpI6Nqq6tyFUvxbufE-xDvVI35C8bVWmFH0xHQuL1zK30EJeizVQChRxQvEtWSoDc4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gAOhdfvK600seLXCXSZxgQ&_nc_tpa=Q5bMBQJLaEwHgMtRBvhGvGKXUnNswlJf3k8HFqS3pZ58JTYyYjvqmiFva9WDlGiv2iDt9lcjoGBYZhJqQA&oh=00_AQVHxQcDwGsBoq0LeU_dle067rQXEAHcG06Vvm0f-gimVw&oe=6B13F573",
