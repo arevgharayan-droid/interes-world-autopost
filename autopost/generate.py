@@ -179,13 +179,19 @@ def assemble_parts(lang: str, title: str, p1: str, p2: str, p3: str) -> tuple:
     return fb, comment, article
 
 
+PARTS_WORD_FACTOR = {"TR": 0.75}
+
+
 def validate_parts(lang: str, source_text: str, title: str, p1: str, p2: str, p3: str) -> tuple:
     errors, warnings = [], []
     if not title or len(title) > 250:
         errors.append("заголовок пустой или длиннее 250 символов")
     w1, w2, w3 = words(p1), words(p2), words(p3)
+    # в агглютинативных языках (турецкий) слов меньше при той же длине текста — нижние границы мягче
+    k = PARTS_WORD_FACTOR.get(lang, 1.0)
     for name, w, lo, hi, soft in (("часть 1", w1, 250, 800, (330, 680)), ("часть 2", w2, 180, 700, (280, 530)),
                                   ("часть 3", w3, 300, 1000, (420, 750))):
+        lo, soft = int(lo * k), (int(soft[0] * k), soft[1])
         if not (lo <= w <= hi):
             errors.append(f"{name}: {w} слов")
         elif not (soft[0] <= w <= soft[1]):
