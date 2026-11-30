@@ -728,6 +728,34 @@ def cmd_ops(cfg, args, req=None) -> int:
                 out.append(f"- {cfg.group_label(g)}: {move_slot(cfg, g, a.get('from', ''), a.get('to', ''), min_lead=a.get('min_lead', 20))}")
         summary("\n".join(out) + "\n", "previews/move-slot.md", cfg)
         return 0
+    if cmd == "retry-lang":
+        # язык не подготовился (текст не прошёл проверку) — сбросить и подготовить заново; готовые языки не трогаются
+        out = ["## Повторить язык в выпуске", ""]
+        langs = set(a.get("langs") or [])
+        for g, st in _group_states(cfg).items():
+            if a.get("groups") and g not in a["groups"]:
+                continue
+            for key in a.get("slots") or []:
+                sl = st.slots.get(key)
+                if not sl:
+                    continue
+                n = 0
+                for lang, L in (sl.get("langs") or {}).items():
+                    if lang not in langs or L.get("generated"):
+                        continue
+                    bad = [pid for pid, e in (L.get("pages") or {}).items() if e.get("status") == "failed_final"]
+                    for pid in bad:
+                        del L["pages"][pid]
+                    L["gen_error"] = None
+                    L["gen_attempts"] = 0
+                    n += len(bad)
+                if n:
+                    sl["prepared"] = False
+                    sl["status"] = "preparing"
+                    st.save()
+                out.append(f"- {cfg.group_label(g)} {key}: сброшено страниц — {n}")
+        summary("\n".join(out) + "\n", "previews/retry-lang.md", cfg)
+        return 0
     if cmd == "reopen-pages":
         # страницы, которые были без доступа, когда готовился выпуск, а теперь подключены, — получают его пост
         out = ["## Повторно для новых подключённых страниц", ""]
