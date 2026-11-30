@@ -11,6 +11,7 @@
   "0a0d9556acadc96f687f": "2026-11-22T21:24:06+00:00",
   "0d731ec18bdd9c2184b7": "2026-11-19T19:58:20+00:00",
   "1464bc18943693590c28": "2026-11-27T22:16:01+00:00",
+  "160e340ae37223ae7d50": "2026-11-30T00:07:07+00:00",
   "1646fedd72fba957d312": "2026-11-19T17:52:35+00:00",
   "1920b88bb3c3529ad8e8": "2026-11-18T22:49:20+00:00",
   "22cea0d00e6d34035c86": "2026-11-27T18:37:54+00:00",
@@ -18034,7 +18035,72 @@
   },
   "2026-11-30 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Came Home Early From Stroke Rehab and My Son With Down Syndrome Was Gone, Then I Found Him Digging a Ditch in the Rain",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1574,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/927595909_122157355305170576_2189691059208346667_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z9vPtod1DaUQ7kNvwGjb5CZ&_nc_oc=AdpUjW_DZs0o7ADP8-m6O205tEGhCdhKfdZrDgqW0syOsObGP2u6KSIGTTDNfcWdOTM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=jsBFxla1FXtDFW7WbBqSGQ&_nc_tpa=Q5bMBQI-RvGIv2WEhOYsGE1MGCwiubHrmM7i1KJh8OVwdya4IVH0WGpwlbxK_8PwzbitqiX2ztxMYzkz-Q&oh=00_AQUDKUiiUYFiZqcNLeoQrQjw63MpkyoOt0apZGgGYDCjZA&oe=6B12A6DD",
@@ -18046,7 +18112,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1700-en2.jpg"
    },
    "source_key": "post:61585117295331_122157355461170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18906,7 +18972,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-11-30 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143953849210709": {
    "fingerprint": "9c3d29c96b1e678cb01b",
