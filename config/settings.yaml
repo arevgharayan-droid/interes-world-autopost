@@ -96,7 +96,8 @@ post_format: classic
 # Раньше: 20.11 23:24–25.11 все classic; 17–20.11 по частям были IT, RU и Mix.
 # С 26.11.2026 02:14 (новые группы): частями — только RU+TR (RU + TR + украинские страницы на русском);
 # NL+DE+PT, FR+ES+RO+AR, IT+PL+CS, EN-1, EN-2 — classic.
-post_format_by_group: {RU: parts}
+# С 01.12.2026 00:31 (просьба владелицы «сделай все прежним форматом»): все группы, включая RU+TR, — classic.
+post_format_by_group: {}
 
 claude:
   # auto — подписка Max (CLAUDE_CODE_OAUTH_TOKEN), при сбое — API (если задан ANTHROPIC_API_KEY)
