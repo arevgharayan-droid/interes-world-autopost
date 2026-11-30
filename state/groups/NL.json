@@ -33,6 +33,7 @@
   "26accd7fcdfb1572f571": "2026-11-27T21:19:12+00:00",
   "27e58ec2ed5f9e95b22d": "2026-11-26T09:50:46+00:00",
   "29025ad4cd64e69611fe": "2026-11-27T22:16:26+00:00",
+  "2921049b79e9d011066d": "2026-11-30T00:18:15+00:00",
   "2c102128a6bdf6cc4b13": "2026-11-16T16:00:57+00:00",
   "31ed525cac6f302a760e": "2026-11-18T15:23:57+00:00",
   "328058e82fda872a8b75": "2026-11-21T22:45:45+00:00",
@@ -46,6 +47,7 @@
   "414c7dea2c3785876288": "2026-11-20T14:41:24+00:00",
   "41785a8156191c35fc95": "2026-11-28T17:29:21+00:00",
   "445103598471e521a6c1": "2026-11-28T13:39:17+00:00",
+  "45c68f0334511e5fef33": "2026-11-30T00:18:15+00:00",
   "46a1728a5126f9af6c13": "2026-11-16T00:16:52+00:00",
   "472bfedd86a2968fb21d": "2026-11-27T22:16:26+00:00",
   "475406aa2bf98728669e": "2026-11-28T19:39:06+00:00",
@@ -79,6 +81,7 @@
   "71261dc1524c8f04c4de": "2026-11-21T22:45:45+00:00",
   "73914feb54b9948b8d97": "2026-11-27T21:19:12+00:00",
   "7477c933eb22d1c2c473": "2026-11-22T21:27:39+00:00",
+  "74f739531dc7122fe49c": "2026-11-30T00:18:15+00:00",
   "766abb8c58c682143c9b": "2026-11-26T22:02:57+00:00",
   "7c832c96e17e71d9605b": "2026-11-28T13:39:17+00:00",
   "7e1bae8a5db77fec5d27": "2026-11-26T22:17:44+00:00",
@@ -21318,7 +21321,94 @@
   },
   "2026-11-30 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Papa, mein Rücken tut so weh“: Was die 8-jährige Maddie ihrem Vater nach seiner Rückkehr von der Geschäftsreise gestand",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1587,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Papa, mijn rug doet zo'n pijn dat ik niet kon slapen… Mama zei dat het erger zou worden als ik het je vertelde\": wat mijn dochter van 8 me vertelde, nadat ik net thuis was van een zakenreis",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1586,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pai, minhas costas doem tanto que não consegui dormir\": o que minha filha de 8 anos me contou minutos depois de eu voltar de viagem",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1042,
+     "wp_media_id": 1041,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/916889524_122154065805043653_5428557678000822293_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WoAQEx6HaaMQ7kNvwE_mCa3&_nc_oc=AdrtMUCXrAZL409AAavr9G2bzNJf-kPhSIVvu_Jx5-fQjGXmeA9VM1-fk2KdZboz5sQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bq0VNUAwHlYmJYh8Vy-oyw&_nc_tpa=Q5bMBQJuD-og9EpS-LYlsBMbSHvDZWWzHmp0VFrLSqQlxa_YEKxXqxIxVEYCm-uyjRoscR0IGyB67xIIPQ&oh=00_AQULZCZ0ks19FDXDdB3ge6TNCG2-4iltmo_Q5Tz9qDdCcg&oe=6B128D32",
@@ -21330,7 +21420,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1700-nl.jpg"
    },
    "source_key": "post:61581309613138_122154064881043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22964,7 +23054,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-11-30 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61582058363232_122160366435068612": {
    "fingerprint": "bb766a239f1ce215635a",
