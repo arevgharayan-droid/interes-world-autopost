@@ -44,6 +44,7 @@
   "8648bbc7843e34f85a8c": "2026-11-28T11:41:19+00:00",
   "89ab918ace448787c123": "2026-11-22T16:31:44+00:00",
   "8a4d3ab5696ac234c463": "2026-11-19T17:17:19+00:00",
+  "8ebaa28352d458314228": "2026-11-30T23:44:38+00:00",
   "8fd78aebecc1f0d7caae": "2026-11-25T18:00:15+00:00",
   "95d9b0a8b734256ffb0b": "2026-11-22T19:48:27+00:00",
   "99ac782568fe4999df83": "2026-11-22T14:03:59+00:00",
@@ -18085,7 +18086,72 @@
    "status": "cancelled"
   },
   "2026-12-01 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son Broke Our 25-Year Christmas Sign and Threatened to Call the Police, Then a State Trooper Showed Up at My Door Holding It",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1669,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939768971_1690211652482249_4662433555014988484_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BE1X10V7hf8Q7kNvwFd9wAB&_nc_oc=Adr05bI8Tp2xU8D7HD1sMHUcPTz8LUqCYwgJZsbPlcc57RmXGQQLgxrNHK1cYJBhEdY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aL6-2RYLDNJJYkA8nRxg5Q&_nc_tpa=Q5bMBQI0EJEosig3Ug241cFUGxLhvmMlM1CyuJ9Op9xDyp84Qv9Jm8XPwLuc631r-gLaG-Cmgju6r1iEAw&oh=00_AQUAKjKR_quG0mt1diZciQXIcpvy0Xoc0C-QL_aMpO9pKw&oe=6B13C267",
@@ -18097,7 +18163,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261201-1200-en2.jpg"
    },
    "source_key": "post:100044802900629_1690211842482230",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18447,7 +18513,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-01 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1510385177146843": {
    "fingerprint": "4fdf948820c4215e587f",
