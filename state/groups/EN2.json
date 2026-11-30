@@ -43,6 +43,7 @@
   "7d694355ab614d6b31be": "2026-11-21T17:03:39+00:00",
   "7d755a737c32ba747a14": "2026-11-22T21:16:58+00:00",
   "80235c0ddeb700659e81": "2026-11-16T20:28:01+00:00",
+  "843813733e80d27549fe": "2026-11-30T00:17:19+00:00",
   "8648bbc7843e34f85a8c": "2026-11-28T11:41:19+00:00",
   "89ab918ace448787c123": "2026-11-22T16:31:44+00:00",
   "8a4d3ab5696ac234c463": "2026-11-19T17:17:19+00:00",
@@ -18316,7 +18317,72 @@
   },
   "2026-11-30 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Leaving Me Was a Mistake,\" My Rich Ex Smirked in First Class, Until Three Little Girls Ran to Me Calling Me \"Mommy",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1585,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935411580_1575524757931869_289854913844013071_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=t04VhL5YzSAQ7kNvwE1EyyR&_nc_oc=AdrTPfFsPi9YyjC363r0DHFzcvx_YLmbskejKespjhxToVjEKpj3KBE4FoDgwjaDxQE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=XW8a_-HsbqKVe_2onwwt9Q&_nc_tpa=Q5bMBQJWgHdvatQUrJMDf4pEa4BspxutXYUNWzR6qiwEBwIyMRF6Qi-vdH6Y0k-GPcthZylNYE7dTUlZxw&oh=00_AQVAKK733KEHLitwkXQgK9bQT_yKT1xbkEfWbqvDMowZEA&oe=6B12A6A7",
@@ -18328,7 +18394,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1930-en2.jpg"
    },
    "source_key": "post:100064230806326_1575524807931864",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18857,7 +18923,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-30 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1617429663750427": {
    "fingerprint": "ef26b25e58698ce9c3d0",

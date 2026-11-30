@@ -12,6 +12,7 @@
   "0dd7828291d778501a87": "2026-11-26T22:42:47+00:00",
   "0df99e0ea1695c4c7515": "2026-11-27T21:19:29+00:00",
   "0eae76a4b0a9fac31d88": "2026-11-22T19:48:31+00:00",
+  "0eb0bf7b3a5fcae7d7cc": "2026-11-30T00:17:13+00:00",
   "14dda820285a59534161": "2026-11-28T11:41:58+00:00",
   "15db7f5bef45fafd3307": "2026-11-19T22:00:40+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
@@ -41,6 +42,7 @@
   "4a12667ae8855b24c947": "2026-11-19T21:13:15+00:00",
   "4a73690c41800c227951": "2026-11-16T16:00:49+00:00",
   "4bc4dacea6526b7a3a41": "2026-11-22T14:04:08+00:00",
+  "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
   "5bc11f25af91800821dd": "2026-11-28T13:39:03+00:00",
   "5d67279da1e3d48db9cd": "2026-11-16T00:18:23+00:00",
@@ -66,6 +68,7 @@
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
+  "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
   "9c307388c225dd9bd137": "2026-11-25T22:46:12+00:00",
@@ -74,6 +77,7 @@
   "9ef96b9844d697405d68": "2026-11-26T19:37:01+00:00",
   "9fa10a2804beba1aaaa2": "2026-11-27T22:16:32+00:00",
   "a05ef237e23a3e84e4b7": "2026-11-26T13:38:36+00:00",
+  "a4a4baf53ed1083be5a2": "2026-11-30T00:17:13+00:00",
   "a4aa72c523a52ab5087f": "2026-11-17T12:28:26+00:00",
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
   "a61727f789dc90904a32": "2026-11-20T14:41:43+00:00",
@@ -23149,7 +23153,122 @@
   },
   "2026-11-30 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد شهرين من الطلاق صادفت طليقي في المستشفى، وحين سألني إن كنت مريضة مسحت على بطني وابتسمت",
+     "warnings": [
+      "длина текста FB 782 слов (исходник 1136, цель ±10%)",
+      "длина статьи 540 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1040,
+     "wp_media_id": 1037,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dos meses después del divorcio me topé con mi exmarido en el hospital: me acaricié el vientre y sonreí, sin saber que el ultrasonido me tenía preparada una sorpresa doble",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1038,
+     "wp_media_id": 1037,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deux mois après notre divorce, je suis tombée sur mon ex-mari à l'hôpital : il m'a demandé si j'étais malade, j'ai caressé mon ventre en souriant",
+     "warnings": [
+      "в тексте упоминается AI/перевод — проверьте"
+     ],
+     "wp_error": null,
+     "wp_id": 1584,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La două luni după divorț, mi-am întâlnit fostul soț la spital. Când m-a întrebat dacă sunt bolnavă, mi-am mângâiat burta și am zâmbit",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1039,
+     "wp_media_id": 1037,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937038551_1466716642255870_4698434048008056018_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-Ey8sZW-g9UQ7kNvwFFd_LO&_nc_oc=AdpoYGqGWhRpb2Ucyhk8sLiGTq8n4wvUlu87jmhTdPAIIMQNICB6AWNQmJ3vsnvAt3w&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ZLIPK7xKoeSCLIiDg9dc3w&_nc_tpa=Q5bMBQJ1Q0F858xNTeIlyq6riwAaXrxYUbAdBXOp1akPPZyrqcuIUTCjjdl4kfbWIRTr1muJpHHSaF90rA&oh=00_AQVH99IXV1fwfyDngHIXzyab_B5Td8CFg4LanyQYn_6nIw&oe=6B12A8E7",
@@ -23161,7 +23280,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1430-fr.jpg"
    },
    "source_key": "post:100067526447776_1466987165562151",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -24047,7 +24166,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-11-30 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
