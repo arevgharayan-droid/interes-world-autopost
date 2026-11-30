@@ -37,6 +37,7 @@
   "3f016791a0afbbb7ef04": "2026-11-18T08:52:10+00:00",
   "3f1eb24da5849a5dbba3": "2026-11-27T21:19:29+00:00",
   "4060a0b469322b35010c": "2026-11-29T23:49:50+00:00",
+  "4122f70f34a8f303c7cf": "2026-11-30T00:39:39+00:00",
   "437393fdc78b86a58315": "2026-11-26T09:51:07+00:00",
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "4a12667ae8855b24c947": "2026-11-19T21:13:15+00:00",
@@ -60,6 +61,7 @@
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
   "77ecc8c93744dda8b4dc": "2026-11-27T18:38:11+00:00",
+  "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "82514212930f6a077dae": "2026-11-20T16:46:01+00:00",
@@ -71,6 +73,7 @@
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
+  "9a5818ae52fdf20b6123": "2026-11-30T00:39:39+00:00",
   "9c307388c225dd9bd137": "2026-11-25T22:46:12+00:00",
   "9d4957340d3a2da90441": "2026-11-17T10:38:05+00:00",
   "9d54d70ccc9951ee1aca": "2026-11-26T22:26:25+00:00",
@@ -82,6 +85,7 @@
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
   "a61727f789dc90904a32": "2026-11-20T14:41:43+00:00",
   "a710265e7eb7797bade3": "2026-11-22T21:49:48+00:00",
+  "a912d5194f0b7c4c4777": "2026-11-30T00:39:39+00:00",
   "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
@@ -23828,9 +23832,137 @@
   },
   "2026-11-30 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عندما أخبرتُ أبي أنني خُطبتُ لأقرب أصدقائه، نظر إلى خاتمي وسألني سؤالًا لم أتوقعه أبدًا",
+     "warnings": [
+      "длина текста FB 294 слов (исходник 382, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1054,
+     "wp_media_id": 1051,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le dije a mi padre que me iba a casar con su mejor amigo, y en lugar de felicitarme me preguntó algo que me dejó helada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1052,
+     "wp_media_id": 1051,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quand j'ai annoncé mes fiançailles avec le meilleur ami de mon père, il a regardé ma bague et m'a posé une question qui a tout changé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1598,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Când i-am spus tatălui meu că mă căsătoresc cu cel mai bun prieten al lui, nu m-a felicitat. A întrebat doar: „Ți-a spus vreodată de ce nu s-a căsătorit niciodată?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1053,
+     "wp_media_id": 1051,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T17:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/915350433_1028941856919433_170342535845288541_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fVo8m0BsTyEQ7kNvwHvQvC0&_nc_oc=Adrs-ozhFW43_CgEtaaAPrFh9WOEw2AMwVZJqg7OTy0ttDnbJ_SzM4MkfuyHdYvlOag&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=vmuJdKp1_KJoZ8GvvHgkxQ&_nc_tpa=Q5bMBQIQ8pWFM3FTLlDSIBcykkaqJKnfk27SXl5k9_etm-930aDhe3Q4Ghm4RagAAy9bmQJp2I9SeIgCxw&oh=00_AQVb1ezxFgpmZBc_iirDYfONGycAfyPgEV8QAdwAkZX4bA&oe=6B127F71",
+    "link": "https://www.facebook.com/story.php?story_fbid=1028941863586099&id=100094108842537",
+    "origin": "manual",
+    "page_id": "100094108842537",
+    "text": "When I told my father I was engaged to his best friend, who had been a part of our family for over 20 years, my dad didn't give me congratulations. Instead, he glanced at my engagement ring and asked, \"Did he ever tell you why he never married?\"\n\nFor most of my life growing up, it was just my dad and me.\n\nMy mom left when I was young, so my dad picked things up as he went.\n\nPacking lunches. Attending school plays. Attempting to braid my hair, which usually ended up looking disastrous.\n\nGriffin, my dad's friend since they were in their twenties, always enjoyed teasing him.\n\nOnce, Griffin caught my dad cutting my pancakes into heart shapes on a Saturday morning.\n\n\"Todd, I remember when you thought chips counted as a vegetable.\"\n\nDad waved his spatula in response.\n\n\"I have a child now.\"\n\n\"You're wearing a strawberry apron.\"\n\n\"Kaitlin picked it.\"\n\nI nodded.\n\n\"It matches his eyes.\"\n\nGriffin laughed until he nearly cried, and my dad jokingly threatened to start charging him rent.\n\nThat was how my childhood was.\n\nDad was my main support. Griffin was the sharp-tongued family friend who came for birthdays and Sunday meals.\n\nAfter finishing college, I moved across the country.\n\nDuring the next ten years, Griffin and I only saw each other during holidays.\n\nWhen I moved back at thirty-two, we had to reacquaint ourselves.\n\nThis time, things were different; I was no longer just dad's little girl.\n\nCoffee turned into dinner. Dinner shifted into dates.\n\n\"You know your father is going to be furious,\" Griffin commented.\n\n\"He doesn't like anyone I go out with.\"\n\n\"I'm his best friend.\"\n\n\"That gives you an advantage.\"\n\nHe chuckled.\n\nOne year later, he proposed.\n\nWhen I returned home with the ring on my finger, Dad noticed right away.\n\n\"No way!\"\n\nI grinned.\n\n\"I'm engaged.\"\n\nHe embraced me.\n\n\"Who is it?\"\n\nI paused.\n\n\"It's Griffin, Dad.\"\n\nGriffin entered the room behind me.\n\nDad was momentarily still.\n\nI grimaced.\n\n\"Surprise?\"\n\nHe looked back and forth between Griffin and my hand.\n\nHis expression altered.\n\nTaking my hand, he peered at the ring.\n\n\"Kaitlin…\"\n\n\"What?\"\n\nHe glanced at Griffin, then at me again.\n\n\"Did he ever tell you why he never married?\"",
+    "wp_media_id": 1597,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1700-fr.jpg"
+   },
+   "source_key": "post:100094108842537_1028941863586099",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-11-30 18:00": {
    "langs": {},
@@ -24054,6 +24186,7 @@
    "link": "https://www.facebook.com/share/p/1CMaEaNX3R/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122118732104345126&id=61560353781750"
   },
+  "link:d83f9b63d9641864e0fe": {},
   "link:db5eb7fcca78123afd5c": {},
   "link:db761b56ff93aec070f9": {},
   "link:dc3a142c1b0bde5056a3": {},
@@ -24750,6 +24883,14 @@
    "origin": "manual",
    "page_id": "100086378217913",
    "slot": "2026-11-24 20:40",
+   "status": "used"
+  },
+  "post:100094108842537_1028941863586099": {
+   "fingerprint": "e82408b7b5c744d34c4c",
+   "link": "https://www.facebook.com/story.php?story_fbid=1028941863586099&id=100094108842537",
+   "origin": "manual",
+   "page_id": "100094108842537",
+   "slot": "2026-11-30 17:00",
    "status": "used"
   },
   "post:1011074408765807_122101879646536431": {
