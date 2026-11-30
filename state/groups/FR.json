@@ -17,6 +17,7 @@
   "15db7f5bef45fafd3307": "2026-11-19T22:00:40+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
   "1ba9f6b48348d6e6902a": "2026-11-28T13:39:03+00:00",
+  "1edaeed3aefe236f34d6": "2026-11-30T17:33:21+00:00",
   "1fd17475bec6b972056b": "2026-11-22T16:31:51+00:00",
   "20844c845d821020f2f7": "2026-11-28T13:39:03+00:00",
   "20eeac9f368eb6b6f94d": "2026-11-21T22:45:27+00:00",
@@ -63,6 +64,7 @@
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
   "77ecc8c93744dda8b4dc": "2026-11-27T18:38:11+00:00",
   "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
+  "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "82514212930f6a077dae": "2026-11-20T16:46:01+00:00",
@@ -112,6 +114,7 @@
   "d12c2709c825b0d9c8d1": "2026-11-21T17:04:08+00:00",
   "d4fb32bab10e6ad46945": "2026-11-19T10:26:46+00:00",
   "d7f8167190d0b9b93782": "2026-11-18T22:20:27+00:00",
+  "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
   "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
   "dbd1d87aa487c1409cf9": "2026-11-26T16:24:11+00:00",
   "dc9797f22db0fad7ab20": "2026-11-26T19:37:01+00:00",
@@ -129,6 +132,7 @@
   "eabd0063f91781146a3d": "2026-11-16T23:51:06+00:00",
   "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
   "edc03ecd19e4df47fcac": "2026-11-28T11:41:58+00:00",
+  "ee62f03c1fa95fa05d94": "2026-11-30T17:33:21+00:00",
   "eedeb2476364b2162ac5": "2026-11-18T22:49:38+00:00",
   "f0de6209bc2c04ae4ddf": "2026-11-22T21:25:14+00:00",
   "f1eac39b188c6beb54d1": "2026-11-27T18:38:11+00:00",
@@ -25186,7 +25190,120 @@
   },
   "2026-11-30 21:31": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "باعوا سيارتي الكورفيت بـ50 ألف دولار ليدفعوا ثمن رحلة أختي البحرية، وعندما عدت من طوكيو ضحكت لأنهم نسوا تفصيلاً واحداً سيكلفهم غالياً",
+     "warnings": [
+      "длина текста FB 613 слов (исходник 825, цель ±10%)",
+      "длина статьи 555 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1091,
+     "wp_media_id": 1088,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2131-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mis padres vendieron mi Corvette de 85.000 dólares mientras yo estaba en Tokio para pagarle un crucero a mi hermana, pero olvidaron algo que les saldría carísimo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1089,
+     "wp_media_id": 1088,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2131-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pendant mon voyage d'affaires à Tokyo, mes parents ont vendu ma Corvette pour offrir une croisière de rêve à ma sœur… mais ils avaient oublié un détail qui allait leur coûter bien plus cher",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1646,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Părinții mi-au vândut Corvette-ul de 85.000 de dolari ca să-i plătească surorii mele o croazieră, dar n-au știut ce greșeală îi aștepta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1090,
+     "wp_media_id": 1088,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2131-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T21:31:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/935880683_1575686407915704_1317093811394835298_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=InXtSXEWSe8Q7kNvwE8Gtjo&_nc_oc=Adqai3zUFaBRWQS1jCWlxD34POlYpvIQrxWn5Vq-JjuC-uOtRF8aad2AHjknNJ84tBA&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=LLmGvOCWvsQSOr4vyhy7Yg&_nc_tpa=Q5bMBQLpYYh7Q--O5Nii0GekwCI3rc9J18m7FMUNaJOs9KOIElPWsCHWlP3lYUq5hFJnkcpOIx8ATobyYw&oh=00_AQUTy7i9KJ9AGfPVLWnvnJRoeRyVZsPx4Hrp_iv2KZwGHg&oe=6B138DE8",
@@ -25198,7 +25315,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-2131-fr.jpg"
    },
    "source_key": "post:100064230806326_1576007514550260",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25947,7 +26064,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-30 21:31",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1604736138351581": {
    "fingerprint": "0eccef4783dee1812e93",
