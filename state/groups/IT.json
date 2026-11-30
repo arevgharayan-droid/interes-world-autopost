@@ -15,6 +15,7 @@
   "0b8087705a31d2e55203": "2026-11-25T22:46:14+00:00",
   "0b97a0ac231c78bafc72": "2026-11-28T13:39:12+00:00",
   "0bd38547393dcab53fe0": "2026-11-26T09:50:53+00:00",
+  "0ca1d49ed593e9cf5473": "2026-11-30T00:08:03+00:00",
   "0d54eec8b6a3e32a0a35": "2026-11-21T10:17:43+00:00",
   "0ea3482f1cdaf9663ff5": "2026-11-23T13:49:59+00:00",
   "0f39b53423b0ee3c95ec": "2026-11-16T19:28:24+00:00",
@@ -29,6 +30,7 @@
   "18363b3ec6863c5f1434": "2026-11-23T13:49:59+00:00",
   "19a57f6af7fdd9942bfb": "2026-11-19T19:58:46+00:00",
   "1a13bfd0bf844bdd07ba": "2026-11-22T21:35:02+00:00",
+  "1a947a24721897f55b91": "2026-11-30T00:08:03+00:00",
   "1bafe9e4eb48ae562ba3": "2026-11-25T18:01:07+00:00",
   "1eab041a643e0f2771a6": "2026-11-18T22:49:46+00:00",
   "1fbf0f67f16c61ac3e0b": "2026-11-25T19:59:57+00:00",
@@ -82,6 +84,7 @@
   "60500c1dfc38f30a516c": "2026-11-16T20:28:05+00:00",
   "60f9c89309a199527b79": "2026-11-17T18:29:53+00:00",
   "628ca1701fa9d7a8990a": "2026-11-16T16:01:05+00:00",
+  "62ae9308ef89bac2fa73": "2026-11-30T00:08:03+00:00",
   "6334e17cfa3aea18290c": "2026-11-25T11:44:52+00:00",
   "6381b46ba9ce35422261": "2026-11-21T19:44:42+00:00",
   "660420edeb159b0967b6": "2026-11-23T13:58:44+00:00",
@@ -31532,9 +31535,108 @@
   },
   "2026-11-30 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Přijel jsem domů ve dvě ráno a našel dceru spát na podlaze v náručí chůvy. Vyhodil jsem ji, jenže pak mlčící Ruby poprvé po 11 měsících vykřikla věc, která mě zastavila",
+     "warnings": [
+      "длина текста FB 473 слов (исходник 621, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1578,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tornò a casa alle due di notte e trovò la figlia di 6 anni addormentata sul pavimento: licenziò la tata, ma poi la bambina, muta da 11 mesi, gridò una frase che lo gelò",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1576,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Wróciłem w nocy do domu i zobaczyłem córkę śpiącą na podłodze w ramionach niani. Wyrzuciłem ją, a wtedy moja milcząca od 11 miesięcy córeczka krzyknęła coś, co mnie zmroziło",
+     "warnings": [
+      "длина текста FB 473 слов (исходник 621, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1577,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T14:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935881378_1731299825055376_6237864911859337890_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pWPrDxIWD58Q7kNvwGVTy_C&_nc_oc=Adop1mHrAre3NB9OOxsBQUH6wFFSnk5qZbYwGC0MFrLUnPeQoDQ6-y_Sg2DInjn2l24&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=PAF1Nokpxyg3VOXCBMhEdw&_nc_tpa=Q5bMBQIvpQ1GLiVjsH3ZDyTRqQUkkqY0b2Z4lzy2PVy3vYGEKb6aHK-S0-D2VA5InBZEiPbyHH7hN_J0uQ&oh=00_AQX7ayl3fOyRHEl4dFJw4DMXQ8yXI3wXV84ciwbavALIRg&oe=6B127B6C",
+    "link": "https://www.facebook.com/story.php?story_fbid=1731651848353507&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I Came Home Late at Night and Discovered My 6-Year-Old Daughter Asleep on the Floor, Holding Tightly to Her Nanny, While the Housekeeper Stood Nearby With a Smug Expression. “I’m Not Paying a Nanny to Let My Daughter Sleep on the Floor Like a Homeless Child!”\n\nI Immediately Dismissed the Nanny. But Then My Daughter, Who Had Remained Silent for 11 Months, Suddenly Cried Out Something That Stopped Me Cold. Moments Later, I Found a Photograph of My Deceased Wife...\n\nPART 1\n\n“Get out of my house! I am not paying a nanny to make my daughter sleep on the floor like a beggar!”\n\nGrant Holloway's furious voice rang across the living room of his luxurious Greenwich, Connecticut, home.\n\nBefore him, a 28-year-old woman was kneeling on the carpet, protectively leaning over a sleeping child.\n\nThe clock read 2:15 a.m.\n\nGrant, a 46-year-old property developer, had returned unexpectedly from a business trip to London after an anonymous message appeared on his phone.\n\n“Come back tonight and you’ll find out what your employee does with your daughter.”\n\nThe scene awaiting him sent his temper soaring.\n\nHis six-year-old daughter, Ruby, was sleeping on a blanket beside the couch, her arms wrapped around an old stuffed bunny.\n\nTessa Morgan, the nanny he'd employed five months before, was lying beside her.\n\n“Mr. Holloway, I can explain,” Tessa whispered.\n\n“Explain what? Why my daughter is sleeping on the floor when she has a bedroom that cost fifty thousand dollars?”\n\nDoreen, the housekeeper, stood near the doorway and eagerly added her opinion.\n\n“I warned you, sir. This girl does whatever she wants when you’re away.”\n\nTessa tightened her lips.\n\n“Ruby has nightmares. Upstairs she wakes up terrified. Down here, she can rest.”\n\n“Then carry her to her bed!”\n\n“I’ve tried. But she always comes back to this corner.”\n\nGrant turned his attention toward his little girl.\n\nRuby hadn't uttered a single word since her mother, Caroline, was killed in a car accident eleven months earlier.\n\nPhysicians had attributed her silence to a psychological response to overwhelming grief.\n\nGrant had attempted to ease her suffering with new toys, expert consultations, and an expensive renovation of her bedroom.\n\nWhen none of it helped, he'd retreated further into his career.\n\n“Why here, of all places?” he asked angrily.\n\nTessa softly ran her hand over Ruby's hair.\n\n“Because this is where her mother used to sit and read her stories. Ruby isn’t looking for a more comfortable bed. She’s looking to feel accompanied.”\n\nGrant couldn't think of anything to say.\n\nBut Doreen quickly interrupted the silence.\n\n“Don’t let an employee question how you raise your daughter.”\n\nHis wounded pride overpowered the guilt beginning to rise inside him.\n\n“You’re fired, Tessa. Get your things and go.”\n\nBernadette, the household cook, appeared at the entrance, visibly distressed.\n\n“Sir, it’s pouring rain out there. At least let her wait until morning.”\n\n“I said she leaves.”\n\nTessa offered no further protest.\n\nShe headed upstairs and gathered her belongings into a small suitcase.\n\nAfter returning to the living room, she bent down and gently kissed Ruby's forehead.\n\n“When she wakes up, don’t leave her alone,” she told Grant. “Even if she doesn’t answer, she hears everything.”\n\nThen she pulled open the front door.\n\nA blast of chilly night air rushed into the house.\n\nRuby suddenly stirred awake.\n\nShe reached toward Tessa, saw that the young woman was departing, and hurried barefoot across the room toward the entrance.\n\nThe little girl clung desperately to Tessa's legs.\n\nAnd what happened next left every person in the house utterly speechless...",
+    "wp_media_id": 1575,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1430-it.jpg"
+   },
+   "source_key": "post:100045261260562_1731651848353507",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-11-30 15:00": {
    "langs": {},
@@ -31708,6 +31810,7 @@
    "link": "https://www.facebook.com/share/p/1Lxm6L2zKo/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122115760053489203&id=61594676105166"
   },
+  "link:aad003e63e9873eca399": {},
   "link:ace605e62034c42ff87a": {
    "link": "https://www.facebook.com/share/p/1FAmb3vR2h/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122153490723350229&id=61590506886446"
@@ -31969,6 +32072,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-11-28 23:37",
+   "status": "used"
+  },
+  "post:100045261260562_1731651848353507": {
+   "fingerprint": "8465a13e1c956b4af533",
+   "link": "https://www.facebook.com/story.php?story_fbid=1731651848353507&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-11-30 14:30",
    "status": "used"
   },
   "post:100059505912199_1492703076056542": {
