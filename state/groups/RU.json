@@ -1542,7 +1542,6 @@
   "1125468037313193_122121010995295429": "2026-11-30T10:44:17+00:00",
   "1125468037313193_122121011511295429": "2026-11-30T00:27:35+00:00",
   "1125468037313193_122121011877295429": "2026-11-30T00:40:22+00:00",
-  "1125676667286378_122140530404737651": "2026-11-16T11:06:47+00:00",
   "1125676667286378_122140570988737651": "2026-11-16T16:01:39+00:00",
   "1125676667286378_122140596374737651": "2026-11-16T19:30:49+00:00",
   "1125676667286378_122140601654737651": "2026-11-16T22:05:25+00:00",
@@ -1612,7 +1611,6 @@
   "1125676667286378_122142653204737651": "2026-11-30T10:44:39+00:00",
   "1125676667286378_122142654536737651": "2026-11-30T00:25:35+00:00",
   "1125676667286378_122142655610737651": "2026-11-30T00:39:06+00:00",
-  "1129620776897151_122127876945311884": "2026-11-16T11:06:54+00:00",
   "1129620776897151_122127901437311884": "2026-11-16T16:02:14+00:00",
   "1129620776897151_122127916329311884": "2026-11-16T19:43:11+00:00",
   "1129620776897151_122127919569311884": "2026-11-16T22:06:25+00:00",
@@ -1820,7 +1818,6 @@
   "1157031800834413_122142569079400989": "2026-11-30T10:46:48+00:00",
   "1157031800834413_122142570909400989": "2026-11-30T00:36:43+00:00",
   "1157031800834413_122142571803400989": "2026-11-30T00:46:19+00:00",
-  "1164575726728296_122127094449307134": "2026-11-16T11:07:24+00:00",
   "1164575726728296_122127118929307134": "2026-11-16T16:02:49+00:00",
   "1164575726728296_122127134601307134": "2026-11-16T19:43:35+00:00",
   "1164575726728296_122127138669307134": "2026-11-16T22:06:34+00:00",
@@ -4073,7 +4070,6 @@
   "122148498291384851": "2026-11-30T00:23:02+00:00",
   "122148500307384851": "2026-11-30T00:37:07+00:00",
   "122148501675384851": "2026-11-30T00:46:36+00:00",
-  "1338630212673029_122117742177471857": "2026-11-16T11:08:00+00:00",
   "1338630212673029_122117828937471857": "2026-11-16T16:03:23+00:00",
   "1338630212673029_122117897691471857": "2026-11-16T19:44:50+00:00",
   "1338630212673029_122117904999471857": "2026-11-16T22:07:11+00:00",
@@ -4237,256 +4233,6 @@
   "988042774402200_122137421846733774": "2026-11-30T00:38:50+00:00"
  },
  "slots": {
-  "2026-11-16 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {}
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {}
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1138572272664180": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1338630212673029": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117742177471857_1820603335914315",
-       "error": null,
-       "last_attempt": "2026-11-16T14:18:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122117742147471857",
-       "post_id": "1338630212673029_122117742177471857",
-       "status": "done"
-      },
-      "1448441201677530": {
-       "attempts": 0,
-       "status": "failed_final"
-      }
-     },
-     "title": "Encontrei minha mãe de 82 anos dormindo de casaco dentro de casa a 31 graus negativos, e o que minha irmã levou à mesa na Páscoa mudou tudo",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 228,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {}
-    },
-    "RU": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1008693642337213": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1018759874664543": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1036597159544783": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1038143956055997": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1042837395585806": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1051766924693580": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1066862079844179": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1069814529551887": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1075346445663696": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1075712068960532": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1084212424777390": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1092061600653020": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1097710383424105": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1098718609991464": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1113548795169055": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1117846738074068": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1118090254718709": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1125468037313193": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1125676667286378": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140530404737651_2404188493651561",
-       "error": null,
-       "last_attempt": "2026-11-16T14:17:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122140530374737651",
-       "post_id": "1125676667286378_122140530404737651",
-       "status": "done"
-      },
-      "1146158698570676": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1167733113080371": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "988042774402200": {
-       "attempts": 0,
-       "status": "failed_final"
-      }
-     },
-     "title": "Я нашла маму спящей в зимнем пальто в ледяном доме: деньги на пропан, которые мы отдавали сестре, до неё не дошли",
-     "warnings": [
-      "длина текста FB 650 слов (исходник 843, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 226,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "TR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1083701291497481": {
-       "attempts": 0,
-       "status": "failed_final"
-      },
-      "1129620776897151": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127876945311884_4467181346826785",
-       "error": null,
-       "last_attempt": "2026-11-16T14:17:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122127876915311884",
-       "post_id": "1129620776897151_122127876945311884",
-       "status": "done"
-      },
-      "1164575726728296": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127094449307134_1134209686031833",
-       "error": null,
-       "last_attempt": "2026-11-16T14:18:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122127094413307134",
-       "post_id": "1164575726728296_122127094449307134",
-       "status": "done"
-      },
-      "1180583925128715": {
-       "attempts": 0,
-       "status": "failed_final"
-      }
-     },
-     "title": "Eksi 31 Derecede Annemi Montuyla Uyurken Buldum: Kardeşime Verdiğimiz Para Nereye Gitmişti?",
-     "warnings": [
-      "длина текста FB 534 слов (исходник 843, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 227,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "UK": {
-     "pages": {}
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-16T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/904071864_1670900951079986_7606840178595872499_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ymCqYNFARLoQ7kNvwE2eDq3&_nc_oc=Adr079YfmONl-yIbtJW4IsMtYBt1T3WJizkfppvdum4MRTkdQ8LXC6VrgR2G_rPUyiY&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xz06KKy_YHXhxFsnlQ-q7A&_nc_tpa=Q5bMBQLOp2prD2uqfXdXS5O0zTJyx8Aufsigpj3jeRvntKplklkd0WdO1GhGP6EbEneo-zI278M5GaKQGQ&oh=00_AQR3JHznenEG2mfdAbVVmISQxCDUkCWCASsVzHpDraFI9g&oe=6B00C15B",
-    "link": "https://www.facebook.com/share/1KMSZSzAvj/",
-    "origin": "manual",
-    "page_id": "100044802900629",
-    "text": "Every fall, my brothers and I gave our sister $750 to make sure Mom's propane tank stayed full. But during a bitter January cold snap, I found our mother sleeping in her winter coat inside an icy farmhouse. The propane tank was almost empty. I arranged a delivery that same day and transferred responsibility for her heating account to myself.\n\nBy the third week of January, temperatures at the farm east of Harvey had become dangerously low.\n\nOvernight, the temperature dropped to minus 31.\n\nMom hadn't answered my calls for two evenings.\n\nSteve was busy around the clock removing snow from county roads, so I made the trip from Bismarck by myself.\n\nI entered through the kitchen door, which was unlocked.\n\nPeople out there never bothered locking their doors.\n\nThe only sound in the house came from the ticking wall clock.\n\nThe furnace was completely silent.\n\nI found Mom asleep in the living room recliner that had once belonged to Dad.\n\nShe was wearing her thick brown winter coat.\n\nA wool cap covered her white hair, and a crocheted blanket lay over her knees.\n\nIce crystals had formed on the inside of the windows.\n\nI froze in place, still wearing my red parka.\n\nMy keys remained in my hand, while melting snow dripped from my shoulders.\n\nThe thermostat displayed 58 degrees.\n\nMom was 82 years old and had lived alone on the farm since Dad passed away.\n\nI decided against calling Pam immediately.\n\nMom had specifically asked me not to get involved in problems between her daughters.\n\nBesides, I didn't need an argument to solve the problem.\n\nI only needed to put the propane account under a different name.\n\nMy own.\n\nEvery October, my brothers Rob and Dean and I each contributed $250 toward Mom's heating fuel.\n\nSince Pam lived nearby, we'd trusted her to manage the deliveries.\n\nI went outside and brushed snow away from the propane gauge.\n\nThe needle pointed to five percent.\n\nBack in the kitchen, I discovered a delivery receipt attached to the refrigerator with a seed corn magnet.\n\nThe receipt was from October and showed a delivery of 200 gallons.\n\nThat wasn't enough to fill a 500-gallon tank, which normally holds about 400 gallons when filled to capacity.\n\nWith Pam's $250 included, there should have been $1,000 available.\n\nThat was sufficient to fill the tank and arrange another delivery after Christmas.\n\nBut no additional delivery had arrived.\n\nMom woke in her recliner and noticed the concern on my face.\n\n\"Please don't start trouble with Pam. She has enough problems.\"\n\nPam's husband, Mark, hadn't been able to work since undergoing back surgery in September.\n\n\"Pam told me fuel was expensive this year,\" Mom said. \"I don't need it very warm.\"\n\nI took Mom's hands in mine.\n\nThey were painfully cold.\n\nAt 10:40 that morning, I called the propane co-op in Harvey.\n\nBy two in the afternoon, a delivery driver was filling the tank.\n\nHe pumped in 375 gallons, bringing the level to eighty percent, at $2.09 per gallon.\n\nMy credit card was charged $784.\n\nBefore the driver departed, I transferred the account into my name and enrolled in automatic keep-full deliveries.\n\nFrom then on, the co-op would monitor the fuel level.\n\nI turned the thermostat up to seventy degrees.\n\nA low rumble sounded beneath the floor as the furnace finally came to life.\n\nAn hour later, Mom stood beside the doorway.\n\nShe removed her winter coat and hung it up.\n\n\"I'd forgotten what being warm was like,\" she said.\n\nI sent Rob and Dean a text immediately.\n\n\"Tank's filled. Next October, send me the propane money instead. I'll tell you everything at Easter.\"\n\nDean phoned me within a minute.\n\nRob was busy tending his cattle and didn't reach me until that evening.\n\nBoth knew that Mom's heat had been restored.\n\nBut I refused to discuss Pam over the phone.\n\nOn Thursday, Pam called me.\n\nThe propane company had informed her that the account was no longer registered in her name.\n\n\"You went around me,\" she accused.\n\n\"I went where Mom needed me to go. To the co-op.\"\n\nShe hung up.\n\nWe didn't speak again for eleven weeks.\n\nAt Easter, everyone gathered at the farmhouse.\n\nThe kitchen smelled of ham baking in the oven.\n\nMom's homemade kuchen was waiting on the counter.\n\nRob and Dean sat around the table drinking coffee.\n\nMom rested near the window, comfortable without layers of winter clothing.\n\nPam was the last to arrive.\n\nShe brought something into the kitchen.\n\nWithout saying what it was, she placed it in the center of the table.\n\nEveryone fell silent.\n\nRob lowered his coffee cup onto the tabletop.\n\nPam looked toward Mom before turning her eyes to me.\n\nThen she slowly drew a breath.\n\nThe rest of the story is waiting in the comments below. Drop a “YES” and give us a Like if you're ready to find out!\n\n…PART 2 👇👇👇",
-    "wp_media_id": 225,
-    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261116-1500-ru.jpg"
-   },
-   "source_key": "post:100044802900629_1670901047746643",
-   "status": "done_with_errors",
-   "wp_site": {
-    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://peakproductions.co",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-16 18:00": {
    "langs": {},
    "slot_iso": "2026-11-16T18:00:00+04:00",
