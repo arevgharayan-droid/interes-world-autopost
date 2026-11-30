@@ -9,6 +9,7 @@
   "06b9a4fa459e62ade690": "2026-11-16T16:00:45+00:00",
   "08830b18a47934fa45d5": "2026-11-21T10:17:00+00:00",
   "0a0d9556acadc96f687f": "2026-11-22T21:24:06+00:00",
+  "0d0e4ce6e9e2e9f4d5f0": "2026-11-30T17:33:03+00:00",
   "0d731ec18bdd9c2184b7": "2026-11-19T19:58:20+00:00",
   "1464bc18943693590c28": "2026-11-27T22:16:01+00:00",
   "160e340ae37223ae7d50": "2026-11-30T00:07:07+00:00",
@@ -18237,7 +18238,72 @@
   },
   "2026-11-30 21:31": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "For Eight Black Fridays, an Old Man Bought the Same $24.99 Rag Doll and Gave It Away. When a New Manager Put a Stop to It, a Deputy Arrived With a Letter",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1643,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T21:31:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/928469343_1576161314534880_3024444541206879791_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=32rtjnEE65IQ7kNvwEZzN4-&_nc_oc=AdoPvTGkjDCyfnpRl7u2RJux9nkdxTuPJ2q5AVx5Vx8P5zXKLcC7T1rNe2Bk-qxGhsA&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WhZdQty-9SdP30LUkFUSeQ&_nc_tpa=Q5bMBQJBq_XVx0GC6KNi2MgfC6EXzIt_KFVTEmGNQIfQGQzhcSJLtmSDP-AYEZBDDaSM36EOh2tehJcQoA&oh=00_AQUqzwhRYbgyORlUwA5xSxJ6z6ukTuW38SthckYI3ehGhw&oe=6B1395CF",
@@ -18249,7 +18315,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-2131-en2.jpg"
    },
    "source_key": "post:100064230806326_1576163654534646",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18797,7 +18863,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-30 21:31",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1617429663750427": {
    "fingerprint": "ef26b25e58698ce9c3d0",
