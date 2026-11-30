@@ -1,1 +1,1 @@
-{"id":"retry-tr-3011-2327-b","cmd":"retry-lang","args":{"groups":["RU"],"slots":["2026-11-30 23:27"],"langs":["TR"]}}
+{"id":"slot-0112-1530","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-01 15:00"}},{"cmd":"start-now","args":{"at":"2026-12-01 15:30"}},{"cmd":"resolve-links","args":{"links":["https://www.facebook.com/share/p/1CYNPLoFxY/?mibextid=wwXIfr","https://www.facebook.com/share/p/19ngdT3ZQs/?mibextid=wwXIfr"]}}]}}
