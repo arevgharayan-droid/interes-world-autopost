@@ -62,6 +62,7 @@
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
   "77ecc8c93744dda8b4dc": "2026-11-27T18:38:11+00:00",
+  "787788d1927fb5555867": "2026-11-30T19:28:59+00:00",
   "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
   "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
@@ -72,6 +73,7 @@
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
+  "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
@@ -104,6 +106,7 @@
   "beefbd2921e0679a44c1": "2026-11-16T19:28:18+00:00",
   "c299499c8dc5ddf02d46": "2026-11-28T19:39:09+00:00",
   "c338c20baa78f376320d": "2026-11-21T10:17:08+00:00",
+  "c610b57c1bbf4bf387c2": "2026-11-30T19:28:59+00:00",
   "c6ddd8810031e6a83125": "2026-11-26T22:03:13+00:00",
   "c8a0f236e297b8ca2855": "2026-11-29T17:23:28+00:00",
   "c8ff8c0eb858300877cd": "2026-11-24T12:29:19+00:00",
@@ -122,6 +125,7 @@
   "decab325bccbd36f9888": "2026-11-18T18:29:16+00:00",
   "def2335f4cca931c7b05": "2026-11-28T19:39:09+00:00",
   "df284d7e479ddc4b245a": "2026-11-30T00:51:23+00:00",
+  "e09d7a59d0a928f41a19": "2026-11-30T19:28:59+00:00",
   "e1055ad7c596dbc275fa": "2026-11-29T23:49:50+00:00",
   "e31fa552f6a7750c0f04": "2026-11-26T22:26:25+00:00",
   "e5d0e365065891a04e47": "2026-11-26T22:42:47+00:00",
@@ -25745,7 +25749,121 @@
   },
   "2026-11-30 23:27": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "خاطت لحافاً من 40 قميصاً لزوجها الراحل هدية لحفيدها، وبعد أسبوع تبرعت به زوجة ابنها بثمانية دولارات، وفي ليلة عيد الميلاد طرقت الباب شابة تحمله",
+     "warnings": [
+      "длина текста FB 553 слов (исходник 766, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1098,
+     "wp_media_id": 1095,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2327-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pasé dos años cosiendo una colcha con las 40 camisas de franela de mi esposo; mi nuera la donó, y en Nochebuena una joven viuda llamó a mi puerta con ella en los brazos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1096,
+     "wp_media_id": 1095,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2327-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma belle-fille a donné la courtepointe faite avec les 40 chemises de mon mari défunt, mais la veille de Noël, une jeune veuve l'a rapportée à ma porte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1662,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nora a dus la second-hand plapuma făcută din cele 40 de cămăși ale soțului meu, dar în Ajun o tânără a bătut la ușa mea cu ea în brațe",
+     "warnings": [
+      "длина статьи 1042 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1097,
+     "wp_media_id": 1095,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-2327-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T23:27:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935071514_1158115323587144_6784260438684050841_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZEI9j6wiSAgQ7kNvwEugMDs&_nc_oc=AdpuzSXdd18JVYoSp7hbmrdt5ti0iYXMboGA-Rl-ELJ2wqKIlcXP3s2Twf4SC7IgLPM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3j1Fi3GVB6ahFNlkazA_2w&_nc_tpa=Q5bMBQKNL9JKUn4zOv4-D5FMWE1-W63TvW_FYi_7pXAh-1uq3fykgHJ7EqpTUSkAT6owMCkhLCUyfiQ84A&oh=00_AQXW-sHPvrar-24iwbdoFcX-pFNMfwkWWIoULBVw_o1V5w&oe=6B13981F",
@@ -25757,7 +25875,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-2327-fr.jpg"
    },
    "source_key": "post:100081660603136_1158115376920472",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26675,7 +26793,7 @@
    "origin": "manual",
    "page_id": "100081660603136",
    "slot": "2026-11-30 23:27",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100083366355470_1140513918737476": {
    "fingerprint": "4c95f666c8193133e189",
