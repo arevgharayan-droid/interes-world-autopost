@@ -470,7 +470,7 @@
   "1138572272664180_122130303459306316": "2026-11-30T08:46:30+00:00",
   "1138572272664180_122130304713306316": "2026-11-30T10:44:01+00:00",
   "1138572272664180_122130306357306316": "2026-11-30T13:15:02+00:00",
-  "1138572272664180_122130307161306316": "2026-11-30T00:39:30+00:00",
+  "1138572272664180_122130307161306316": "2026-11-30T15:43:44+00:00",
   "1144269682096701_122125238139304553": "2026-11-16T16:03:00+00:00",
   "1144269682096701_122125262775304553": "2026-11-16T19:30:42+00:00",
   "1144269682096701_122125265343304553": "2026-11-16T21:56:18+00:00",
@@ -21570,12 +21570,14 @@
       },
       "1343243972194882": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135122365427348_1488083240089696",
        "error": null,
        "last_attempt": "2026-11-30T04:38:08+04:00",
        "mode": "schedule",
        "photo_id": "122135122335427348",
        "post_id": "1343243972194882_122135122365427348",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mit 13 warf mein Vater meine Sachen an den Straßenrand und sagte, ich gehöre nicht mehr zur Familie – 20 Jahre später lag ein Brief meiner Mutter in der Hochzeitseinladung meines Bruders",
@@ -21718,7 +21720,7 @@
        "mode": "schedule",
        "photo_id": "122130307131306316",
        "post_id": "1138572272664180_122130307161306316",
-       "status": "scheduled"
+       "status": "published"
       },
       "1326260617244165": {
        "attempts": 1,
@@ -21761,6 +21763,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 1047,
+     "wp_live": true,
      "wp_media_id": 1046,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1930-nl.jpg",
      "wp_site": {
