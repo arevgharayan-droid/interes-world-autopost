@@ -1,7 +1,7 @@
 ## Подключение Facebook
 
-✅ Получены токены страниц: **170 из 170**
-Системные пользователи (FB_USER_TOKEN, FB_USER_TOKEN_2, FB_USER_TOKEN_3): видят страниц — 58, 58, 58
+✅ Получены токены страниц: **173 из 173**
+Системные пользователи (FB_USER_TOKEN, FB_USER_TOKEN_2, FB_USER_TOKEN_3): видят страниц — 59, 59, 59
 Срок действия токенов страниц: бессрочно
 Разрешения: pages_show_list, business_management, pages_read_engagement, pages_read_user_content, pages_manage_posts, pages_manage_engagement, public_profile
 
