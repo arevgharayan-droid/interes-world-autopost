@@ -32491,7 +32491,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1106793902521611": {
+       "attempts": 1,
+       "last_attempt": "2026-11-30T21:52:11+04:00",
+       "mode": "immediate",
+       "status": "sending"
+      }
+     },
      "title": "Dala jsem synovi 8 000 dolarů na kouzelné Vánoce pro vnoučata. Strávila jsem je sama, a když se vrátili z Aspenu, zazvonil u mě tchán s tlustou bílou obálkou",
      "warnings": [
       "длина текста FB 854 слов (исходник 1022, цель ±10%)"
