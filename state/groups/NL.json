@@ -52,6 +52,7 @@
   "4a22e3c20c6e10a07661": "2026-11-26T22:02:57+00:00",
   "4a5fe2d79fed772117a3": "2026-11-29T00:05:17+00:00",
   "4aaac929d5dc04ea2262": "2026-11-28T17:29:21+00:00",
+  "4ae86c947c690623763c": "2026-11-30T00:04:18+00:00",
   "4c218b53bb5fd5b6f1b3": "2026-11-16T19:28:25+00:00",
   "4ca334761547934cbacc": "2026-11-18T22:49:31+00:00",
   "4d2e414d0863afdbc571": "2026-11-24T12:29:41+00:00",
@@ -74,6 +75,7 @@
   "6e25a0bf37a4e173316a": "2026-11-29T11:15:23+00:00",
   "6fbeb29187e4a5934191": "2026-11-26T16:24:15+00:00",
   "6fcb14f617ec70672575": "2026-11-21T19:44:57+00:00",
+  "6fdb81f8ffabd1194b8f": "2026-11-30T00:04:18+00:00",
   "71261dc1524c8f04c4de": "2026-11-21T22:45:45+00:00",
   "73914feb54b9948b8d97": "2026-11-27T21:19:12+00:00",
   "7477c933eb22d1c2c473": "2026-11-22T21:27:39+00:00",
@@ -145,6 +147,7 @@
   "e8d7e9461145de9a9d0d": "2026-11-29T17:55:56+00:00",
   "ecaa110bf53ef0673dfe": "2026-11-25T18:00:41+00:00",
   "ecd7a0840dd1ae067df4": "2026-11-18T22:49:31+00:00",
+  "ee1dd140472c39113624": "2026-11-30T00:04:18+00:00",
   "f0fbd07d1c382f525d2f": "2026-11-28T19:39:06+00:00",
   "f1de2b6a7b4cb66798b0": "2026-11-19T22:01:01+00:00",
   "fabea08610bac51ffc8f": "2026-11-16T10:16:48+00:00",
@@ -20944,9 +20947,112 @@
   },
   "2026-11-30 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Wenigstens müssen wir kein Geld mehr für diese Enttäuschung verschwenden“, sagte Papa bei meiner Abschlussfeier – Minuten später verstummte die ganze Familie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1572,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn afstuderen hoorde ik papa zeggen: “Eindelijk geen geld meer verspillen aan deze mislukking.” Minuten later noemde de decaan mijn naam",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1571,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na minha formatura, ouvi meu pai dizer: \"Pelo menos não vamos mais desperdiçar dinheiro com essa decepção\". Minutos depois, o reitor chamou meu nome",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1033,
+     "wp_media_id": 1032,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261130-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T14:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938575687_1731444171707608_8226052990689664905_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eoXXKQ1kkMIQ7kNvwFOfAic&_nc_oc=Adpb9JyvGt-PuLnXn1PuP6CVRLmwYwWJXkBrCB8Zq3qp3KPHIJMMqWxFjjpg9WTYbq4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=z3oRod0km4RP2BRMlk9CSQ&_nc_tpa=Q5bMBQKZuyszFJa-T1dmXOgmri2G-7v2_cEHeMDV1_do4qOdARFgJVbvCx2Y9WwuvELY_FClHc7jiACeWQ&oh=00_AQXNczwTbu2NPRBlvEd3QADYYmrLihE694P_955Y2U-x_w&oe=6B12922D",
+    "link": "https://www.facebook.com/story.php?story_fbid=1731684278350264&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "At My College Graduation, I Overheard Dad Tell Mom, “At Least We Won't Have to Waste Another Dollar on This Disappointment.” My Family Quietly Laughed. Minutes Later, the Dean Announced That I Was the Valedictorian and Had Earned a Fully Funded Scholarship to Harvard Medical School. Suddenly, Nobody Was Laughing Anymore…\n\nMy graduation morning began with another familiar reminder that my family considered me their greatest disappointment.\n\nI was preparing my graduation gown in my small studio apartment when I overheard my mother talking on the phone.\n\n“Of course we're going to the ceremony. Although I don't see what there is to celebrate. Four years of financial struggles, a tiny apartment, and a coffee shop job. That money would've been better spent on Marcus's law degree.”\n\nMarcus.\n\nMy older brother and the undisputed favorite of our family.\n\nHe had completed his education at Harvard Law with Dad's financial support and professional connections.\n\nAt twenty-eight, he was still living in our parents' pool house, relying on his trust fund while supposedly figuring out his future.\n\nI glanced at our family group chat.\n\nDad had sent a message.\n\n“Reserved parking for the two o'clock ceremony. Marcus, bring the camera. We'll finish this quickly and grab dinner afterward.”\n\nNobody had bothered asking whether I wanted to celebrate with them.\n\nThroughout my undergraduate studies, my parents had regarded my education as a financial burden.\n\nEvery tuition payment came with complaints.\n\nWhat they didn't realize was that I worked sixty hours a week across three different jobs to support myself.\n\nThey knew I worked at a coffee shop.\n\nThey knew nothing about my evening organic chemistry tutoring sessions or my three years of molecular biology research alongside Dr. Patricia Hendrickx.\n\nAnd they certainly had no idea that I had been communicating with Harvard Medical School.\n\nI arrived at the university auditorium ninety minutes before the ceremony, hoping to avoid another conversation about my supposedly impractical career choices.\n\n“Sarah!”\n\nDr. Hendrickx greeted me enthusiastically.\n\n“There's our outstanding researcher! Are you ready?”\n\nShe had been my academic adviser and one of the few people who genuinely believed in my abilities.\n\n“As ready as possible. My family's coming, though.”\n\nShe gave me a reassuring smile.\n\n“I think today might change their perspective.”\n\nBefore I could ask what she meant, Dean Morrison approached.\n\n“Sarah, perfect timing. We have some special announcements to review with you.”\n\nI looked at him in surprise.\n\n“Special announcements?”\n\n“Nothing to worry about,” he assured me. “It's all good news.”\n\nMy family arrived around 1:30.\n\nDad appeared impatient, Mom repeatedly checked her watch, and Marcus wore sunglasses indoors.\n\nMy younger sister, Emma, was completely absorbed in her phone.\n\n“Well, there's our graduate,” Dad remarked. “Are you relieved it's finally finished?”\n\n“I certainly am,” Mom replied. “Twenty-three thousand dollars a year for four years, not including books and everything else.”\n\nMarcus grinned sarcastically.\n\n“So, are you planning to become a full-time barista now? Remind me what you studied again.”\n\n“Molecular biology.”\n\n“Oh, right. I'm sure that's going to be incredibly useful.”\n\nEmma sighed.\n\n“Can we please hurry? I've got plans at four.”\n\nI chose not to respond.\n\nAt exactly two o'clock, the commencement ceremony began.\n\nProud parents applauded as their children entered the auditorium.\n\nMy family remained seated, looking as though they were attending an unpleasant appointment.\n\nAs I walked past their row, I heard Dad whisper to Mom.\n\n“Finally, no more wasting money on this failure.”\n\nSeveral relatives chuckled.\n\nI kept walking.\n\nDean Morrison welcomed everyone to the university's 156th graduation ceremony, honoring 847 students.\n\nAfter his opening remarks, he made an unexpected announcement.\n\n“Before awarding our degrees, we would like to recognize several extraordinary graduates whose research has demonstrated exceptional academic dedication.”\n\nI immediately became nervous.\n\n“This year's Outstanding Undergraduate Research Award goes to a student who has spent three years studying protein folding and its potential relationship with Alzheimer's disease.”\n\nMy heart skipped a beat.\n\nThat was my research.\n\n“Her findings have been accepted by the Journal of Molecular Biology, and she has received an invitation to speak at an international scientific conference.”\n\nThen he announced my name.\n\n“Sarah Elizabeth Thompson, please come forward.”\n\nThe auditorium erupted in applause.\n\nDad sat motionless.\n\nMom stopped checking her phone.\n\nMarcus slowly removed his sunglasses.\n\nI stepped onto the stage and accepted the beautiful crystal trophy.\n\nBut the dean raised his microphone once more.\n\n“There is another remarkable achievement we would like to celebrate today.”\n\nMy entire family stared at me.\n\nFor four years, they had dismissed my ambitions, mocked my employment, and questioned whether my education would ever amount to anything.\n\nNow, hundreds of people were about to hear an announcement that would challenge everything my family believed about me.\n\nAnd my father was about to discover why his supposedly unsuccessful daughter would never need his financial assistance again…\n\nTHE FULL STORY CONTINUES IN THE FIRST COMMENT 👇❤️",
+    "wp_media_id": 1570,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-1430-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1731684278350264",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-11-30 15:00": {
    "langs": {},
@@ -21015,6 +21121,7 @@
    "resolved": "https://www.facebook.com/61590888316979/posts/122157060381362943/?rdid=6v4N6jkcdyPO1Bxh&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1LEhrNw2yK%2F"
   },
   "link:1e3e84b382515f1699e3": {},
+  "link:1fa01ef9048e1ddad34a": {},
   "link:249e4f96197ebc09f10c": {},
   "link:26ed45b4bb65d3567162": {},
   "link:2aeafd7dc61988b806b1": {},
@@ -21773,6 +21880,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-11-28 23:37",
+   "status": "used"
+  },
+  "post:100045261260562_1731684278350264": {
+   "fingerprint": "547f9acef56e23902fa5",
+   "link": "https://www.facebook.com/story.php?story_fbid=1731684278350264&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-11-30 14:30",
    "status": "used"
   },
   "post:100050386034442_1714848903537961": {
