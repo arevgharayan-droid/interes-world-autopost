@@ -21285,12 +21285,14 @@
       },
       "1210639158790064": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122155613019346409_1705173134293156",
        "error": null,
        "last_attempt": "2026-11-30T23:37:47+04:00",
        "mode": "immediate",
        "photo_id": "122155612995346409",
        "post_id": "1210639158790064_122155613019346409",
-       "status": "published"
+       "status": "done"
       },
       "1235940142932696": {
        "attempts": 1,
@@ -21349,30 +21351,36 @@
       },
       "353293117873308": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122162692010416253_1086768864383265",
        "error": null,
        "last_attempt": "2026-11-30T23:36:38+04:00",
        "mode": "immediate",
        "photo_id": "122162691986416253",
        "post_id": "353293117873308_122162692010416253",
-       "status": "published"
+       "status": "done"
       },
       "621364207735841": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122216645144909607_4574585316123243",
        "error": null,
        "last_attempt": "2026-11-30T23:36:02+04:00",
        "mode": "immediate",
        "photo_id": "122216645120909607",
        "post_id": "621364207735841_122216645144909607",
-       "status": "published"
+       "status": "done"
       },
       "708817825659143": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150157333010869_1409825957890787",
        "error": null,
        "last_attempt": "2026-11-30T23:37:12+04:00",
        "mode": "immediate",
        "photo_id": "122150157309010869",
        "post_id": "708817825659143_122150157333010869",
-       "status": "published"
+       "status": "done"
       },
       "914823471720372": {
        "attempts": 1,
@@ -21468,7 +21476,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261130-2327-en.jpg"
    },
    "source_key": "post:61573363363721_122142019334778778",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
