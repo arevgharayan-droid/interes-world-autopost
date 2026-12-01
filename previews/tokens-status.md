@@ -36,6 +36,16 @@
   - Historias que Impactan [ES] — autopost3
   - Miradas del Destino [ES] — autopost2
   - La Vida en Historias [ES] — autopost3
+  - Vidas al Descubierto [ES] — autopost4
+  - Cielo despejado [ES] — autopost2
+  - Pensamientos [ES] — autopost2
+  - Bienaventurados [ES] — autopost2
+  - El Secreto que Cambió Todo [ES] — autopost3
+  - Lo que Nunca Dijimos [ES] — autopost3
+  - Cuando estás aquí [ES] — autopost3
+  - Episodios interesantes [ES] — autopost4
+  - Sueño con volver a verte. [ES] — autopost4
+  - Aquí y allá y en todas partes [ES] — autopost2
   - Povești care Ating Inima [RO] — autopost4
   - Momente din Viață [RO] — autopost4
   - لحظات الحياة [AR] — autopost4
@@ -89,7 +99,6 @@
   - Sweet Paws #1 [EN] — autopost3
   - Sweet Paws #2 [EN] — autopost3
   - Love This World [EN] — autopost3
-  - Fates Behind Closed Doors [EN] — autopost2
   - Beautiful Babies [EN] — autopost2
   - Talent The Best [EN] — autopost3
   - Exciting stories [EN] — autopost3
@@ -111,6 +120,7 @@
   - When Love Turned Cold [EN] — autopost2
   - The Lie That Broke Us [EN] — autopost2
   - Stories That Stay [EN] — autopost4
+  - Sweet paws #3 [EN] — autopost4
 - **NL+DE+PT**
   - Het is interessant [NL] — autopost2
   - Mooie kinderen [NL] — autopost3
@@ -151,13 +161,17 @@
   - Судьбы людей [RU] — autopost4
   - То, что трогает душу [RU] — autopost4
   - Судьба Расскажет [RU] — autopost4
-  - Линии судьбы [RU] — autopost4
-  - Истории сердца [RU] — autopost4
+  - Линии судьбы [RU] — autopost2
+  - Истории сердца [RU] — autopost2
   - Жизнь без масок [RU] — autopost4
-  - Эхо души [RU] — autopost4
-  - Тени Прошлого [RU] — autopost4
-  - Жизнь как она есть [RU] — autopost4
-  - Следы судьбы [RU] — autopost4
+  - Эхо души [RU] — autopost2
+  - Голос сердца [RU] — autopost2
+  - Жизнь в кадре Stories [RU] — autopost3
+  - Жизнь в Кадре TV [RU] — autopost4
+  - Жизнь в Кадре [RU] — autopost3
+  - Тени Прошлого [RU] — autopost2
+  - Жизнь как она есть [RU] — autopost2
+  - Следы судьбы [RU] — autopost2
   - Там, де говорить серце [RU] — autopost4
   - Життя без прикрас [RU] — autopost4
   - Hayatın Anları [TR] — autopost3
@@ -167,4 +181,4 @@
   - Yaşamdan Kareler [TR] — autopost3
   - Herkesin Hikayesi [TR] — autopost4
 
-Итого: autopost3: 55 · autopost2: 51 · autopost4: 54
+Итого: autopost3: 60 · autopost2: 61 · autopost4: 53
