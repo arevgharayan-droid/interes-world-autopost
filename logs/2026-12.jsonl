@@ -22,3 +22,12 @@
 {"slot": "2026-12-01 15:30", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": ["длина статьи 972 слов"], "t": "2026-12-01T00:03:19+00:00", "group": "EN2"}
 {"slot": "2026-12-01 15:30", "lang": "EN", "page": "1235940142932696", "action": "fb_schedule", "photo_id": "122120770023408404", "post_id": "1235940142932696_122120770053408404", "t": "2026-12-01T00:03:20+00:00", "group": "EN"}
 {"slot": "2026-12-01 15:30", "lang": "EN", "action": "wp_post", "id": 1681, "status": "future", "t": "2026-12-01T00:03:20+00:00", "group": "EN2"}
+{"slot": "2026-12-01 15:30", "lang": "EN", "page": "1167352663135230", "action": "fb_schedule", "photo_id": "122150505549384760", "post_id": "1167352663135230_122150505579384760", "t": "2026-12-01T00:03:26+00:00", "group": "EN"}
+{"slot": "2026-12-01 15:30", "lang": "EN", "page": "233545296514172", "action": "fb_schedule", "photo_id": "122339309312241259", "post_id": "233545296514172_122339309342241259", "t": "2026-12-01T00:03:31+00:00", "group": "EN2"}
+{"slot": "2026-12-01 15:30", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-01T00:03:33+00:00", "group": "IT"}
+{"slot": "2026-12-01 15:30", "lang": "PL", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 346 слов (исходник 504, цель ±10%)"], "t": "2026-12-01T00:03:33+00:00", "group": "IT"}
+{"slot": "2026-12-01 15:30", "lang": "CS", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 363 слов (исходник 504, цель ±10%)"], "t": "2026-12-01T00:03:33+00:00", "group": "IT"}
+{"slot": "2026-12-01 15:30", "lang": "IT", "action": "wp_post", "id": 1682, "status": "future", "t": "2026-12-01T00:03:34+00:00", "group": "IT"}
+{"slot": "2026-12-01 15:30", "lang": "PL", "action": "wp_post", "id": 1683, "status": "future", "t": "2026-12-01T00:03:35+00:00", "group": "IT"}
+{"slot": "2026-12-01 15:30", "lang": "EN", "page": "1165836896614851", "action": "fb_schedule", "photo_id": "122148128427384677", "post_id": "1165836896614851_122148128457384677", "t": "2026-12-01T00:03:36+00:00", "group": "EN"}
+{"slot": "2026-12-01 15:30", "lang": "CS", "action": "wp_post", "id": 1684, "status": "future", "t": "2026-12-01T00:03:36+00:00", "group": "IT"}
