@@ -32473,7 +32473,10 @@
      "title": "Tři týdny před Vánocemi mi manžel po 34 letech vybral účet s 186 000 dolary a odletěl s milenkou do Cabo. Za pět dní stál na mém prahu s dopisem z banky v ruce",
      "warnings": [
       "длина текста FB 681 слов (исходник 832, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1732,
+     "wp_status": "publish"
     },
     "DE": {
      "pages": {},
@@ -32540,6 +32543,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-01T21:37:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939721085_1732573548261337_5028091255281934730_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wup62HBnCZcQ7kNvwH96SHR&_nc_oc=AdosqUiVIHDMOGqzbkCYbAEJ4IxuZ-fqRNY1NSz49h3EYha-FaCVXlkuTs3KZ7CQagA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=czjo0xeqpwY9rTNyidXWGQ&_nc_tpa=Q5bMBQL-z3cN9wKtiBb9zKuiuUCdefYJObswmyFMBy66iWW3_FoMoetCb0RGYpoKVAMCsSwv5aQuSgT3cw&oh=00_AQWSCrQlUPhpjzHsvVp_oRHs8Bu5atKNm-zlWDtOWEhZSg&oe=6B14F2AC",
@@ -32551,7 +32555,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261201-2137-it.jpg"
    },
    "source_key": "post:100045261260562_1732687058249986",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -33016,7 +33020,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-01 21:37",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
