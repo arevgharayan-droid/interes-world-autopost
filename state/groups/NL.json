@@ -21182,9 +21182,11 @@
        "error": null,
        "last_attempt": "2026-12-01T03:53:50+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122122054983321332",
        "post_id": "1028186380387490_122122055013321332",
-       "status": "scheduled"
+       "prev_status": "scheduled",
+       "status": "skipped"
       },
       "1028964020310052": {
        "attempts": 1,
@@ -21235,9 +21237,11 @@
        "error": null,
        "last_attempt": "2026-12-01T03:53:16+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122136769095399122",
        "post_id": "1174913505713830_122136769125399122",
-       "status": "scheduled"
+       "prev_status": "scheduled",
+       "status": "skipped"
       },
       "1208422892355505": {
        "attempts": 1,
@@ -21331,18 +21335,22 @@
        "error": "комментарий (Facebook ограничил частоту — пауза 240 мин): FB 368/1390008: Մենք սահմանափակում ենք սահմանված ժամկետում Ձեր կողմից գրառումներ, մեկնաբանություններ և այլ քայլեր կատարելու հաճախականությունը՝ համայնքին սպամից պաշտպանելուն աջակցելու նպատակով։ Կարող եք ավելի ուշ կրկին փորձել։ Իմանալ ավելին",
        "last_attempt": "2026-12-01T03:48:42+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122132985225424769",
        "post_id": "1180417388497186_122132985255424769",
-       "status": "published"
+       "prev_status": "published",
+       "status": "skipped"
       },
       "1205543595981082": {
        "attempts": 1,
        "error": null,
        "last_attempt": "2026-12-01T03:48:09+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122132894133430924",
        "post_id": "1205543595981082_122132894163430924",
-       "status": "scheduled"
+       "prev_status": "scheduled",
+       "status": "skipped"
       },
       "1210451145474950": {
        "attempts": 1,
@@ -21360,9 +21368,11 @@
        "error": null,
        "last_attempt": "2026-12-01T03:47:35+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122129066763439695",
        "post_id": "1239848699214091_122129066793439695",
-       "status": "scheduled"
+       "prev_status": "scheduled",
+       "status": "skipped"
       },
       "1247269808471997": {
        "attempts": 1,
@@ -21419,9 +21429,11 @@
        "error": null,
        "last_attempt": "2026-12-01T03:55:43+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122130401505306316",
        "post_id": "1138572272664180_122130401535306316",
-       "status": "scheduled"
+       "prev_status": "scheduled",
+       "status": "skipped"
       },
       "1326260617244165": {
        "attempts": 1,
@@ -21461,9 +21473,11 @@
        "error": null,
        "last_attempt": "2026-12-01T03:54:59+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122124982011505599",
        "post_id": "1448441201677530_122124982071505599",
-       "status": "scheduled"
+       "prev_status": "scheduled",
+       "status": "skipped"
       }
      },
      "title": "Paguei R$ 12.500 por um Natal em família, mas meu filho me deixou em casa sozinha — e o que fiz depois mudou tudo",
