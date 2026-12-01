@@ -244,4 +244,4 @@ languages:
       - {page_id: "1145996375255489", name: "قصص من القلب", profile_id: "61589310932189", added: "2026-11-16", group: FR}  # 26.11.2026: из Mix в FR+ES+RO+AR
 
 # Страница, токеном которой Make читал «чужие» публичные посты (fallback в модуле 2).
-fallback_source_page_id: "1011074408765807"  # Émotions Virales | Paris (публикация на неё отключена, но через неё читаются ссылки)
+fallback_source_page_id: "1176150818923548"  # Instants du Cœur (autopost3). До 01.12.2026 — Émotions Virales | Paris (1011074408765807): её токен перестал работать (FB 190/492)

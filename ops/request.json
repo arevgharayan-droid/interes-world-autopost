@@ -1,1 +1,1 @@
-{"id":"slot-0112-1720","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-01 15:30","groups":["NL"]}},{"cmd":"skip-slot","args":{"slot":"2026-12-01 18:00"}},{"cmd":"start-now","args":{"at":"2026-12-01 17:20"}}]}}
+{"id":"fix-reader-0112","cmd":"batch","args":{"steps":[{"cmd":"retry-sources","args":{"error_contains":"190/492"}},{"cmd":"peek-links","args":{"links":["https://www.facebook.com/story.php?story_fbid=1468329492094585&id=100067526447776","https://www.facebook.com/story.php?story_fbid=1564954182333424&id=100064565714556"]}}]}}
