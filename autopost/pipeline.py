@@ -30,9 +30,9 @@ from .wp import WordPressError
 
 MAX_FB_ATTEMPTS = 4
 AUTH_FAILURES_TO_ABORT = 4
-DONE_PAGE = {"done", "skipped_source", "failed_final", "no_access"}
+DONE_PAGE = {"done", "skipped_source", "failed_final", "no_access", "skipped"}
 # страница ещё не подключена (нет токена) — пропускается без ошибки, пока её не подключат
-OK_PAGE = ("done", "skipped_source", "no_access")
+OK_PAGE = ("done", "skipped_source", "no_access", "skipped")   # skipped — пропущена по просьбе владелицы
 LIVE_PAGE = {"scheduled", "published"}
 FINAL_SLOT = {"done", "done_with_errors", "missed", "cancelled"}
 

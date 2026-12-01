@@ -756,6 +756,36 @@ def cmd_ops(cfg, args, req=None) -> int:
                 out.append(f"- {cfg.group_label(g)} {key}: сброшено страниц — {n}")
         summary("\n".join(out) + "\n", "previews/retry-lang.md", cfg)
         return 0
+    if cmd == "skip-pages":
+        # {"slots": ["2026-12-01 17:20"], "statuses": ["new"], "page_ids"?: [...]} — страницы выпуска, на которых
+        # пост ещё не создан, пропускаются (status "skipped"); в Facebook ничего не трогаем
+        out = ["## Пропустить страницы в выпуске", ""]
+        statuses = set(a.get("statuses") or ["new"])
+        only = set(str(x) for x in a.get("page_ids") or [])
+        tz = ZoneInfo(cfg.tz)
+        names = {p.page_id: p.name for p in cfg.all_pages}
+        for g, st in _group_states(cfg).items():
+            if a.get("groups") and g not in a["groups"]:
+                continue
+            for key in a.get("slots") or []:
+                sl = st.slots.get(key)
+                if not sl:
+                    continue
+                got = []
+                for lang, L in (sl.get("langs") or {}).items():
+                    for pid, e in (L.get("pages") or {}).items():
+                        if only and pid not in only:
+                            continue
+                        if e.get("status") in statuses and not e.get("post_id"):
+                            e["prev_status"] = e.get("status")
+                            e["status"] = "skipped"
+                            e["note"] = "пропущена по просьбе " + datetime.now(tz).strftime("%d.%m %H:%M")
+                            got.append(names.get(pid, pid))
+                if got:
+                    st.save()
+                out.append(f"- {cfg.group_label(g)} {key}: пропущено {len(got)}" + (f" ({', '.join(got)})" if got else ""))
+        summary("\n".join(out) + "\n", "previews/skip-pages.md", cfg)
+        return 0
     if cmd == "reopen-pages":
         # страницы, которые были без доступа, когда готовился выпуск, а теперь подключены, — получают его пост
         out = ["## Повторно для новых подключённых страниц", ""]
