@@ -22267,7 +22267,7 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-01T15:30:00+04:00",
-   "status": "new"
+   "status": "no_source"
   },
   "2026-12-01 18:00": {
    "langs": {},
@@ -23750,6 +23750,11 @@
    "page_id": "61560353781750",
    "slot": "2026-11-12 15:00",
    "status": "used"
+  },
+  "post:61561653852158_122202475268388461": {
+   "error": "эта история уже публиковалась",
+   "link": "https://www.facebook.com/story.php?story_fbid=122202475268388461&id=61561653852158",
+   "status": "skipped"
   },
   "post:61566689175708_122107016756556305": {
    "fingerprint": "0d6884f42b40b1ae685b",
