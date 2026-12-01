@@ -25,6 +25,7 @@
   "40a69f5f9521a06200c7": "2026-11-20T16:45:53+00:00",
   "417d32820196171c0629": "2026-11-26T22:14:10+00:00",
   "4a2028f7a48d4b82b725": "2026-11-25T09:44:10+00:00",
+  "55a56a634731682359f8": "2026-12-01T12:46:47+00:00",
   "5c2ecd29336af21d3ad1": "2026-11-21T22:45:05+00:00",
   "5de590f0d938021f460d": "2026-11-29T23:49:21+00:00",
   "62447349d9ef3a0a66d8": "2026-11-18T22:49:09+00:00",
@@ -20923,7 +20924,74 @@
   },
   "2026-12-01 17:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Threw Our 18-Year-Old Daughter Out on Thanksgiving. A Year Later, She Came Back With a Newborn and Said, \"You Have No Idea Who He Really Is",
+     "warnings": [
+      "длина статьи 997 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1705,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T17:20:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/932417841_1468329288761272_1281212986568955302_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QZMruD7OdAQQ7kNvwE9siXP&_nc_oc=AdpXZOOIYmP109lY9Dvssz7lDqil1B_RZiVUL39vxOO5z1IoHrk6fO15wlyEBMUsRaE&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pkPUJ9ZlssyOLoH-CuXTdQ&_nc_tpa=Q5bMBQISwBBFFcXpKfMRl4kpo9BhmxCeBO_Sg5d0JlfH9qlavORHCTVwLNFoLZEykm7oe4y0Vhc09xDSuQ&oh=00_AQX8uR1Y5Ts2656kf51cN5GKzzseSku_2jVJwKYzKa9-bw&oe=6B149FEB",
@@ -20935,7 +21003,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261201-1720-en.jpg"
    },
    "source_key": "post:100067526447776_1468329492094585",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21634,7 +21702,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-01 17:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100081660603136_1088006870597990": {
    "fingerprint": "2c6c535d56910cdd0475",
