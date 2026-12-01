@@ -18,6 +18,7 @@
   "12f0d618a8f66f676e60": "2026-11-29T17:55:54+00:00",
   "131aaa912b9beae262e7": "2026-11-17T12:29:11+00:00",
   "13a340f5c6e650d35e88": "2026-11-19T17:35:44+00:00",
+  "14750265f4a28b96a59d": "2026-12-01T00:03:41+00:00",
   "15f320646a73dc91c30c": "2026-11-30T00:38:05+00:00",
   "16a40eb5e28e6cd1c606": "2026-11-19T22:01:08+00:00",
   "198d5489688a4873e4b6": "2026-11-26T19:37:06+00:00",
@@ -171,6 +172,7 @@
   "e777e1ad0183d7b61f9b": "2026-11-24T09:25:07+00:00",
   "e7dc1043c75d906e8893": "2026-11-20T16:46:35+00:00",
   "e841ab38d6d5db285501": "2026-11-19T22:01:08+00:00",
+  "e93004ed1a3c6e6570cd": "2026-12-01T00:03:41+00:00",
   "ed651dd4ef8f1e73b864": "2026-11-23T13:49:42+00:00",
   "f1f1897f294bbbd74a1b": "2026-11-22T14:04:32+00:00",
   "f409314ee4c8e226005b": "2026-11-23T13:59:07+00:00",
@@ -32829,7 +32831,84 @@
   },
   "2026-12-01 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Свекровь подарила невесте «браслет за 20 000 долларов», а по-немецки назвала её дешёвкой. Но невеста знала немецкий",
+     "warnings": [
+      "длина текста FB 962 слов (исходник 1158, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1111,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınvalidem Bana 20 Bin Dolarlık Diye Bilezik Taktı, Sonra Almanca \"Ucuz Kadın\" Dedi; Cevabım Şampanya Kadehini Elinden Düşürdü",
+     "warnings": [
+      "длина текста FB 794 слов (исходник 1158, цель ±10%)",
+      "длина статьи 558 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1112,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/926851882_1731363408382351_1939014950398486288_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=f_-k460x1B4Q7kNvwGV7JIh&_nc_oc=AdoYNbOmu_BpaNv1VTHUVyGFymXOffgtutS1r6QZLA3AHa-Dcoxcxwz8uF5wO5Bb1Rw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Sq5UVou15jXMJFCLyl7H5Q&_nc_tpa=Q5bMBQL-4BVK9smrolFXMrcuKsI5Ujb3dJfP-xAuEePzfEO1t3sMo-KSBUl8q0zItlCJWd9hIBff_kyQBw&oh=00_AQVdL3uaQk19VDeA4OUyDGnk4sxpfJBNtXf6ZwL6i3m00g&oe=6B13EE11",
@@ -32841,7 +32920,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1530-ru.jpg"
    },
    "source_key": "post:100045261260562_1731363448382347",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33456,7 +33535,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-01 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1731606791691346": {
    "fingerprint": "bbb8fdeaf7095d1ccfc2",
