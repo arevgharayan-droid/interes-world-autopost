@@ -32393,13 +32393,17 @@
      "generated": true,
      "pages": {},
      "title": "Eski Kocam Beni Beyaz Saray'da Herkesin Önünde Küçük Düşürmeye Çalıştı, Ama Görevli Generale \"Efendim, Geldi\" Deyince Rengi Attı",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1132,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-01T17:20:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933422291_1516124850381031_927399527225679356_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BCfgBDkedMwQ7kNvwHgQ0Lt&_nc_oc=AdpRF8wF4RxJ3IO1W1PPwZKR9jjIFRXM3KSVSVVruQluDywNErIDi7Kjp-9xBG6-eV8&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_XOI9GvnUtLbLCAE8SrOeA&_nc_tpa=Q5bMBQIcs6KYySsPL5AgnPmaBAYURy-7msDkD6syMeH6Qwn2hFQ0qtioRjY5bGdSdbh1g7aUB-PA64BuYQ&oh=00_AQWFgs7kObvCjlvzk4-3SHN7p3-3dxxLr6EMeSYdu6zxrg&oe=6B14A72A",
@@ -32411,7 +32415,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1720-ru.jpg"
    },
    "source_key": "post:100059505912199_1516124960381020",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33107,7 +33111,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-01 17:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1293976516086696": {
    "fingerprint": "56b7a5b61f202fe67f60",
