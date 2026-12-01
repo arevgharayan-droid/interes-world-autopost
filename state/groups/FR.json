@@ -14,6 +14,7 @@
   "0df99e0ea1695c4c7515": "2026-11-27T21:19:29+00:00",
   "0eae76a4b0a9fac31d88": "2026-11-22T19:48:31+00:00",
   "0eb0bf7b3a5fcae7d7cc": "2026-11-30T00:17:13+00:00",
+  "136f47ccad638f9d0a51": "2026-12-01T12:47:15+00:00",
   "14dda820285a59534161": "2026-11-28T11:41:58+00:00",
   "15db7f5bef45fafd3307": "2026-11-19T22:00:40+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
@@ -26,6 +27,7 @@
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
   "2677a3c2bff6843f6d65": "2026-11-25T09:44:38+00:00",
   "28167400c6c84a4cf8d8": "2026-11-25T22:46:12+00:00",
+  "28c6bd63d693980458e8": "2026-12-01T12:47:15+00:00",
   "2a22d6839b637f647151": "2026-11-26T19:37:01+00:00",
   "2b9d6c0dd4a76f7a1023": "2026-11-27T21:19:29+00:00",
   "335cc1e75a3baac08584": "2026-11-29T17:23:28+00:00",
@@ -90,6 +92,7 @@
   "a4a4baf53ed1083be5a2": "2026-11-30T00:17:13+00:00",
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
   "a4feb8e0e4e961583eb8": "2026-11-30T23:44:52+00:00",
+  "a6059f77f1d98cc28411": "2026-12-01T12:47:15+00:00",
   "a61727f789dc90904a32": "2026-11-20T14:41:43+00:00",
   "a710265e7eb7797bade3": "2026-11-22T21:49:48+00:00",
   "a912d5194f0b7c4c4777": "2026-11-30T00:39:39+00:00",
@@ -122,6 +125,7 @@
   "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
   "dbd1d87aa487c1409cf9": "2026-11-26T16:24:11+00:00",
   "dc9797f22db0fad7ab20": "2026-11-26T19:37:01+00:00",
+  "dd391e2d26f927fd6736": "2026-12-01T12:47:15+00:00",
   "ddc46ce70e368416ae0a": "2026-11-26T22:26:25+00:00",
   "ddf15b9fed337fce91a8": "2026-11-29T17:55:59+00:00",
   "decab325bccbd36f9888": "2026-11-18T18:29:16+00:00",
@@ -27136,7 +27140,119 @@
   },
   "2026-12-01 17:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد وفاة زوجي كشفت الممرضة عن امرأة غامضة كانت تزوره، وبعد أيام وقفت على بابي وسألتني: \"ألا تعرفين حقًا ما الذي تركه لكِ؟",
+     "warnings": [
+      "длина текста FB 496 слов (исходник 756, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1136,
+     "wp_media_id": 1133,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1720-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tras la muerte de mi esposo, una enfermera dejó escapar que otra mujer lo visitaba en secreto, y días después ella llamó a mi puerta con un sobre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1134,
+     "wp_media_id": 1133,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1720-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Après la mort de mon mari, une infirmière a laissé échapper qu'une inconnue lui rendait visite, et quelques jours plus tard, cette femme sonnait à ma porte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1712,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "După moartea soțului, o asistentă a dezvăluit din greșeală că o altă femeie îl vizitase la spital. La câteva zile, aceeași femeie a apărut la ușa mea și m-a întrebat: „Chiar nu știi ce ți-a lăsat el?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1135,
+     "wp_media_id": 1133,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1720-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T17:20:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/925326883_1467509392176595_3421258867959702204_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YAeDkdf0zuwQ7kNvwGi7naB&_nc_oc=AdoeRw2sYKRpCcZwME5oNQ1vrcgWre6lMf6neB_bDOxTuIKfXL68guZsWAbd7MQsXYE&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nYP3ykWK5nb7NhLZK_E8-A&_nc_tpa=Q5bMBQKJMNz5jDoBDPFmzvf4y9Ux_lBxzcYsBGj6wL0j1PIax_cP72dHFc5YoOdfm6rwhe35Px3YPQfULw&oh=00_AQXBePITSCPTY8n8huPU9t1dUZ_6dITvoM1DpVc9qb6thw&oe=6B148248",
@@ -27148,7 +27264,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261201-1720-fr.jpg"
    },
    "source_key": "post:100067526447776_1468021978792003",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -28058,7 +28174,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-01 17:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
