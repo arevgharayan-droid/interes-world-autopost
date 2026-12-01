@@ -6,6 +6,7 @@
   "04136b1f3838f7cbaadf": "2026-11-28T17:30:05+00:00",
   "0558b5c7136e6c324348": "2026-11-22T21:41:49+00:00",
   "059e56ea3c57981471d2": "2026-11-29T23:49:50+00:00",
+  "08b1e048a46388189b92": "2026-12-01T00:03:45+00:00",
   "0ca359f869e904e93d83": "2026-11-27T22:16:32+00:00",
   "0cc919e89bd6281c811b": "2026-11-17T20:47:02+00:00",
   "0da2d24e53bc052c949b": "2026-11-28T17:30:05+00:00",
@@ -45,10 +46,12 @@
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "4a12667ae8855b24c947": "2026-11-19T21:13:15+00:00",
   "4bc4dacea6526b7a3a41": "2026-11-22T14:04:08+00:00",
+  "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
   "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
   "5bc11f25af91800821dd": "2026-11-28T13:39:03+00:00",
+  "5ef1f516b3dad974e555": "2026-12-01T00:03:45+00:00",
   "60b8bc5d4883ae07228a": "2026-11-26T09:51:07+00:00",
   "63e40831ef6646675ba8": "2026-11-28T11:41:58+00:00",
   "676a53f37d08a3f7dca8": "2026-11-25T22:46:12+00:00",
@@ -133,6 +136,7 @@
   "e715d6dafc35b739efb2": "2026-11-28T19:39:09+00:00",
   "e74c48d9805792066531": "2026-11-23T13:49:24+00:00",
   "e82685e0d4983bf07b71": "2026-11-26T09:51:07+00:00",
+  "e9c3fea644f3b8cc933e": "2026-12-01T00:03:45+00:00",
   "eabd0063f91781146a3d": "2026-11-16T23:51:06+00:00",
   "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
   "edc03ecd19e4df47fcac": "2026-11-28T11:41:58+00:00",
@@ -26761,7 +26765,121 @@
   },
   "2026-12-01 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عاد زوجي من شقة حبيبته القديمة وقال: \"إما أن تقبلي أو نفترق!\" فوقّعت أوراق الانفصال بلا دمعة، وفي اليوم التالي اتصلت به صارخة: \"زوجتك اشترت شركتي بالكامل!",
+     "warnings": [
+      "длина текста FB 1026 слов (исходник 1250, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1116,
+     "wp_media_id": 1113,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo llegó de casa de su ex y me dijo: «¡Acéptalo o divórciate!». Firmé la separación sin derramar una lágrima, y al día siguiente ella lo llamó gritando que yo había comprado su empresa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1114,
+     "wp_media_id": 1113,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari est rentré de chez son ex en me lançant « Accepte ou divorçons ! » J'ai signé sans une larme, et le lendemain, elle l'appelait en panique : « Ta femme vient d'acheter toute mon entreprise !",
+     "warnings": [
+      "длина текста FB 1490 слов (исходник 1250, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1685,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu a venit noaptea de la fosta lui iubită și mi-a spus „Accepți sau divorțăm!”. Am semnat actele fără să plâng, iar a doua zi ea l-a sunat în panică: „Soția ta tocmai mi-a cumpărat compania!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1115,
+     "wp_media_id": 1113,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939740297_1732575218261170_3840791067338056704_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=YlwNvXau0_wQ7kNvwHBVpFk&_nc_oc=AdpLLGfQTbGQdy9gls6pkOOLAKf-2X3W6Bjs6-C1JTMHLVO9qQ7d1Fi0vvSKEYLvuvs&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=BR_IM5KrjcGCEn_jE2jdLg&_nc_tpa=Q5bMBQIK-3cOmADtJExpNCUH-IygdMVUnZzY00IbePFXodnEKYNmrY65m7mkKJQexjpRLcw4KJwcXrV9Kg&oh=00_AQVtYA3D7eNNiGuSQ7JnFO5eHIriTxzm1ITIZrThY9dIbA&oe=6B13F158",
@@ -26773,7 +26891,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261201-1530-fr.jpg"
    },
    "source_key": "post:100045261260562_1732575238261168",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27302,7 +27420,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-01 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
