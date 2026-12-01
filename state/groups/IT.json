@@ -32368,7 +32368,7 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-01T17:20:00+04:00",
-   "status": "new"
+   "status": "no_source"
   },
   "2026-12-01 18:00": {
    "langs": {},
@@ -32836,6 +32836,11 @@
    "page_id": "100059505912199",
    "slot": "2026-11-27 18:00",
    "status": "used"
+  },
+  "post:100059505912199_1517257136934469": {
+   "error": "не удалось прочитать пост: 100059505912199_1517257136934469: FB 190/492: The user must be an administrator, editor, or moderator of the page in order to impersonate it. If the page business requires Two Factor Authentication, the user also needs to enable Two Factor Authentication. | 1517257136934469: FB 190/492: The user must be an administrator, editor, or moderator of the page in order to impersonate it. If the page business requires Two Factor Authentication, the user also needs to enable Two Factor Authentication. | 1517257136934469: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+   "link": "https://www.facebook.com/story.php?story_fbid=1517257136934469&id=100059505912199",
+   "status": "failed"
   },
   "post:100064230806326_1265872628897085": {
    "fingerprint": "dde288c45de1e2e21658",
