@@ -44,6 +44,7 @@
   "8648bbc7843e34f85a8c": "2026-11-28T11:41:19+00:00",
   "89ab918ace448787c123": "2026-11-22T16:31:44+00:00",
   "8a4d3ab5696ac234c463": "2026-11-19T17:17:19+00:00",
+  "8d62b9ad1b420f2f721e": "2026-12-01T00:03:19+00:00",
   "8ebaa28352d458314228": "2026-11-30T23:44:38+00:00",
   "8fd78aebecc1f0d7caae": "2026-11-25T18:00:15+00:00",
   "95d9b0a8b734256ffb0b": "2026-11-22T19:48:27+00:00",
@@ -18354,7 +18355,74 @@
   },
   "2026-12-01 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "His Daughter Kept Coming Home Hungry for Weeks, Then Her Father Walked Into Her School Cafeteria and Heard Her Whisper, \"Dad… You Already Paid for Their Meals.",
+     "warnings": [
+      "длина статьи 972 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1681,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/841453209_122209428878841094_1143535833086544326_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=U45r9KewqCEQ7kNvwHflW51&_nc_oc=AdoRUT-O4LM_CfCHGfPfkqGRuk-j1udY0A-V0ZinwTL9OuyKNBlwJGtuPI1qzHFqL0s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Bxir3mlGs1xKwkJr1IEiMw&_nc_tpa=Q5bMBQK-MfkXltS9kZRCNyE4cJ8kp_dJxzN5THjYfUpttJ8n5mKF7oXqwbcUGttiBIJnqfFLEIqrkRjYXQ&oh=00_AQWlTVajc41dEWcovDTqCMv_rZn4tf-abyIH1a_CBH-SzA&oe=6B13CBBB",
@@ -18366,7 +18434,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261201-1530-en2.jpg"
    },
    "source_key": "post:61575232821594_122209428992841094",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19120,7 +19188,7 @@
    "origin": "manual",
    "page_id": "61575232821594",
    "slot": "2026-12-01 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122217184628841094": {
    "fingerprint": "05560f33707fb7473ecc",
