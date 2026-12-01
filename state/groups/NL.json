@@ -56,6 +56,7 @@
   "4a5fe2d79fed772117a3": "2026-11-29T00:05:17+00:00",
   "4aaac929d5dc04ea2262": "2026-11-28T17:29:21+00:00",
   "4ae86c947c690623763c": "2026-11-30T00:04:18+00:00",
+  "4c158a8054060b54df2f": "2026-12-01T12:46:50+00:00",
   "4ca334761547934cbacc": "2026-11-18T22:49:31+00:00",
   "4d2e414d0863afdbc571": "2026-11-24T12:29:41+00:00",
   "51ed2d668f83bd64e5b9": "2026-11-21T14:13:09+00:00",
@@ -66,6 +67,7 @@
   "58b570fc62cbddcd8332": "2026-11-28T13:39:17+00:00",
   "5902057f0f114c578fb0": "2026-11-20T16:46:47+00:00",
   "59a1bfd7b977b6403f14": "2026-11-26T22:31:17+00:00",
+  "5a1f3ca16aa665ed15ba": "2026-12-01T12:46:50+00:00",
   "5a6d8dc75e10abe3f5c2": "2026-11-24T09:25:06+00:00",
   "5b2395bddbc05cb4aca4": "2026-11-28T11:41:46+00:00",
   "5baf059a2cf94b9c1bc6": "2026-11-21T10:17:21+00:00",
@@ -73,6 +75,7 @@
   "5e53a6e7b13f06a4ba12": "2026-11-22T21:37:31+00:00",
   "5ebf3909511d230ac6b8": "2026-11-30T19:28:45+00:00",
   "611c7e4517c03c81dabc": "2026-11-19T10:26:43+00:00",
+  "61501ec1d9980cb444d6": "2026-12-01T12:46:50+00:00",
   "67a1af36132f7ae75c63": "2026-11-21T19:44:57+00:00",
   "6ccf422906658e0653ba": "2026-11-24T16:41:51+00:00",
   "6e25a0bf37a4e173316a": "2026-11-29T11:15:23+00:00",
@@ -21756,7 +21759,94 @@
   },
   "2026-12-01 17:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Als ein Junge in der Schule den langen Zopf meiner Tochter abschnitt, nannte seine Mutter es „einen kostenlosen Haarschnitt“ – eine Stunde später stand sie weinend vor meiner Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1707,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een jongen knipte de vlecht van mijn dochter af en zijn moeder noemde het \"een gratis kapsel\", maar een uur later stond ze smekend op mijn stoep",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1706,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ela Cortou a Trança da Minha Filha de 7 Anos na Escola, e a Mãe do Menino Disse Que Foi \"Corte Grátis\". Fiz Dois Telefonemas e, Uma Hora Depois, Ela Estava à Minha Porta, Implorando",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1130,
+     "wp_media_id": 1129,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261201-1720-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T17:20:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/932087395_1564931535669022_2747674649497724896_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZEvbyZcpAPYQ7kNvwH_PkIb&_nc_oc=Ado1uZq8n5PLhrM19s-Qp6q-3An3otL0w6I_HIELy49M1ht0EYRBQrZAXJA1K-SBbrI&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=BQeDCVzMdvlYddu4nodCrw&_nc_tpa=Q5bMBQJeFR_9sm2rLLdO59fufUtBYU0VAr9FXh344tzSF5qfJ82Q2_mqZHE-NiefbGEZuJHyEzv9UHyJAQ&oh=00_AQWHw8S0YSOAerdKDHVrVb0QhFT7PH3lNteKfLlLqQ7IWA&oe=6B148E3C",
@@ -21768,7 +21858,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261201-1720-nl.jpg"
    },
    "source_key": "post:100064565714556_1564954182333424",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22912,7 +23002,7 @@
    "origin": "manual",
    "page_id": "100064565714556",
    "slot": "2026-12-01 17:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066526927953_1230477055846514": {
    "fingerprint": "3ffb836f972ddd299f2a",
