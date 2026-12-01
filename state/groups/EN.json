@@ -32,6 +32,7 @@
   "62447349d9ef3a0a66d8": "2026-11-18T22:49:09+00:00",
   "6587278d41ae2a4f390e": "2026-11-19T10:26:30+00:00",
   "666834f493df2a1ce2a1": "2026-11-30T00:19:28+00:00",
+  "66aed6998c56db7df46e": "2026-12-01T00:03:15+00:00",
   "68f1d9f58cb2655f68e9": "2026-11-26T09:50:37+00:00",
   "6bfef76090381eda7ae8": "2026-11-24T16:41:51+00:00",
   "6c4b76a418d4153ed908": "2026-11-22T21:17:03+00:00",
@@ -21180,7 +21181,72 @@
   },
   "2026-12-01 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Cared for My Mother-in-Law for 12 Years With No Pay or Thanks, and Her Last Words Were \"It's for You, Mabel,\" as She Handed Me a Torn Pillow",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1680,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/844773628_122209491638841094_6890842305194981183_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=B7gKesGUrmUQ7kNvwFDJ2ES&_nc_oc=AdpuFYVf2F9aJG6Bl5av3TWURLd0EkxZF698R5EtwzNcI9H6NSX1pXZFzPpw4O4BIg4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=BVLHP3ZalyxKTGHnn3l2Uw&_nc_tpa=Q5bMBQLn3gotRcb1IbqNy46J0a1D0ngc3wnnrfEMu74o01AeiNfpCluZiF0egRX01aNKx-A7lqo88D31mg&oh=00_AQW0Mmz0PC-howXwxhmdUxc3QpzZuPibt8rFNK74gmyndw&oe=6B13F09D",
@@ -21192,7 +21258,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261201-1530-en.jpg"
    },
    "source_key": "post:61575232821594_122209491692841094",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22038,7 +22104,7 @@
    "origin": "manual",
    "page_id": "61575232821594",
    "slot": "2026-12-01 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122217333050841094": {
    "fingerprint": "96fca7ca838a339896ab",
