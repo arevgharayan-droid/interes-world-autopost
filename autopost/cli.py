@@ -757,8 +757,9 @@ def cmd_ops(cfg, args, req=None) -> int:
         summary("\n".join(out) + "\n", "previews/retry-lang.md", cfg)
         return 0
     if cmd == "skip-pages":
-        # {"slots": ["2026-12-01 17:20"], "statuses": ["new"], "page_ids"?: [...]} — страницы выпуска, на которых
-        # пост ещё не создан, пропускаются (status "skipped"); в Facebook ничего не трогаем
+        # {"slots": ["2026-12-01 17:20"], "statuses": ["new"], "page_ids"?: [...], "allow_posted"?: true} —
+        # страницы выпуска, на которых пост ещё не создан, пропускаются (status "skipped"); с allow_posted —
+        # и те, где пост уже есть: к ним больше не дописывается комментарий. В Facebook ничего не трогаем
         out = ["## Пропустить страницы в выпуске", ""]
         statuses = set(a.get("statuses") or ["new"])
         only = set(str(x) for x in a.get("page_ids") or [])
@@ -776,10 +777,12 @@ def cmd_ops(cfg, args, req=None) -> int:
                     for pid, e in (L.get("pages") or {}).items():
                         if only and pid not in only:
                             continue
-                        if e.get("status") in statuses and not e.get("post_id"):
+                        # allow_posted: пост уже есть (вышел/отложен) — перестаём дописывать к нему комментарий
+                        if e.get("status") in statuses and (a.get("allow_posted") or not e.get("post_id")):
                             e["prev_status"] = e.get("status")
                             e["status"] = "skipped"
-                            e["note"] = "пропущена по просьбе " + datetime.now(tz).strftime("%d.%m %H:%M")
+                            e["note"] = ("комментарий не добавляется" if e.get("post_id") else "пропущена") + \
+                                " по просьбе " + datetime.now(tz).strftime("%d.%m %H:%M")
                             got.append(names.get(pid, pid))
                 if got:
                     st.save()
