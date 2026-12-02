@@ -95,10 +95,12 @@
   "7339795cbd24430bf250": "2026-11-22T21:17:23+00:00",
   "73f636ed859748dbb935": "2026-11-30T17:33:15+00:00",
   "76e6b04d54d754094e2a": "2026-11-21T14:13:00+00:00",
+  "77f500ffa7602715ef3b": "2026-12-02T23:56:50+00:00",
   "7845b9e89cef8e0790f5": "2026-11-25T11:44:31+00:00",
   "7970cd008ee6e52ce2bc": "2026-11-18T22:20:46+00:00",
   "7a8a80996216afc6152d": "2026-11-22T22:08:29+00:00",
   "7b3c2db1ce97e02b8057": "2026-11-22T16:32:00+00:00",
+  "7cf040179641b0a5ba08": "2026-12-02T23:56:50+00:00",
   "7e7d87c648bf2747328c": "2026-11-22T16:32:00+00:00",
   "809419e594cadff9295f": "2026-12-02T13:19:38+00:00",
   "833add060cd1bd5d6721": "2026-11-26T22:03:22+00:00",
@@ -31961,7 +31963,84 @@
   },
   "2026-12-03 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Сестра бросила семимесячного малыша на морозе у моего порога с запиской «Разбирайся сама», но запись с камер раскрыла тайну, которую она хотела скрыть",
+     "warnings": [
+      "длина текста FB 506 слов (исходник 619, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1197,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Uçuşumu iptal etmediğim için kız kardeşim 7 aylık bebeğini eksi derecede kapıma bıraktı: Güvenlik kamerası çok daha karanlık bir sırrı ortaya çıkardı",
+     "warnings": [
+      "длина текста FB 441 слов (исходник 619, цель ±10%)",
+      "длина статьи 586 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1198,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/922304736_122157819003170576_3759016315717443485_n.jpg?stp=cp1_dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZJv83g-B98oQ7kNvwHwW9G6&_nc_oc=Adrwzye8QqPKafl0mmoS9XSu0AQvrQeB6dTUQhms5mtwa4wTT80XKq52jJWnO8pi_jw&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=B5spH9xPUkQzgXUj_0SXSg&_nc_tpa=Q5bMBQJfDm8SHmoYfw5IgHpR4Nx1pTOwXRSAYSDSCds7GIsj5QeEjiJiwB0w3EVxmzrRoedQFAXQhei_OA&oh=00_AQWFG3z_c5CAxk_YpzHUJogMo7iIKj8QtSJIve3SzDerUQ&oe=6B166B7B",
@@ -31973,7 +32052,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1530-ru.jpg"
    },
    "source_key": "post:61585117295331_122157819063170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33342,7 +33421,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-03 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
