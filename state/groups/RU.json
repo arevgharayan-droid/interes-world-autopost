@@ -100,6 +100,7 @@
   "7e7d87c648bf2747328c": "2026-11-22T16:32:00+00:00",
   "7f161e8140c5e01c01eb": "2026-11-18T18:30:01+00:00",
   "80517b7021da26730a52": "2026-11-18T15:24:43+00:00",
+  "809419e594cadff9295f": "2026-12-02T13:19:38+00:00",
   "833add060cd1bd5d6721": "2026-11-26T22:03:22+00:00",
   "8d7353d6c83382a78be4": "2026-11-25T18:00:40+00:00",
   "8f0c6fea6ae58ae86b21": "2026-11-21T22:45:41+00:00",
@@ -169,7 +170,8 @@
   "fa92b93aa379472a4605": "2026-11-30T00:07:00+00:00",
   "fbf35e45f717f66de3f1": "2026-11-30T00:07:00+00:00",
   "fce71eb87e3059b51d18": "2026-11-24T16:42:26+00:00",
-  "fd001cca1ab813e243a7": "2026-11-24T16:42:26+00:00"
+  "fd001cca1ab813e243a7": "2026-11-24T16:42:26+00:00",
+  "ff9d389259d36f9d2461": "2026-12-02T13:19:38+00:00"
  },
  "outputs": {
   "1003672546173662_122114814506602036": "2026-11-26T08:37:01+00:00",
@@ -31647,7 +31649,84 @@
   },
   "2026-12-02 17:18": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Постойте у мусорных баков»: невеста указала брату жениха на место, а его ответ заставил всех замолчать",
+     "warnings": [
+      "длина текста FB 1018 слов (исходник 1294, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1162,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kardeşimin Düğününde Gelin Beni Çöp Kutularının Yanına Gönderdi, Ben de Hediyemle Çekip Gittim",
+     "warnings": [
+      "длина текста FB 920 слов (исходник 1294, цель ±10%)",
+      "длина статьи 470 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1163,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T17:18:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939739502_1578077051009973_8301271527170396470_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HyknlXOCAQUQ7kNvwHYfQW5&_nc_oc=AdpdRA8uSD7s0FtoRkyjtuoCehBsO5VHwt3fRJ3axn8Dp2107yrmncNjRENXwMZRtVU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=glDEFpmzjBmIrkyJTtnAfQ&_nc_tpa=Q5bMBQKSZGGZwmWY5Tb718Af_h-W1LIRMhb9tYc0vuRssoOCefRcsMFusfqLmtYsX_h2nwxmxwGwRNK-Xg&oh=00_AQWI3kCKcKCHAausqdTb7ftJ9eeQdMDAD7_3puYViZHUeg&oe=6B15DE97",
@@ -31659,7 +31738,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1718-ru.jpg"
    },
    "source_key": "post:100064230806326_1578077231009955",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32491,7 +32570,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-02 17:18",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1605697694922092": {
    "fingerprint": "7aa9a9d1f00ac27915f6",
