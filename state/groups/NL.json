@@ -129,8 +129,6 @@
   "c54a17434aa2ccb93cde": "2026-11-29T17:23:58+00:00",
   "c745d1c3b1645febfcde": "2026-11-24T16:41:51+00:00",
   "c781fc188aef314962b8": "2026-11-29T17:55:56+00:00",
-  "cce306c23605b2fd33c0": "2026-11-18T08:52:12+00:00",
-  "cd39e670f61e621b3317": "2026-11-18T08:52:12+00:00",
   "cda4a9c0ba0b01ac967a": "2026-11-19T17:35:36+00:00",
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
@@ -734,7 +732,6 @@
   "1208422892355505_122133716607418602": "2026-12-01T08:42:02+00:00",
   "1208422892355505_122133798597418602": "2026-12-01T13:29:42+00:00",
   "1208422892355505_122133881169418602": "2026-12-01T17:42:09+00:00",
-  "1210451145474950_122134945797306170": "2026-11-18T08:53:36+00:00",
   "1210451145474950_122134987041306170": "2026-11-18T15:24:59+00:00",
   "1210451145474950_122135006169306170": "2026-11-18T18:57:01+00:00",
   "1210451145474950_122135020359306170": "2026-11-18T22:37:19+00:00",
@@ -1605,7 +1602,6 @@
   "122134891245427348": "2026-11-28T11:51:38+00:00",
   "122134901643427348": "2026-11-28T13:48:44+00:00",
   "122134932543427348": "2026-11-28T17:38:21+00:00",
-  "122134945773306170": "2026-11-18T08:53:36+00:00",
   "122134947807427348": "2026-11-28T19:48:56+00:00",
   "122134968729427348": "2026-11-29T00:14:26+00:00",
   "122134987017306170": "2026-11-18T15:24:59+00:00",
@@ -1744,7 +1740,6 @@
   "122136725277399122": "2026-11-30T17:41:22+00:00",
   "122136740415399122": "2026-11-30T19:37:11+00:00",
   "122136769095399122": "2026-11-30T23:53:19+00:00",
-  "122203212908922316": "2026-11-18T08:52:55+00:00",
   "122203246370922316": "2026-11-18T15:24:31+00:00",
   "122203266584922316": "2026-11-18T18:56:43+00:00",
   "122203286588922316": "2026-11-18T22:37:02+00:00",
@@ -1829,7 +1824,6 @@
   "122204848580922316": "2026-11-30T23:45:55+00:00",
   "122204907452922316": "2026-12-01T12:47:32+00:00",
   "122204932736922316": "2026-12-01T17:39:52+00:00",
-  "122223484838930012": "2026-11-18T08:52:32+00:00",
   "122223529970930012": "2026-11-18T15:24:14+00:00",
   "122223551444930012": "2026-11-18T18:56:26+00:00",
   "122223570842930012": "2026-11-18T22:36:47+00:00",
@@ -2266,7 +2260,6 @@
   "444776585382502_122229800024543856": "2026-11-25T20:02:29+00:00",
   "444776585382502_122229814994543856": "2026-11-26T08:45:26+00:00",
   "444776585382502_122229865736543856": "2026-11-26T09:55:30+00:00",
-  "633031599904551_122223484862930012": "2026-11-18T08:52:32+00:00",
   "633031599904551_122223529994930012": "2026-11-18T15:24:14+00:00",
   "633031599904551_122223551468930012": "2026-11-18T18:56:26+00:00",
   "633031599904551_122223570872930012": "2026-11-18T22:36:47+00:00",
@@ -2329,7 +2322,6 @@
   "633031599904551_122225422268930012": "2026-12-01T08:38:39+00:00",
   "633031599904551_122225496566930012": "2026-12-01T13:26:19+00:00",
   "633031599904551_122225535122930012": "2026-12-01T17:39:22+00:00",
-  "715935674934966_122203212932922316": "2026-11-18T08:52:55+00:00",
   "715935674934966_122203246394922316": "2026-11-18T15:24:31+00:00",
   "715935674934966_122203266620922316": "2026-11-18T18:56:43+00:00",
   "715935674934966_122203286612922316": "2026-11-18T22:37:02+00:00",
@@ -2394,247 +2386,6 @@
   "715935674934966_122204932766922316": "2026-12-01T17:39:52+00:00"
  },
  "slots": {
-  "2026-11-18 12:50": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1028964020310052": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132276505310273_1447091340369089",
-       "error": null,
-       "last_attempt": "2026-11-18T12:59:39+04:00",
-       "mode": "immediate",
-       "photo_id": "122132276481310273",
-       "post_id": "1028964020310052_122132276505310273",
-       "status": "done"
-      },
-      "1089186904280406": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130267627321366_2117791518847715",
-       "error": null,
-       "last_attempt": "2026-11-18T13:00:19+04:00",
-       "mode": "immediate",
-       "photo_id": "122130267603321366",
-       "post_id": "1089186904280406_122130267627321366",
-       "status": "done"
-      },
-      "1102464712951594": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127775407309032_1466969255536050",
-       "error": null,
-       "last_attempt": "2026-11-18T12:58:21+04:00",
-       "mode": "immediate",
-       "photo_id": "122127775383309032",
-       "post_id": "1102464712951594_122127775407309032",
-       "status": "done"
-      },
-      "1129908326870761": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125963881316035_1617125766265097",
-       "error": null,
-       "last_attempt": "2026-11-18T12:59:00+04:00",
-       "mode": "immediate",
-       "photo_id": "122125963857316035",
-       "post_id": "1129908326870761_122125963881316035",
-       "status": "done"
-      },
-      "1208422892355505": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131558959418602_1318069700611429",
-       "error": null,
-       "last_attempt": "2026-11-18T12:56:56+04:00",
-       "mode": "immediate",
-       "photo_id": "122131558935418602",
-       "post_id": "1208422892355505_122131558959418602",
-       "status": "done"
-      },
-      "1268633826332790": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133926403436382_4399540140357445",
-       "error": null,
-       "last_attempt": "2026-11-18T12:57:39+04:00",
-       "mode": "immediate",
-       "photo_id": "122133926379436382",
-       "post_id": "1268633826332790_122133926403436382",
-       "status": "done"
-      }
-     },
-     "title": "Mein Vater verlangte ab 18 jeden Monat 250 Dollar Miete von mir – nach seiner Beerdigung stand sein bester Freund mit einem Karton vor der Tür",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 619,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1144269682096701": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125397121304553_1335761321936321",
-       "error": null,
-       "last_attempt": "2026-11-18T12:54:12+04:00",
-       "mode": "immediate",
-       "photo_id": "122125397097304553",
-       "post_id": "1144269682096701_122125397121304553",
-       "status": "done"
-      },
-      "1180417388497186": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130660789424769_1104909755877728",
-       "error": null,
-       "last_attempt": "2026-11-18T12:56:15+04:00",
-       "mode": "immediate",
-       "photo_id": "122130660759424769",
-       "post_id": "1180417388497186_122130660789424769",
-       "status": "done"
-      },
-      "1205543595981082": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130756633430924_1912052886822357",
-       "error": null,
-       "last_attempt": "2026-11-18T12:55:33+04:00",
-       "mode": "immediate",
-       "photo_id": "122130756603430924",
-       "post_id": "1205543595981082_122130756633430924",
-       "status": "done"
-      },
-      "1210451145474950": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134945797306170_2268012157109684",
-       "error": null,
-       "last_attempt": "2026-11-18T12:53:32+04:00",
-       "mode": "immediate",
-       "photo_id": "122134945773306170",
-       "post_id": "1210451145474950_122134945797306170",
-       "status": "done"
-      },
-      "1239848699214091": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127215409439695_4482177998718266",
-       "error": null,
-       "last_attempt": "2026-11-18T12:54:54+04:00",
-       "mode": "immediate",
-       "photo_id": "122127215385439695",
-       "post_id": "1239848699214091_122127215409439695",
-       "status": "done"
-      },
-      "633031599904551": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122223484862930012_1683375606794591",
-       "error": null,
-       "last_attempt": "2026-11-18T12:52:28+04:00",
-       "mode": "immediate",
-       "photo_id": "122223484838930012",
-       "post_id": "633031599904551_122223484862930012",
-       "status": "done"
-      },
-      "715935674934966": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122203212932922316_29097528519910128",
-       "error": null,
-       "last_attempt": "2026-11-18T12:52:51+04:00",
-       "mode": "immediate",
-       "photo_id": "122203212908922316",
-       "post_id": "715935674934966_122203212932922316",
-       "status": "done"
-      }
-     },
-     "title": "Mijn vader liet me vanaf mijn 18e huur betalen – na zijn begrafenis kreeg ik een doos die alles veranderde",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 618,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-18T12:50:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/913264139_1463262662654481_2560662753913427271_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AqVkkuIzYrkQ7kNvwEvC-68&_nc_oc=Adpn8ri4NKchGCPuy4uJOqqv6nN3GaA6mrC5ckzkr5yAZRaS5_lAneVL-FuPmJvSD-o&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ZcIXPywGhM3NN5jN7R7I9Q&_nc_tpa=Q5bMBQLM3gBqkTrawdpmNTrbUo0RPzGlerMINoyc9_N2J-ar1xn23-17uQCRkAko6KhejI0Ro5R80uCjyw&oh=00_AQRhlNnqL5D4Kk4P346MuuA2G5ulv2UCmCV3xHM8nBa-zQ&oe=6B03512A",
-    "link": "https://www.facebook.com/share/p/1JsGfudSKi/",
-    "origin": "manual",
-    "page_id": "100069122846749",
-    "text": "My dad began charging me $250 each month for my room once I turned 18. After his funeral five years later, his best friend gave me a box and said, \"He wanted you to open this only after he was gone.\"\n\nMom passed away when I was nine. Dad worked late, made sure the fridge was stocked, and signed my school papers. He rarely seemed interested in how my day had gone.\n\n\"Can I get new shoes? These let water in,\" I once said to him.\n\n\"Put on another pair of socks,\" he answered.\n\nThough present, he hardly fulfilled the role of a dad.\n\nWhen I turned eighteen, he pushed a scrap of paper across the table, saying,\n\n\"Pay me $250 for your room. On the first of every month.\"\n\n\"You're charging your own son rent?\" I was shocked.\n\n\"You're an adult now.\"\n\nI waited for a punchline.\n\nThere was none. He expected that payment.\n\nI found work stocking shelves, chipped in for groceries, and tried saving to move out, but car troubles or lost hours always delayed me.\n\nMonth after month, another $250.\n\nDad would show up with beer or fishing equipment while I tried fixing my shoes.\n\nSometimes, we wouldn't talk for a week, simply crossing paths in silence.\n\nFive years after, Dad died unexpectedly.\n\nI used to imagine peace with him gone.\n\nYet, after everything, I stood by the door, staring at his work boots, unable to move them.\n\nThat night, his friend Frank arrived with a cardboard box, taped shut.\n\n\"Your dad left this for you.\"\n\nFrank set it on the kitchen table.\n\n\"He wanted you to have it once he was gone.\"\n\nA bitter laugh escaped me.\n\n\"What? Did he keep all my rent?\"\n\nFrank didn’t laugh.\n\n\"I wouldn’t assume.\"\n\nNervously, I peeled the tape away.\n\nI opened the box.\n\nInitially, I thought it was a mistake.\n\nLooking again, I understood.\n\nCollapsing into Dad’s chair, I cried so hard Frank had to support me.",
-    "wp_media_id": 613,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261118-1250-nl.jpg"
-   },
-   "source_key": "post:100069122846749_1463262675987813",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-18 15:00": {
    "langs": {},
    "slot_iso": "2026-11-18T15:00:00+04:00",
