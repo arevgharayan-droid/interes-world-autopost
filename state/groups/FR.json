@@ -31,6 +31,7 @@
   "28c6bd63d693980458e8": "2026-12-01T12:47:15+00:00",
   "2a22d6839b637f647151": "2026-11-26T19:37:01+00:00",
   "2b9d6c0dd4a76f7a1023": "2026-11-27T21:19:29+00:00",
+  "2e77eb52ca18d5940ea7": "2026-12-02T09:08:51+00:00",
   "335cc1e75a3baac08584": "2026-11-29T17:23:28+00:00",
   "33b6fe09ce466510a997": "2026-11-26T16:24:11+00:00",
   "36d00f3b6cb2ff5b7aa3": "2026-11-26T13:38:36+00:00",
@@ -82,6 +83,7 @@
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
   "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
+  "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
   "9a5818ae52fdf20b6123": "2026-11-30T00:39:39+00:00",
@@ -113,6 +115,7 @@
   "c338c20baa78f376320d": "2026-11-21T10:17:08+00:00",
   "c610b57c1bbf4bf387c2": "2026-11-30T19:28:59+00:00",
   "c6ddd8810031e6a83125": "2026-11-26T22:03:13+00:00",
+  "c7e53660f5e956e045c4": "2026-12-02T09:08:51+00:00",
   "c8a0f236e297b8ca2855": "2026-11-29T17:23:28+00:00",
   "c8ff8c0eb858300877cd": "2026-11-24T12:29:19+00:00",
   "cb0d51d47267516751a7": "2026-11-24T09:24:37+00:00",
@@ -141,6 +144,7 @@
   "e82685e0d4983bf07b71": "2026-11-26T09:51:07+00:00",
   "e9c3fea644f3b8cc933e": "2026-12-01T00:03:45+00:00",
   "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
+  "eb9342c14ff8a2946005": "2026-12-02T09:08:51+00:00",
   "edc03ecd19e4df47fcac": "2026-11-28T11:41:58+00:00",
   "ee62f03c1fa95fa05d94": "2026-11-30T17:33:21+00:00",
   "eedeb2476364b2162ac5": "2026-11-18T22:49:38+00:00",
@@ -27776,7 +27780,116 @@
   },
   "2026-12-02 13:07": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "همس لي حلاق ابني: تفقدي خلف أذنه اليسرى عندما تصلين إلى البيت، وبعد عشرين دقيقة كانت سيارتا شرطة أمام بابي",
+     "warnings": [
+      "длина текста FB 626 слов (исходник 850, цель ±10%)",
+      "длина статьи 587 слов"
+     ],
+     "wp_media_id": 1153,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1307-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "El barbero me susurró que revisara detrás de la oreja de mi hijo, y veinte minutos después había dos patrullas frente a mi casa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1154,
+     "wp_media_id": 1153,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1307-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le coiffeur m'a soufflé « Regardez derrière son oreille gauche » : vingt minutes plus tard, la police était devant chez moi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1744,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Frizerul mi-a șoptit să mă uit în spatele urechii fiului meu. Douăzeci de minute mai târziu, două mașini de poliție opreau în fața casei",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1156,
+     "wp_media_id": 1153,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1307-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-02T13:07:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/930455978_122157595335170576_7068740359194594603_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CBCyo7U5FvwQ7kNvwFUlnkV&_nc_oc=AdqAz2QVoSPU_aQvk6TXuyig9_rxtd9dLKO_VoV2C91Id_dxKbCAdbKfptCda4XDrek&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Vs_Qkj177mrM9lEJbRymNw&_nc_tpa=Q5bMBQKU_Rf_2oFmv_abhqq1Ps5RdvAUdyQp915oYjW6OMOm2NOcW6ltFDq8nuZmdFQiRLeQL41CHgETDw&oh=00_AQVobhQ6Se0gXWEVxIk-Vd1pnlFGuKjxY8bIaA20aVtMxg&oe=6B15AE53",

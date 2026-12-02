@@ -35,6 +35,7 @@
   "2f8be1924d57710eb51d": "2026-11-24T16:42:26+00:00",
   "35bb7b02c3a3eec981f5": "2026-11-20T16:46:35+00:00",
   "35e1af845fc34530458d": "2026-11-26T09:51:32+00:00",
+  "3620d3bcd043d8dfe42b": "2026-12-02T09:08:55+00:00",
   "37295985ca4da18995cf": "2026-11-20T14:41:36+00:00",
   "3805fc902e0de2be6e6c": "2026-11-25T14:02:26+00:00",
   "38d22bd5d73deef50dab": "2026-11-26T13:38:57+00:00",
@@ -139,6 +140,7 @@
   "cd020394bd98ae198dbd": "2026-11-22T14:04:32+00:00",
   "ce9b469d5e589f4050b1": "2026-11-22T19:48:34+00:00",
   "cf5d3bf34f83d3b78dea": "2026-11-28T11:41:42+00:00",
+  "d115ac9fb3c556afac42": "2026-12-02T09:08:55+00:00",
   "d3b265356ed39c6b6179": "2026-11-25T09:44:23+00:00",
   "d48c2dbbcfc95e0d96d6": "2026-11-29T17:23:54+00:00",
   "d5063735eab851ab4b5f": "2026-11-27T22:16:38+00:00",
@@ -31295,7 +31297,83 @@
   },
   "2026-12-02 13:07": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж сказал, что отдал наш дом своим родителям, а мы переезжаем в их крошечную квартиру. Я думала, он шутит, пока не увидела, как они пакуют вещи",
+     "warnings": [
+      "длина текста FB 349 слов (исходник 419, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1155,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam evimizi anne babasına verdiğini söyledi, şaka sandım ama onları eşyalarımızı toplarken görünce kimsenin beklemediği hamleyi yaptım",
+     "warnings": [
+      "длина текста FB 295 слов (исходник 419, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1157,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T13:07:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/931845867_1733032561548769_7882342948933870888_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LOn3CJY12LUQ7kNvwEqTuzi&_nc_oc=AdoDSDAr8srNGGenr4kz8nEh8X2byZ_cJ2gT801Q0AgA-M81y8OUqrqCCM6-2e6cgbU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kluwwgjxJZ7GxJfDQ71TFg&_nc_tpa=Q5bMBQL2__f7OXv7nApNaeMVPAN6WixkPCl1eimIU3mOO5wIz6R3VaQiUqWhUu5OozEDtzJdmGQCeQwIuw&oh=00_AQUKceacyQzz6ppoAVAmbnBWSNDSTqUXVxShyRdq7mnvSw&oe=6B15C33A",
@@ -31307,7 +31385,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1307-ru.jpg"
    },
    "source_key": "post:100045261260562_1733032634882095",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31951,7 +32029,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-02 13:07",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
