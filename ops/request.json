@@ -1,1 +1,1 @@
-{"id":"skip-0212-2000-a4","cmd":"skip-pages","args":{"slots":["2026-12-02 20:00"],"statuses":["new"]}}
+{"id":"slots-0312","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-03 15:00"}},{"cmd":"skip-slot","args":{"slot":"2026-12-03 18:00"}},{"cmd":"start-now","args":{"at":"2026-12-03 15:30"}},{"cmd":"start-now","args":{"at":"2026-12-03 17:00"}},{"cmd":"start-now","args":{"at":"2026-12-03 19:30"}}]}}
