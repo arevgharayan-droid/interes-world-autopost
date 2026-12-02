@@ -48,9 +48,11 @@
   "4122f70f34a8f303c7cf": "2026-11-30T00:39:39+00:00",
   "437393fdc78b86a58315": "2026-11-26T09:51:07+00:00",
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
+  "498c91d04df318e271a0": "2026-12-02T13:19:43+00:00",
   "4a12667ae8855b24c947": "2026-11-19T21:13:15+00:00",
   "4bc4dacea6526b7a3a41": "2026-11-22T14:04:08+00:00",
   "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
+  "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
   "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
@@ -106,6 +108,7 @@
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
   "b1b76d5b33db03a81641": "2026-11-25T11:44:24+00:00",
   "b49a02c5166b8be40b9a": "2026-11-26T22:03:13+00:00",
+  "b4ab33bdde980ba4e56b": "2026-12-02T13:19:43+00:00",
   "b6303843dd2d66678877": "2026-11-30T00:51:23+00:00",
   "b6cad00cfa1dd0c91a6f": "2026-11-26T09:51:07+00:00",
   "bc0fa73c3a728155dad8": "2026-11-20T22:45:41+00:00",
@@ -141,6 +144,7 @@
   "e5d0e365065891a04e47": "2026-11-26T22:42:47+00:00",
   "e715d6dafc35b739efb2": "2026-11-28T19:39:09+00:00",
   "e74c48d9805792066531": "2026-11-23T13:49:24+00:00",
+  "e775ac694139793d7552": "2026-12-02T13:19:43+00:00",
   "e82685e0d4983bf07b71": "2026-11-26T09:51:07+00:00",
   "e9c3fea644f3b8cc933e": "2026-12-01T00:03:45+00:00",
   "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
@@ -28432,7 +28436,121 @@
   },
   "2026-12-02 17:18": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "باع زوجي سيارتي لأمشي وأخسر وزني، فاتصلتُ اتصالًا واحدًا، وفي المساء خرج من الحمّام يصرخ: \"أرجوكم، لا تفعلوا هذا!",
+     "warnings": [
+      "длина текста FB 363 слов (исходник 442, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1167,
+     "wp_media_id": 1164,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1718-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido vendió mi coche para que \"caminara más y adelgazara\": hice una sola llamada y esa noche salió corriendo de la ducha, gritando \"¡No, por favor!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1165,
+     "wp_media_id": 1164,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1718-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari a vendu ma voiture pour que je « marche plus et maigrisse enfin » – j'ai passé un seul appel, et le soir même, il est sorti en courant de la douche, terrifié",
+     "warnings": [
+      "длина текста FB 521 слов (исходник 442, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1754,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul i-a vândut mașina ca să slăbească, dar un singur telefon l-a făcut să iasă țipând din duș",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1166,
+     "wp_media_id": 1164,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1718-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T17:18:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939674413_1733712644814094_7642385802795556855_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=os-SGVZrc2cQ7kNvwGHEqxZ&_nc_oc=AdqCRQD2rR-B4YFQW76I88bOTZ7yjKrdgRxvob07Es2CXkueSfBfZCkjDQhc1m4KtOw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ZrkvRK9ztg5J3b0L5Lmjpg&_nc_tpa=Q5bMBQIyCDTJBQn_fZ5_wwoPucHkxLYmj_x5RRWi_Y-EC20QR6MwMLu3rm92mpF11lZVeKbKLy1d0hUyUg&oh=00_AQV6Yb8z4MGJSEeiLtDnPSWkVOu4iQRRdAH3mRCdzS3NeQ&oe=6B15FDBC",
@@ -28444,7 +28562,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261202-1718-fr.jpg"
    },
    "source_key": "post:100045261260562_1733800031472022",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -28996,7 +29114,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-02 17:18",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
