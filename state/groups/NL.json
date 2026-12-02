@@ -104,6 +104,7 @@
   "8e60f1d51f6525b3c27e": "2026-11-26T22:31:17+00:00",
   "8ec979960001054d4223": "2026-11-20T19:26:18+00:00",
   "8ed7a3168cf1d9a5d78a": "2026-11-24T09:25:06+00:00",
+  "8f2a7b5fbf085324398e": "2026-12-02T23:37:11+00:00",
   "8f5ac8603b19906c5109": "2026-11-28T17:29:21+00:00",
   "8fb663d9a2d916daa327": "2026-11-21T14:13:09+00:00",
   "982f25e943c52dfff96b": "2026-11-29T23:49:27+00:00",
@@ -134,6 +135,7 @@
   "c745d1c3b1645febfcde": "2026-11-24T16:41:51+00:00",
   "c781fc188aef314962b8": "2026-11-29T17:55:56+00:00",
   "cda4a9c0ba0b01ac967a": "2026-11-19T17:35:36+00:00",
+  "ce9e8c4fb84a1b3faa01": "2026-12-02T23:37:11+00:00",
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
   "d0e868f744c502100d70": "2026-11-20T14:41:24+00:00",
@@ -147,6 +149,7 @@
   "e3c72a4c770a4d792577": "2026-11-26T22:17:44+00:00",
   "e8013580c18c12f39749": "2026-11-26T13:38:41+00:00",
   "e8d7e9461145de9a9d0d": "2026-11-29T17:55:56+00:00",
+  "eb1c6e3a859c1066c58c": "2026-12-02T23:37:11+00:00",
   "ecaa110bf53ef0673dfe": "2026-11-25T18:00:41+00:00",
   "ecd7a0840dd1ae067df4": "2026-11-18T22:49:31+00:00",
   "ed78542845995b27b5da": "2026-12-02T13:20:03+00:00",
@@ -21976,7 +21979,96 @@
    "status": "missed"
   },
   "2026-12-03 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Du gehörst nicht mehr zur Familie“, fauchte die Schwiegermutter – doch dann las der Notar den Umschlag vor, den der Schwiegervater hinterlassen hatte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1793,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze verdient niet eens een stoel!” riep ze, tot de advocaat een envelop opende met één datum erop: 7 mei",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1792,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ao sair do cartório, ela viu o ex-marido empalidecer quando a sogra exigiu a casa herdada — até que um envelope deixado pelo sogro revelou o que aconteceu em 7 de maio",
+     "warnings": [
+      "длина текста FB 682 слов (исходник 845, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1193,
+     "wp_media_id": 1192,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934639116_1733553618163330_4451933023749182045_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VKwVWM1ZvysQ7kNvwFUuut8&_nc_oc=AdoVazqnPfXaYfTs1Yo10CxbJzChDTsNsqcR6_-qW0L3-mstnzklE3QzYzx7gnXIkss&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=inKM8sGpyTtgw8-HOeSRXw&_nc_tpa=Q5bMBQKw3VbJIkiFkRoaj1G5XlVT2H_Fvj58yIQ0XzHAMzyGUq5RSWxadHb0aHqrTsdu3Z1p8hTig3qoiw&oh=00_AQVMK9TTIrpzlc0k6ZMug21J0ZwG9UCec-MTA9N_pagV7g&oe=6B167496",
@@ -21988,7 +22080,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1200-nl.jpg"
    },
    "source_key": "post:100045261260562_1733553664829992",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22888,7 +22980,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1734077988110893": {
    "fingerprint": "921f8f4d71da86f1f27e",
