@@ -28560,12 +28560,14 @@
       },
       "108179625709617": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "985388767987640_1033056263182819",
        "error": null,
        "last_attempt": "2026-12-02T17:37:04+04:00",
        "mode": "immediate",
        "photo_id": "985388747987642",
        "post_id": "108179625709617_985388767987640",
-       "status": "published"
+       "status": "done"
       },
       "1091526457386175": {
        "attempts": 0,
@@ -28573,12 +28575,14 @@
       },
       "1140011449205671": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127954699414883_1760666888913313",
        "error": null,
        "last_attempt": "2026-12-02T17:34:15+04:00",
        "mode": "immediate",
        "photo_id": "122127954675414883",
        "post_id": "1140011449205671_122127954699414883",
-       "status": "published"
+       "status": "done"
       },
       "116178644305635": {
        "attempts": 1,
@@ -28608,12 +28612,14 @@
       },
       "1167814833089350": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133097503421806_2239299766941090",
        "error": null,
        "last_attempt": "2026-12-02T17:36:52+04:00",
        "mode": "immediate",
        "photo_id": "122133097479421806",
        "post_id": "1167814833089350_122133097503421806",
-       "status": "published"
+       "status": "done"
       },
       "1169531609587518": {
        "attempts": 1,
@@ -28639,12 +28645,14 @@
       },
       "1183000514902787": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129842239415711_2359752411532436",
        "error": null,
        "last_attempt": "2026-12-02T17:33:41+04:00",
        "mode": "immediate",
        "photo_id": "122129842215415711",
        "post_id": "1183000514902787_122129842239415711",
-       "status": "published"
+       "status": "done"
       },
       "1189173560952218": {
        "attempts": 1,
@@ -28659,21 +28667,25 @@
       },
       "1212899855244235": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122154760989386419_2062757328015430",
        "error": null,
        "last_attempt": "2026-12-02T17:35:23+04:00",
        "mode": "immediate",
        "photo_id": "122154760965386419",
        "post_id": "1212899855244235_122154760989386419",
-       "status": "published"
+       "status": "done"
       },
       "1214112938461360": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134777803479426_1195630843421534",
        "error": null,
        "last_attempt": "2026-12-02T17:35:52+04:00",
        "mode": "immediate",
        "photo_id": "122134777779479426",
        "post_id": "1214112938461360_122134777803479426",
-       "status": "published"
+       "status": "done"
       },
       "1221370521061169": {
        "attempts": 0,
@@ -28681,12 +28693,14 @@
       },
       "1233750359822280": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122153363715421347_1171604259157395",
        "error": null,
        "last_attempt": "2026-12-02T17:36:33+04:00",
        "mode": "immediate",
        "photo_id": "122153363691421347",
        "post_id": "1233750359822280_122153363715421347",
-       "status": "published"
+       "status": "done"
       },
       "1234716479729330": {
        "attempts": 1,
@@ -28732,12 +28746,13 @@
       "1277107925482426": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122128474023420354_1486906393548628",
        "error": null,
        "last_attempt": "2026-12-02T17:33:08+04:00",
        "mode": "immediate",
        "photo_id": "122128473999420354",
        "post_id": "1277107925482426_122128474023420354",
-       "status": "published"
+       "status": "done"
       },
       "1285042228018768": {
        "attempts": 1,
@@ -28778,21 +28793,25 @@
       },
       "1343822765471049": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134873179420861_29696459906654618",
        "error": null,
        "last_attempt": "2026-12-02T17:36:15+04:00",
        "mode": "immediate",
        "photo_id": "122134873155420861",
        "post_id": "1343822765471049_122134873179420861",
-       "status": "published"
+       "status": "done"
       },
       "1373965575792725": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139965979471071_1155753227336046",
        "error": null,
        "last_attempt": "2026-12-02T17:34:49+04:00",
        "mode": "immediate",
        "photo_id": "122139965955471071",
        "post_id": "1373965575792725_122139965979471071",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mi marido vendió mi coche para que \"caminara más y adelgazara\": hice una sola llamada y esa noche salió corriendo de la ducha, gritando \"¡No, por favor!",
@@ -29042,7 +29061,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261202-1718-fr.jpg"
    },
    "source_key": "post:100045261260562_1733800031472022",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
