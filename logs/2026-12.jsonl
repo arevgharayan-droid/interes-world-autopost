@@ -1558,3 +1558,11 @@
 {"slot": "2026-12-02 20:00", "action": "wp_media", "id": 1764, "t": "2026-12-02T13:44:22+00:00", "group": "NL"}
 {"slot": "2026-12-02 20:00", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-02T13:44:38+00:00", "group": "EN2"}
 {"slot": "2026-12-02 20:00", "lang": "EN", "action": "wp_post", "id": 1765, "status": "future", "t": "2026-12-02T13:44:39+00:00", "group": "EN2"}
+{"slot": "2026-12-02 20:00", "lang": "EN", "page": "233545296514172", "action": "fb_schedule", "photo_id": "122339577722241259", "post_id": "233545296514172_122339577752241259", "t": "2026-12-02T13:44:44+00:00", "group": "EN2"}
+{"slot": "2026-12-02 20:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-02T13:44:49+00:00", "group": "IT"}
+{"slot": "2026-12-02 20:00", "lang": "PL", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 465 слов (исходник 577, цель ±10%)"], "t": "2026-12-02T13:44:49+00:00", "group": "IT"}
+{"slot": "2026-12-02 20:00", "lang": "CS", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 458 слов (исходник 577, цель ±10%)"], "t": "2026-12-02T13:44:49+00:00", "group": "IT"}
+{"slot": "2026-12-02 20:00", "lang": "EN", "page": "530022363528890", "action": "fb_schedule", "photo_id": "122177129966720509", "post_id": "530022363528890_122177129996720509", "t": "2026-12-02T13:44:49+00:00", "group": "EN2"}
+{"slot": "2026-12-02 20:00", "lang": "IT", "action": "wp_post", "id": 1766, "status": "future", "t": "2026-12-02T13:44:50+00:00", "group": "IT"}
+{"slot": "2026-12-02 20:00", "lang": "PL", "action": "wp_post", "id": 1767, "status": "future", "t": "2026-12-02T13:44:51+00:00", "group": "IT"}
+{"slot": "2026-12-02 20:00", "lang": "CS", "action": "wp_post", "id": 1768, "status": "future", "t": "2026-12-02T13:44:52+00:00", "group": "IT"}
