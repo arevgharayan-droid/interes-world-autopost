@@ -7,6 +7,7 @@
   "0765758a363af2b0a34f": "2026-11-19T19:58:26+00:00",
   "0a5586a49e89b0788e4a": "2026-11-26T22:24:24+00:00",
   "0a90e3bf34ef4ef06784": "2026-11-28T19:38:58+00:00",
+  "0cb461f2639312dd9b6d": "2026-12-02T09:08:37+00:00",
   "0d009ae684d85cb89093": "2026-11-29T17:23:12+00:00",
   "11c4950bb0dd19535fc6": "2026-11-30T17:32:54+00:00",
   "164d0de39787bdc82d8b": "2026-11-23T13:49:53+00:00",
@@ -20358,7 +20359,72 @@
   },
   "2026-12-02 13:07": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son Told Me to Wait Thirty Minutes and Eat the Leftovers at Easter, So I Packed Up the Entire Dinner and Drove Home",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1740,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T13:07:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/921769434_1578165444334467_7833767694250124755_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yScjU2BaJuAQ7kNvwH8Au8F&_nc_oc=Adps580SZNG-nWChlH8ksyeO7t0rX_8jnnYUDLX9R6qy3XZoz6xvYI-Na-2mVy3GPgE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CAnyMCEi50Xu7KZYPzW7Vw&_nc_tpa=Q5bMBQJs5x0rDxlb5owf1NoYdtCebYV0L45yC9hsyE7rukb-mjGUK8RhG6Bfh-23z6qlFMeRKAe5mO1BCA&oh=00_AQUoCdZOvY0gok6YwOG0hEvM6slAxjkR90uWktmQaqSp0w&oe=6B15B49A",
@@ -20370,7 +20436,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261202-1307-en.jpg"
    },
    "source_key": "post:100064230806326_1578398774311134",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21005,7 +21071,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-02 13:07",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1601632268663500": {
    "fingerprint": "e9fe174303ae5ce56ad7",
