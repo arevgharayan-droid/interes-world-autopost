@@ -18050,7 +18050,10 @@
      "generated": true,
      "pages": {},
      "title": "My Daughter-in-Law Told Me to Pay the $250 Steakhouse Bill and Leave After Her Mother Mocked My Home, So I Went Home and Opened My Laptop",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1753,
+     "wp_status": "publish"
     },
     "ES": {
      "pages": {},
@@ -18093,6 +18096,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-02T17:18:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/925941493_1578132834337728_8653332822110032488_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xwTe3EMZjKkQ7kNvwGmDhVk&_nc_oc=AdrZGvdE2CrOuH37Ljrs6eZ0FVLg7mE1mHzR8grpOwqo65BTFzgARnsJ1RTD9kFUcc0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=t283KadEE2buGJSuEII7Pw&_nc_tpa=Q5bMBQKyZbQnTX0492sjURGa74P7HZwJXMMLEVwO_Bu-ZmyAx-W2XvhOuyOCl82zjjjbANo9xIWV5DgxlQ&oh=00_AQW08nk4tCl9cIgBkS30duwgvGu1Q6FwqG3-5BzbKvPisw&oe=6B15E9B7",
@@ -18104,7 +18108,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261202-1718-en2.jpg"
    },
    "source_key": "post:100064230806326_1578134277670917",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18689,7 +18693,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-02 17:18",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1617429663750427": {
    "fingerprint": "ef26b25e58698ce9c3d0",
