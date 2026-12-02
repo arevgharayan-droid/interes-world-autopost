@@ -31698,7 +31698,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1008693642337213": {
+       "attempts": 1,
+       "last_attempt": "2026-12-02T17:19:53+04:00",
+       "mode": "immediate",
+       "status": "sending"
+      }
+     },
      "title": "Постойте у мусорных баков»: невеста указала брату жениха на место, а его ответ заставил всех замолчать",
      "warnings": [
       "длина текста FB 1018 слов (исходник 1294, цель ±10%)"
