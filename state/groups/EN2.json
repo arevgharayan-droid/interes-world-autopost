@@ -64,6 +64,7 @@
   "df40a41118945d1bb1cb": "2026-11-25T19:59:49+00:00",
   "e711ecc9ef2531709ac1": "2026-11-20T19:25:53+00:00",
   "ecd509b2d2a0875c3b1a": "2026-11-22T21:41:36+00:00",
+  "efbb2828e8408cc8e694": "2026-12-02T13:44:38+00:00",
   "f0de5defc38cddaebcd9": "2026-11-26T22:02:50+00:00",
   "f32f1a1f1f7181be17a2": "2026-11-25T22:45:46+00:00",
   "ffacd1de7cd4bc5cbe4c": "2026-12-02T13:19:15+00:00"
@@ -18333,7 +18334,72 @@
   },
   "2026-12-02 20:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son and His Wife Vanished With My $200,000 Life Savings, But They Never Imagined What Was Waiting for Them at the Miami Airport",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1765,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T20:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939704729_1578167687667576_7557773532573479942_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=W1q7BIu1_ssQ7kNvwH5k1ou&_nc_oc=AdqS2yiTa82aiUO7_CE95k1pqPexk7j1xGCbcqxbQEyhD0Hu6OoS48r8R63YUZozxdc&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=cga6HUqSe3_6rkmZiVaLGA&_nc_tpa=Q5bMBQLYObSDmyeSVfY6XYxPffgAng1Dmt2iuPHrVCC4uER_I3ukPCkVqGCd_HSXJM7E0IUdguWVQ3M-vA&oh=00_AQWcR_oUg6tHImWxGr9c1WkDgK6pVnA-RV3IwG5Bwn3kPQ&oe=6B15F4FA",
@@ -18345,7 +18411,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261202-2000-en2.jpg"
    },
    "source_key": "post:100064230806326_1578441090973569",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18934,7 +19000,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-02 20:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1617429663750427": {
    "fingerprint": "ef26b25e58698ce9c3d0",
