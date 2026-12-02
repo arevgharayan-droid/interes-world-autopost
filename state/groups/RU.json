@@ -32116,7 +32116,10 @@
      "generated": true,
      "pages": {},
      "title": "Свекровь потребовала 100 тысяч из моей премии в 150 тысяч на дом для золовки, а муж сказал: «Или отдашь, или разводимся». Он не ждал, что я возьму телефон и наберу адвоката",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1175,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -32127,13 +32130,17 @@
      "warnings": [
       "длина текста FB 915 слов (исходник 1347, цель ±10%)",
       "длина статьи 566 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1176,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-02T20:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939769040_1733707178147974_6817264841324903904_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=O1HQNPCmzI0Q7kNvwGDZUql&_nc_oc=AdpnDCnAAWFN4AA18K00Di2ra0_-6FnUDzc01sH2xCimhyH--D8X-eX1oEH7EAohQBM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QkMEIVI36IXaODIvIsTn6A&_nc_tpa=Q5bMBQI8weB4gGnJUIGlw0xUnM-teOumkQ2sJmcDFhqvLaCW3AZYtqqOvx88t521-xISdb0AN6fcPxJB-A&oh=00_AQV6cC0BY2K5FrYtPldiTblKxgESHi4id2Fau9VuqLJAMQ&oe=6B160625",
@@ -32145,7 +32152,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-2000-ru.jpg"
    },
    "source_key": "post:100045261260562_1733872398131452",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32795,7 +32802,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-02 20:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
