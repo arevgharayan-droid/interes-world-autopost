@@ -28493,7 +28493,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1202025962997153": {
+       "attempts": 1,
+       "last_attempt": "2026-12-02T17:20:05+04:00",
+       "mode": "immediate",
+       "status": "sending"
+      }
+     },
      "title": "Mon mari a vendu ma voiture pour que je « marche plus et maigrisse enfin » – j'ai passé un seul appel, et le soir même, il est sorti en courant de la douche, terrifié",
      "warnings": [
       "длина текста FB 521 слов (исходник 442, цель ±10%)"
