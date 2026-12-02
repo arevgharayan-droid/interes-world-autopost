@@ -27905,12 +27905,14 @@
       },
       "108179625709617": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "985184434674740_1673658297544159",
        "error": null,
        "last_attempt": "2026-12-02T13:26:43+04:00",
        "mode": "immediate",
        "photo_id": "985184418008075",
        "post_id": "108179625709617_985184434674740",
-       "status": "published"
+       "status": "done"
       },
       "1091526457386175": {
        "attempts": 0,
@@ -27918,12 +27920,14 @@
       },
       "1140011449205671": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127930273414883_28706159199058769",
        "error": null,
        "last_attempt": "2026-12-02T13:23:53+04:00",
        "mode": "immediate",
        "photo_id": "122127930249414883",
        "post_id": "1140011449205671_122127930273414883",
-       "status": "published"
+       "status": "done"
       },
       "116178644305635": {
        "attempts": 1,
@@ -27953,12 +27957,14 @@
       },
       "1167814833089350": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133069861421806_2975145456185124",
        "error": null,
        "last_attempt": "2026-12-02T13:26:26+04:00",
        "mode": "immediate",
        "photo_id": "122133069837421806",
        "post_id": "1167814833089350_122133069861421806",
-       "status": "published"
+       "status": "done"
       },
       "1169531609587518": {
        "attempts": 1,
@@ -27984,12 +27990,14 @@
       },
       "1183000514902787": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129819175415711_2725870164530146",
        "error": null,
        "last_attempt": "2026-12-02T13:23:18+04:00",
        "mode": "immediate",
        "photo_id": "122129819151415711",
        "post_id": "1183000514902787_122129819175415711",
-       "status": "published"
+       "status": "done"
       },
       "1189173560952218": {
        "attempts": 1,
@@ -28004,21 +28012,25 @@
       },
       "1212899855244235": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122154715731386419_1183111610891925",
        "error": null,
        "last_attempt": "2026-12-02T13:24:56+04:00",
        "mode": "immediate",
        "photo_id": "122154715707386419",
        "post_id": "1212899855244235_122154715731386419",
-       "status": "published"
+       "status": "done"
       },
       "1214112938461360": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134726713479426_1038610069290865",
        "error": null,
        "last_attempt": "2026-12-02T13:25:20+04:00",
        "mode": "immediate",
        "photo_id": "122134726689479426",
        "post_id": "1214112938461360_122134726713479426",
-       "status": "published"
+       "status": "done"
       },
       "1221370521061169": {
        "attempts": 0,
@@ -28026,12 +28038,14 @@
       },
       "1233750359822280": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122153332353421347_1519698700115445",
        "error": null,
        "last_attempt": "2026-12-02T13:26:07+04:00",
        "mode": "immediate",
        "photo_id": "122153332329421347",
        "post_id": "1233750359822280_122153332353421347",
-       "status": "published"
+       "status": "done"
       },
       "1234716479729330": {
        "attempts": 1,
@@ -28124,21 +28138,25 @@
       },
       "1343822765471049": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134851441420861_29024890957212525",
        "error": null,
        "last_attempt": "2026-12-02T13:25:43+04:00",
        "mode": "immediate",
        "photo_id": "122134851417420861",
        "post_id": "1343822765471049_122134851441420861",
-       "status": "published"
+       "status": "done"
       },
       "1373965575792725": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139916185471071_1821073622446632",
        "error": null,
        "last_attempt": "2026-12-02T13:24:28+04:00",
        "mode": "immediate",
        "photo_id": "122139916161471071",
        "post_id": "1373965575792725_122139916185471071",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "El barbero me susurró que revisara detrás de la oreja de mi hijo, y veinte minutos después había dos patrullas frente a mi casa",
@@ -28386,7 +28404,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261202-1307-fr.jpg"
    },
    "source_key": "post:61585117295331_122157595503170576",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
