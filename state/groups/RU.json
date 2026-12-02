@@ -6,6 +6,7 @@
   "030221e7345a0804af40": "2026-11-22T21:54:31+00:00",
   "03e362655081aa4b05fb": "2026-11-18T22:20:46+00:00",
   "04a813e50cbdb59fedc0": "2026-11-21T10:17:55+00:00",
+  "05644b60b8cca7a1c9cb": "2026-12-02T23:36:51+00:00",
   "0633744efb5489118525": "2026-11-25T14:02:26+00:00",
   "07f9bfe61a5282a51065": "2026-11-24T12:29:27+00:00",
   "0976f65d7d6bcc7f86c3": "2026-11-21T22:45:41+00:00",
@@ -17,6 +18,7 @@
   "12f0d618a8f66f676e60": "2026-11-29T17:55:54+00:00",
   "13a340f5c6e650d35e88": "2026-11-19T17:35:44+00:00",
   "14750265f4a28b96a59d": "2026-12-01T00:03:41+00:00",
+  "1550b9499f7f1d50140b": "2026-12-02T23:36:51+00:00",
   "15f320646a73dc91c30c": "2026-11-30T00:38:05+00:00",
   "16a40eb5e28e6cd1c606": "2026-11-19T22:01:08+00:00",
   "183f7d3173d6a49d1ef1": "2026-12-01T12:46:59+00:00",
@@ -31479,7 +31481,83 @@
    "status": "missed"
   },
   "2026-12-03 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я двадцать два года растил трёх племянниц, но когда одна из них вернулась к микрофону, мой брат побледнел",
+     "warnings": [
+      "длина текста FB 504 слов (исходник 684, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1186,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Üç Yeğenimi Yirmi İki Yıl Büyüttüm, Ama Biri Mikrofona Geri Döndüğünde Kardeşimin Yüzü Bembeyaz Oldu",
+     "warnings": [
+      "длина текста FB 451 слов (исходник 684, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1187,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936628962_1469590725301795_514284362813610560_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k-sbdYUiE0cQ7kNvwGYxu8T&_nc_oc=Adpt8Y9ghhThglVz4vNigywdNVGEjwXwi0HLK3vsQ14A9P0eWhizXundR2rR0Wz0C4M&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=kdWUTOaw6oQsTXrSadLzYA&_nc_tpa=Q5bMBQJdGvJ9atPPtqlmerQlsM4RTvPsakFptelodi66M99Iw0GwpWdYw2KdyvVVj0YAab17dR1EgJEl9w&oh=00_AQVEkbb0dDiFeUMyv2spw8Mx-XUduYY52GkWCG9N5KrT-w&oe=6B16649D",
@@ -31491,7 +31569,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1200-ru.jpg"
    },
    "source_key": "post:100067526447776_1469797791947755",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32481,7 +32559,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-03 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
