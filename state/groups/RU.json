@@ -13,7 +13,6 @@
   "0a8a4ac1cc522c55bc9f": "2026-11-23T13:49:42+00:00",
   "0e2e73caa3abd8781b88": "2026-11-24T12:29:27+00:00",
   "102b17db958240009886": "2026-11-27T21:19:36+00:00",
-  "120fae17c366708f1b15": "2026-11-18T08:52:36+00:00",
   "12ecfa4926d7c6b5b5e1": "2026-11-25T22:46:35+00:00",
   "12f0d618a8f66f676e60": "2026-11-29T17:55:54+00:00",
   "13a340f5c6e650d35e88": "2026-11-19T17:35:44+00:00",
@@ -87,12 +86,10 @@
   "6558b42ac1ce244af5a3": "2026-11-26T22:22:32+00:00",
   "6930e2842da0d20b09ee": "2026-11-27T18:38:41+00:00",
   "6c8994add1062ece1942": "2026-11-21T14:13:00+00:00",
-  "6ee61e09ced70eabbe1b": "2026-11-18T08:52:36+00:00",
   "6f110cc1d53cc9a4f096": "2026-11-19T08:31:53+00:00",
   "70848b778b95700cfa76": "2026-11-26T16:25:43+00:00",
   "72f76b7b820e96c8b960": "2026-11-22T21:17:23+00:00",
   "7339795cbd24430bf250": "2026-11-22T21:17:23+00:00",
-  "73d864bb7b93d90f8cd1": "2026-11-18T08:52:36+00:00",
   "73f636ed859748dbb935": "2026-11-30T17:33:15+00:00",
   "76e6b04d54d754094e2a": "2026-11-21T14:13:00+00:00",
   "7845b9e89cef8e0790f5": "2026-11-25T11:44:31+00:00",
@@ -200,7 +197,6 @@
   "1003672546173662_122115170504602036": "2026-11-30T19:43:10+00:00",
   "1003672546173662_122115180482602036": "2026-12-01T08:36:29+00:00",
   "1003672546173662_122115181220602036": "2026-12-01T00:14:12+00:00",
-  "1008693642337213_122118634952640467": "2026-11-18T08:53:08+00:00",
   "1008693642337213_122118654404640467": "2026-11-18T15:25:14+00:00",
   "1008693642337213_122118662606640467": "2026-11-18T18:30:26+00:00",
   "1008693642337213_122118674870640467": "2026-11-18T22:21:07+00:00",
@@ -2397,7 +2393,6 @@
   "122118450765471857": "2026-11-18T15:38:49+00:00",
   "122118544803471857": "2026-11-18T18:39:43+00:00",
   "122118602073471857": "2026-11-18T22:28:39+00:00",
-  "122118634928640467": "2026-11-18T08:53:08+00:00",
   "122118654380640467": "2026-11-18T15:25:14+00:00",
   "122118662582640467": "2026-11-18T18:30:26+00:00",
   "122118674846640467": "2026-11-18T22:21:07+00:00",
@@ -3365,7 +3360,6 @@
   "122135726961300832": "2026-11-19T20:01:38+00:00",
   "122135733273300832": "2026-11-19T22:03:50+00:00",
   "122135941647311273": "2026-11-18T08:56:31+00:00",
-  "122135961722733774": "2026-11-18T08:53:47+00:00",
   "122135975187311273": "2026-11-18T15:28:07+00:00",
   "122135988789311273": "2026-11-18T18:32:25+00:00",
   "122135997662733774": "2026-11-18T15:25:48+00:00",
@@ -3945,7 +3939,6 @@
   "1767594022042773": "2026-12-01T00:13:04+00:00",
   "1768205575314951": "2026-12-01T12:49:07+00:00",
   "1768526665282842": "2026-12-01T17:44:00+00:00",
-  "988042774402200_122135961746733774": "2026-11-18T08:53:47+00:00",
   "988042774402200_122135997686733774": "2026-11-18T15:25:48+00:00",
   "988042774402200_122136010964733774": "2026-11-18T18:30:51+00:00",
   "988042774402200_122136032354733774": "2026-11-18T22:21:33+00:00",
@@ -4011,439 +4004,6 @@
   "988042774402200_122137547834733774": "2026-12-01T00:04:32+00:00"
  },
  "slots": {
-  "2026-11-18 12:50": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1138572272664180": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129170131306316_1091520027194577",
-       "comment_variant": "только «ЧАСТЬ 3» и ссылка",
-       "error": null,
-       "last_attempt": "2026-11-18T13:08:56+04:00",
-       "mode": "immediate",
-       "photo_id": "122129170107306316",
-       "post_id": "1138572272664180_122129170131306316",
-       "status": "done"
-      },
-      "1338630212673029": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122118358707471857_1759376475617168",
-       "comment_variant": "только «ЧАСТЬ 3» и ссылка",
-       "error": null,
-       "last_attempt": "2026-11-18T13:08:38+04:00",
-       "mode": "immediate",
-       "photo_id": "122118358683471857",
-       "post_id": "1338630212673029_122118358707471857",
-       "status": "done"
-      },
-      "1448441201677530": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121340569505599_1635703248039054",
-       "comment_variant": "только «ЧАСТЬ 3» и ссылка",
-       "error": null,
-       "last_attempt": "2026-11-18T13:08:22+04:00",
-       "mode": "immediate",
-       "photo_id": "122121340545505599",
-       "post_id": "1448441201677530_122121340569505599",
-       "status": "done"
-      }
-     },
-     "title": "O namorado da minha mãe chamou soldados para me ensinar disciplina e me mandou ficar na cozinha, mas quando entrei na sala de farda, ele ficou pálido",
-     "warnings": [
-      "часть 2: 570 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 348,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1008693642337213": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122118634952640467_4605424166445499",
-       "error": null,
-       "last_attempt": "2026-11-18T12:53:04+04:00",
-       "mode": "immediate",
-       "photo_id": "122118634928640467",
-       "post_id": "1008693642337213_122118634952640467",
-       "status": "done"
-      },
-      "1018759874664543": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120468121294825_1166762546019064",
-       "error": null,
-       "last_attempt": "2026-11-18T13:05:30+04:00",
-       "mode": "immediate",
-       "photo_id": "122120468097294825",
-       "post_id": "1018759874664543_122120468121294825",
-       "status": "done"
-      },
-      "1036597159544783": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119808804642087_29222921423983608",
-       "error": null,
-       "last_attempt": "2026-11-18T13:05:01+04:00",
-       "mode": "immediate",
-       "photo_id": "122119808780642087",
-       "post_id": "1036597159544783_122119808804642087",
-       "status": "done"
-      },
-      "1038143956055997": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122113180628600554_1773494967041443",
-       "error": null,
-       "last_attempt": "2026-11-18T12:59:11+04:00",
-       "mode": "immediate",
-       "photo_id": "122113180604600554",
-       "post_id": "1038143956055997_122113180628600554",
-       "status": "done"
-      },
-      "1042837395585806": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117501858623459_1135058809244887",
-       "error": null,
-       "last_attempt": "2026-11-18T12:57:51+04:00",
-       "mode": "immediate",
-       "photo_id": "122117501834623459",
-       "post_id": "1042837395585806_122117501858623459",
-       "status": "done"
-      },
-      "1051766924693580": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136941324733379_1125863213649206",
-       "error": null,
-       "last_attempt": "2026-11-18T12:59:51+04:00",
-       "mode": "immediate",
-       "photo_id": "122136941300733379",
-       "post_id": "1051766924693580_122136941324733379",
-       "status": "done"
-      },
-      "1066862079844179": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122112133580596942_1681177360063775",
-       "error": null,
-       "last_attempt": "2026-11-18T13:01:12+04:00",
-       "mode": "immediate",
-       "photo_id": "122112133556596942",
-       "post_id": "1066862079844179_122112133580596942",
-       "status": "done"
-      },
-      "1069814529551887": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127420777303687_1656068788977099",
-       "error": null,
-       "last_attempt": "2026-11-18T13:06:28+04:00",
-       "mode": "immediate",
-       "photo_id": "122127420753303687",
-       "post_id": "1069814529551887_122127420777303687",
-       "status": "done"
-      },
-      "1075346445663696": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122143595870775004_2048984592726489",
-       "error": null,
-       "last_attempt": "2026-11-18T13:05:59+04:00",
-       "mode": "immediate",
-       "photo_id": "122143595846775004",
-       "post_id": "1075346445663696_122143595870775004",
-       "status": "done"
-      },
-      "1075712068960532": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119146644628634_2120185521941171",
-       "error": null,
-       "last_attempt": "2026-11-18T13:03:12+04:00",
-       "mode": "immediate",
-       "photo_id": "122119146620628634",
-       "post_id": "1075712068960532_122119146644628634",
-       "status": "done"
-      },
-      "1084212424777390": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135504121300832_1106120815759472",
-       "error": null,
-       "last_attempt": "2026-11-18T12:55:05+04:00",
-       "mode": "immediate",
-       "photo_id": "122135504097300832",
-       "post_id": "1084212424777390_122135504121300832",
-       "status": "done"
-      },
-      "1092061600653020": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122111819624588206_1673442027808860",
-       "error": null,
-       "last_attempt": "2026-11-18T12:58:33+04:00",
-       "mode": "immediate",
-       "photo_id": "122111819600588206",
-       "post_id": "1092061600653020_122111819624588206",
-       "status": "done"
-      },
-      "1097710383424105": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117111444343996_1465601822374192",
-       "error": null,
-       "last_attempt": "2026-11-18T13:04:27+04:00",
-       "mode": "immediate",
-       "photo_id": "122117111420343996",
-       "post_id": "1097710383424105_122117111444343996",
-       "status": "done"
-      },
-      "1098718609991464": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122123567211297368_2288194058425467",
-       "error": null,
-       "last_attempt": "2026-11-18T13:03:52+04:00",
-       "mode": "immediate",
-       "photo_id": "122123567181297368",
-       "post_id": "1098718609991464_122123567211297368",
-       "status": "done"
-      },
-      "1113548795169055": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141946134773833_3481942261992376",
-       "error": null,
-       "last_attempt": "2026-11-18T12:55:45+04:00",
-       "mode": "immediate",
-       "photo_id": "122141946110773833",
-       "post_id": "1113548795169055_122141946134773833",
-       "status": "done"
-      },
-      "1117846738074068": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135941671311273_4225630850902955",
-       "error": null,
-       "last_attempt": "2026-11-18T12:56:27+04:00",
-       "mode": "immediate",
-       "photo_id": "122135941647311273",
-       "post_id": "1117846738074068_122135941671311273",
-       "status": "done"
-      },
-      "1118090254718709": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122103766208556634_1545801664234964",
-       "error": null,
-       "last_attempt": "2026-11-18T13:01:52+04:00",
-       "mode": "immediate",
-       "photo_id": "122103766178556634",
-       "post_id": "1118090254718709_122103766208556634",
-       "status": "done"
-      },
-      "1125468037313193": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120030229295429_2581634585684051",
-       "error": null,
-       "last_attempt": "2026-11-18T12:57:09+04:00",
-       "mode": "immediate",
-       "photo_id": "122120030205295429",
-       "post_id": "1125468037313193_122120030229295429",
-       "status": "done"
-      },
-      "1125676667286378": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140805702737651_2059502411215206",
-       "error": null,
-       "last_attempt": "2026-11-18T12:54:24+04:00",
-       "mode": "immediate",
-       "photo_id": "122140805678737651",
-       "post_id": "1125676667286378_122140805702737651",
-       "status": "done"
-      },
-      "1146158698570676": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130015345300293_4473871262925590",
-       "error": null,
-       "last_attempt": "2026-11-18T13:00:31+04:00",
-       "mode": "immediate",
-       "photo_id": "122130015309300293",
-       "post_id": "1146158698570676_122130015345300293",
-       "status": "done"
-      },
-      "1167733113080371": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130363435307779_1222824693533603",
-       "error": null,
-       "last_attempt": "2026-11-18T13:02:31+04:00",
-       "mode": "immediate",
-       "photo_id": "122130363411307779",
-       "post_id": "1167733113080371_122130363435307779",
-       "status": "done"
-      },
-      "988042774402200": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135961746733774_1156187473729543",
-       "error": null,
-       "last_attempt": "2026-11-18T12:53:43+04:00",
-       "mode": "immediate",
-       "photo_id": "122135961722733774",
-       "post_id": "988042774402200_122135961746733774",
-       "status": "done"
-      }
-     },
-     "title": "Мамин сожитель позвал солдат «научить меня дисциплине» и велел сидеть на кухне, но когда я вышла к гостям в парадной форме, он побелел как мел",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 346,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "TR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1083701291497481": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124755319304633_2211757329738051",
-       "error": null,
-       "last_attempt": "2026-11-18T13:07:47+04:00",
-       "mode": "immediate",
-       "photo_id": "122124755295304633",
-       "post_id": "1083701291497481_122124755319304633",
-       "status": "done"
-      },
-      "1129620776897151": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128067649311884_1871969743979004",
-       "error": null,
-       "last_attempt": "2026-11-18T13:06:58+04:00",
-       "mode": "immediate",
-       "photo_id": "122128067625311884",
-       "post_id": "1129620776897151_122128067649311884",
-       "status": "done"
-      },
-      "1164575726728296": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127292713307134_1453764420259730",
-       "error": null,
-       "last_attempt": "2026-11-18T13:07:25+04:00",
-       "mode": "immediate",
-       "photo_id": "122127292689307134",
-       "post_id": "1164575726728296_122127292713307134",
-       "status": "done"
-      },
-      "1180583925128715": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122123823567305562_1910126003307865",
-       "error": null,
-       "last_attempt": "2026-11-18T13:08:05+04:00",
-       "mode": "immediate",
-       "photo_id": "122123823543305562",
-       "post_id": "1180583925128715_122123823567305562",
-       "status": "done"
-      }
-     },
-     "title": "Annemin sevgilisi bana ders vermesi için askerleri eve çağırıp beni mutfağa kapattı, ama üniformamla salona girince içlerinden biri bağırdı ve adamın yüzü bembeyaz oldu",
-     "warnings": [
-      "часть 3: 413 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 347,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-18T12:50:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/907625594_122236016954328214_2815088464015217841_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Xg1MylOqJNgQ7kNvwHu20ms&_nc_oc=AdpdrlfJoGYjsq376ujys0-VeEp7W_nqksEwbaN33KMcJJpuR7UNm19QZRB5BdgD58o&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aGhmlI6m2ikSsvPc0bp3fg&_nc_tpa=Q5bMBQKVUxWGp3vTLf4n7EjiznIwX_BU_JxC3aSO1atDH8JaIvK969fo87EBtMkJ2irrlRdu6UNcIurwaw&oh=00_AQSQtqY18DROTwKch53NNqTLCzgtBWScpvzKQu2GIWPIvw&oe=6B03375B",
-    "link": "https://www.facebook.com/share/p/19gsK2Sgfn/",
-    "origin": "manual",
-    "page_id": "61559846438723",
-    "text": "My mother’s boyfriend invited a group of soldiers to our house to “teach me discipline,” then ordered me to stay in the kitchen because he didn’t want me embarrassing him in front of “real military men.” I let him talk. But when I walked back into the living room in my Army dress uniform, one of the soldiers snapped to his feet and shouted, “ATTENTION!” And Wendell Pruitt turned white as a ghost.\nPART 1\nMy name is Josephine Calloway. I am a major in the United States Army.\nI’m thirty-one years old, an active-duty military intelligence officer, and at that moment I was on temporary assignment in Georgia, on work I couldn’t discuss with civilians.\nWendell Pruitt knew none of that.\nAccording to him, I was a directionless disappointment, a woman who had reached thirty-one without building a real career.\nFor my first two days in my mother’s house in Columbus, I let him go on believing it.\nOn Saturday morning, I came downstairs and found Wendell in the kitchen with a coffee cup in one hand and the other planted on his hip.\n“It’s eight o’clock,” he said, without even looking at me.\nI opened the cabinet where Mom had kept the mugs since I was twelve.\n“It’s Saturday.”\nHe turned.\n“In this house, everybody is up before seven.”\nI nearly laughed.\nMy father and mother had bought that house twenty-six years earlier. Wendell had lived there less than a year.\n“I’m in charge here, and I expect discipline,” he added.\nJust then my mother walked in.\n“Good morning, honey.”\nShe looked at me, then at Wendell.\nFor a moment, something crossed her face.\nFear. Caution.\nThat worried me far more than Wendell’s arrogance.\nMy mother, Ruth, was a woman who sang while she made pancakes, slammed doors when she was angry, and had once run a contractor off the property for speaking to her with contempt.\nNow she moved carefully around Wendell.\nHe pointed his mug at me.\n“Your mother tells me you’re between jobs.”\n“Something like that.”\n“She’s worried about you.”\nMom frowned at once.\n“I never said...”\n“Somebody has to tell her the truth,” Wendell cut in. “At thirty-one, you should know what to do with your life.”\nI could have ended the conversation right there.\nI could have told him my rank. Shown him my military ID. Watched his face change.\nInstead, I added a little cream to my coffee.\n“What would you recommend?”\nHis shoulders relaxed.\n“Discipline. Responsibility. A real career. When I was in the Army, nobody wasted time trying to figure out who they were.”\nThere it was.\nHis favorite subject.\nWendell claimed to have spent decades in uniform. He said he had commanded soldiers overseas, run logistics operations in combat zones, and retired as a command sergeant major.\nHe even owned three ball caps with the title stitched across the front.\nCOMMAND SERGEANT MAJOR, U.S. ARMY, RETIRED.\nOne hung by the back door like a trophy.\nWendell loved that cap almost as much as he loved lecturing about what the service had taught him.\nDiscipline.\nHonor.\nLeadership.\nAnd, of course, according to him, I had none of those.\nThat afternoon he announced he had invited several “real soldiers” to dinner.\n“Maybe they can teach you something,” he said.\nThen, with a smug smile:\n“And stay in the kitchen until I call you. I don’t want you embarrassing me.”\nI looked at him.\nThen I looked at my mother.\nAnd something inside me went completely still.\nBecause Wendell Pruitt had spent months building his whole authority on one enormous lie.\nHe had never been a command sergeant major.\nIn fact, he had never served in the military the way he claimed.\nAnd the soldiers he’d invited to impress?\nAt least one of them already knew exactly who I was.\nPart 2 is already in the first comment 😉 Type “POWER” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 345,
-    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/11/interes-20261118-1250-ru.jpg"
-   },
-   "source_key": "post:61559846438723_122236091870328214",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://peakproductions.co",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-18 15:00": {
    "langs": {},
    "slot_iso": "2026-11-18T15:00:00+04:00",
