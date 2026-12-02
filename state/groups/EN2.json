@@ -35,6 +35,7 @@
   "6dd8b62e4caf1f14abce": "2026-11-29T23:57:26+00:00",
   "7166e5b0a6ebd9a32ff9": "2026-11-29T17:55:47+00:00",
   "74ab785575ee6e14f3bd": "2026-11-24T16:41:49+00:00",
+  "74ef1140e1fac2b8b493": "2026-12-02T23:55:37+00:00",
   "754024bf3c63e7110705": "2026-11-19T10:26:31+00:00",
   "760b03a1e5433af18d04": "2026-11-18T22:19:57+00:00",
   "77a2675a36b36f452fea": "2026-12-02T09:08:30+00:00",
@@ -18657,7 +18658,72 @@
   },
   "2026-12-03 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The Police Called at 3:17 a.m. to Say My Husband Was Dead, but He Was Asleep Right Next to Me",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1804,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935907316_1622255456601181_1559372358158904799_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=upsF7equKFQQ7kNvwGcu3Xz&_nc_oc=Adqf6BuOmpgC3xmCI07nfsQfHc63B1oxPVl0KNJgU6XWDmQUXShktzcTLsEDmhcrZ_E&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=2MO80d5IHX_K6x27vtz3mg&_nc_tpa=Q5bMBQLeRoeyFBQwBy1zNLSZHrrHABBNCREKQCRV92R7tQh8_FKSNSFzPMGFmk4gAy6rqY5ALTNnDN0Ghw&oh=00_AQWcqYnYkCq9zyjuaH_EY_LIBARBfdXizWhVCqiTtSuI3g&oe=6B1696EC",
@@ -18669,7 +18735,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1700-en2.jpg"
    },
    "source_key": "post:100064502274900_1622574323235961",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19286,7 +19352,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-03 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1622693116557415": {
    "fingerprint": "d0d28db750636a43347c",
