@@ -1,1 +1,1 @@
-{"id":"skip-0212-1307-a4","cmd":"skip-pages","args":{"slots":["2026-12-02 13:07"],"statuses":["new"]}}
+{"id":"now-0212-1718","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-02 18:00"}},{"cmd":"start-now","args":{}}]}}
