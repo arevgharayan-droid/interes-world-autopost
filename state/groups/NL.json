@@ -21564,21 +21564,25 @@
       },
       "1284638831394976": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128008843430459_1816584689618160",
        "error": null,
        "last_attempt": "2026-12-02T13:16:43+04:00",
        "mode": "immediate",
        "photo_id": "122128008819430459",
        "post_id": "1284638831394976_122128008843430459",
-       "status": "published"
+       "status": "done"
       },
       "1343243972194882": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135459715427348_1489543969958681",
        "error": null,
        "last_attempt": "2026-12-02T13:16:06+04:00",
        "mode": "immediate",
        "photo_id": "122135459691427348",
        "post_id": "1343243972194882_122135459715427348",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Nach 45 Jahren heiratete ich meine Jugendliebe am Krankenbett – doch nach ihrem Tod flüsterte ihr Sohn: „Du kennst nicht die ganze Wahrheit über Mama",
@@ -21733,6 +21737,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 1160,
+     "wp_live": true,
      "wp_media_id": 1159,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261202-1307-nl.jpg",
      "wp_site": {
