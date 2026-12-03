@@ -108,6 +108,7 @@
   "90819c71275bd38dea2e": "2026-11-19T19:59:16+00:00",
   "9109a64e2d8aaba5687a": "2026-11-26T16:25:43+00:00",
   "936ca69d5c4f8a9e5957": "2026-11-22T14:04:32+00:00",
+  "9523321af3dc29439788": "2026-12-03T20:01:41+00:00",
   "96a186a8c3e24bca49c3": "2026-11-28T13:39:19+00:00",
   "98a1e64a21d55c08a5c3": "2026-11-25T09:44:23+00:00",
   "98f2b66ca43852fa1305": "2026-11-24T12:29:27+00:00",
@@ -161,6 +162,7 @@
   "f4fc42d5903ec1aaf16d": "2026-12-03T00:31:42+00:00",
   "f9a41304668fd24ea416": "2026-11-28T17:29:28+00:00",
   "fa92b93aa379472a4605": "2026-11-30T00:07:00+00:00",
+  "fb32f06db2ef23695b9f": "2026-12-03T20:01:41+00:00",
   "fbf35e45f717f66de3f1": "2026-11-30T00:07:00+00:00",
   "fce71eb87e3059b51d18": "2026-11-24T16:42:26+00:00",
   "fd001cca1ab813e243a7": "2026-11-24T16:42:26+00:00",
@@ -32303,7 +32305,81 @@
    "status": "cancelled"
   },
   "2026-12-04 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж бросил меня с трёхнедельным сыном, а через 18 лет приехал на выпускной на «Порше» и заявил: «Дальше я сам». Он не знал, что лежит в папке у Мэттью",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1272,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam yeni doğmuş oğlumuzla beni bırakıp gitti, 18 yıl sonra mezuniyette Porsche'siyle çıkageldi ama oğlumun dosyasındaki kâğıt o gülümsemeyi sildi",
+     "warnings": [
+      "длина текста FB 445 слов (исходник 603, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1273,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/935782410_122142019256778778_180288894892107918_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=A4DSb_yQmYMQ7kNvwHa4qUC&_nc_oc=Adoih4C_I3dOyE-PrpFCacIgq1w_wV89Id8xhgNKj8dyL9IW2HxGN9Jd9VcPGsQFAI4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=BUyqGDA9xZGoXn7jkCNjYA&_nc_tpa=Q5bMBQJLYcjdxtTIMw94SymJZD9ucwnAWwFb8S5wXjKGcnzaq9eru7qyLgNhBDU7J1t4evtp4KejbZPC9g&oh=00_AQVSr22VndHOF7qXViACTSNL6ZQ-sNWlsAn2TJwRg1-Jpw&oe=6B178898",
@@ -32315,7 +32391,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1200-ru.jpg"
    },
    "source_key": "post:61573363363721_122142019334778778",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33528,7 +33604,7 @@
    "origin": "manual",
    "page_id": "61573363363721",
    "slot": "2026-12-04 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574270220252_122137345892809007": {
    "fingerprint": "0143d65d9c5e6d4d21d0",
