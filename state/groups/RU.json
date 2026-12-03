@@ -54,6 +54,7 @@
   "3e5bb4cb60a31e85b118": "2026-11-25T18:00:40+00:00",
   "3e83923833a626dca498": "2026-11-30T00:38:05+00:00",
   "403fa12e75cac8996efe": "2026-11-30T20:08:58+00:00",
+  "409cf624760d81b6f48e": "2026-12-03T21:01:10+00:00",
   "40da2af78d7bd2522e68": "2026-11-29T11:15:08+00:00",
   "413ee10ec063d906ee37": "2026-11-27T22:16:38+00:00",
   "418a807c55a21247717d": "2026-11-22T21:36:39+00:00",
@@ -136,6 +137,7 @@
   "bd79d7f5837e5c310fd3": "2026-11-22T21:54:31+00:00",
   "c002b9f1667057394388": "2026-11-21T19:44:41+00:00",
   "c10c30cd53689834d2f0": "2026-11-21T17:03:58+00:00",
+  "c10f08fdb2817e0d1dc5": "2026-12-03T21:01:10+00:00",
   "c24d2247a48deeca4338": "2026-11-22T16:32:00+00:00",
   "c4bf2a7e80dcf4ab072a": "2026-11-26T22:03:22+00:00",
   "c5023d43fc888fbe6bfd": "2026-12-01T17:39:22+00:00",
@@ -33740,7 +33742,81 @@
   },
   "2026-12-04 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Десять лет я растил шестерых детей пропавшей невесты, пока её старший сын не сказал мне: папа, ты должен знать правду о маме",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1301,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ölen nişanlımın altı çocuğunu büyütmek için her şeyimi feda ettim, on yıl sonra en büyükleri \"Baba, annem hakkındaki gerçeği öğrenmeyi hak ediyorsun\" dedi",
+     "warnings": [
+      "длина текста FB 288 слов (исходник 371, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1302,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/939720480_1735434077975284_7032178900685561564_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gYEdwZJS2FoQ7kNvwE815sW&_nc_oc=AdqLTuxkNcZHcGbdOMVdYhBSuQnytBJkbvA9V_0k4wczjp7KWiE_0kTuc6oiT4X9c9w&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Cuk4AtMal6u7bms49WSw6w&_nc_tpa=Q5bMBQLR0STif8BQEawWOQJfnEtZWv92kF0jVo88wKCyx2okPVzTwVMx73CRyhHFLOlfFv4VzEEGjRD37A&oh=00_AQVxvyhF65oYsUgBwx6Lm4KNFG0w4CqBtWbtKyiDMEng_w&oe=6B17AE5C",
@@ -33752,7 +33828,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1735434977975194",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -34482,7 +34558,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
