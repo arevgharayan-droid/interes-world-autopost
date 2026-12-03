@@ -35290,10 +35290,10 @@
    }
   },
   "2026-12-04 23:30": {
+   "adhoc": true,
    "langs": {},
-   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-04T23:30:00+04:00",
-   "status": "cancelled"
+   "status": "new"
   },
   "2026-12-05 00:00": {
    "langs": {},
@@ -35823,13 +35823,13 @@
    "slot": "2026-12-02 13:07",
    "status": "used"
   },
-  "post:100045261260562_1734029641449061": {
+  "post:100045261260562_1734029641449061#2026-12-03 12:00": {
    "fingerprint": "6bb486c11f8897e96ea8",
    "link": "https://www.facebook.com/story.php?story_fbid=1734029641449061&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 12:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1734261284759230": {
    "fingerprint": "4f641e8928c39d33ccfb",
