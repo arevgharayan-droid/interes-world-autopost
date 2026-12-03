@@ -37,6 +37,7 @@
   "24c55b2e7e28c5a778c0": "2026-11-29T17:55:56+00:00",
   "25859e26b6e422f893cd": "2026-11-25T11:44:43+00:00",
   "25b78f14c93b0017d12c": "2026-11-20T22:46:03+00:00",
+  "261d0f3d13113f0d8298": "2026-12-03T21:06:45+00:00",
   "26accd7fcdfb1572f571": "2026-11-27T21:19:12+00:00",
   "27e58ec2ed5f9e95b22d": "2026-11-26T09:50:46+00:00",
   "29025ad4cd64e69611fe": "2026-11-27T22:16:26+00:00",
@@ -56,6 +57,7 @@
   "34711a6634d3a561ac27": "2026-11-26T09:50:46+00:00",
   "3533a55fa077da0c19af": "2026-11-20T19:26:18+00:00",
   "35e8b6ac263fe3966835": "2026-12-03T19:25:06+00:00",
+  "36a77bf001d220dc5c5e": "2026-12-03T21:06:45+00:00",
   "36f06768685fbf905768": "2026-11-19T19:58:54+00:00",
   "38c747862b5987573e5e": "2026-11-25T11:44:43+00:00",
   "3ae14c0c9e1edf830d58": "2026-11-26T09:50:46+00:00",
@@ -145,6 +147,7 @@
   "b224ddeeb5ca2e4482f7": "2026-11-27T18:38:12+00:00",
   "bc1a8f9edd9975cdd2d1": "2026-11-22T16:32:11+00:00",
   "bd8191a21b42e25aeadd": "2026-12-03T20:14:47+00:00",
+  "be72e904895a959c8f79": "2026-12-03T21:06:45+00:00",
   "bfdd698972aee504bb5f": "2026-11-27T22:16:26+00:00",
   "c036910f5671f8e0661e": "2026-11-22T21:56:46+00:00",
   "c0c5d9b728e06438afdd": "2026-12-03T20:41:24+00:00",
@@ -25001,9 +25004,112 @@
   },
   "2026-12-04 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ein verängstigter Junge flehte mich in der Notaufnahme an, ihn nicht mit nach Hause zu schicken – dann entdeckte ich das Muttermal meines vor sieben Jahren verlorenen Sohnes",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1963,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een doodsbang jongetje smeekte de spoedarts hem niet terug te sturen naar zijn nieuwe mama, en toen zag hij het geboortevlekje van zijn zoon die zeven jaar eerder was gestorven",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1962,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Um menino de 9 anos agarrou o jaleco deste médico no pronto-socorro e sussurrou que já o chamaram de Sammy, o nome do filho que ele enterrou há sete anos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1304,
+     "wp_media_id": 1303,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-2330-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T23:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/939650993_122154544053043653_1402673128518540683_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jw2Dwmz_ZvQQ7kNvwHlHy3d&_nc_oc=AdpO6mUsKC2aRWL9-hezU9U0y_AYRdTNuJy2_zELmNZ8J2vQ1MdP3OaAUbrf33q7Duk&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=vXzLYxiIjYF81dBz3lN_yg&_nc_tpa=Q5bMBQJNHkXn1S2Vhd79NlvRuNmaDYJ6ScKq6uDmfz9UbRRdqYcL8ZQG6huAn-tlXRWNruJb5q0OKvYK9Q&oh=00_AQXenqMd91zFt-yPMUmmr03Efqzq2PPuNsiK6i0oN30Pzg&oe=6B179EB2",
+    "link": "https://www.facebook.com/story.php?story_fbid=122154542505043653&id=61581309613138",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "A Frightened 9-Year-Old Boy Grabbed My White Coat in the Emergency Room and Begged, “Please Don't Let My New Mommy Take Me Home.” After 19 Years as an Emergency Doctor, My Hands Began to Tremble When I Discovered the Same Crescent-Shaped Birthmark and Wrist Scar as My Two-Year-Old Son, Whom I Had Lost Seven Years Earlier. I Showed Him an Old Photograph, and He Whispered, “Someone Used to Call Me Sammy.” Then He Revealed That Someone Had Been Paid to Hide the Truth About His Identity. Before I Could Respond, the Very Doctor Who Had Told Me My Son Was Gone Seven Years Ago Walked Through the Door Beside His Adoptive Mother…\nThe Little Boy in Room 307\n\nFor nineteen years, I had worked in emergency medicine, and although experience had taught me how to remain composed during circumstances that would overwhelm most people, it had never taught me how to stop being a father.\n\nMy name is Dr. Jonathan Mercer, and at forty-four, I was the senior emergency physician at a children's medical center in Philadelphia, Pennsylvania. My colleagues knew me as a dependable, somewhat reserved man who rarely took vacations, volunteered for difficult overnight shifts, and remembered the names of nearly every child who passed through our department.\n\nWhat most of them didn't know was that my dedication to medicine had grown out of a sorrow I had carried privately for seven years.\n\nBack then, my wife, Elizabeth, and I lived in Scottsdale, Arizona, in a modest but beautiful house with a lemon tree in the backyard, a covered patio where we drank coffee on Sunday mornings, and a little bedroom painted pale blue for our two-year-old son, Samuel.\n\nSamuel was the center of our world, a cheerful little boy with unruly brown hair, remarkable gray eyes, and an infectious laugh that could make even the most exhausting day seem worthwhile. He carried a stuffed green turtle everywhere, insisted that I read the same bedtime story every evening, and had a small crescent-shaped birthmark behind his left ear that Elizabeth affectionately called his little moon.\n\nWhen he developed an unusual respiratory infection shortly after his second birthday, we entrusted his care to one of Arizona's most respected private pediatric facilities, where the medical director, Dr. Richard Beaumont, personally assured us that our little boy was receiving exceptional treatment.\n\n“Children are remarkably resilient, Jonathan,” he told me, resting a reassuring hand on my shoulder. “You spend your life taking care of other people's families. Now let us take care of yours.”\n\nI wanted desperately to believe him.\n\nThree days later, Richard entered the private waiting room where Elizabeth and I had spent nearly every waking hour, sat across from us, and delivered the news that would change the course of our lives.\n\nHe explained that Samuel's condition had deteriorated unexpectedly, that his little heart had stopped functioning despite their efforts, and that there had been nothing more his medical team could do.\n\nBecause of the unusual nature of the infection, he explained, strict medical precautions prevented us from seeing our son one final time.\n\nElizabeth begged him to reconsider, but Richard remained sympathetic and unwavering, presenting official-looking documents and explaining procedures that, under ordinary circumstances, I might have questioned more carefully.\n\nInstead, I sat beside my wife, holding her trembling hands while she cried, unable to comprehend how the little boy whose breakfast bowl was still sitting beside our kitchen sink could suddenly be gone.\n\nWe held a funeral with a closed casket, surrounded by relatives, neighbors, and friends who offered comforting words that neither of us could truly hear.\n\nIn the months that followed, our marriage gradually unraveled beneath the weight of our shared sorrow. Elizabeth returned to her family in Milwaukee, Wisconsin, while I accepted a position in Philadelphia, believing that distance and endless hours of work might eventually make the memories easier to bear.\n\nThey never did.\n\nThen, at 3:42 on a rainy Thursday afternoon, seven years after we said goodbye to Samuel, a frightened nine-year-old boy walked into my emergency department and changed everything I thought I knew about my life.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 1961,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-2330-nl.jpg"
+   },
+   "source_key": "post:61581309613138_122154542505043653",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-05 00:00": {
    "langs": {},
@@ -25171,6 +25277,7 @@
    "link": "https://www.facebook.com/share/p/14vMCmh1tmy/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=1669691307867617&id=100044802900629"
   },
+  "link:7ec829650dbc49e75c04": {},
   "link:82e08094990d0544905e": {
    "link": "https://www.facebook.com/share/p/19TkvLcSHM/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=1662747965221824&id=100044599086455"
@@ -26831,6 +26938,14 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-11-30 17:00",
+   "status": "used"
+  },
+  "post:61581309613138_122154542505043653": {
+   "fingerprint": "fb84c51e261b9ab4041e",
+   "link": "https://www.facebook.com/story.php?story_fbid=122154542505043653&id=61581309613138",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-04 23:30",
    "status": "used"
   },
   "post:61582058363232_122160366435068612": {
