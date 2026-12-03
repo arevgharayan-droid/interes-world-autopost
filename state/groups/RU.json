@@ -30745,12 +30745,13 @@
       "1180583925128715": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122125348899305562_1533299462251012",
        "error": null,
        "last_attempt": "2026-12-03T04:14:03+04:00",
        "mode": "schedule",
        "photo_id": "122125348869305562",
        "post_id": "1180583925128715_122125348899305562",
-       "status": "published"
+       "status": "done"
       },
       "1205654249300186": {
        "attempts": 1,
@@ -30792,7 +30793,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1530-ru.jpg"
    },
    "source_key": "post:61585117295331_122157819063170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
