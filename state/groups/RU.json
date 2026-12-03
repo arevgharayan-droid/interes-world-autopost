@@ -24,6 +24,7 @@
   "198d5489688a4873e4b6": "2026-11-26T19:37:06+00:00",
   "1a477f759e02a2e480d1": "2026-12-02T13:45:09+00:00",
   "1aa0e91a6b666d6e0155": "2026-11-21T19:44:41+00:00",
+  "1d50594f602d05ec5c91": "2026-12-03T21:15:09+00:00",
   "1d69d7146a97f8def963": "2026-11-29T17:55:54+00:00",
   "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
   "1e7e0e4813411e51b562": "2026-11-25T19:59:45+00:00",
@@ -151,6 +152,7 @@
   "d5063735eab851ab4b5f": "2026-11-27T22:16:38+00:00",
   "d74c58ed258a64ce5859": "2026-11-30T00:23:53+00:00",
   "d873c2776e9b431af038": "2026-11-29T23:49:34+00:00",
+  "d9bb405307faa89af7df": "2026-12-03T21:15:09+00:00",
   "dc7ade0112c74ef59dc0": "2026-12-01T17:39:22+00:00",
   "de06c0b792c1e5d87078": "2026-11-20T22:45:49+00:00",
   "e26b5141912c04614a1c": "2026-11-25T18:00:40+00:00",
@@ -34213,7 +34215,81 @@
    }
   },
   "2026-12-04 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Другие просто занимают слишком много места»: невестка подняла бокал на празднике сына, а я встала и рассказала про дом у океана",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1306,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gelinim kadehini kaldırıp \"Bazıları fazla yer kaplıyor\" dedi, oğlum kahkaha attı; ben de iki bin mil ötedeki evimi açıkladım",
+     "warnings": [
+      "длина текста FB 1473 слов (исходник 2053, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1307,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/938239232_1735079284677430_7790145147377323645_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FbZCh6ZFRCQQ7kNvwGxjyen&_nc_oc=AdolNhlYLUbrLKOfG4uBk27mct24xvRGOjaQwzGRRNX4KQ3h17-3waTaQzCfJO72cX8&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0U3c7hJo4UG6RHn9OvVy4w&_nc_tpa=Q5bMBQJKSTvpPxUGOLn3ssa9EDag2jisKQUHb4hpLMs0f0hsYApzwg638qZ5mprvq6z6SqsXFD_LJxUiAA&oh=00_AQXoA6ChoGPYT9tyjPE0gM1HviKIw0mEV0v2UP6UYu07Fw&oe=6B17A60C",
@@ -34225,7 +34301,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1735079398010752",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -34951,7 +35027,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1735434977975194": {
    "fingerprint": "c897e3d3d275144e2026",
