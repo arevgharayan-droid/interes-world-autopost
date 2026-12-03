@@ -33699,7 +33699,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-03T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939721544_1734770328041659_5674644952449106141_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oUkxSA01fg8Q7kNvwEPJWLt&_nc_oc=AdqBElIQUyEazK0hJ6FbGiitu6yBolptrlBDdEKmkuLNOMoRZ2-s_3qE7WBdP_02S5c&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wQlLeJ26wZBT9VXJncNCDQ&_nc_tpa=Q5bMBQLB_IHwKSKPwDbMtV33V91_Z26plme_qJbkwxkxjis4WgCvYwK3llfLkgXpmNRBSaWdXElHw_QU1Q&oh=00_AQUmEvmdrB5qGobbGWQBsM43RDpo82339p0JLEstDdJF7A&oe=6B169504",
+    "link": "https://www.facebook.com/story.php?story_fbid=1734823454703013&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "Last Thanksgiving, I gave $150 and my turkey sandwich to a lonely woman in her fifties sitting beneath the tree where my late wife and I used to spend time together. She was staring silently into the distance. This year, I met her there again, and she told me, \"Follow me. I've waited a whole year to show you what I did with your money. But promise me you won't be angry when you see it.\"\n\nI'm sixty-seven, and for thirty-eight years, Thanksgiving had always been a holiday my wife, Monica, made special.\n\nShe had a habit of preparing far more food than we needed.\n\n\"Six people are coming,\" I'd say.\n\n\"What if someone wants seconds?\"\n\n\"You made enough stuffing for thirty.\"\n\n\"Then nobody leaves hungry.\"\n\nWhen dinner was over, she'd fix me a turkey sandwich.\n\nThen she'd give her familiar order.\n\n\"Shoes.\"\n\n\"It's freezing.\"\n\n\"You married me for better or worse.\"\n\n\"I didn't know worse meant November walks.\"\n\nShe'd laugh and reach for my hand.\n\nEvery Thanksgiving, we'd stroll to the same maple tree beside the lake.\n\nIt was our tree.\n\nMonica had even carved our initials into its trunk.\n\n\"Are you vandalizing public property?\"\n\n\"I'm preserving our marriage.\"\n\nThen Monica passed away.\n\nEven five years after losing her, Thanksgiving still felt painfully empty.\n\nBut I continued the tradition we'd shared.\n\nEach year, I'd visit that maple tree with a turkey sandwich.\n\nLast Thanksgiving, however, I discovered someone sitting there.\n\nA woman in a worn coat rested beneath the branches, gazing across the lake with an empty expression, seemingly unaware of her surroundings.\n\n\"Mind if I sit?\"\n\nShe flinched in surprise.\n\n\"Oh. Of course.\"\n\nI gently touched the initials Monica had carved into the bark.\n\n\"My wife and I came here every Thanksgiving.\"\n\n\"She's gone?\"\n\n\"Five years.\"\n\n\"I'm sorry. I'm Harper.\"\n\n\"Asher.\"\n\nWe sat together quietly for a while before I spoke again.\n\n\"Are you waiting for someone?\"\n\nShe gave a faint, humorless laugh.\n\n\"No. There's nobody left to wait for.\"\n\nShe eventually explained that her parents' home had been destroyed in a fire.\n\n\"What about insurance?\"\n\n\"They denied the claim.\"\n\nTears gathered in her eyes.\n\n\"I'm fifty-six. That house was all I had. Everything my parents left me was inside.\"\n\nShe lowered her gaze toward her hands.\n\n\"How am I supposed to start over at fifty-six?\"\n\nI had $150 in my wallet, money I'd set aside for groceries.\n\nI took it out and offered it to her.\n\nShe stared at the bills in disbelief.\n\n\"No. I can't take that.\"\n\nI glanced at Monica's initials on the tree.\n\n\"My wife would be furious if I left you here hungry.\"\n\nHarper covered her mouth as she began to cry.\n\nSo I handed her the money.\n\nAnd I gave her my turkey sandwich, too.\n\nThen I returned home, certain I'd never cross paths with her again.",
+    "wp_media_id": 1834,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1930-it.jpg"
+   },
+   "source_key": "post:100045261260562_1734823454703013",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-03 21:00": {
    "langs": {},
@@ -33865,6 +33881,7 @@
    "link": "https://www.facebook.com/share/p/1FAmb3vR2h/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122153490723350229&id=61590506886446"
   },
+  "link:ae3b06c078b6663ca3ff": {},
   "link:afb44175c97a5d054dd7": {},
   "link:b0cbd635966b37e3313c": {},
   "link:b1a499a47d625c3da44b": {},
@@ -34198,6 +34215,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-03 15:30",
    "status": "used"
+  },
+  "post:100045261260562_1734823454703013": {
+   "fingerprint": "ada8c83ca29e73d43198",
+   "link": "https://www.facebook.com/story.php?story_fbid=1734823454703013&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-03 19:30",
+   "status": "reserved"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
