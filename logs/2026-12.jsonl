@@ -2535,3 +2535,14 @@
 {"slot": "2026-12-03 19:30", "lang": "TR", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 817 слов (исходник 1250, цель ±10%)", "длина статьи 521 слов"], "t": "2026-12-03T00:31:42+00:00", "group": "RU"}
 {"slot": "2026-12-03 19:30", "lang": "RU", "action": "wp_post", "id": 1217, "status": "future", "t": "2026-12-03T00:31:43+00:00", "group": "RU"}
 {"slot": "2026-12-03 19:30", "lang": "TR", "action": "wp_post", "id": 1218, "status": "future", "t": "2026-12-03T00:31:44+00:00", "group": "RU"}
+{"slot": "2026-12-03 21:00", "lang": "NL", "page": "1180417388497186", "action": "fb_schedule", "photo_id": "122133316299424769", "post_id": "1180417388497186_122133316329424769", "t": "2026-12-03T00:31:45+00:00", "group": "NL"}
+{"slot": "2026-12-03 17:00", "lang": "FR", "page": "1032441206625600", "action": "fb_schedule", "photo_id": "122118793754633539", "post_id": "1032441206625600_122118793784633539", "t": "2026-12-03T00:31:51+00:00", "group": "FR"}
+{"slot": "2026-12-03 21:00", "lang": "NL", "page": "1247269808471997", "action": "fb_schedule", "photo_id": "122132401557430469", "post_id": "1247269808471997_122132401587430469", "t": "2026-12-03T00:31:56+00:00", "group": "NL"}
+{"slot": "2026-12-03 19:30", "lang": "RU", "page": "1008693642337213", "action": "fb_schedule", "photo_id": "122119661594640467", "post_id": "1008693642337213_122119661666640467", "t": "2026-12-03T00:32:02+00:00", "group": "RU"}
+{"slot": "2026-12-03 17:00", "lang": "FR", "page": "1260826840455724", "action": "fb_schedule", "photo_id": "122132549145441679", "post_id": "1260826840455724_122132549175441679", "t": "2026-12-03T00:32:08+00:00", "group": "FR"}
+{"slot": "2026-12-03 19:30", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T00:32:08+00:00", "group": "IT"}
+{"slot": "2026-12-03 19:30", "lang": "PL", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 384 слов (исходник 501, цель ±10%)"], "t": "2026-12-03T00:32:08+00:00", "group": "IT"}
+{"slot": "2026-12-03 19:30", "lang": "CS", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T00:32:08+00:00", "group": "IT"}
+{"slot": "2026-12-03 19:30", "lang": "IT", "action": "wp_post", "id": 1835, "status": "future", "t": "2026-12-03T00:32:09+00:00", "group": "IT"}
+{"slot": "2026-12-03 19:30", "lang": "PL", "action": "wp_post", "id": 1836, "status": "future", "t": "2026-12-03T00:32:10+00:00", "group": "IT"}
+{"slot": "2026-12-03 19:30", "lang": "CS", "action": "wp_post", "id": 1837, "status": "future", "t": "2026-12-03T00:32:11+00:00", "group": "IT"}
