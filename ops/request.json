@@ -1,1 +1,1 @@
-{"id":"slots-0312","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-03 15:00"}},{"cmd":"skip-slot","args":{"slot":"2026-12-03 18:00"}},{"cmd":"start-now","args":{"at":"2026-12-03 15:30"}},{"cmd":"start-now","args":{"at":"2026-12-03 17:00"}},{"cmd":"start-now","args":{"at":"2026-12-03 19:30"}}]}}
+{"id":"move-0312-1530-1430","cmd":"move-slot","args":{"from":"2026-12-03 15:30","to":"2026-12-03 14:30"}}
