@@ -3,6 +3,7 @@
  "fb_block_until": "2026-11-14T14:14:30+04:00",
  "output_fps": {
   "00c30d4a2f4c938cfadb": "2026-12-02T23:36:54+00:00",
+  "01912b690a0e8ddf7dc4": "2026-12-03T21:16:15+00:00",
   "02cd325c4d9b70480ba6": "2026-11-27T21:19:29+00:00",
   "04136b1f3838f7cbaadf": "2026-11-28T17:30:05+00:00",
   "0558b5c7136e6c324348": "2026-11-22T21:41:49+00:00",
@@ -108,6 +109,7 @@
   "8e28b6b0f8ba41344d75": "2026-12-03T00:04:56+00:00",
   "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
+  "93991687ea18f0830ce9": "2026-12-03T21:16:15+00:00",
   "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
@@ -116,6 +118,7 @@
   "9c307388c225dd9bd137": "2026-11-25T22:46:12+00:00",
   "9d54d70ccc9951ee1aca": "2026-11-26T22:26:25+00:00",
   "9ef96b9844d697405d68": "2026-11-26T19:37:01+00:00",
+  "9f2d19625a7c81418e84": "2026-12-03T21:16:15+00:00",
   "9fa10a2804beba1aaaa2": "2026-11-27T22:16:32+00:00",
   "a05ef237e23a3e84e4b7": "2026-11-26T13:38:36+00:00",
   "a09c1085341a544d31dc": "2026-12-03T00:30:23+00:00",
@@ -162,6 +165,7 @@
   "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
   "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
   "dbd1d87aa487c1409cf9": "2026-11-26T16:24:11+00:00",
+  "dc10101e122d4edef5c4": "2026-12-03T21:16:15+00:00",
   "dc9797f22db0fad7ab20": "2026-11-26T19:37:01+00:00",
   "dd391e2d26f927fd6736": "2026-12-01T12:47:15+00:00",
   "ddc46ce70e368416ae0a": "2026-11-26T22:26:25+00:00",
@@ -35428,9 +35432,140 @@
   },
   "2026-12-04 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تركها زوجها بعد 35 عامًا حين أصيبت بالسرطان، وبعد عام جاء صديقه بعلبة وقال: أراد أن تري هذا بعد أن تتعافي فقط",
+     "warnings": [
+      "длина текста FB 297 слов (исходник 375, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1311,
+     "wp_media_id": 1308,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo me dejó el día antes de mi primer tratamiento contra el cáncer, y un año después su mejor amigo llegó con una caja de zapatos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1309,
+     "wp_media_id": 1308,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari m'a quittée après 35 ans de mariage au moment où je tombais malade, mais un an plus tard, son meilleur ami a frappé à ma porte avec une boîte à chaussures",
+     "warnings": [
+      "длина текста FB 433 слов (исходник 375, цель ±10%)",
+      "длина статьи 955 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1969,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul a plecat după 35 de ani de căsnicie, chiar înainte de primul meu tratament pentru cancer, iar după un an prietenul lui a bătut la ușă cu o cutie de pantofi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1310,
+     "wp_media_id": 1308,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939741989_1690211012482313_5144044814811743289_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qlKXHWMHT60Q7kNvwH1dySe&_nc_oc=Adqi21BHQbeTIEuLBVVk8juyc7F1w77RtZGLFNqKk72RT_nNUtFEDs-oQ-G5v2I72-o&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Kx7aqSWdJUJa2v5Ip-yc7w&_nc_tpa=Q5bMBQLNGRiVOMjuSkYCxW-L5u5BrjpKFdD1V1HaZBBG7MurWk3n-iR0PR8PdeveD-MJKCCpvy_Jyq0IfA&oh=00_AQUoIDQfpDHkoDYb0u9iEV8SkLaXTyvp7hM0G6mkbfkIZQ&oe=6B17ABDA",
+    "link": "https://www.facebook.com/story.php?story_fbid=1690211112482303&id=100044802900629",
+    "origin": "manual",
+    "page_id": "100044802900629",
+    "text": "My husband ended our 35-year marriage when I became seriously ill — one year later, his closest friend arrived with a box and told me, \"He wanted you to see this only after you recovered.\"\n\nRandall and I had spent 35 years as husband and wife. Together, we raised two children and celebrated the arrival of our first grandchild. Our life was calm and filled with happiness.\n\nWe were getting ready for our first vacation by the ocean when my doctor informed me that I had cancer.\n\nRandall held my hand throughout the entire drive home.\n\nYet the evening before my first treatment, I discovered him filling a suitcase.\n\n\"Where are you going? My treatment is tomorrow.\"\n\nHe continued folding his shirts.\n\n\"You're sick, Meryl. I can't do this.\"\n\nOut of habit, I moved aside so he could open the closet. Only when he reached for another suitcase did I understand that he had no intention of returning.\n\n\"Thirty-five years… and you're leaving me now?\"\n\nHe couldn't even bring himself to meet my eyes.\n\nA week afterward, the divorce documents were delivered.\n\nNo explanation. No goodbye.\n\nOur daughter visited him and returned with mascara streaked down her face.\n\n\"He wouldn't even explain it to me, Mom.\"\n\nI endured my treatments while trying to figure out how to live without Randall for the first time since becoming an adult.\n\nMy daughter helped wash my hair in the sink while I still had some. My son prepared soup for me and silently removed the extra plate I continued placing on the table for Randall.\n\nRandall never once called.\n\nAlmost a year passed before my doctor confirmed that the treatments had been successful.\n\nThat night, I prepared my own dinner and finally arranged the table for just one person.\n\nHowever, the following morning, an unexpected knock interrupted my sleep.\n\nStanding outside was Wade, Randall's best friend, carrying a shoebox. Something about the expression on his face seemed unusual.\n\nUnlike Randall, Wade had continued checking on me regularly during my illness.\n\n\"If you've come to ask me to forgive him—\" I began.\n\n\"Meryl, this is why he did it. He wanted you to see this only after you recovered.\"\n\n…PART 2 👇👇👇",
+    "wp_media_id": 1968,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1930-fr.jpg"
+   },
+   "source_key": "post:100044802900629_1690211112482303",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 21:00": {
    "langs": {},
@@ -35680,6 +35815,7 @@
    "link": "https://www.facebook.com/share/p/1Bx7o7GVXq/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122125210629457373&id=61593721215501"
   },
+  "link:b33b68fabb73a1da5872": {},
   "link:b75c95a1b520f5653cda": {},
   "link:b9699e9e5fafb3df248b": {},
   "link:bef8c0f6a6890d31bb15": {},
@@ -35799,6 +35935,14 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-11-25 18:30",
+   "status": "used"
+  },
+  "post:100044802900629_1690211112482303": {
+   "fingerprint": "dbef18535c0f022825f5",
+   "link": "https://www.facebook.com/story.php?story_fbid=1690211112482303&id=100044802900629",
+   "origin": "manual",
+   "page_id": "100044802900629",
+   "slot": "2026-12-04 19:30",
    "status": "used"
   },
   "post:100044802900629_1692549368915144": {
