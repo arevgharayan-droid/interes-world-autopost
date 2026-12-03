@@ -23,6 +23,7 @@
   "3c1775c1163394ec38af": "2026-11-22T21:28:12+00:00",
   "3cfa84a4a29841f4aebd": "2026-11-29T23:59:33+00:00",
   "40a69f5f9521a06200c7": "2026-11-20T16:45:53+00:00",
+  "40f71f55d9a39b7877c1": "2026-12-03T20:50:44+00:00",
   "417d32820196171c0629": "2026-11-26T22:14:10+00:00",
   "45d0bcb637fb381be04a": "2026-12-03T20:29:51+00:00",
   "4a2028f7a48d4b82b725": "2026-11-25T09:44:10+00:00",
@@ -22711,7 +22712,72 @@
   },
   "2026-12-04 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Five Minutes After Our Divorce, My Father Told Me to Change Every PIN—That Night, My Ex Tried to Pay a $990,000 Bill",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1951,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/939740576_1734261181425907_2062227033673386434_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=y0Htm9L7fyQQ7kNvwEze5AP&_nc_oc=Adryc3BjMLFv2d6m8MJQl_ZjGLe9KdpAEn5mf4p7Q5zSWjwLP8Nbk8PFyRVsyy8yzxM&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=TGq3XFIPNnBl4yduDlOKWA&_nc_tpa=Q5bMBQIYrGmaPr7XYcCsHydXLf2K7rJeNtZNYRqEvkn5zVBgfM-Msqk80eKZ4fHRHh8NCAIlITgk6kvlfg&oh=00_AQWegBw18BTOmiMX7gbY-fnG4mNTrruDSvyo5LjihGh8dA&oe=6B17B036",
@@ -22723,7 +22789,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-2330-en.jpg"
    },
    "source_key": "post:100045261260562_1734261284759230",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23291,7 +23357,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1734980748020617": {
    "fingerprint": "57352ccf8d48bce67318",
