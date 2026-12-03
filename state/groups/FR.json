@@ -30389,13 +30389,7 @@
     "wp_auth": "make_connector"
    }
   },
-  "2026-12-03 15:00": {
-   "langs": {},
-   "note": "пропущен по просьбе",
-   "slot_iso": "2026-12-03T15:00:00+04:00",
-   "status": "cancelled"
-  },
-  "2026-12-03 15:30": {
+  "2026-12-03 14:30": {
    "adhoc": true,
    "langs": {
     "AR": {
@@ -30954,8 +30948,9 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "moved_from": "2026-12-03 15:30",
    "prepared": true,
-   "slot_iso": "2026-12-03T15:30:00+04:00",
+   "slot_iso": "2026-12-03T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939674110_1579318974219114_3770926424747071513_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5drlG7i5ijsQ7kNvwEsfcB_&_nc_oc=AdoloY2gOblnasENhU7_NfjHD2oe7pUJCipmGv4zpgrESW9Y0tiPbse-KJwjBgZXpqs&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=hDUkD-C_ANtSe1qwPmTWyA&_nc_tpa=Q5bMBQIg1jXpDHxoMPYYvE_Js9SVm6DdydAuHSZ10d5-b3swwQD8vlTNeROL3mO89LyUcK32wEJA-gc0Xw&oh=00_AQU6cr9CrVWXr7fDzXyy7SJVwXBaZRRYsCC0gTvoNN04dA&oe=6B167774",
     "link": "https://www.facebook.com/story.php?story_fbid=1579363957547949&id=100064230806326",
@@ -30966,13 +30961,19 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1530-fr.jpg"
    },
    "source_key": "post:100064230806326_1579363957547949",
-   "status": "in_progress",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
     "url": "https://hetaqrqir.com",
     "wp_auth": "make_connector"
    }
+  },
+  "2026-12-03 15:00": {
+   "langs": {},
+   "note": "пропущен по просьбе",
+   "slot_iso": "2026-12-03T15:00:00+04:00",
+   "status": "cancelled"
   },
   "2026-12-03 17:00": {
    "adhoc": true,
