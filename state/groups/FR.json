@@ -65,8 +65,10 @@
   "4bc4dacea6526b7a3a41": "2026-11-22T14:04:08+00:00",
   "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
   "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
+  "4ef96f8915ce5d0073d3": "2026-12-03T21:28:29+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
   "52c8fa65eeef8fa3be64": "2026-12-03T00:46:02+00:00",
+  "54ebd57090e9aebf72d3": "2026-12-03T21:28:29+00:00",
   "5740380fa27f0d6e50e5": "2026-12-03T20:01:41+00:00",
   "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
@@ -168,11 +170,13 @@
   "dc10101e122d4edef5c4": "2026-12-03T21:16:15+00:00",
   "dc9797f22db0fad7ab20": "2026-11-26T19:37:01+00:00",
   "dd391e2d26f927fd6736": "2026-12-01T12:47:15+00:00",
+  "dd5fe0cadcf56fdd349a": "2026-12-03T21:28:29+00:00",
   "ddc46ce70e368416ae0a": "2026-11-26T22:26:25+00:00",
   "ddf15b9fed337fce91a8": "2026-11-29T17:55:59+00:00",
   "dee46f9cd1261bec8461": "2026-12-02T23:36:54+00:00",
   "def2335f4cca931c7b05": "2026-11-28T19:39:09+00:00",
   "df284d7e479ddc4b245a": "2026-11-30T00:51:23+00:00",
+  "df8ea9185be343bcd566": "2026-12-03T21:28:29+00:00",
   "e09d7a59d0a928f41a19": "2026-11-30T19:28:59+00:00",
   "e1055ad7c596dbc275fa": "2026-11-29T23:49:50+00:00",
   "e208604bf8b78057b531": "2026-12-03T00:04:56+00:00",
@@ -36111,9 +36115,137 @@
    }
   },
   "2026-12-04 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد وفاة زوجي سألتني امرأة غريبة طرقت بابي: \"ألا تعرفين حقًا ما الذي تركه لكِ؟",
+     "warnings": [
+      "длина текста FB 501 слов (исходник 700, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1318,
+     "wp_media_id": 1315,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una enfermera mencionó a una mujer misteriosa que visitaba a mi esposo en el hospital, y días después ella llamó a mi puerta con un sobre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1316,
+     "wp_media_id": 1315,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Après la mort de mon mari, une inconnue a frappé à ma porte et m'a demandé : « Vous ne savez vraiment pas ce qu'il vous a laissé ?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1971,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "După moartea soțului, o asistentă mi-a spus că o femeie misterioasă îl vizitase în spital. Câteva zile mai târziu, ea a bătut la ușa mea cu un plic în mână",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1317,
+     "wp_media_id": 1315,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/939674293_1735345874650771_1322258509223249072_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pHyVLUdBuvEQ7kNvwFv4EZp&_nc_oc=Adq8_JRh04BUWBdUAPo6_PxXfJjWifuLvq40mAlOmsB9u37uzLeqLoP1JJsT53UQhnA&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=q0gRkYgp4Vlrlhj97Ujlqg&_nc_tpa=Q5bMBQIrpcMM5nbxZpftbcAzwO1qpgA-wodOdK8whA4J_xnR1DCudcg0x8AzVrdkWj-G9Jz7XU1P3_6UQQ&oh=00_AQWLV4UpjEuQMPhKLpcGyI3GCgSKebDmB281GuWMuTPeTg&oe=6B17B153",
+    "link": "https://www.facebook.com/story.php?story_fbid=1735346217984070&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "After my husband passed away, a nurse accidentally mentioned that a mysterious woman had been visiting him in the hospital. A few days later, that very woman knocked on my door, handed me an envelope, and asked, \"\"You Honestly Have No Idea What He Left Behind for You?\"\"\n\nWhen my husband, Evan, learned he had terminal cancer, I was six months pregnant with our second baby.\n\nWe also had a four-year-old daughter.\n\nThe diagnosis devastated me.\n\nThe following months were the most painful our family had ever experienced.\n\nWe tried everything possible to save him.\n\nWe spent our entire savings on treatments, even though we'd never been financially comfortable.\n\nI sold the few pieces of jewelry I owned and borrowed against our home to cover his medical bills.\n\nThere was nothing I wouldn't have sacrificed if it meant keeping Evan alive.\n\nBut despite everything we did, we couldn't save him.\n\nHe died before our second child was born.\n\nEvan and I had fallen in love as teenagers in high school.\n\nI'd always believed he was the love of my life.\n\nSuddenly, I was facing the future without him, caring for our little daughter, expecting another baby, and struggling beneath enormous debt.\n\nI couldn't understand how I would manage.\n\nI had no idea what my next step should be.\n\nWhen I returned to the hospital to collect Evan's belongings, a nurse placed everything in a bag and gave it to me.\n\nA sweater lay on top.\n\nI noticed immediately that it was clearly women's clothing.\n\nAnd it wasn't mine.\n\nI took it out and showed it to the nurse.\n\n\"\"Excuse me, I think something has been mixed up. This sweater doesn't belong to Evan, and I've never seen it before either.\"\"\n\nThe nurse frowned thoughtfully.\n\n\"\"Oh, no. I'm certain it came from your husband's room. It belongs to the woman who used to visit him.\"\"\n\nFor a moment, I felt as though my legs might give way.\n\nWhat made the revelation especially confusing was Evan's background.\n\nHe'd grown up in an orphanage and had no living relatives.\n\nAnd if anyone from my family had visited him, I certainly would have known.\n\nI asked the nurse how often she'd seen this mysterious visitor.\n\n\"\"Well, I don't remember seeing her here before,\"\" she explained. \"\"But in the final few weeks before your husband passed away, she started showing up quite regularly.\"\"\n\nUnder those circumstances, many people might immediately suspect their spouse of having an affair.\n\nBut that thought never crossed my mind.\n\nEvan had always been faithful.\n\nHe'd never given me a reason to question his loyalty, and I'd never doubted the love we shared.\n\nStill, I couldn't stop wondering about one thing.\n\nWhy had he kept this woman's visits a secret?\n\nI asked the nurse whether there was any way to discover her identity.\n\nEventually, I was allowed to examine footage from one of the hospital's security cameras.\n\nAnd I saw her.\n\nThe woman was a complete stranger.\n\nI'd never met her before, and I couldn't imagine how she knew my husband.\n\nI went home feeling more confused than ever.\n\nFor several days, the mystery occupied nearly every thought.\n\nFinally, I decided I couldn't leave those questions unanswered.\n\nI needed to find the woman and understand why she'd been visiting Evan during his final weeks.\n\nThen, one evening, someone knocked on my front door.\n\nWhen I opened it, I froze.\n\nStanding outside was the exact woman I'd seen in the hospital recording.\n\nShe was thin and appeared utterly exhausted.\n\nTears filled her eyes as she held an envelope toward me.\n\n\"\"Your husband asked me to deliver this to you, but only after he had passed away. He specifically told me not to give it to you beforehand.\"\"\n\nI accepted the envelope with trembling hands.\n\n\"\"Excuse me, but what exactly is this?\"\"\n\nShe studied my face for a moment before quietly responding.\n\n\"\"So you really have no idea what he left behind for you?\"\"\n\n**The rest of this story is already in the first comment👇**",
+    "wp_media_id": 1970,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-2100-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1735346217984070",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 23:30": {
    "adhoc": true,
@@ -36396,6 +36528,7 @@
    "resolved": "https://www.facebook.com/story.php?story_fbid=122124154641444459&id=61593333781016"
   },
   "link:e33882b931ccdb5d50a8": {},
+  "link:e3d268fd741db2fba2e5": {},
   "link:e74052c26ceb5aecf500": {},
   "link:e8bb3e9f3e0863ecb52f": {
    "link": "https://www.facebook.com/share/p/1FQis1qTD6/",
@@ -36738,6 +36871,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 17:00",
+   "status": "used"
+  },
+  "post:100045261260562_1735346217984070": {
+   "fingerprint": "8a9272fe1a95cc698367",
+   "link": "https://www.facebook.com/story.php?story_fbid=1735346217984070&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-04 21:00",
    "status": "used"
   },
   "post:100050386034442_1717217389967779": {
