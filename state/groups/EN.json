@@ -51,6 +51,7 @@
   "932630bd3f0bf910795b": "2026-11-30T00:09:19+00:00",
   "9b983543b6c8d44bcc04": "2026-12-03T20:01:14+00:00",
   "9f6f1aa19efeb356e10a": "2026-11-30T23:44:36+00:00",
+  "a3b4715d1ffd8fa934c3": "2026-12-03T20:20:27+00:00",
   "a4bcf91f9b9964c2921f": "2026-11-22T21:50:38+00:00",
   "a82b548e4ce6a8c8694f": "2026-11-25T14:02:05+00:00",
   "afc81ed866e168da23d4": "2026-11-29T17:55:47+00:00",
@@ -21878,7 +21879,72 @@
   },
   "2026-12-04 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nine Years After Our Divorce, My Colonel Ex-Husband Walked Into My Mother's Funeral With His New Girlfriend, Then Our Twin Sons Appeared Carrying a Wooden Box",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1923,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/933412776_1691693739000707_5975653224275774562_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_aid=0&_nc_ohc=ZauTb6tMC84Q7kNvwHvBh67&_nc_oc=AdoYzlSfKwdQ3wuzg4q2cs4VE8SV4qObObWBvnZTcSgexQDVZ9xN-1MbcBqEDhp7_dg&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=LaDy1oUg7eUKsZToWJ8mIQ&_nc_tpa=Q5bMBQJGGwA9Y1fhPYVXYvj3_OrQb7MDLeH9JYf1EGLTgR93wKjKxQuUsRv75Uvi8zZsUrLWNSFrwWoAaQ&oh=00_AQUX4V28gv6myCCgkoTvv8tDTK9Q-fLyZE67dFzEsQ7ihw&oe=6B17B6D8",
@@ -21890,7 +21956,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1700-en.jpg"
    },
    "source_key": "post:100044802900629_1691693849000696",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22275,7 +22341,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-04 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1265458214972875": {
    "fingerprint": "4446b48f10bd4217b706",
