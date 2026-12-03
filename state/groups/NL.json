@@ -31,6 +31,7 @@
   "1e3eefe5f028b5c99382": "2026-11-29T17:23:58+00:00",
   "1e7f0f3f0c66aa1212ba": "2026-12-03T00:04:09+00:00",
   "20b850b163cc836cd2c4": "2026-11-30T23:44:55+00:00",
+  "21a0e68a125186072c40": "2026-12-03T20:01:32+00:00",
   "24c55b2e7e28c5a778c0": "2026-11-29T17:55:56+00:00",
   "25859e26b6e422f893cd": "2026-11-25T11:44:43+00:00",
   "25b78f14c93b0017d12c": "2026-11-20T22:46:03+00:00",
@@ -124,7 +125,9 @@
   "9d46e8fea6457743c2b6": "2026-11-22T14:04:34+00:00",
   "9ffd03fe0eb02240e9ef": "2026-11-30T23:44:55+00:00",
   "a0eb1727a9ca195bd10f": "2026-11-24T12:29:41+00:00",
+  "a3a0b1f9a48c4814e30f": "2026-12-03T20:01:32+00:00",
   "a4953f99ea48cffcd22d": "2026-11-26T22:17:44+00:00",
+  "a96de0392f1dcb0789c3": "2026-12-03T20:01:32+00:00",
   "aa6510a028a99368dbb1": "2026-11-26T19:37:56+00:00",
   "aa7fd822c4f85bd070c5": "2026-11-22T19:48:30+00:00",
   "aa92d1f8736cff43c0f0": "2026-11-19T19:58:54+00:00",
@@ -23150,7 +23153,94 @@
    "status": "cancelled"
   },
   "2026-12-04 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er wollte seine Tochter wegen verschwendeter 32.000 Dollar zur Rede stellen – doch in der Schule erfuhr er, was seine Mutter fünf Jahre lang getan hatte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1908,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik vloog naar huis om mijn dochter de les te lezen, maar op haar school kwam ik erachter wie haar vijf jaar lang had laten verhongeren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1907,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei para Austin para dar uma bronca na minha filha, mas o que descobri na escola dela me deixou sem ar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1271,
+     "wp_media_id": 1270,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/938283094_1621204113372982_5176549374633319374_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rlu3w12pNYAQ7kNvwFdRaB9&_nc_oc=AdrkmOnvFcv1ffCG1UONMSdH_uJ2MNSedv_wFHE4X-OMlmfZfoj4GFPxcQgsh30fp0U&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=0Pzr3y4fM_V2Y-aREI8RmQ&_nc_tpa=Q5bMBQLvdOO4JYbQ-Rnu9T61WKzdKZvSFOC9Ifx3pZcT7snVdmG2ofbOtEjyutxbdErQ3Sxg30n6dlTgxA&oh=00_AQUlrXUkPw34Up5AcT3pZMS1IbAb6ZFfe_EoDybViPOLQQ&oe=6B17AB95",
@@ -23162,7 +23252,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1200-nl.jpg"
    },
    "source_key": "post:100064502274900_1621744196652307",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -24393,7 +24483,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-04 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064565714556_1564954182333424": {
    "fingerprint": "f8820fe1bf2fdef28260",
