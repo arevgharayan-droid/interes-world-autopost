@@ -23,6 +23,7 @@
   "15db7f5bef45fafd3307": "2026-11-19T22:00:40+00:00",
   "1639d24b02fadac9299a": "2026-12-01T17:39:07+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
+  "19dbd07cd1b178052eb8": "2026-12-03T20:59:11+00:00",
   "1aafdbd4a3c8717f481d": "2026-12-03T00:46:02+00:00",
   "1b0f62fba79a8b8ae7a0": "2026-12-02T13:45:03+00:00",
   "1ba9f6b48348d6e6902a": "2026-11-28T13:39:03+00:00",
@@ -85,11 +86,13 @@
   "6ef6e1fee3c933942094": "2026-11-22T21:17:15+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
+  "756a0f6679eb9adfe24d": "2026-12-03T20:59:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
   "77df11589cb5ec69763c": "2026-12-03T00:30:23+00:00",
   "77ecc8c93744dda8b4dc": "2026-11-27T18:38:11+00:00",
   "787788d1927fb5555867": "2026-11-30T19:28:59+00:00",
   "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
+  "7a0d15e191369c7bb03c": "2026-12-03T20:59:11+00:00",
   "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
   "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
@@ -138,6 +141,7 @@
   "bc675e48e89709144c43": "2026-11-24T16:42:05+00:00",
   "bc72e0d70e14d1abbab2": "2026-12-03T20:01:41+00:00",
   "bdb644c483d6549c1d00": "2026-11-20T19:26:23+00:00",
+  "c0006e36c8e2a0adc284": "2026-12-03T20:59:11+00:00",
   "c299499c8dc5ddf02d46": "2026-11-28T19:39:09+00:00",
   "c338c20baa78f376320d": "2026-11-21T10:17:08+00:00",
   "c610b57c1bbf4bf387c2": "2026-11-30T19:28:59+00:00",
@@ -34737,9 +34741,141 @@
   },
   "2026-12-04 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "وصلت متأخرة إلى عشاء عيد ميلاد زوجها، فسمعته يسميها «تلك الخنزيرة» والجميع يضحكون، فاتصلت بمحاميتها وقالت كلمتين فقط",
+     "warnings": [
+      "длина текста FB 1409 слов (исходник 1799, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1299,
+     "wp_media_id": 1296,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Llegué tarde a la cena de cumpleaños de mi marido, lo oí llamarme «esa cerda» mientras todos se reían, y con solo dos palabras a mi abogada le cambié la noche para siempre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1297,
+     "wp_media_id": 1296,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle arrive en retard au dîner d'anniversaire de son mari, l'entend l'appeler « cette truie » devant vingt invités hilares, et prononce deux mots au téléphone qui font blêmir son visage",
+     "warnings": [
+      "в тексте упоминается AI/перевод — проверьте"
+     ],
+     "wp_error": null,
+     "wp_id": 1956,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am auzit cum soțul meu îmi spune „porcoaica aia” la propria lui aniversare, iar toți au râs. Am sunat-o pe avocata mea și am spus doar două cuvinte",
+     "warnings": [
+      "длина статьи 1076 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1298,
+     "wp_media_id": 1296,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T17:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935881523_1692255562277858_5879425507227117165_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OUCHeRStfmYQ7kNvwGeM6E8&_nc_oc=AdoJ1QsmL9s-U6LApSqL5rGRf6odpP9HO5BDR4MzlsnoAosFrSNQ_aWl2MmNm9j1MvM&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WXVNKd3EErX3SMOwXRnipg&_nc_tpa=Q5bMBQLbjXvzCacTNdVTcQN0hj_mEF-W2pZ5ItmPkxSZXMbJ_mLRlKqKRWv0VrHviSpkRhgrrua5Bj7dzQ&oh=00_AQUxEOQEUmkAG7GLTNdYVvfBI_OUSAlZKn5JcwDtTqUCxg&oe=6B17B493",
+    "link": "https://www.facebook.com/story.php?story_fbid=1692549368915144&id=100044802900629",
+    "origin": "manual",
+    "page_id": "100044802900629",
+    "text": "I ARRIVED LATE TO MY HUSBAND’S BIRTHDAY DINNER AND HEARD HIM CALL ME “THAT PIG” — THE ENTIRE TABLE LAUGHED. I DIDN’T ARGUE. I CALLED MY LAWYER AND SAID TWO WORDS: “DO IT.” TWENTY MINUTES LATER, HIS FACE TURNED PALE WHEN HE REALIZED WHAT I’D JUST SET IN MOTION...\n\nPART 1\n\nI was waiting outside a private dining room at the Ironwood Steakhouse in Nashville, holding the custom birthday cake I had ordered especially for my husband.\n\nBehind the heavy oak door, twenty guests were enjoying expensive wine, laughing at jokes about me, and celebrating a man who had spent twenty-two years convincing everyone that our family's comfortable lifestyle was all because of him.\n\nNone of them knew I had spent the previous four days preparing everything for this exact moment.\n\nAnd the most important part of my plan was already inside my husband's suit pocket.\n\nOnly four weeks earlier, there was almost nothing I wouldn't have done to make Gavin happy.\n\nWe lived in a four-bedroom house in Belle Meade. I owned and managed a corporate accounting firm, spent my days supervising financial records, and came home every evening to handle the responsibilities Gavin always appeared too occupied to manage.\n\nThe mortgage.\n\nThe property taxes.\n\nThe household bills.\n\nOur family's financial obligations.\n\nGavin was a regional sales director. He wore costly custom-tailored suits, drove a luxury sedan, and loved telling people that we were building an empire together.\n\nWhat he seldom mentioned was whose income actually funded the life we were living.\n\nFor his fifty-fifth birthday, he wanted a private room at the Ironwood Steakhouse, dry-aged steaks, an open bar, and twenty guests he had personally chosen.\n\nThe projected bill was nearly $15,000.\n\n“Just charge it to your Palladium card, Whitley,” he’d told me. “I’ll settle up with you later.”\n\nI said yes.\n\nAs I had countless times before.\n\nThe first thing that raised questions for me happened on a Saturday morning.\n\nI was looking through Gavin's home office for property tax paperwork when I discovered a receipt hidden behind a pile of older documents.\n\nIt came from an exclusive resort in Gatlinburg.\n\nTwo nights at the resort.\n\nRoom service charges.\n\nSpa treatments.\n\nThe total came to $1,400.\n\nThe problem was that Gavin had claimed he was attending a business conference in Atlanta on those exact dates.\n\nI took the receipt downstairs and set it beside his protein shake on the kitchen counter.\n\n“Would you mind explaining this?”\n\nHe hardly looked at it.\n\n“It was a present for an important client.”\n\n“But you were away that same week.”\n\n“Whitley.” He let out a long sigh and rubbed his forehead. “Do we really need to turn every little thing into an interrogation?”\n\nWithin minutes, he had somehow made me feel unreasonable for asking a perfectly fair question.\n\nI put the receipt away.\n\nThen, on Monday morning, I discovered that $12,000 had gone missing from our joint savings account.\n\nWhen I called Gavin, he sounded irritated instead of concerned.\n\n“It was meant to be a surprise,” he explained.\n\n“A surprise worth twelve thousand dollars?”\n\n“An investment. Something for our retirement. Roy introduced me to a private real estate deal.”\n\nI wanted to understand why he had moved such a significant amount without discussing it with me first.\n\nHis tone immediately grew sharper.\n\n“You have to examine every single thing. I was only trying to do something good for us.”\n\nOnce again, he had twisted the situation until I seemed like the unreasonable one.\n\nBut I had built my career around financial records. I had always found numbers easier to trust than complicated explanations.\n\nAnd the figures in our accounts simply weren't adding up.\n\nThe truth started coming out on Tuesday evening, when our internet connection unexpectedly stopped working.\n\nGavin was supposedly attending another business dinner.\n\nI went upstairs to find an old account document saved on the backup iPad in his study.\n\nThe screen lit up.\n\nA notification appeared from a woman named Brianna.\n\n“Are you still stuck at that dinner?”\n\nI opened the conversation.\n\nOddly enough, my hands stayed completely steady as I read through weeks of messages.\n\nBrianna was twenty-eight and worked in medical sales.\n\nShe had been seeing my husband while I spent long hours at the office, paid our expenses, and arranged his upcoming birthday celebration.\n\nThen I found a conversation from the very Thursday our $12,000 had disappeared.\n\nBrianna had written:\n\n“I feel terrible that she’s putting together such a huge birthday party for you while we’re out choosing furniture. Are you sure this is the right time?”\n\nGavin's answer made me sink into a chair.\n\n“Whitley has absolutely no idea what’s going on. She’s paying for the entire party.”\n\nThen I noticed the words that changed everything.\n\n“Once her quarterly bonus goes into the joint account, I’ll file for divorce.”\n\nMy quarterly bonus.\n\nThe money I had earned through countless exhausting hours of work while Gavin enjoyed presenting himself as the successful provider supporting our family.\n\nI continued searching and eventually discovered an email from a property management company.\n\nAttached was an executed lease for a luxury apartment in downtown Nashville.\n\nI checked the payment details twice.\n\nThe amount was precisely $12,000.\n\nAll at once, the pieces came together. The missing savings, the Gatlinburg resort charges, and every excuse Gavin had offered were connected.\n\nI photographed the messages, downloaded the financial documents, and carefully organized everything in a folder.\n\nBut I didn't confront him.\n\nThe following morning, I went to see my attorney, Colleen, at her office on Church Street.\n\nShe examined every document carefully and listened without interrupting.\n\nWalter, a forensic accountant, sat beside her.\n\nAfter they had reviewed all the evidence, Colleen asked me one question.\n\n“Has Gavin realized you’ve discovered any of this?”\n\n“No.”\n\n“Good. We need to handle this carefully, then.”\n\nThe three of us went through the bank statements, apartment lease, and transactions Gavin had authorized.\n\nColleen explained that these records could become important evidence when our marital property was divided.\n\nThen she asked about my upcoming quarterly bonus.\n\n“How much will you receive after taxes?” she asked.\n\n“Forty-two thousand dollars.”\n\n“And that’s normally deposited into your joint account?”\n\n“Yes. That’s where I’ve always put it.”\n\nShe slid a notepad across the desk.\n\n“We’ll need to make a change to that arrangement.”\n\nWe spent two more hours examining account activity, significant dates, and the plans for Gavin's birthday dinner.\n\nBefore I left her office, Colleen asked one final question.\n\n“Do you still want to go ahead with the party?”\n\nI thought about the people Gavin had invited.\n\nHis coworkers.\n\nHis most important clients.\n\nHis mother.\n\nAnd his endless desire to be admired by everyone around him.\n\n“Absolutely.”\n\nOver the next few days, I behaved as though nothing had happened.\n\nOn Thursday evening, Gavin even asked me to iron his pale blue dress shirt before he left for another supposedly important dinner with a business supplier.\n\n“What would I ever do without you?” he remarked as he watched me straighten the collar.\n\nI already knew exactly who he intended to meet.\n\n“Enjoy your dinner,” I answered.\n\nHe kissed my cheek and walked out.\n\nOn Friday morning, I put the financial adjustments Colleen had recommended into action.\n\nIt took just three clicks on my office computer and one final confirmation.\n\nAfterward, I returned to my regular work.\n\nGavin suspected absolutely nothing.\n\nBy Saturday, he could barely contain his excitement.\n\nAt five that afternoon, I sat before my bedroom mirror, fastening my pearl earrings while Gavin adjusted his charcoal-colored suit.\n\nHe turned toward me.\n\n“Whitley, there’s something I need you to do for me tonight.”\n\nI waited for him to continue.\n\n“My company card has been temporarily frozen. I’ll need to use your Palladium card to pay for the dinner.”\n\nHe stepped closer and lowered his voice.\n\n“Fletcher will be there, along with my biggest clients. I need to be the person who gives the waiter the card. You understand how important appearances are.”\n\nI studied the man I had been married to for twenty-two years.\n\nHe didn't appear remotely uncomfortable about asking me for that favor.\n\n“Of course, Gavin,” I replied. “Tonight is all about you.”\n\nI placed the heavy metal credit card in his hand.\n\nHe tucked it into his suit's breast pocket and smiled at me.\n\n“You’re a lifesaver.”\n\nWhat he didn't realize was that Colleen and I had already discussed that exact card.\n\nAt 7:12 that evening, I reached the Ironwood Steakhouse carrying his custom bourbon pecan birthday cake.\n\nAs I walked toward the private dining room, I heard Roy joking about my delay.\n\nThen Gavin made his disgusting remark about hoping I wouldn't appear.\n\nThe room immediately erupted in laughter.\n\nEven his mother, Marjorie, joined in, commenting that her son had simply outgrown me.\n\nThen Fletcher, Gavin's regional vice president, mentioned the younger woman he had heard Gavin was seeing.\n\nMy husband didn't even try to deny it.\n\nInstead, he began bragging about Brianna.\n\nHe discussed waiting for my bonus to arrive.\n\nHe even joked about starting an entirely new chapter of his life.\n\nThese were the same people who had eaten at my table, accepted my hospitality, and enjoyed everything I had generously provided.\n\nNow they were laughing at me during an extravagant birthday dinner I was funding.\n\nI lowered my gaze to the white bakery box in my arms.\n\nFor twenty-two years, I had been the one holding everything together.\n\nOur home.\n\nOur finances.\n\nOur family gatherings.\n\nEven the freshly pressed shirts in Gavin's closet.\n\nYet behind that door, my husband was casually explaining how easily he planned to discard me.\n\nI turned around without saying a word.\n\nThere was a small mahogany table along the hallway.\n\nI placed the cake on it, reached into my handbag, and called Colleen.\n\nShe answered almost immediately.\n\n“Whitley?”\n\n“Do it.”\n\nI could hear her typing rapidly on the other end.\n\nA few seconds went by.\n\nThen she answered.\n\n“It’s done.”\n\nI put my phone back in my purse, picked up the cake, and opened the dining room door.\n\n“There she is!” Gavin exclaimed, wearing a dazzling smile. “The woman of the hour!”\n\nHe pulled out a chair for me, acting as if he hadn't just made me the target of a cruel joke in front of twenty people.\n\nI sat beside him.\n\nMarjorie greeted me with an excessively cheerful smile.\n\n“How thoughtful of you to finally give Gavin the celebration he deserves.”\n\nI smiled back.\n\npart 2 👇👇",
+    "wp_media_id": 1955,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1700-fr.jpg"
+   },
+   "source_key": "post:100044802900629_1692549368915144",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 18:00": {
    "langs": {},
@@ -34979,6 +35115,7 @@
    "link": "https://www.facebook.com/share/p/1YT3Sz6ez7/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122116453251489203&id=61594676105166"
   },
+  "link:946212f310fba4e2fb1d": {},
   "link:9711fbbcace9ddedbed1": {},
   "link:98dc9a2774af7888ac61": {},
   "link:9a2ee5515c839119da40": {},
@@ -35119,6 +35256,14 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-11-25 18:30",
+   "status": "used"
+  },
+  "post:100044802900629_1692549368915144": {
+   "fingerprint": "e1861402572f7b9d1ec8",
+   "link": "https://www.facebook.com/story.php?story_fbid=1692549368915144&id=100044802900629",
+   "origin": "manual",
+   "page_id": "100044802900629",
+   "slot": "2026-12-04 17:00",
    "status": "used"
   },
   "post:100045261260562_1561429625375731": {
