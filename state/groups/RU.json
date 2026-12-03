@@ -11,6 +11,7 @@
   "0976f65d7d6bcc7f86c3": "2026-11-21T22:45:41+00:00",
   "0a8a4ac1cc522c55bc9f": "2026-11-23T13:49:42+00:00",
   "0b0f9cdce6eed730a7b3": "2026-12-02T13:45:09+00:00",
+  "0d0cd9bb54eea1f0f80c": "2026-12-03T19:25:20+00:00",
   "0e2e73caa3abd8781b88": "2026-11-24T12:29:27+00:00",
   "102b17db958240009886": "2026-11-27T21:19:36+00:00",
   "12ecfa4926d7c6b5b5e1": "2026-11-25T22:46:35+00:00",
@@ -24,6 +25,7 @@
   "1a477f759e02a2e480d1": "2026-12-02T13:45:09+00:00",
   "1aa0e91a6b666d6e0155": "2026-11-21T19:44:41+00:00",
   "1d69d7146a97f8def963": "2026-11-29T17:55:54+00:00",
+  "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
   "1e7e0e4813411e51b562": "2026-11-25T19:59:45+00:00",
   "21906656fcce609e6170": "2026-11-20T14:41:36+00:00",
   "230cd00d6980ef22fb86": "2026-11-20T22:45:49+00:00",
@@ -31754,7 +31756,83 @@
   },
   "2026-12-03 23:23": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "21 год родители шутили, что в роддоме им «перепутали дочь», а на своей годовщине получили в подарок картину, после которой никто не смеялся",
+     "warnings": [
+      "длина текста FB 871 слов (исходник 1112, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1267,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ailem 21 yıl boyunca hastanenin beni yanlış verdiğini söyleyip güldü, yıldönümü partisinde ise o beyaz örtüyü çektim ve salonda kimse gülemedi",
+     "warnings": [
+      "длина текста FB 780 слов (исходник 1112, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1268,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T23:23:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937848843_1470409498553251_5957383065979284200_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lSjn4Kjz-QkQ7kNvwHDRysW&_nc_oc=AdpZxSru5p841xFkVdBkdG1YnjpMFIRzAj9dSgzvnWzMYUb9vnH6w0qK4GCiAWFhT-Q&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qAjw54BNADt82FTXx1xS9Q&_nc_tpa=Q5bMBQLhJ7YxUtZB5Nj_rCKRyyEsxpAtEJ_4OA_9fq9k7LPgshHgYdRVT8EXb5Haj4WQiSPxtHyt41nMAw&oh=00_AQUbjBTOY_uJmsV1OTi9EjwAd6CLDl0MiYxnWZ4nO4G8qQ&oe=6B17819E",
@@ -31766,7 +31844,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-2323-ru.jpg"
    },
    "source_key": "post:100067526447776_1470409841886550",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32779,7 +32857,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-03 23:23",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
