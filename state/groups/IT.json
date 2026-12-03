@@ -76,6 +76,7 @@
   "50234f1f193de2230c6f": "2026-11-21T14:12:51+00:00",
   "53b6e288754946dcc3c3": "2026-12-02T13:19:54+00:00",
   "54802c9f95bc59078751": "2026-11-28T17:29:38+00:00",
+  "557e851ea8478e80f295": "2026-12-03T00:16:09+00:00",
   "55e8cd8f9d5e0e076dd4": "2026-11-22T16:32:05+00:00",
   "57b59586438147faef9b": "2026-12-02T09:08:43+00:00",
   "58d8f08fa4ab392cf8b8": "2026-11-28T11:41:43+00:00",
@@ -195,8 +196,10 @@
   "e55ae14c1db2f800eeff": "2026-12-02T13:44:49+00:00",
   "e5f95007f72d9b82c9a6": "2026-11-23T13:49:21+00:00",
   "e7e1a982f1a05c54040e": "2026-11-20T22:45:58+00:00",
+  "e92e653019162ed2fcca": "2026-12-03T00:16:09+00:00",
   "e9cc39effb34f095ae04": "2026-11-26T09:50:53+00:00",
   "e9d713c4cf15c5418f4d": "2026-11-18T22:49:46+00:00",
+  "e9fffcf26954dde36d6d": "2026-12-03T00:16:09+00:00",
   "ea254955822bed5c2183": "2026-11-19T14:07:51+00:00",
   "eac8aa08480a5392b558": "2026-11-19T14:07:51+00:00",
   "eb3c5d23a3f7576e5439": "2026-11-26T22:24:40+00:00",
@@ -33208,7 +33211,84 @@
   },
   "2026-12-03 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ty domácí šaty by mě ztrapnily,“ vysmál se mi manžel a vzal si na firemní ples milenku. Když mě pak nový generální ředitel objal před všemi, zbledl",
+     "warnings": []
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quell'abito fatto in casa mi metterebbe in imbarazzo», disse mio marito, e portò l'amante al gala. Poi il nuovo CEO mi abbracciò",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1823,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mąż wyśmiał moją ręcznie uszytą suknię i zabrał kochankę na galę firmy – nie wiedział, kogo tam spotkam",
+     "warnings": [
+      "длина текста FB 452 слов (исходник 620, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1824,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-03T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939650615_1733073214878037_5647248307962867828_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mwqFG3TizM8Q7kNvwEB7EeT&_nc_oc=Adq_J6yyoIFqq4Tvq31V9xlU7cNL8_Y5IJO99gIB_GgC7-zfHx73RAy7h9uLOPGYwHc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=zee1AOLnYJXMrdrrBzdj-w&_nc_tpa=Q5bMBQJ3VKdKaeXlXKZEw7XqrJ7EjO8G_HJQdElNqQtW6dp_3j-9S_HJBi_UEFo_p5Xl7VaNjsM5xdzPXA&oh=00_AQX4yToOUoYF_YnigZW8HjzCoGf8OpWieWI63OyEiZIsVg&oe=6B167C24",
