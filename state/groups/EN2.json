@@ -17564,13 +17564,14 @@
       },
       "101588396361082": {
        "attempts": 1,
-       "comment_attempts": 2,
-       "error": "комментарий (Facebook ограничил частоту — пауза 480 мин): FB 368/1390008: Մենք սահմանափակում ենք սահմանված ժամկետում Ձեր կողմից գրառումներ, մեկնաբանություններ և այլ քայլեր կատարելու հաճախականությունը՝ համայնքին սպամից պաշտպանելուն աջակցելու նպատակով։ Կարող եք ավելի ուշ կրկին փորձել։ Իմանալ ավելին",
+       "comment_attempts": 3,
+       "comment_id": "1521947224326572_1622259679918229",
+       "error": null,
        "last_attempt": "2026-12-03T03:55:04+04:00",
        "mode": "schedule",
        "photo_id": "1521947114326583",
        "post_id": "101588396361082_1521947224326572",
-       "status": "published"
+       "status": "done"
       },
       "104114086037068": {
        "attempts": 1,
@@ -17799,7 +17800,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1530-en2.jpg"
    },
    "source_key": "post:100064230806326_1578627384288273",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
