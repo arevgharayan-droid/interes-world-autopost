@@ -1144,6 +1144,34 @@ class RateLimitTests(unittest.TestCase):
         self.assertFalse(json.loads(guard.read_text())["autopost"].get("minutes"))
 
 
+    def test_slow_user_goes_last_and_waits_for_next_run(self):
+        """Медленный пользователь (fb_pacing_by_user) не задерживает остальных: его страницы — после всех,
+        а когда время запуска вышло (deadline), — в следующий запуск."""
+        import time as _t
+        from autopost.config import group_view
+        from autopost.pipeline import Pacer
+        cfg, tmp = temp_cfg()
+        cfg.settings["schedule_enabled"] = True
+        clock = {"now": datetime(2030, 5, 1, 6, 7, tzinfo=ZoneInfo(cfg.tz))}
+        graph, wp = FakeGraph(cfg, lambda: clock["now"]), FakeWP()
+        tokens = {p.page_id: f"PT-{p.page_id}" for p in cfg.pages}
+        _queue_story(graph, cfg, tmp, "IT", 943, "Story S.")
+        st_path = tmp / "state/groups/IT.json"
+        pages = [p.page_id for p in cfg.pages if p.group == "IT"]
+        slow = set(pages[:2])
+        owners = {pid: ("autopost4" if pid in slow else "autopost2") for pid in pages}
+
+        def tick(deadline):
+            gcfg = group_view(cfg, "IT")
+            pc = Pacer(0, owners=owners, path=tmp / "state/fb_guard.json", per_owner={"autopost4": 0.01})
+            pc.deadline = deadline
+            Pipeline(gcfg, State(st_path), graph, wp, Generator(gcfg, backend="mock"), tokens,
+                     now_fn=lambda: clock["now"], http=FakeHTTP(), pacer=pc).tick()
+        tick(_t.monotonic() - 1)                    # время запуска для медленного уже вышло
+        self.assertEqual({k.split('_')[0] for k in graph.posts}, set(pages) - slow)
+        tick(None)                                  # следующий запуск — его страницы тоже
+        self.assertEqual({k.split('_')[0] for k in graph.posts}, set(pages))
+
     def test_one_refusal_per_run_and_slow_user_pace(self):
         import time as _t
         from autopost.pipeline import Pacer

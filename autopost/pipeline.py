@@ -98,6 +98,9 @@ class Pacer:
         self._olocks = {k: threading.Lock() for k in self.per_owner}
         self._olast = {}
         self.owners = dict(owners or {})
+        # время (time.monotonic()), после которого медленного пользователя больше не ждём в этом запуске —
+        # его записи переходят в следующий запуск (чтобы запуск не упирался в лимит времени GitHub)
+        self.deadline = None
         self.path = path
         self.blocks = {}
         self.stopped = set()      # кому в этом запуске Facebook уже отказал
@@ -142,21 +145,26 @@ class Pacer:
             self.path.parent.mkdir(parents=True, exist_ok=True)
             self.path.write_text(json.dumps(self.blocks, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    def wait(self, owner: str | None = None):
+    def wait(self, owner: str | None = None) -> bool:
+        """Ждёт своей очереди. False — у медленного пользователя очередь наступит уже после конца запуска:
+        запись откладывается до следующего запуска."""
         og = self.per_owner.get(owner) if owner else None
         if og:
             with self._olocks[owner]:
                 gap = self._olast.get(owner, 0.0) + og + random.uniform(0, og * 0.3) - time.monotonic()
+                if self.deadline is not None and time.monotonic() + max(gap, 0) > self.deadline:
+                    return False
                 if gap > 0:
                     time.sleep(gap)
                 self._olast[owner] = time.monotonic()
         if self.seconds <= 0:
-            return
+            return True
         with self._lock:
             gap = self._last + self.seconds + random.uniform(0, self.seconds * 0.3) - time.monotonic()
             if gap > 0:
                 time.sleep(gap)
             self._last = time.monotonic()
+        return True
 
 
 class Pipeline:
@@ -168,6 +176,7 @@ class Pipeline:
         self.wp_factory = wp_factory
         self._wps = {}
         self.pacer = pacer or Pacer(0)
+        self.phase = None
         if self.pacer.path is None:
             # без общего файла паузы живут в состоянии группы (сохраняются вместе с ним)
             self.pacer.blocks = state.data.setdefault("fb_blocks", {})
@@ -327,6 +336,10 @@ class Pipeline:
         dts |= {datetime.fromisoformat(x["slot_iso"]) for x in self.state.slots.values()
                 if x.get("adhoc") and x.get("slot_iso") and x.get("status") not in FINAL_SLOT}
         dts = sorted(dts)
+        # медленный пользователь (fb_pacing_by_user) — после всех выпусков, чтобы его паузы не задерживали
+        # остальные страницы ни в одном выпуске
+        slow = bool(self.pacer.per_owner) and any(o in self.pacer.per_owner for o in self.pacer.owners.values())
+        self.phase = "normal" if slow else None
         for dt in dts:
             key = self.key(dt)
             existing = self.state.slots.get(key)
@@ -348,6 +361,22 @@ class Pipeline:
             except Exception as e:  # noqa: BLE001 — сбой одного слота не должен остановить остальные
                 self.r.error(f"{key}: непредвиденная ошибка {type(e).__name__}: {e}")
             self.checkpoint()
+        if slow:
+            self.phase = "slow"
+            for dt in dts:
+                s = self.state.slots.get(self.key(dt))
+                if not s or not s.get("prepared") or s.get("status") in FINAL_SLOT:
+                    continue
+                try:
+                    if enabled or s.get("prepared"):
+                        self.publish_pages(dt, s)
+                    if self.now() >= dt:
+                        self.finish_after_release(dt, s)
+                    self.close_slot(dt)
+                except Exception as e:  # noqa: BLE001
+                    self.r.error(f"{self.key(dt)}: непредвиденная ошибка {type(e).__name__}: {e}")
+                self.checkpoint()
+            self.phase = None
         self.state.prune(int(self.cfg.timing.get("keep_state_days", 14)), now)
         self.state.save()
         return self.r
@@ -611,7 +640,7 @@ class Pipeline:
                         f"{datetime.fromisoformat(until).astimezone(self.tz):%H:%M}, потом повторю")
             return
         # два прохода: сначала страницы обычного темпа, потом медленного пользователя — чтобы он их не задерживал
-        for slow_pass in (False, True):
+        for slow_pass in self._passes():
           for lang in LANG_ORDER:
             L = s["langs"].setdefault(lang, {"pages": {}})
             if not L.get("generated"):
@@ -698,7 +727,8 @@ class Pipeline:
             self.r.error(f"{key}: {err}")
             return
         owner = self.pacer.owner(page.page_id)
-        self.pacer.wait(owner)
+        if not self.pacer.wait(owner):
+            return            # медленный пользователь: время запуска вышло — пост в следующий запуск
         if owner in self.pacer.stopped:
             return            # пока ждали очереди, Facebook отказал этому пользователю в другой группе
         e["status"] = "sending"
@@ -740,7 +770,7 @@ class Pipeline:
         now = self.now()
         fmt = self.slot_site(s).get("comment_link_format") or self.cfg.site.get("comment_link_format")
         wp = self.wp_of(s)
-        for slow_pass in (False, True):   # сначала обычный темп, потом медленный пользователь
+        for slow_pass in self._passes():   # сначала обычный темп, потом медленный пользователь
           for lang in LANG_ORDER:
             L = s["langs"].get(lang) or {}
             pending = [(pid, e) for pid, e in L.get("pages", {}).items()
@@ -805,7 +835,8 @@ class Pipeline:
                         self.state.save()
                         continue
                     owner = self.pacer.owner(pid)
-                    self.pacer.wait(owner)
+                    if not self.pacer.wait(owner):
+                        continue      # медленный пользователь: время запуска вышло — комментарий в следующий запуск
                     if owner in self.pacer.stopped:
                         continue      # пока ждали очереди, этому пользователю отказали — комментарий позже
                     e["comment_attempts"] = e.get("comment_attempts", 0) + 1
@@ -855,6 +886,10 @@ class Pipeline:
             if dt < d2 <= now:
                 return True
         return False
+
+    def _passes(self):
+        # phase "normal" — только обычный темп (все выпуски), "slow" — только медленный пользователь
+        return {"normal": (False,), "slow": (True,)}.get(self.phase, (False, True))
 
     def _slow(self, page_id) -> bool:
         return self.pacer.owner(page_id) in self.pacer.per_owner

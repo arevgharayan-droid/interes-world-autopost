@@ -5,6 +5,7 @@ import argparse
 import copy
 import json
 import os
+import time
 import re
 import shutil
 import sys
@@ -514,6 +515,8 @@ def cmd_tick(cfg, args) -> int:
         owners = {}
     pacer = Pacer(float(cfg.settings.get("fb_pacing_seconds", 2)), owners=owners,
                   path=cfg.path("state/fb_guard.json"), per_owner=cfg.settings.get("fb_pacing_by_user") or {})
+    # медленного пользователя ждём не дольше slow_owner_minutes от начала запуска (лимит шага — 45 мин)
+    pacer.deadline = time.monotonic() + 60 * float(cfg.settings.get("slow_owner_minutes", 35))
 
     def run_group(g):
         gcfg = views[g]
