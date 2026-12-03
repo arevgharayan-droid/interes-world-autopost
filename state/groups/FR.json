@@ -88,7 +88,9 @@
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
+  "8c4b6a1bed1dfa600530": "2026-12-03T00:04:56+00:00",
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
+  "8e28b6b0f8ba41344d75": "2026-12-03T00:04:56+00:00",
   "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
   "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
@@ -131,6 +133,7 @@
   "cca530d49e29b1ffbcb0": "2026-11-26T13:38:36+00:00",
   "cdb533a7b4d62a21ea74": "2026-11-29T11:15:04+00:00",
   "d12c2709c825b0d9c8d1": "2026-11-21T17:04:08+00:00",
+  "d45b14874bd6a0d83fad": "2026-12-03T00:04:56+00:00",
   "d4fb32bab10e6ad46945": "2026-11-19T10:26:46+00:00",
   "d7f8167190d0b9b93782": "2026-11-18T22:20:27+00:00",
   "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
@@ -146,6 +149,7 @@
   "df284d7e479ddc4b245a": "2026-11-30T00:51:23+00:00",
   "e09d7a59d0a928f41a19": "2026-11-30T19:28:59+00:00",
   "e1055ad7c596dbc275fa": "2026-11-29T23:49:50+00:00",
+  "e208604bf8b78057b531": "2026-12-03T00:04:56+00:00",
   "e31fa552f6a7750c0f04": "2026-11-26T22:26:25+00:00",
   "e5d0e365065891a04e47": "2026-11-26T22:42:47+00:00",
   "e715d6dafc35b739efb2": "2026-11-28T19:39:09+00:00",
@@ -30228,7 +30232,119 @@
   },
   "2026-12-03 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "دفعت زوجة ابني فاتورة بسبعة آلاف دولار وأمرتني بالنوم في القبو، فحزمت حقيبتي ورحلت قبل عيد الميلاد بأربعة أيام",
+     "warnings": [
+      "длина текста FB 891 слов (исходник 1159, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1204,
+     "wp_media_id": 1201,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi nuera me entregó un presupuesto de 7.000 dólares para recibir a 62 invitados en mi casa y mandarme al sótano, así que hice la maleta y me fui",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1202,
+     "wp_media_id": 1201,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma belle-fille a invité 62 personnes chez moi pour Noël et m'a envoyée dormir au sous-sol, alors j'ai fait ma valise",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1816,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nora mi-a pus pe masă o ofertă de 7.000 de dolari pentru 62 de rude și m-a trimis să dorm în subsol, așa că am plecat de Crăciun cu valiza",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1203,
+     "wp_media_id": 1201,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939674110_1579318974219114_3770926424747071513_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5drlG7i5ijsQ7kNvwEsfcB_&_nc_oc=AdoloY2gOblnasENhU7_NfjHD2oe7pUJCipmGv4zpgrESW9Y0tiPbse-KJwjBgZXpqs&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=hDUkD-C_ANtSe1qwPmTWyA&_nc_tpa=Q5bMBQIg1jXpDHxoMPYYvE_Js9SVm6DdydAuHSZ10d5-b3swwQD8vlTNeROL3mO89LyUcK32wEJA-gc0Xw&oh=00_AQU6cr9CrVWXr7fDzXyy7SJVwXBaZRRYsCC0gTvoNN04dA&oe=6B167774",
@@ -30240,7 +30356,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1530-fr.jpg"
    },
    "source_key": "post:100064230806326_1579363957547949",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -31055,7 +31171,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-03 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1604736138351581": {
    "fingerprint": "0eccef4783dee1812e93",
