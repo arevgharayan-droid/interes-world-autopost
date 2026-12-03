@@ -32600,7 +32600,18 @@
      "title": "عادت من نوبة عمل مدتها 12 ساعة وهي حامل في شهرها السابع، فصفعها زوجها وحطّم هاتفها كي لا تتصل بالطوارئ، فقالت له: «اتصل بأبي",
      "warnings": [
       "длина текста FB 522 слов (исходник 779, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1266,
+     "wp_media_id": 1263,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-2323-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -32669,6 +32680,8 @@
      "warnings": [
       "длина статьи 954 слов"
      ],
+     "wp_error": null,
+     "wp_id": 1265,
      "wp_media_id": 1263,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-2323-fr.jpg",
      "wp_site": {
@@ -32676,7 +32689,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "publish"
     },
     "RU": {
      "pages": {},
@@ -32691,6 +32705,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-03T23:23:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/930341232_1470323168561884_1100936630655904862_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=O6v75N3E15sQ7kNvwFansuu&_nc_oc=AdpA5mJ4BM17fSAa8cU4xbpVA7yaLhhtmXENJxGL1mme2hfAOUW_R1tPtHbFPz85cfQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_Iqg5VeOAaQYrrCV-PTR3w&_nc_tpa=Q5bMBQJLmTrkGrJmiyj_YLxqqfPZ4Mj71RJXIhdFanFPPmbXP3U0tagk-1YG6ntgLSQIxj_c2Ic_DjdrUg&oh=00_AQVGjT5gOcrq5sCW11bMZgUi0xu48wi4fRnIwgE9RI7uHw&oe=6B177DB3",
@@ -32702,7 +32717,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-2323-fr.jpg"
    },
    "source_key": "post:100067526447776_1470323285228539",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -33693,7 +33708,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-03 23:23",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
