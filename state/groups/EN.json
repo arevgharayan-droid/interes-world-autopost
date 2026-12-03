@@ -49,6 +49,7 @@
   "8be6c9cf1333ad454757": "2026-11-20T14:41:38+00:00",
   "8f77a7eb39131beb94fe": "2026-11-22T21:59:33+00:00",
   "932630bd3f0bf910795b": "2026-11-30T00:09:19+00:00",
+  "9b983543b6c8d44bcc04": "2026-12-03T20:01:14+00:00",
   "9f6f1aa19efeb356e10a": "2026-11-30T23:44:36+00:00",
   "a4bcf91f9b9964c2921f": "2026-11-22T21:50:38+00:00",
   "a82b548e4ce6a8c8694f": "2026-11-25T14:02:05+00:00",
@@ -21317,7 +21318,75 @@
    "status": "cancelled"
   },
   "2026-12-04 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "We Lost Our Only Son and Adopted a 6-Year-Old Girl, Then She Saw His Photo and Whispered, \"He Asked Me Never to Forget Him",
+     "warnings": [
+      "длина текста FB 572 слов (исходник 488, цель ±10%)",
+      "длина статьи 951 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1906,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/933165523_1519928026667380_1323277913873617215_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=P_i_L1d2P4EQ7kNvwEpRfbF&_nc_oc=AdoTmckdTO-SBVUrDf8vdCH4Zl_FnsN6Zq-UQp7iUM-__fMJK3oFwmX_mSl0BpX4Tfo&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=SkYof95jeG96YUBeuNbgbQ&_nc_tpa=Q5bMBQJPhEOx2eLIRz6eemQ4RfPl99Ed_4ptWpHqBskb2EQScWvh-MVEfqKXq2kFWIZVheLjvDq1cHh7Nw&oh=00_AQW264ltnsHNEp0hdw3ukenctXBkzA0eJLzThK1wfXw0VA&oe=6B178A1B",
@@ -21329,7 +21398,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1200-en.jpg"
    },
    "source_key": "post:100059505912199_1519928126667370",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21923,7 +21992,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-04 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1324686576349023": {
    "fingerprint": "74136eae6f18c90b73ae",
