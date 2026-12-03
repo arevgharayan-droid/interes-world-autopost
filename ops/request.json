@@ -1,1 +1,1 @@
-{"id":"skip-0312-old-comments","cmd":"skip-pages","args":{"slots":["2026-12-03 12:00","2026-12-03 14:30","2026-12-03 17:00"],"statuses":["scheduled","published"],"allow_posted":true}}
+{"id":"now-0312-2322","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-04 00:00"}},{"cmd":"start-now","args":{}}]}}
