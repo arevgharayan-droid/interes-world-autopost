@@ -29201,12 +29201,14 @@
       },
       "1145996375255489": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134723161310364_1839799013933515",
        "error": null,
        "last_attempt": "2026-12-03T04:03:55+04:00",
        "mode": "schedule",
        "photo_id": "122134723089310364",
        "post_id": "1145996375255489_122134723161310364",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "بكت طوال الرحلة ورفضت كل وجبة، وقبل أن تغادر الطائرة وضعت في يد المضيفة مغلفًا مغلقًا مع طلب غريب",
@@ -29851,7 +29853,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1733151344870224",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
