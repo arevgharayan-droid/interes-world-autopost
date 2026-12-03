@@ -47,6 +47,7 @@
   "3da4775069ee736a2d78": "2026-11-22T21:33:46+00:00",
   "3dce7e6988a88bf961cd": "2026-11-19T17:52:54+00:00",
   "3e1715c9d1612f9d77ca": "2026-11-29T00:05:37+00:00",
+  "3e7996204fff567bfad5": "2026-12-03T00:30:23+00:00",
   "3f1eb24da5849a5dbba3": "2026-11-27T21:19:29+00:00",
   "3f476b1d86f05de081aa": "2026-12-01T17:39:07+00:00",
   "4060a0b469322b35010c": "2026-11-29T23:49:50+00:00",
@@ -77,6 +78,7 @@
   "6ef6e1fee3c933942094": "2026-11-22T21:17:15+00:00",
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
+  "77df11589cb5ec69763c": "2026-12-03T00:30:23+00:00",
   "77ecc8c93744dda8b4dc": "2026-11-27T18:38:11+00:00",
   "787788d1927fb5555867": "2026-11-30T19:28:59+00:00",
   "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
@@ -102,6 +104,7 @@
   "9ef96b9844d697405d68": "2026-11-26T19:37:01+00:00",
   "9fa10a2804beba1aaaa2": "2026-11-27T22:16:32+00:00",
   "a05ef237e23a3e84e4b7": "2026-11-26T13:38:36+00:00",
+  "a09c1085341a544d31dc": "2026-12-03T00:30:23+00:00",
   "a4a4baf53ed1083be5a2": "2026-11-30T00:17:13+00:00",
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
   "a4feb8e0e4e961583eb8": "2026-11-30T23:44:52+00:00",
@@ -129,6 +132,7 @@
   "c7e53660f5e956e045c4": "2026-12-02T09:08:51+00:00",
   "c8a0f236e297b8ca2855": "2026-11-29T17:23:28+00:00",
   "c8ff8c0eb858300877cd": "2026-11-24T12:29:19+00:00",
+  "c9b8f24ba28266d05772": "2026-12-03T00:30:23+00:00",
   "cb0d51d47267516751a7": "2026-11-24T09:24:37+00:00",
   "cca530d49e29b1ffbcb0": "2026-11-26T13:38:36+00:00",
   "cdb533a7b4d62a21ea74": "2026-11-29T11:15:04+00:00",
@@ -30909,7 +30913,122 @@
   },
   "2026-12-03 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "وافقتُ على استضافة جدّة زوجي لأشهر، وبعد ثلاثة أشهر سمعتها تسأله: \"متى ستخبرها الحقيقة عني؟",
+     "warnings": [
+      "длина текста FB 304 слов (исходник 368, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1215,
+     "wp_media_id": 1212,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegra me pidió cuidar a su abuela de 72 años durante meses, pero un día volví a casa temprano y escuché lo que ella le decía a mi esposo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1213,
+     "wp_media_id": 1212,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sa belle-famille lui a confié la grand-mère de son mari pendant des mois, mais un jour, elle est rentrée plus tôt et a entendu un secret qu'on lui cachait",
+     "warnings": [
+      "длина текста FB 424 слов (исходник 368, цель ±10%)",
+      "длина статьи 959 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1833,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Familia soțului mi-a lăsat-o pe bunica lui în grijă, dar într-o zi am ajuns acasă mai devreme și am auzit un secret pe care îl ascundeau de mine",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1214,
+     "wp_media_id": 1212,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936420374_1734456101406415_7196813715251190879_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=X8Lp-SooTe0Q7kNvwF75J_K&_nc_oc=Adpv8HcgXnc4Soe0khhKw6ag3feW1mj8oAbxQ_7lyENWNC1f9tlvwnxEja7xERb7m2A&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-H68FlCFEpTGErtzzUhUhQ&_nc_tpa=Q5bMBQKkwZrlpl7o2hWseI3UmPZEAv_0lqw33hlj7Y2vwKdWNyLSqK9GM9e6x_PaTLRRYJEsMe-QMiIwvg&oh=00_AQWkACoM_1DwYCJhQuM48vG_x06vZ56erMu1-DLIgjluIg&oe=6B167135",
@@ -30921,7 +31040,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1700-fr.jpg"
    },
    "source_key": "post:100045261260562_1734456138073078",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -31497,7 +31616,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
