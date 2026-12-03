@@ -32252,12 +32252,14 @@
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149257855384851_1998675204873491",
        "error": null,
        "last_attempt": "2026-12-03T23:45:27+04:00",
        "mode": "immediate",
        "photo_id": "122149257831384851",
        "post_id": "1205654249300186_122149257855384851",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ailem 21 yıl boyunca hastanenin beni yanlış verdiğini söyleyip güldü, yıldönümü partisinde ise o beyaz örtüyü çektim ve salonda kimse gülemedi",
@@ -32286,7 +32288,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-2323-ru.jpg"
    },
    "source_key": "post:100067526447776_1470409841886550",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
