@@ -105,6 +105,7 @@
   "7cf040179641b0a5ba08": "2026-12-02T23:56:50+00:00",
   "7e7d87c648bf2747328c": "2026-11-22T16:32:00+00:00",
   "809419e594cadff9295f": "2026-12-02T13:19:38+00:00",
+  "8188f89d6313d7a3b41c": "2026-12-03T00:43:43+00:00",
   "833add060cd1bd5d6721": "2026-11-26T22:03:22+00:00",
   "8d7353d6c83382a78be4": "2026-11-25T18:00:40+00:00",
   "8f0c6fea6ae58ae86b21": "2026-11-21T22:45:41+00:00",
@@ -130,6 +131,7 @@
   "af5ee0425deab202345d": "2026-11-30T00:23:53+00:00",
   "b1680cdec1912d8e7c7c": "2026-11-30T23:44:53+00:00",
   "b1f5409ea12f9f7638f8": "2026-12-03T00:31:42+00:00",
+  "b4a4da2fd710e4b38e6e": "2026-12-03T00:43:43+00:00",
   "b58a29091274d9f85dbb": "2026-11-27T21:19:36+00:00",
   "b6225e1c5b6eac025a4f": "2026-11-30T17:33:15+00:00",
   "b64ba015fba1a1e4199c": "2026-11-19T19:59:16+00:00",
@@ -33395,7 +33397,83 @@
    }
   },
   "2026-12-03 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Бабушка разбила дверь в доме сына, услышав шёпот внучки: «Лиам синеет», а родители в это время праздновали на круизном лайнере",
+     "warnings": [
+      "длина текста FB 549 слов (исходник 681, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1220,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gece 3.14'te Torunum Ağlayarak Aradı: \"Babaanne, Liam'ın Dudakları Morarıyor!\" Oğlum Çocuklarını Karanlık Evde Bırakıp Tatile Çıkmıştı",
+     "warnings": [
+      "длина текста FB 492 слов (исходник 681, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1221,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939673403_1468573142070220_7354194379548272364_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=16-Z6Tez0xEQ7kNvwGsAZix&_nc_oc=AdrOazF1nvAhSx_-8IJVzMDqNbb5svYxXbaAl0dsetOCzR2hXOKBT-P_PLdHg_2xQYU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6MVBfqyiUjO-oxULGtj09Q&_nc_tpa=Q5bMBQJZ9bKrzo7c1mzI80ShyaGtLSQigMPKBVZ-4x_Gzg7jwa83dLL0Pz03a8HWTajZhQopDeFRvM9bsQ&oh=00_AQW_ylkAT9fMZluQAb04MT4lEtVrew7DJkpY_i7938bZYw&oe=6B16978C",
@@ -33407,7 +33485,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-2100-ru.jpg"
    },
    "source_key": "post:100067526447776_1468573465403521",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -34382,7 +34460,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-03 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1469797791947755": {
    "fingerprint": "3dd7868af4a2594f2815",
