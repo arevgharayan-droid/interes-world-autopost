@@ -33379,7 +33379,18 @@
      "title": "عادت ابنتي من عند جدتها بقصة شعر مشوّهة وهودي في عزّ الحر، وهمست: \"لا أستطيع أن أخبركِ بالحقيقة",
      "warnings": [
       "длина текста FB 323 слов (исходник 421, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1277,
+     "wp_media_id": 1274,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -33403,12 +33414,17 @@
       "длина текста FB 342 слов (исходник 421, цель ±10%)",
       "длина статьи 975 слов"
      ],
+     "wp_error": null,
+     "wp_id": 1275,
+     "wp_media_id": 1274,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1200-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -33445,7 +33461,18 @@
      "title": "Fiica mea și-a jurat că nu își va tăia niciodată părul, dar s-a întors de la bunică cu un hanorac pe caniculă și un secret pe care nu avea voie să mi-l spună",
      "warnings": [
       "длина статьи 1054 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1276,
+     "wp_media_id": 1274,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -33460,6 +33487,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-04T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/938411517_122237873528328214_7522267143785194087_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mFgQjc-wsjgQ7kNvwF9RK-c&_nc_oc=AdqOYBC96vKISQhnWgjYbe4f8EgBWB--icosqT4HEdJrBAFFqkfiswweKauKLYeiNSE&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=4mJMjbrTsY--aW0_-qxXHA&_nc_tpa=Q5bMBQIdvGgAYxTGv8II8cGsWGJg9yBJ07nHds1v598TkrXzOteEaptJElyvJQlYudqzpxgdCqhbsKwyRQ&oh=00_AQUG9eQeFnTpDx3li3cHypwhG06R-uiXdv_Rc7zYY7j96A&oe=6B179BB8",
@@ -33471,7 +33499,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1200-fr.jpg"
    },
    "source_key": "post:61559846438723_122237873714328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -34638,7 +34666,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-04 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61560353781750_122118732104345126": {
    "fingerprint": "0a8076d9812475f5dee0",
