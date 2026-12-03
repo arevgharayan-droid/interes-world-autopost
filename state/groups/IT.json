@@ -102,11 +102,9 @@
   "72ce9facbd1da96cb346": "2026-12-03T00:43:57+00:00",
   "74edfa2a0dfc5251ab93": "2026-11-30T17:33:43+00:00",
   "75dfb0a5ee9e4c9da877": "2026-12-03T00:32:08+00:00",
-  "760cc6e6abfd9ea2f809": "2026-11-19T17:35:32+00:00",
   "7712a2168b1fe8f97b15": "2026-11-29T11:15:09+00:00",
   "7725f2cc36d38838ceef": "2026-11-28T11:41:43+00:00",
   "796f82e95e665b85e80f": "2026-11-20T14:41:44+00:00",
-  "7ed5bfe70e10ffa40f11": "2026-11-19T17:35:32+00:00",
   "7f79f6768b543d36eb1a": "2026-11-25T09:44:27+00:00",
   "7fea441c9d07f1a5d6e4": "2026-11-30T00:27:37+00:00",
   "82b093e20d19aacb9c9d": "2026-11-20T16:46:26+00:00",
@@ -204,7 +202,6 @@
   "f5fa51622000296f919b": "2026-11-19T22:00:47+00:00",
   "f88499cf7fca06c3125e": "2026-11-19T19:58:46+00:00",
   "f8b74b7a2d0b11f1f37c": "2026-11-22T22:13:01+00:00",
-  "fd55d03047e1e70fc424": "2026-11-19T17:35:32+00:00",
   "fe06a02ccb05b09a0efa": "2026-11-21T17:04:20+00:00"
  },
  "outputs": {
@@ -1427,7 +1424,6 @@
   "1140835409106424_122111572136543006": "2026-12-03T13:15:21+00:00",
   "1140835409106424_122111573312543006": "2026-12-03T15:43:06+00:00",
   "1140835409106424_122111573660543006": "2026-12-03T17:18:48+00:00",
-  "1142735408923607_122139262869311525": "2026-11-19T17:35:42+00:00",
   "1142735408923607_122139273669311525": "2026-11-19T20:44:15+00:00",
   "1142735408923607_122139284991311525": "2026-11-20T08:15:28+00:00",
   "1142735408923607_122139395691311525": "2026-11-20T14:42:20+00:00",
@@ -1668,7 +1664,6 @@
   "1159996950522974_122124245547318395": "2026-12-03T13:17:32+00:00",
   "1159996950522974_122124246465318395": "2026-12-03T15:45:25+00:00",
   "1159996950522974_122124247155318395": "2026-12-03T17:21:07+00:00",
-  "1160223747182678_122137487955400586": "2026-11-19T17:35:53+00:00",
   "1160223747182678_122137515507400586": "2026-11-19T20:45:05+00:00",
   "1160223747182678_122137533933400586": "2026-11-20T08:16:21+00:00",
   "1160223747182678_122137680417400586": "2026-11-20T14:43:02+00:00",
@@ -3687,7 +3682,6 @@
   "122135926371308548": "2026-12-03T00:23:51+00:00",
   "122135927427308548": "2026-12-03T00:37:03+00:00",
   "122135927859308548": "2026-12-03T00:46:52+00:00",
-  "122137487931400586": "2026-11-19T17:35:53+00:00",
   "122137515477400586": "2026-11-19T19:59:33+00:00",
   "122137533903400586": "2026-11-19T22:01:53+00:00",
   "122137680393400586": "2026-11-20T14:43:02+00:00",
@@ -3730,7 +3724,6 @@
   "122139171087400586": "2026-11-27T21:20:07+00:00",
   "122139178305400586": "2026-11-27T22:17:32+00:00",
   "122139258771400586": "2026-11-28T11:42:35+00:00",
-  "122139262845311525": "2026-11-19T17:35:42+00:00",
   "122139273639311525": "2026-11-19T19:59:06+00:00",
   "122139277533400586": "2026-11-28T13:40:12+00:00",
   "122139284961311525": "2026-11-19T22:01:11+00:00",
@@ -4254,403 +4247,6 @@
   "997772916762884_122113985102437662": "2026-12-03T17:23:24+00:00"
  },
  "slots": {
-  "2026-11-19 21:33": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1106793902521611": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116606341328231_1451849183137895",
-       "error": null,
-       "last_attempt": "2026-11-19T21:44:10+04:00",
-       "mode": "immediate",
-       "photo_id": "122116606287328231",
-       "post_id": "1106793902521611_122116606341328231",
-       "status": "done"
-      }
-     },
-     "title": "Rodiče mě v pěti letech odložili u dědy a zmizeli. Ráno po jeho pohřbu přijeli se stěhovacím vozem a vrazili mi do rukou dva pytle na odpadky",
-     "warnings": [
-      "длина текста FB 660 слов (исходник 848, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 719,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1012250151981057": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132874171302250_1148578441042602",
-       "error": null,
-       "last_attempt": "2026-11-19T21:39:19+04:00",
-       "mode": "immediate",
-       "photo_id": "122132874147302250",
-       "post_id": "1012250151981057_122132874171302250",
-       "status": "done"
-      },
-      "1030877436782212": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141303498808945_1087638847655238",
-       "error": null,
-       "last_attempt": "2026-11-19T21:38:11+04:00",
-       "mode": "immediate",
-       "photo_id": "122141303474808945",
-       "post_id": "1030877436782212_122141303498808945",
-       "status": "done"
-      },
-      "1064982806700854": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122111839976456562_1662686538871621",
-       "error": null,
-       "last_attempt": "2026-11-19T21:36:41+04:00",
-       "mode": "immediate",
-       "photo_id": "122111839952456562",
-       "post_id": "1064982806700854_122111839976456562",
-       "status": "done"
-      },
-      "1068567606345452": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131494861306132_1883964559259728",
-       "error": null,
-       "last_attempt": "2026-11-19T21:40:06+04:00",
-       "mode": "immediate",
-       "photo_id": "122131494837306132",
-       "post_id": "1068567606345452_122131494861306132",
-       "status": "done"
-      },
-      "1078100405390763": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128066527305584_2123210228400852",
-       "error": null,
-       "last_attempt": "2026-11-19T21:42:26+04:00",
-       "mode": "immediate",
-       "photo_id": "122128066503305584",
-       "post_id": "1078100405390763_122128066527305584",
-       "status": "done"
-      },
-      "1079964265201139": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122108527190506427_2311725256037911",
-       "error": null,
-       "last_attempt": "2026-11-19T21:36:19+04:00",
-       "mode": "immediate",
-       "photo_id": "122108527166506427",
-       "post_id": "1079964265201139_122108527190506427",
-       "status": "done"
-      },
-      "1086658774532679": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133685959308548_978037038331772",
-       "error": null,
-       "last_attempt": "2026-11-19T21:39:42+04:00",
-       "mode": "immediate",
-       "photo_id": "122133685935308548",
-       "post_id": "1086658774532679_122133685959308548",
-       "status": "done"
-      },
-      "1087342844462554": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122123078631296683_4451744811742454",
-       "error": null,
-       "last_attempt": "2026-11-19T21:38:56+04:00",
-       "mode": "immediate",
-       "photo_id": "122123078607296683",
-       "post_id": "1087342844462554_122123078631296683",
-       "status": "done"
-      },
-      "1093003583899107": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129860389300251_1790112938947217",
-       "error": null,
-       "last_attempt": "2026-11-19T21:42:04+04:00",
-       "mode": "immediate",
-       "photo_id": "122129860365300251",
-       "post_id": "1093003583899107_122129860389300251",
-       "status": "done"
-      },
-      "1099258949937246": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122114709746601707_1451782173688386",
-       "error": null,
-       "last_attempt": "2026-11-19T21:41:20+04:00",
-       "mode": "immediate",
-       "photo_id": "122114709722601707",
-       "post_id": "1099258949937246_122114709746601707",
-       "status": "done"
-      },
-      "1114015015119414": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141873708811401_2343277286472526",
-       "error": null,
-       "last_attempt": "2026-11-19T21:37:48+04:00",
-       "mode": "immediate",
-       "photo_id": "122141873684811401",
-       "post_id": "1114015015119414_122141873708811401",
-       "status": "done"
-      },
-      "1128937866962526": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105079452533031_4545836592356307",
-       "error": null,
-       "last_attempt": "2026-11-19T21:40:55+04:00",
-       "mode": "immediate",
-       "photo_id": "122105079428533031",
-       "post_id": "1128937866962526_122105079452533031",
-       "status": "done"
-      },
-      "1140835409106424": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122110698068543006_1784865969249320",
-       "error": null,
-       "last_attempt": "2026-11-19T21:37:04+04:00",
-       "mode": "immediate",
-       "photo_id": "122110698044543006",
-       "post_id": "1140835409106424_122110698068543006",
-       "status": "done"
-      },
-      "1142735408923607": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139262869311525_983880388125438",
-       "error": null,
-       "last_attempt": "2026-11-19T21:35:37+04:00",
-       "mode": "immediate",
-       "photo_id": "122139262845311525",
-       "post_id": "1142735408923607_122139262869311525",
-       "status": "done"
-      },
-      "1149681171551323": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130469683314630_2403870360428678",
-       "error": null,
-       "last_attempt": "2026-11-19T21:40:31+04:00",
-       "mode": "immediate",
-       "photo_id": "122130469659314630",
-       "post_id": "1149681171551323_122130469683314630",
-       "status": "done"
-      },
-      "1159996950522974": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122122981635318395_1754091592356582",
-       "error": null,
-       "last_attempt": "2026-11-19T21:41:43+04:00",
-       "mode": "immediate",
-       "photo_id": "122122981611318395",
-       "post_id": "1159996950522974_122122981635318395",
-       "status": "done"
-      },
-      "1160223747182678": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137487955400586_1842142137124012",
-       "error": null,
-       "last_attempt": "2026-11-19T21:35:50+04:00",
-       "mode": "immediate",
-       "photo_id": "122137487931400586",
-       "post_id": "1160223747182678_122137487955400586",
-       "status": "done"
-      },
-      "1160240797163045": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128949103300955_1607355433985035",
-       "error": null,
-       "last_attempt": "2026-11-19T21:38:34+04:00",
-       "mode": "immediate",
-       "photo_id": "122128949079300955",
-       "post_id": "1160240797163045_122128949103300955",
-       "status": "done"
-      },
-      "1174674892385169": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126296671301482_1396381389024635",
-       "error": null,
-       "last_attempt": "2026-11-19T21:42:43+04:00",
-       "mode": "immediate",
-       "photo_id": "122126296641301482",
-       "post_id": "1174674892385169_122126296671301482",
-       "status": "done"
-      },
-      "1191480207389219": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126266887405175_2147215696182700",
-       "error": null,
-       "last_attempt": "2026-11-19T21:37:26+04:00",
-       "mode": "immediate",
-       "photo_id": "122126266857405175",
-       "post_id": "1191480207389219_122126266887405175",
-       "status": "done"
-      },
-      "997772916762884": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122113299746437662_2436738936734128",
-       "error": null,
-       "last_attempt": "2026-11-19T21:36:01+04:00",
-       "mode": "immediate",
-       "photo_id": "122113299722437662",
-       "post_id": "997772916762884_122113299746437662",
-       "status": "done"
-      }
-     },
-     "title": "Mi lasciarono dal nonno a cinque anni e sparirono: il giorno dopo il funerale tornarono con un camion dei traslochi",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 717,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1079800528556354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126651883304793_1848150246520163",
-       "error": null,
-       "last_attempt": "2026-11-19T21:43:53+04:00",
-       "mode": "immediate",
-       "photo_id": "122126651859304793",
-       "post_id": "1079800528556354_122126651883304793",
-       "status": "done"
-      },
-      "1083785318156771": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122114261510359745_2648874202197175",
-       "error": null,
-       "last_attempt": "2026-11-19T21:43:01+04:00",
-       "mode": "immediate",
-       "photo_id": "122114261486359745",
-       "post_id": "1083785318156771_122114261510359745",
-       "status": "done"
-      },
-      "1089456087587677": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122123078823302807_4544722209134184",
-       "error": null,
-       "last_attempt": "2026-11-19T21:43:19+04:00",
-       "mode": "immediate",
-       "photo_id": "122123078799302807",
-       "post_id": "1089456087587677_122123078823302807",
-       "status": "done"
-      },
-      "1107966229066828": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141460861313481_899855696481817",
-       "error": null,
-       "last_attempt": "2026-11-19T21:43:35+04:00",
-       "mode": "immediate",
-       "photo_id": "122141460837313481",
-       "post_id": "1107966229066828_122141460861313481",
-       "status": "done"
-      }
-     },
-     "title": "Zostawili mnie u dziadka, gdy miałam 5 lat. Dzień po jego pogrzebie wrócili z ciężarówką, a w gabinecie czekała na nich prawda",
-     "warnings": [
-      "длина текста FB 646 слов (исходник 848, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 718,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-19T21:33:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/912405997_122155802907170576_3533315822539970275_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OH5gxBnPCqgQ7kNvwEZXBBl&_nc_oc=Adq3e6o0zvWBD9eeRu0A86eCf1csWCOv7WZVXDYAR0mpHdkEx9flmFJYbFtorbeyTJE&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=lmguMOoBP_cGOw1tZdgkGA&_nc_tpa=Q5bMBQIiQ9ovu7AMYw92UbaAmlW_3AxPYmN1Yvf9Ot-7IvFNAC0GYHoXr_IFFlf_LtNsUkJSa6_Ez_6XAA&oh=00_AQRSUhyJlG9LctWH7xq4zlkDdWyeBz53eoqqoEmXDz-Tuw&oe=6B0505F1",
-    "link": "https://www.facebook.com/story.php?story_fbid=122155803039170576&id=61585117295331",
-    "origin": "manual",
-    "page_id": "61585117295331",
-    "text": "My parents dropped me off at Grandpa’s house when I was five and never came back. The morning after his funeral, they unexpectedly arrived with a moving truck. My sister stepped through the front door, looked upstairs, and announced, “I’m claiming the master bedroom.”\n\nThen Mom shoved two garbage bags into my hands.\n\n“You were Grandpa’s responsibility,” she said. “Now that he’s gone, this house belongs to us.”\n\nI didn’t argue.\n\nThere was no point.\n\nBefore Grandpa passed away, he had already explained exactly what I should do if my parents ever returned.\n\nAnd just a few minutes later, when the door to his study swung open, those garbage bags fell right out of Mom’s hands.\n\nIt happened the morning after we laid Grandpa to rest.\n\nSeventeen years after my parents had left me at his house and vanished, they finally came back.\n\nThey brought no flowers.\n\nThey didn’t come to check on me.\n\nThey showed up with a moving truck.\n\nMy sister Brianna stepped out behind them, wearing oversized designer sunglasses.\n\nShe hardly noticed the black funeral wreath hanging on the front door before lifting her gaze toward the second floor.\n\nThen a smile spread across her face.\n\n“I’m taking the master bedroom.”\n\nI stood on the porch in one of Grandpa’s old flannel shirts, clutching a cup of coffee that had already gone cold.\n\nThe house still carried the faint scent of funeral lilies mixed with the damp autumn air.\n\nUnderneath it lingered another familiar smell.\n\nPipe tobacco.\n\nGrandpa hadn’t touched a pipe in ten years, yet somehow the scent still clung to his coats and seemed embedded in the walls of the house itself.\n\nMom walked up the steps as though she were returning to a property that had always belonged to her.\n\nHer eyes traveled over me.\n\n“You look terrible, Emily.”\n\nShe said it so casually, almost as if we were having an ordinary conversation at dinner.\n\nDad never hugged me.\n\nHe didn’t ask how I was managing.\n\nHe didn’t even offer a single word of sympathy about Grandpa’s death.\n\nInstead, he faced the moving crew.\n\n“Begin with the furniture upstairs.”\n\nBrianna marched right past me and entered the house.\n\nShe surveyed the foyer and scrunched up her nose.\n\n“Seriously? This entire house smells like some old man.”\n\nSomething deep inside me grew strangely still.\n\nI was only five years old when my parents first brought me to Grandpa’s home.\n\nThey told him I would be staying for a weekend.\n\nThat weekend stretched into seventeen years.\n\nThey never phoned me on my birthday.\n\nNever mailed a Christmas card.\n\nNever came to visit.\n\nThey never even made the effort to explain why they had disappeared.\n\nGrandpa became the only real parent I knew.\n\nHe brought me up with his pension, vegetables grown in his garden, furniture bought secondhand, and bedtime stories about people who actually honored their promises.\n\nYesterday, I buried him.\n\nAnd now, this morning, the two people who had abandoned me were back to claim anything they thought he had left behind.\n\nMom snapped her fingers right in front of my face.\n\nThen she forced two black garbage bags into my arms.\n\n“Pack up your belongings,” she ordered. “Your clothes, toothbrush, that old quilt. Anything that belongs to you.”\n\nI looked at her without speaking.\n\nHer face turned cold.\n\n“You were Grandpa’s responsibility, Emily. He’s gone now. This house is ours.”\n\nFrom the second floor, Brianna yelled,\n\n“Mom! Can I paint the master bedroom a different color? All this dark wood is so depressing.”\n\nDad finally turned his attention toward me.\n\n“Don’t make this any harder than necessary,” he said. “Your grandfather wanted this property to stay in the family.”\n\nFamily.\n\nI nearly laughed when I heard that word.\n\nInstead, I carefully set the garbage bags down on the floor.\n\nBecause I remembered what Grandpa had told me.\n\nA few days before his death, I had been sitting next to his hospital bed.\n\nHis hand seemed so small and delicate as I held it in mine.\n\nYet his voice remained firm.\n\n“If they ever come back, don’t argue with them at the door.”\n\nI furrowed my brow.\n\n“If who comes back?”\n\nHe already knew the answer.\n\n“Your parents.”\n\nHe gave my hand a gentle squeeze.\n\n“Allow them to come inside.”\n\nI moved closer.\n\n“Why would I allow them in?”\n\n“Let them speak.”\n\nHe stopped for a moment.\n\n“Give them enough time to show everybody exactly what kind of people they truly are.”\n\nMy throat began to tighten.\n\n“And after that?”\n\nGrandpa held my gaze.\n\n“Open my study.”\n\nThose were his only instructions.\n\nSo when my parents appeared with their moving truck, I followed Grandpa’s directions precisely.\n\nI never raised my voice.\n\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. please leave a 'YES' comment below and give us a \"Like \" to get full story )",
-    "wp_media_id": 716,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261119-2133-it.jpg"
-   },
-   "source_key": "post:61585117295331_122155803039170576",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-20 00:00": {
    "langs": {},
    "note": "пропущен по просьбе",
