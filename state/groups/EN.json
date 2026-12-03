@@ -12,6 +12,7 @@
   "11c4950bb0dd19535fc6": "2026-11-30T17:32:54+00:00",
   "164d0de39787bdc82d8b": "2026-11-23T13:49:53+00:00",
   "19c6a566489a5c956a03": "2026-11-21T17:03:47+00:00",
+  "1d1fd74d13c32d6f6573": "2026-12-03T20:39:59+00:00",
   "2013fe48343be6df642c": "2026-11-21T14:12:53+00:00",
   "245df4e1f2b054d10e57": "2026-12-02T23:44:00+00:00",
   "27dd65572418038bd73e": "2026-11-27T18:37:44+00:00",
@@ -22435,7 +22436,72 @@
    }
   },
   "2026-12-04 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "They Mocked Me at My Wedding Rehearsal, So 72 Hours Later I Married His Billionaire Boss",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1940,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/939739021_1734780028040689_8396961559214319112_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=D95gLqKzQbIQ7kNvwFr3bwQ&_nc_oc=AdrKIPOgJcGU4-WpgKn5mkB1zbJgE2ziSsyA5ie0PDYjkg6RCZDSb5_ndgRYUqaVIhI&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ayyclUUaUmI8kwuG4E2f_A&_nc_tpa=Q5bMBQIWIHmKdq685ryVYLb3x-LUgHg81YW3GGMm3XPFSubaojoZ6AhZqr3pK40k_GRsYnV3AJpdhnE2gA&oh=00_AQWv_YoPo-nX6IM4pq41ah-Q9NI80qsV-klBEdhG5qgVFA&oe=6B178EDA",
@@ -22447,7 +22513,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1734980748020617",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22978,7 +23044,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1735646114620747": {
    "fingerprint": "129b2096a0a70d19af0e",
