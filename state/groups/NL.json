@@ -28,6 +28,7 @@
   "1b611cc50216f8888d60": "2026-11-22T21:48:03+00:00",
   "1c395c6ac1633c1bdf48": "2026-11-26T13:38:41+00:00",
   "1c4128882d6fdc456e35": "2026-11-25T22:45:52+00:00",
+  "1c98d8cb7aca2caa77e1": "2026-12-03T20:28:20+00:00",
   "1e3eefe5f028b5c99382": "2026-11-29T17:23:58+00:00",
   "1e7f0f3f0c66aa1212ba": "2026-12-03T00:04:09+00:00",
   "20b850b163cc836cd2c4": "2026-11-30T23:44:55+00:00",
@@ -45,6 +46,7 @@
   "2c86c35029bad8ade79f": "2026-11-30T17:33:05+00:00",
   "2e8cbca21eeb6ed97058": "2026-12-02T23:50:40+00:00",
   "2fea2fa492e295a85cd5": "2026-11-30T19:28:45+00:00",
+  "30b743e900cec6565b87": "2026-12-03T20:28:20+00:00",
   "31fe7188ef6e75bfbe51": "2026-12-02T23:50:40+00:00",
   "328058e82fda872a8b75": "2026-11-21T22:45:45+00:00",
   "34191fd14ccdf411fbd2": "2026-11-29T00:05:17+00:00",
@@ -152,6 +154,7 @@
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
   "d0e868f744c502100d70": "2026-11-20T14:41:24+00:00",
+  "d2c10790c87504109d74": "2026-12-03T20:28:20+00:00",
   "d9b6b49a99deb6db04fd": "2026-11-19T22:01:01+00:00",
   "dd884bcf88863a284a4f": "2026-11-26T16:24:15+00:00",
   "dfd893b9cd0833acacce": "2026-11-26T19:37:56+00:00",
@@ -23892,9 +23895,112 @@
   },
   "2026-12-04 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mit 83 fand ich im Pflegeheim die Liebe wieder – doch als meine Tochter meinen Schatz sah, flüsterte sie entsetzt: Alles, nur nicht er",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1930,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn 83e vond ik liefde in het verzorgingshuis, maar toen ik hem aan mijn kinderen voorstelde, fluisterde mijn dochter: \"Iedereen behalve hij",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1929,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Aos 83 anos, me apaixonei num lar de idosos, mas quando apresentei meu namorado à família, minha filha sussurrou: \"Qualquer um, menos ele",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1284,
+     "wp_media_id": 1283,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T17:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/933629733_1735682317950460_1880398572405435532_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jBCG2-EbhkwQ7kNvwFNb-xC&_nc_oc=AdpvZSGyW7HVSs_1vqcFNopFUSUAOlUv8dvAxsjpgaR9azFQLLZ-vDUIyGK6un2Sp2A&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=8GpB61fN_tafZeGuIUqShQ&_nc_tpa=Q5bMBQIEL2fBWcTg8ZQy4bgBJwZ6NWSo8G_-cXqDvjS3xzTVt-nkm_tOJHOaY2d8KxzMc8DCr6Te7LV_7A&oh=00_AQUiLklEulImifQUC-tYfaQlHQCTSs20MScMyha1hlSEEg&oe=6B17A2A5",
+    "link": "https://www.facebook.com/story.php?story_fbid=1735682351283790&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"At 83, I found love again in a nursing home after spending years alone following my husband's death. But my new sweetheart had one unusual request: he didn't want to meet my family. I assumed he was simply nervous—until I finally introduced them, and my daughter whispered, \"\"Oh, God. Anyone but him.\"\"\n\nFor most of my life, I'd loved only one man: my husband, Walter.\n\nWe spent fifty-four years together as husband and wife.\n\nWhen he died, I couldn't even bring myself to clean the coffee cup he'd used on his final morning.\n\nFor months, I barely touched my meals or answered calls.\n\nMy health gradually declined until I eventually needed a wheelchair to move around.\n\nThe few longtime friends I still had would occasionally invite me to visit, but even hearing their voices brought back painful memories of Walter.\n\nEventually, I decided to move into a nursing home.\n\n\"\"Honey, I can't spend another winter alone in this house,\"\" I told my daughter.\n\nNine years after becoming a widow, I met Arthur.\n\nHe was eighty-six, also used a wheelchair, and had the kindest smile I'd seen in years.\n\nOur relationship began with simple gestures.\n\nSometimes he'd bring me a flower from the garden.\n\nOther days, he'd save a piece of chocolate from lunch or have a warm cup of coffee ready when I woke up.\n\nOne afternoon, he rolled his wheelchair beside mine and asked,\n\n\"\"Would you do an old man the honor of going on a date with him?\"\"\n\nI laughed harder than I had in years.\n\nMy memory had begun to fade with age, and I sometimes told the same stories more than once.\n\nArthur never complained.\n\nHe listened patiently, holding my hand as though he were hearing each story for the first time.\n\nFor the first time in a very long while, I felt excited to wake up each morning.\n\nBut there was one thing Arthur consistently refused to do.\n\nHe wouldn't meet my family.\n\n\"\"Let's not rush things, sweetheart,\"\" he'd say.\n\nWhenever my children came to visit, Arthur suddenly remembered an appointment or announced that he needed to rest.\n\nI assumed he was simply shy about meeting them.\n\nSo when my son and daughter arrived for Christmas, I asked one of the nurses to bring Arthur into the recreation room without mentioning who was waiting there.\n\nI wanted it to be a lovely surprise.\n\nAs soon as he entered, I waved enthusiastically.\n\n\"\"Children, meet the man who's been spoiling your mother rotten!\"\"\n\nMy daughter's smile disappeared instantly.\n\n\"\"Oh, God. Anyone but him.\"\"\n\nArthur lowered his head and remained silent.\n\nI looked between them, completely bewildered.\n\n\"\"Wait, darling. Do you two know each other?\"\"\n\nRead the rest of this story in 1st comment 👇\"",
+    "wp_media_id": 1928,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1700-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1735682351283790",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 18:00": {
    "langs": {},
@@ -24008,6 +24114,7 @@
   },
   "link:5d07d5a7f8201b31b31f": {},
   "link:60c0d12ceddd2d19b123": {},
+  "link:6167453ff0c9dc5b6911": {},
   "link:616b7671489e3996f068": {
    "link": "https://www.facebook.com/share/p/1L9zpubwMv/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122121657273444459&id=61593333781016"
@@ -24825,6 +24932,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 19:30",
+   "status": "used"
+  },
+  "post:100045261260562_1735682351283790": {
+   "fingerprint": "d46b12bf2c3b347123b9",
+   "link": "https://www.facebook.com/story.php?story_fbid=1735682351283790&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-04 17:00",
    "status": "used"
   },
   "post:100050386034442_1714848903537961": {
