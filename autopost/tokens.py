@@ -92,12 +92,19 @@ def setup_facebook(cfg, graph, app_id: str, app_secret: str, user_token) -> dict
 
     user_token — один токен или список: несколько системных пользователей (autopost2, autopost3…) делят страницы
     между собой; страница берётся у первого, кому она назначена."""
-    # позиция в списке = кто это (FB_USER_TOKEN → autopost2, _2 → autopost3, _3 → autopost4), пустые пропускаем
+    # позиция в списке = кто это (FB_USER_TOKEN → autopost2, _2 → autopost3, _3 → autopost4, _4 → autopost5), пустые пропускаем
     user_tokens = [(i, t) for i, t in enumerate([user_token] if isinstance(user_token, str) else list(user_token)) if t]
     if not (app_id and app_secret and user_tokens):
         raise TokenError("нужны секреты FB_APP_ID, FB_APP_SECRET и FB_USER_TOKEN")
     by_id, per_user, owner_of = {}, [], {}
-    labels = list(((cfg.settings.get("facebook") or {}).get("user_labels")) or ["autopost2", "autopost3", "autopost4"])
+    fbs = cfg.settings.get("facebook") or {}
+    labels = list(fbs.get("user_labels") or ["autopost2", "autopost3", "autopost4", "autopost5"])
+    # user_priority: чей токен берётся, если страница назначена нескольким (по умолчанию — по порядку секретов).
+    # Так страницу можно перевести на нового пользователя, не снимая её со старого.
+    prio = [str(x) for x in (fbs.get("user_priority") or [])]
+    if prio:
+        user_tokens.sort(key=lambda it: (prio.index(labels[it[0]]) if it[0] < len(labels) and labels[it[0]] in prio
+                                         else len(prio) + it[0]))
     for idx, ut in user_tokens:
         try:
             long_user = graph.exchange_long_lived(app_id, app_secret, ut)
@@ -108,9 +115,9 @@ def setup_facebook(cfg, graph, app_id: str, app_secret: str, user_token) -> dict
         except FacebookError as e:
             if len(user_tokens) == 1:
                 raise
-            per_user.append(f"ошибка ({e.short()})")   # один неверный токен не мешает остальным
+            per_user.append(f"{labels[idx] if idx < len(labels) else idx + 1}: ошибка ({e.short()})")
             continue
-        per_user.append(len(pages))
+        per_user.append(f"{labels[idx] if idx < len(labels) else idx + 1}: {len(pages)}")
         for p in pages:
             if p["id"] not in by_id:
                 by_id[p["id"]] = p

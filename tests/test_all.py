@@ -142,10 +142,27 @@ class TokenTests(unittest.TestCase):
             return [p for p in full(user_token) if p["id"] in want]
         graph.my_pages = mine
         rep = setup_facebook(cfg, graph, "app", "s3cret", ["U1", "U2"])
-        self.assertEqual(rep["per_user"], [len(first), len(second)])
+        self.assertEqual(rep["per_user"], [f"autopost2: {len(first)}", f"autopost3: {len(second)}"])
         o = token_origins(cfg, "s3cret")
         self.assertEqual({k for k, v in o.items() if v == "autopost2"}, first)
         self.assertEqual({k for k, v in o.items() if v == "autopost3"}, second)
+
+    def test_user_priority_takes_shared_pages(self):
+        from autopost.tokens import setup_facebook, token_origins
+        cfg, _ = temp_cfg()
+        cfg.settings.setdefault("facebook", {})["user_priority"] = ["autopost5", "autopost2"]
+        graph = FakeGraph(cfg, lambda: None)
+        ids = [p.page_id for p in cfg.pages]
+        moved = set(ids[:2])
+        full = graph.my_pages
+
+        def mine(user_token):   # U1 (autopost2) видит все, U4 (autopost5) — две перенесённые
+            return [p for p in full(user_token) if "U1" in user_token or p["id"] in moved]
+        graph.my_pages = mine
+        setup_facebook(cfg, graph, "app", "s3cret", ["U1", "", "", "U4"])
+        o = token_origins(cfg, "s3cret")
+        self.assertEqual({k for k, v in o.items() if v == "autopost5"}, moved)
+        self.assertEqual({k for k, v in o.items() if v == "autopost2"}, set(ids) - moved)
 
     def test_extra_token_file_fills_only_missing_pages(self):
         from autopost.tokens import _fernet, token_origins
