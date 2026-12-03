@@ -76,6 +76,7 @@
   "587ace5848a338139c99": "2026-11-22T21:17:16+00:00",
   "58b570fc62cbddcd8332": "2026-11-28T13:39:17+00:00",
   "5902057f0f114c578fb0": "2026-11-20T16:46:47+00:00",
+  "590f04a45f39d39443be": "2026-12-03T20:14:47+00:00",
   "59a1bfd7b977b6403f14": "2026-11-26T22:31:17+00:00",
   "5a1f3ca16aa665ed15ba": "2026-12-01T12:46:50+00:00",
   "5a6d8dc75e10abe3f5c2": "2026-11-24T09:25:06+00:00",
@@ -137,6 +138,7 @@
   "b081f8930f4c68c5b720": "2026-11-30T17:33:05+00:00",
   "b224ddeeb5ca2e4482f7": "2026-11-27T18:38:12+00:00",
   "bc1a8f9edd9975cdd2d1": "2026-11-22T16:32:11+00:00",
+  "bd8191a21b42e25aeadd": "2026-12-03T20:14:47+00:00",
   "bfdd698972aee504bb5f": "2026-11-27T22:16:26+00:00",
   "c036910f5671f8e0661e": "2026-11-22T21:56:46+00:00",
   "c2fed8fb539bc9cd4dd2": "2026-12-02T13:20:03+00:00",
@@ -145,6 +147,7 @@
   "c745d1c3b1645febfcde": "2026-11-24T16:41:51+00:00",
   "c781fc188aef314962b8": "2026-11-29T17:55:56+00:00",
   "c790b3d8578e95628b49": "2026-12-03T00:17:05+00:00",
+  "caf1e53157c248ad6770": "2026-12-03T20:14:47+00:00",
   "ce9e8c4fb84a1b3faa01": "2026-12-02T23:37:11+00:00",
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
@@ -23518,9 +23521,112 @@
   },
   "2026-12-04 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann wollte seine Organe spenden – doch nach seinem Tod hielt sein Arzt etwas hinter dem Rücken versteckt, das er mir erst jetzt geben durfte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1919,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man wilde zijn organen doneren, maar na zijn overlijden hield zijn arts me staande: \"Dit moest ik je pas geven als hij er niet meer was",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1918,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "O último desejo do meu marido era doar seus órgãos, mas depois que ele partiu, o médico me entregou o que ele o fez prometer guardar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1279,
+     "wp_media_id": 1278,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T14:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/930361358_1692347662268648_7901689767173213222_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gC7yrmFBzicQ7kNvwGdh0ov&_nc_oc=AdpznJ3wBPQWwJPyhIv0v_vVIgFTCfGolZAjo_WQU-w6HrpxK_oi1X-cGncJR0GLx98&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=XzAdcMDEE5LWigSiiWsw4Q&_nc_tpa=Q5bMBQJXpNgX3fMbpP3ixK76RlU8jhOSkshpHTq7pI4wpwzlkkpa1f13kbga89AjQ24crEnoGZE7hP5mxA&oh=00_AQVflLQF4XHIE_Wnvx4wNVQSkMIGE77lob4znlOs8PVauQ&oe=6B17985F",
+    "link": "https://www.facebook.com/story.php?story_fbid=1692347735601974&id=100044802900629",
+    "origin": "manual",
+    "page_id": "100044802900629",
+    "text": "My husband's last wish was to donate his organs — but after he passed away, his doctor approached me and said, \"There's something he made me promise to give you only after he was gone.\"\n\nMark and I had been married for three years when I finally found out I was pregnant with the child we had always dreamed of having.\n\nOur joy lasted just six months.\n\nThen Mark discovered he was gravely ill. His doctors told him he had no more than three months left.\n\nHe likely wouldn't survive long enough to meet our little girl.\n\nThat evening, we sat together on the porch, his hand gently resting against my pregnant belly.\n\n\"If my organs are still healthy enough when the time comes, I want them donated.\"\n\n\"Please don't talk about dying while she's kicking,\" I whispered.\n\n\"That's exactly why I have to.\"\n\nHis gaze dropped toward my belly.\n\n\"If I can't watch her grow up, maybe I can at least make sure somebody else gets more time with their family.\"\n\nMark's condition deteriorated far more quickly than either of us anticipated. By the time I reached my eighth month, I was fastening his shirt buttons and acting as though I didn't notice him pausing halfway to the bathroom to regain his breath.\n\nSeveral weeks before his death, Mark began requesting private conversations with his doctor.\n\nI couldn't understand the reason.\n\nEach time I questioned him about those meetings, he simply held my hand tightly and replied, \"There's something I need to arrange. Please trust me.\"\n\nKeeping secrets from me had never been Mark's habit, particularly during those final weeks.\n\nYet he remained unusually determined.\n\nEventually, I stopped asking.\n\nMark passed away in the hospital while I held his hand firmly in mine.\n\nLater, I completed the remaining organ donation paperwork, my tears dripping onto the documents.\n\nI repeatedly told myself that I was fulfilling Mark's wishes. However painful it felt, I needed to respect what he had asked for.\n\nJust as I prepared to leave the hospital, his doctor rushed toward me.\n\n\"Wait! Please, wait!\"\n\nThe urgency in his voice brought me to a halt.\n\nHe looked pale and kept something concealed behind his back, preventing me from seeing it.\n\n\"Mark gave me this three weeks ago,\" he said quietly. \"He was very specific. You weren't supposed to see it while he was alive.\"\n\n…PART 2 👇👇👇",
+    "wp_media_id": 1917,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1430-nl.jpg"
+   },
+   "source_key": "post:100044802900629_1692347735601974",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 15:00": {
    "langs": {},
@@ -23589,6 +23695,7 @@
   },
   "link:14e51af44da34607a6b1": {},
   "link:173db82524d709ff6553": {},
+  "link:1777867ebb742ec76f5d": {},
   "link:1b0e0e165770bf4c9334": {},
   "link:1da60f8c91d83c5e771f": {},
   "link:1e0d1f334da9a1d7c7a5": {
@@ -23597,6 +23704,7 @@
   },
   "link:1e3e84b382515f1699e3": {},
   "link:1fa01ef9048e1ddad34a": {},
+  "link:20e3e455d8cd419340eb": {},
   "link:249e4f96197ebc09f10c": {},
   "link:26ed45b4bb65d3567162": {},
   "link:29a42443d4560c97540a": {},
@@ -24022,6 +24130,14 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-11-28 21:28",
+   "status": "used"
+  },
+  "post:100044802900629_1692347735601974": {
+   "fingerprint": "2b13d8f26913d20bdc27",
+   "link": "https://www.facebook.com/story.php?story_fbid=1692347735601974&id=100044802900629",
+   "origin": "manual",
+   "page_id": "100044802900629",
+   "slot": "2026-12-04 14:30",
    "status": "used"
   },
   "post:100045261260562_1475219943996700": {
