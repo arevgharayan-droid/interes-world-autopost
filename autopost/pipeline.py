@@ -8,6 +8,7 @@
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import mimetypes
@@ -192,6 +193,13 @@ class Pipeline:
         self.auth_failures = 0
         t = cfg.timing
         self.ahead = timedelta(minutes=int(t.get("prepare_ahead_minutes", 200)))
+        # разброс по страницам (03.12.2026, после «неаутентичного вовлечения»): отложенный пост каждой страницы
+        # выходит в своё время в пределах spread_publish_minutes после времени выпуска, а комментарий со ссылкой —
+        # через comment_delay_minutes после выхода поста (у каждой страницы своё, но постоянное значение)
+        sp = cfg.settings.get("spread") or {}
+        self.spread_min = int(sp.get("publish_minutes", 0) or 0)
+        cd = sp.get("comment_delay_minutes") or [0, 0]
+        self.comment_delay = (int(cd[0]), int(cd[-1]))
         self.min_lead = timedelta(minutes=int(t.get("min_schedule_lead_minutes", 15)))
         self.late = timedelta(minutes=int(t.get("late_publish_window_minutes", 90)))
         # новую историю в выпуск, час которого уже прошёл, берём только в первые N минут —
@@ -692,8 +700,9 @@ class Pipeline:
     def _remote_posts(self, page_id, tok, dt) -> list:
         ck = (page_id, self.key(dt))
         if ck not in self._remote_cache:
+            t0 = int(dt.timestamp())
             items = [i | {"_kind": "scheduled"} for i in self.graph.scheduled_posts(page_id, tok)
-                     if int(i.get("scheduled_publish_time") or 0) == int(dt.timestamp())]
+                     if t0 <= int(i.get("scheduled_publish_time") or 0) <= t0 + 60 * self.spread_min]
             if self.now() >= dt - timedelta(minutes=30):
                 items += [i | {"_kind": "published"} for i in
                           self.graph.page_posts(page_id, tok, int((dt - timedelta(hours=3)).timestamp()))]
@@ -734,12 +743,14 @@ class Pipeline:
         e["status"] = "sending"
         e["attempts"] = e.get("attempts", 0) + 1
         e["mode"] = mode
+        e["publish_ts"] = (int(dt.timestamp()) + self.publish_offset(dt, page.page_id) if mode == "schedule"
+                           else int(self.now().timestamp()))
         e["last_attempt"] = self.now().isoformat(timespec="seconds")
         self.state.save()
         try:
             res = self.graph.create_photo_post(
                 page.page_id, tok, data, f"story{mimetypes.guess_extension(mime) or '.jpg'}",
-                text["fb_text"], scheduled_ts=int(dt.timestamp()) if mode == "schedule" else None, mime=mime)
+                text["fb_text"], scheduled_ts=e["publish_ts"] if mode == "schedule" else None, mime=mime)
         except FacebookError as err:
             if err.rate_limited:
                 # не попытка, а пауза: ждём и повторяем, каждый новый отказ удваивает паузу (до 8 часов)
@@ -805,6 +816,9 @@ class Pipeline:
                     continue
                 if self.pacer.owner(pid) in self.pacer.stopped or self._owner_paused(key, pid, now):
                     continue          # пауза у этого системного пользователя — комментарий позже
+                pub_ts = int(e.get("publish_ts") or dt.timestamp())
+                if now.timestamp() < pub_ts + self.comment_wait(dt, pid):
+                    continue          # пост этой страницы ещё не вышел или комментарий ещё рано
                 try:
                     if not e.get("post_id") and e.get("photo_id"):
                         e["post_id"] = self.graph.page_story_id(e["photo_id"], tok)
@@ -821,7 +835,7 @@ class Pipeline:
                     target = e["post_id"]
                     if e["status"] != "published":
                         if not self.graph.is_published(target, tok):
-                            if now > dt + timedelta(minutes=30):
+                            if now.timestamp() > pub_ts + 30 * 60:
                                 self.r.error(f"{key} «{name}»: Facebook ещё не выпустил отложенный пост")
                             continue
                         e["status"] = "published"
@@ -885,6 +899,41 @@ class Pipeline:
                 continue
             if dt < d2 <= now:
                 return True
+        return False
+
+    @staticmethod
+    def _h(*parts) -> int:
+        return int(hashlib.sha1("|".join(map(str, parts)).encode()).hexdigest()[:8], 16)
+
+    def publish_offset(self, dt, page_id) -> int:
+        """Сдвиг (сек, кратно минуте) отложенного поста страницы от времени выпуска."""
+        if self.spread_min <= 0:
+            return 0
+        return 60 * (self._h("pub", page_id, self.key(dt)) % (self.spread_min + 1))
+
+    def comment_wait(self, dt, page_id) -> int:
+        lo, hi = self.comment_delay
+        if hi <= 0:
+            return 0
+        return 60 * (lo + self._h("com", page_id, self.key(dt)) % (max(hi - lo, 0) + 1))
+
+    def needs_follow(self, now=None) -> bool:
+        """Есть выпуск, у которого посты или комментарии выйдут в ближайшие минуты (разброс по страницам)."""
+        now = now or self.now()
+        window = timedelta(minutes=self.spread_min + self.comment_delay[1] + 20)
+        for s in self.state.slots.values():
+            if not s.get("prepared") or s.get("status") in FINAL_SLOT:
+                continue
+            try:
+                dt = datetime.fromisoformat(s["slot_iso"]) if s.get("slot_iso") else None
+            except ValueError:
+                dt = None
+            if not dt or not (dt <= now <= dt + window):
+                continue
+            for L in (s.get("langs") or {}).values():
+                for pid, e in (L.get("pages") or {}).items():
+                    if e.get("status") in LIVE_PAGE and not self.pacer.blocked_until(self.pacer.owner(pid), now):
+                        return True
         return False
 
     def _passes(self):

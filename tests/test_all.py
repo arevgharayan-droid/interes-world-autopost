@@ -58,6 +58,8 @@ def temp_cfg():
     cfg.settings["sources"]["google_sheet"]["enabled"] = False
     # свои сайты языков (lang_sites) включает только тест, который их проверяет: иначе — запросы к реальному сайту
     cfg.settings["lang_sites"] = {}
+    # разброс по страницам проверяет отдельный тест; остальным нужны точные времена
+    cfg.settings["spread"] = {}
     return cfg, tmp
 
 
@@ -1171,6 +1173,41 @@ class RateLimitTests(unittest.TestCase):
         self.assertEqual({k.split('_')[0] for k in graph.posts}, set(pages) - slow)
         tick(None)                                  # следующий запуск — его страницы тоже
         self.assertEqual({k.split('_')[0] for k in graph.posts}, set(pages))
+
+    def test_spread_publish_and_comment_delay(self):
+        """Разброс: отложенные посты страниц — в пределах publish_minutes после выпуска, комментарий —
+        не раньше выхода поста плюс задержка; needs_follow — пока посты/комментарии впереди."""
+        from autopost.config import group_view
+        cfg, tmp = temp_cfg()
+        cfg.settings["schedule_enabled"] = True
+        cfg.settings["spread"] = {"publish_minutes": 30, "comment_delay_minutes": [3, 12]}
+        tz = ZoneInfo(cfg.tz)
+        clock = {"now": datetime(2030, 5, 1, 6, 7, tzinfo=tz)}
+        graph, wp = FakeGraph(cfg, lambda: clock["now"]), FakeWP()
+        tokens = {p.page_id: f"PT-{p.page_id}" for p in cfg.pages}
+        _queue_story(graph, cfg, tmp, "IT", 944, "Story T.")
+        st_path = tmp / "state/groups/IT.json"
+        gcfg = group_view(cfg, "IT")
+
+        def pl():
+            return Pipeline(gcfg, State(st_path), graph, wp, Generator(gcfg, backend="mock"), tokens,
+                            now_fn=lambda: clock["now"], http=FakeHTTP())
+        pl().tick()
+        st = State(st_path)
+        key = next(k for k, s in st.slots.items() if s.get("prepared"))
+        s = st.slots[key]
+        dt = datetime.fromisoformat(s["slot_iso"])
+        pages = [e for L in s["langs"].values() for e in L["pages"].values()]
+        offs = {e["publish_ts"] - int(dt.timestamp()) for e in pages}
+        self.assertTrue(all(0 <= o <= 30 * 60 and o % 60 == 0 for o in offs))
+        self.assertGreater(len(offs), 1)                       # страницы выходят не в одну минуту
+        clock["now"] = dt + timedelta(minutes=1)
+        self.assertTrue(pl().needs_follow())
+        clock["now"] = dt + timedelta(minutes=50)
+        pl().tick()
+        st = State(st_path)
+        done = [e for L in st.slots[key]["langs"].values() for e in L["pages"].values() if e["status"] == "done"]
+        self.assertEqual(len(done), len(pages))                 # к +50 мин всё вышло и прокомментировано
 
     def test_one_refusal_per_run_and_slow_user_pace(self):
         import time as _t

@@ -518,12 +518,22 @@ def cmd_tick(cfg, args) -> int:
     # медленного пользователя ждём не дольше slow_owner_minutes от начала запуска (лимит шага — 45 мин)
     pacer.deadline = time.monotonic() + 60 * float(cfg.settings.get("slow_owner_minutes", 35))
 
+    # разброс по страницам: посты и комментарии выходят в течение ~получаса после выпуска — запуск не
+    # заканчивается сразу, а дожидается их (не дольше follow_minutes от начала; лимит шага — 45 мин)
+    follow_until = time.monotonic() + 60 * float((cfg.settings.get("spread") or {}).get("follow_minutes", 0) or 0)
+
     def run_group(g):
         gcfg = views[g]
         g_graph, g_wp, g_http = real_services(gcfg)  # своё соединение у каждой группы, сайт группы
+
+        def make():
+            return Pipeline(gcfg, states[g], g_graph, g_wp, Generator(gcfg), tokens, http=g_http,
+                            checkpoint=checkpoint, wp_factory=real_wp, pacer=pacer)
         try:
-            rep = Pipeline(gcfg, states[g], g_graph, g_wp, Generator(gcfg), tokens, http=g_http,
-                           checkpoint=checkpoint, wp_factory=real_wp, pacer=pacer).tick()
+            rep = make().tick()
+            while time.monotonic() + 90 < follow_until and make().needs_follow():
+                time.sleep(90)
+                rep = make().tick()
         except Exception as e:  # noqa: BLE001 — сбой одной группы не останавливает остальные
             rep = Report()
             rep.error(f"группа {cfg.group_label(g)}: непредвиденная ошибка {type(e).__name__}: {e}", final=True)
