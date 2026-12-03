@@ -41,6 +41,7 @@
   "73fa8ade928983b592f6": "2026-11-20T19:25:51+00:00",
   "7507e1d9ceabd7c0d1f3": "2026-11-30T19:28:25+00:00",
   "762b05fc81f55f3da8bd": "2026-12-01T17:38:51+00:00",
+  "7a46d5b7bada01e64e77": "2026-12-03T19:24:47+00:00",
   "7c60aadfcb6e70610f7f": "2026-11-19T22:00:19+00:00",
   "7cae7b76574eee7a1f11": "2026-11-25T22:45:39+00:00",
   "7d049bb82bf1aae6df38": "2026-11-22T16:31:33+00:00",
@@ -21012,7 +21013,74 @@
   },
   "2026-12-03 23:23": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Sister Erased Me From Her Royal Wedding Because of My Navy Uniform, Then the King Asked One Question",
+     "warnings": [
+      "длина статьи 984 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1893,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T23:23:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938727697_1469583331969201_4879824759574006449_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ggGWXfz_27gQ7kNvwE6iJNo&_nc_oc=AdqbVYPImnA7xvWEd6pKsIwLSYJ9WdL9ufdL66myANYgf2nIpP4M16sR3kS_BicPZc0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=WOIp48HBlYg-YMlPoZPOUw&_nc_tpa=Q5bMBQKlJ6-Xd4u25MdxstqCzJk1ZuCeJsCUGCAJNlCFGYs-yysJRETNlcWTw63MDFW5CPo5LEUZAOjPPg&oh=00_AQVlcckrecf1quug-oW9nr1BbFal1bBo-e5swmyy0fc2Nw&oe=6B178E4A",
@@ -21024,7 +21092,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-2323-en.jpg"
    },
    "source_key": "post:100067526447776_1470240305236837",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21804,7 +21872,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-03 23:23",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100081660603136_1088006870597990": {
    "fingerprint": "2c6c535d56910cdd0475",
