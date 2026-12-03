@@ -13,6 +13,7 @@
   "095bfa4e8d5da967a993": "2026-11-29T11:15:23+00:00",
   "0c1f11fa1cc9321bcf4d": "2026-12-02T13:46:05+00:00",
   "0d8e1b277acd69617505": "2026-11-21T10:17:21+00:00",
+  "0e261bc25d64c9c57ac0": "2026-12-03T20:56:45+00:00",
   "0f513c6fe9dce53b3342": "2026-11-22T19:48:30+00:00",
   "0fc961dac25a65f8bd8e": "2026-11-22T21:48:03+00:00",
   "102c9f0d892a8cf98fb2": "2026-11-30T00:30:47+00:00",
@@ -44,6 +45,7 @@
   "2bf619ad6d423511cca9": "2026-12-03T00:29:48+00:00",
   "2c5678c791b8999dbe2a": "2026-11-30T19:28:45+00:00",
   "2c86c35029bad8ade79f": "2026-11-30T17:33:05+00:00",
+  "2e4879bc34a05766f244": "2026-12-03T20:56:45+00:00",
   "2e8cbca21eeb6ed97058": "2026-12-02T23:50:40+00:00",
   "2fea2fa492e295a85cd5": "2026-11-30T19:28:45+00:00",
   "30b743e900cec6565b87": "2026-12-03T20:28:20+00:00",
@@ -153,6 +155,7 @@
   "c781fc188aef314962b8": "2026-11-29T17:55:56+00:00",
   "c790b3d8578e95628b49": "2026-12-03T00:17:05+00:00",
   "caf1e53157c248ad6770": "2026-12-03T20:14:47+00:00",
+  "cb98a09ba65420a97fe5": "2026-12-03T20:56:45+00:00",
   "ce9e8c4fb84a1b3faa01": "2026-12-02T23:37:11+00:00",
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
@@ -24633,9 +24636,112 @@
    }
   },
   "2026-12-04 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich schenkte einer fremden Frau 150 Dollar und mein Sandwich – ein Jahr später sagte sie: „Versprechen Sie, dass Sie nicht böse werden",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1954,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik gaf een vreemde 150 dollar en mijn sandwich onder onze boom, een jaar later zei ze: \"Volg me, maar word alsjeblieft niet boos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1953,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dei 150 dólares e meu sanduíche de peru a uma desconhecida sob a árvore da minha falecida esposa — um ano depois, ela me pediu: \"Prometa que não vai ficar com raiva",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1295,
+     "wp_media_id": 1294,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-2100-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/939721544_1734770328041659_5674644952449106141_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oUkxSA01fg8Q7kNvwGL1Vf7&_nc_oc=Adozvcs4XBiZRqIFJAqevLimXhTiUH73dCHL8F54rc_kAudf0y78folDdffeRk5X2d8&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gOpJmqI6fr3LuCfLIh9dUw&_nc_tpa=Q5bMBQJ6fBGaDgUnfhG2NN-zAkhc4-n_D9FUvCBY3_JH3IgGvTt2KQhMT1L6wo3dz8FLB_o8l5QAcm9CCQ&oh=00_AQXq8aFc7i3ecd45wOjDqcidO33xjGpTwl6ZLcg5BS6_UA&oe=6B17AE44",
+    "link": "https://www.facebook.com/story.php?story_fbid=1734823454703013&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "Last Thanksgiving, I gave $150 and my turkey sandwich to a lonely woman in her fifties sitting beneath the tree where my late wife and I used to spend time together. She was staring silently into the distance. This year, I met her there again, and she told me, \"Follow me. I've waited a whole year to show you what I did with your money. But promise me you won't be angry when you see it.\"\n\nI'm sixty-seven, and for thirty-eight years, Thanksgiving had always been a holiday my wife, Monica, made special.\n\nShe had a habit of preparing far more food than we needed.\n\n\"Six people are coming,\" I'd say.\n\n\"What if someone wants seconds?\"\n\n\"You made enough stuffing for thirty.\"\n\n\"Then nobody leaves hungry.\"\n\nWhen dinner was over, she'd fix me a turkey sandwich.\n\nThen she'd give her familiar order.\n\n\"Shoes.\"\n\n\"It's freezing.\"\n\n\"You married me for better or worse.\"\n\n\"I didn't know worse meant November walks.\"\n\nShe'd laugh and reach for my hand.\n\nEvery Thanksgiving, we'd stroll to the same maple tree beside the lake.\n\nIt was our tree.\n\nMonica had even carved our initials into its trunk.\n\n\"Are you vandalizing public property?\"\n\n\"I'm preserving our marriage.\"\n\nThen Monica passed away.\n\nEven five years after losing her, Thanksgiving still felt painfully empty.\n\nBut I continued the tradition we'd shared.\n\nEach year, I'd visit that maple tree with a turkey sandwich.\n\nLast Thanksgiving, however, I discovered someone sitting there.\n\nA woman in a worn coat rested beneath the branches, gazing across the lake with an empty expression, seemingly unaware of her surroundings.\n\n\"Mind if I sit?\"\n\nShe flinched in surprise.\n\n\"Oh. Of course.\"\n\nI gently touched the initials Monica had carved into the bark.\n\n\"My wife and I came here every Thanksgiving.\"\n\n\"She's gone?\"\n\n\"Five years.\"\n\n\"I'm sorry. I'm Harper.\"\n\n\"Asher.\"\n\nWe sat together quietly for a while before I spoke again.\n\n\"Are you waiting for someone?\"\n\nShe gave a faint, humorless laugh.\n\n\"No. There's nobody left to wait for.\"\n\nShe eventually explained that her parents' home had been destroyed in a fire.\n\n\"What about insurance?\"\n\n\"They denied the claim.\"\n\nTears gathered in her eyes.\n\n\"I'm fifty-six. That house was all I had. Everything my parents left me was inside.\"\n\nShe lowered her gaze toward her hands.\n\n\"How am I supposed to start over at fifty-six?\"\n\nI had $150 in my wallet, money I'd set aside for groceries.\n\nI took it out and offered it to her.\n\nShe stared at the bills in disbelief.\n\n\"No. I can't take that.\"\n\nI glanced at Monica's initials on the tree.\n\n\"My wife would be furious if I left you here hungry.\"\n\nHarper covered her mouth as she began to cry.\n\nSo I handed her the money.\n\nAnd I gave her my turkey sandwich, too.\n\nThen I returned home, certain I'd never cross paths with her again.",
+    "wp_media_id": 1952,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-2100-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1734823454703013",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 23:30": {
    "adhoc": true,
@@ -24841,6 +24947,7 @@
    "link": "https://www.facebook.com/share/p/1AAS6GuJUT/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122105901873521979&id=61595659383273"
   },
+  "link:8cd2953e2c35450e3deb": {},
   "link:8fa1d48bbc67c1529cc8": {
    "link": "https://www.facebook.com/share/p/1JsGfudSKi/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=1463262675987813&id=100069122846749"
@@ -25599,6 +25706,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 19:30",
+   "status": "used"
+  },
+  "post:100045261260562_1734823454703013": {
+   "fingerprint": "ada8c83ca29e73d43198",
+   "link": "https://www.facebook.com/story.php?story_fbid=1734823454703013&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-04 21:00",
    "status": "used"
   },
   "post:100045261260562_1735115734673785": {
