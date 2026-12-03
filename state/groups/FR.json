@@ -28,6 +28,7 @@
   "1edaeed3aefe236f34d6": "2026-11-30T17:33:21+00:00",
   "1fd17475bec6b972056b": "2026-11-22T16:31:51+00:00",
   "20844c845d821020f2f7": "2026-11-28T13:39:03+00:00",
+  "20ba938aedc81831f8b5": "2026-12-03T19:25:10+00:00",
   "20eeac9f368eb6b6f94d": "2026-11-21T22:45:27+00:00",
   "232a8feecfbdb980abc3": "2026-11-26T22:26:25+00:00",
   "23a3558891c82ebecbeb": "2026-12-02T23:36:54+00:00",
@@ -87,6 +88,7 @@
   "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
   "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
+  "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "82514212930f6a077dae": "2026-11-20T16:46:01+00:00",
   "849eef6b9643b051fdd7": "2026-11-27T22:16:32+00:00",
@@ -120,6 +122,7 @@
   "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
+  "acaa92090d8e280bf4ca": "2026-12-03T19:25:10+00:00",
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
   "b1b76d5b33db03a81641": "2026-11-25T11:44:24+00:00",
   "b49a02c5166b8be40b9a": "2026-11-26T22:03:13+00:00",
@@ -140,6 +143,7 @@
   "cb0d51d47267516751a7": "2026-11-24T09:24:37+00:00",
   "cca530d49e29b1ffbcb0": "2026-11-26T13:38:36+00:00",
   "cdb533a7b4d62a21ea74": "2026-11-29T11:15:04+00:00",
+  "ce12fbbaf04fb7f75391": "2026-12-03T19:25:10+00:00",
   "d12c2709c825b0d9c8d1": "2026-11-21T17:04:08+00:00",
   "d29098e89f4fac848002": "2026-12-03T00:56:16+00:00",
   "d45b14874bd6a0d83fad": "2026-12-03T00:04:56+00:00",
@@ -32587,7 +32591,93 @@
   },
   "2026-12-03 23:23": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عادت من نوبة عمل مدتها 12 ساعة وهي حامل في شهرها السابع، فصفعها زوجها وحطّم هاتفها كي لا تتصل بالطوارئ، فقالت له: «اتصل بأبي",
+     "warnings": [
+      "длина текста FB 522 слов (исходник 779, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Embarazada de siete meses, sangraba en el suelo mientras mi marido destrozaba mi teléfono. Solo dije: «Entonces llama a mi papá",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Enceinte de sept mois, je suis rentrée après douze heures de service : il m'a giflée, a fracassé mon téléphone, et à la quatrième sonnerie de mon père, son sourire a disparu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1896,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Însărcinată în 7 luni, a venit de la muncă și a primit o palmă de la soț. Când sângera pe podea, a spus doar: „Atunci sună-l pe tata",
+     "warnings": [
+      "длина статьи 954 слов"
+     ]
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-03T23:23:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/930341232_1470323168561884_1100936630655904862_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=O6v75N3E15sQ7kNvwFansuu&_nc_oc=AdpA5mJ4BM17fSAa8cU4xbpVA7yaLhhtmXENJxGL1mme2hfAOUW_R1tPtHbFPz85cfQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_Iqg5VeOAaQYrrCV-PTR3w&_nc_tpa=Q5bMBQJLmTrkGrJmiyj_YLxqqfPZ4Mj71RJXIhdFanFPPmbXP3U0tagk-1YG6ntgLSQIxj_c2Ic_DjdrUg&oh=00_AQVGjT5gOcrq5sCW11bMZgUi0xu48wi4fRnIwgE9RI7uHw&oe=6B177DB3",
