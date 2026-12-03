@@ -17,6 +17,7 @@
   "1920b88bb3c3529ad8e8": "2026-11-18T22:49:20+00:00",
   "22cea0d00e6d34035c86": "2026-11-27T18:37:54+00:00",
   "2930daa0d5991c770886": "2026-11-26T13:38:03+00:00",
+  "2f21b8ca8ef0a1b46a2c": "2026-12-03T00:05:19+00:00",
   "3282dcd43c6b61dbd30a": "2026-11-21T19:44:14+00:00",
   "34c33c9f2440539cf1b3": "2026-11-25T09:44:31+00:00",
   "3a97f3e137c54cf90644": "2026-11-21T14:12:55+00:00",
@@ -18939,7 +18940,74 @@
   },
   "2026-12-03 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Heard My Husband Call Me That Pig at His Own Birthday Dinner, So I Made One Call and Said Two Words",
+     "warnings": [
+      "длина статьи 1008 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1817,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935881523_1692255562277858_5879425507227117165_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OUCHeRStfmYQ7kNvwHFhAQN&_nc_oc=AdqL5G3bh8OzVsSSeVXVUZCozaKb4YCW9z_lvej6w70sAecgqEQAi9Ajw8YZJ53Epvo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=r_bvTKWzTgxtcnhQFPev7A&_nc_tpa=Q5bMBQKl9zZVRpROw25bxWqe_8wt3GgruVjwx4TbqjAmSXPwA6uCchE8JGaKcHSogF_C9romHbmpFoRe3Q&oh=00_AQXy2x7HbacPcyTi-8OH4UMlyi4Y4-oKIEkv8TwtFEbKrQ&oe=6B169B53",
@@ -18951,7 +19019,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1930-en2.jpg"
    },
    "source_key": "post:100044802900629_1692549368915144",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19309,7 +19377,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-03 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1510385177146843": {
    "fingerprint": "4fdf948820c4215e587f",
