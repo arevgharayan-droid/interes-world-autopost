@@ -21,6 +21,7 @@
   "15db7f5bef45fafd3307": "2026-11-19T22:00:40+00:00",
   "1639d24b02fadac9299a": "2026-12-01T17:39:07+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
+  "1aafdbd4a3c8717f481d": "2026-12-03T00:46:02+00:00",
   "1b0f62fba79a8b8ae7a0": "2026-12-02T13:45:03+00:00",
   "1ba9f6b48348d6e6902a": "2026-11-28T13:39:03+00:00",
   "1edaeed3aefe236f34d6": "2026-11-30T17:33:21+00:00",
@@ -60,6 +61,7 @@
   "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
   "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
+  "52c8fa65eeef8fa3be64": "2026-12-03T00:46:02+00:00",
   "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
   "5a5aba6eeb2ae9b04442": "2026-12-01T17:39:07+00:00",
@@ -90,6 +92,7 @@
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
+  "8a260a1d560c22ae228b": "2026-12-03T00:46:02+00:00",
   "8c4b6a1bed1dfa600530": "2026-12-03T00:04:56+00:00",
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
   "8e28b6b0f8ba41344d75": "2026-12-03T00:04:56+00:00",
@@ -99,6 +102,7 @@
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
   "9a5818ae52fdf20b6123": "2026-11-30T00:39:39+00:00",
+  "9aeb076f9df39bf96b86": "2026-12-03T00:46:02+00:00",
   "9c307388c225dd9bd137": "2026-11-25T22:46:12+00:00",
   "9d54d70ccc9951ee1aca": "2026-11-26T22:26:25+00:00",
   "9ef96b9844d697405d68": "2026-11-26T19:37:01+00:00",
@@ -31599,9 +31603,140 @@
   },
   "2026-12-03 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تركني زوجي بلا شيء من أجل أخرى، وبعد ثماني سنوات التقينا على سفينة فاخرة، وعندما رأى من يقف خلفي سقط كأس الشمبانيا من يده",
+     "warnings": [
+      "длина текста FB 726 слов (исходник 901, цель ±10%)",
+      "длина статьи 593 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1225,
+     "wp_media_id": 1222,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Casi ocho años después de que mi exmarido me dejara sin nada por otra mujer, me lo encontré en el salón VIP de un crucero de lujo, y cuando vio a mi hijo y a mi esposo, la copa se le cayó de las manos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1223,
+     "wp_media_id": 1222,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Huit ans après m'avoir laissée sans rien, mon ex m'a lancé « Qui te paie ces vacances ? » sur un paquebot de luxe, jusqu'à ce que mon mari apparaisse",
+     "warnings": [
+      "длина текста FB 1076 слов (исходник 901, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1843,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Și-a lăsat soția aproape fără nimic pentru amanta lui, dar la opt ani distanță, pe un vas de croazieră de lux, a rămas fără cuvinte când a văzut cine îi ține mâna",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1224,
+     "wp_media_id": 1222,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939705652_1578178630999815_4769047748529785506_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oxww_xh3aUoQ7kNvwGZwoLe&_nc_oc=AdqjlR_zjRpUXn_7RMOgS9ZjyO1YVN4E7ihNNjuDGHm3BUL3w6mI04zhPBvuIbdh-L0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=6ASyZgQcr_OdzXT2log3EQ&_nc_tpa=Q5bMBQJlTVbdpVPWzCISXxDTktaEfF-MpgH7neSQeWqmfbXDDrOj6wZGW1G2PrsDCdXXWkqhvBA1AksCyw&oh=00_AQU8hW78PbALUBbqgvo_489q4MttZV1BSFGeHuPwMAqOoA&oe=6B167F1B",
+    "link": "https://www.facebook.com/story.php?story_fbid=1578563884294623&id=100064230806326",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "Nearly Eight Years After My Ex-Husband Left Me With Almost Nothing for Another Woman, He Unexpectedly Spotted Me in the VIP Lounge of a Luxury Cruise Ship. Standing Beside His Former Mistress, He Smirked and Asked, “Who's Paying for Your Fancy Vacation?” Just Then, My Seven-Year-Old Son Ran Into My Arms. His Smile Vanished. “Wait… Is That My Son?” Before I Could Answer, My Husband Approached—and the Moment My Ex Recognized Him, His Champagne Glass Slipped From His Hand…\n\nNearly eight years after my divorce, I was enjoying a peaceful afternoon aboard a magnificent cruise ship sailing along the California coastline.\n\nStanding on the upper deck, I watched the sunlight sparkle across the Pacific Ocean, reflecting on how unexpectedly beautiful my life had become.\n\nMy husband had taken our seven-year-old son to visit the captain's bridge, something our little boy had been looking forward to since we departed from San Diego.\n\nFor the first time in months, I had an afternoon free from hospital meetings, medical conferences, and constant phone notifications.\n\nAt thirty-six, I was the director of pediatric reconstructive surgery at a prestigious medical center in Seattle.\n\nGetting there had required years of hard work, personal sacrifices, and countless moments of uncertainty.\n\nBut that afternoon, I wasn't thinking about my career.\n\nI was simply a mother and wife enjoying a wonderful vacation with the two people I loved most.\n\nDressed in an elegant ivory silk gown, with my blonde hair loosely gathered behind my neck, I was enjoying a glass of sparkling water when a familiar voice interrupted my thoughts.\n\n“Well, Rebecca! What a surprise. I didn't realize they were allowing just anyone into the VIP lounge.”\n\nI immediately recognized that voice.\n\nTurning around, I found myself facing Preston Caldwell, my former husband.\n\nHe wore an expensive linen jacket and held a glass of champagne. Standing beside him was Vanessa, the woman he had left me for nearly eight years earlier.\n\nTime had changed his appearance, but his arrogant expression remained remarkably familiar.\n\nIt was the same look he had given me whenever he criticized my appearance after exhausting hospital shifts or dismissed my professional ambitions.\n\nVanessa carefully examined my outfit before exchanging an amused glance with Preston.\n\n“What a coincidence, Rebecca. Are you attending a medical conference aboard the ship?”\n\nBefore I could answer, Preston chuckled.\n\n“Come on, darling. Have you seen the prices of these suites? Unless someone particularly wealthy is paying for her vacation, I doubt she's staying anywhere near this deck.”\n\nI quietly placed my glass on the table.\n\nWhat surprised me was how little his comments affected me.\n\nYears earlier, those words would have made me question everything about myself.\n\nI had spent much of our marriage supporting his ambitions while sacrificing my own comfort.\n\nI had worked additional hospital shifts, contributed my inheritance to his business, and stood beside him whenever he encountered difficulties.\n\nYet when Vanessa appeared, with her wealthy family and influential connections, Preston decided I no longer offered enough.\n\nHe walked away, leaving me with divorce papers and an almost empty savings account.\n\nBack then, I thought my future had disappeared.\n\nNow, I understood that it had only just begun.\n\n“It's wonderful to see you haven't changed, Preston,” I replied pleasantly. “Although I would have expected your manners to improve after all these years.”\n\nVanessa's smile immediately faded.\n\nPreston appeared genuinely offended.\n\nApparently, he had expected me to feel embarrassed.\n\nBefore either of them could respond, a cheerful voice called from the lounge entrance.\n\n“Mom! You'll never believe what happened!”\n\nMy seven-year-old son, Oliver, came running toward me, his brown hair tousled by the ocean breeze.\n\nHe wrapped his arms around my waist and excitedly described his adventure on the captain's bridge.\n\n“Mom, the radar can detect ships we can't even see!”\n\n“Really?” I asked, smiling.\n\n“And Dad said I could ask the captain three questions, but he let me ask six!”\n\nI laughed and kissed his forehead.\n\n“Six questions? I hope you remembered to thank him.”\n\n“Of course! Dad always reminds me about my manners.”\n\nI held him affectionately against my side.\n\nBut when I looked toward Preston, his expression had completely changed.\n\nHis earlier confidence had disappeared.\n\nHe was staring intensely at Oliver, studying every detail of his little face.\n\nVanessa noticed it too.\n\n“Preston? What's wrong?”\n\nHe ignored her.\n\n“Rebecca,” he asked slowly, “exactly how old is your son?”\n\nI instinctively drew Oliver closer.\n\nMy former husband seemed to be calculating the years since our divorce.\n\n“Wait a minute,” he whispered. “Is he mine?”\n\nBefore I could respond, Oliver looked behind me and smiled brightly.\n\n“Dad!”\n\nA familiar hand gently settled on my shoulder.\n\nMy husband had returned.\n\nPreston raised his eyes, expecting to meet the man he believed was financing my extravagant vacation.\n\nInstead, his face turned pale.\n\nHis lips parted, but no words came out.\n\nVanessa stood completely motionless.\n\nThen Preston's champagne glass slipped from his fingers and shattered against the deck.\n\nFor the first time since our divorce, the man who had always considered himself superior had absolutely nothing to say.\n\nHe recognized my husband immediately. And what he was about to discover concerning Oliver, my career, and his own financial circumstances would change everything.\n\nTHE FULL STORY CONTINUES IN THE FIRST COMMENT. 👇❤️",
+    "wp_media_id": 1842,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1930-fr.jpg"
+   },
+   "source_key": "post:100064230806326_1578563884294623",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-03 21:00": {
    "langs": {},
@@ -31849,6 +31984,7 @@
   },
   "link:f814669520b19589d682": {},
   "link:f8a0b0fca5ad9a7e475f": {},
+  "link:f8c89cc10bba225c43d9": {},
   "link:fb0bddf5cff5d709befc": {},
   "link:ff1ac2a67e69fd823ab5": {},
   "post:100044599086455_1644261257070495": {
@@ -32393,6 +32529,14 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-01 21:37",
+   "status": "used"
+  },
+  "post:100064230806326_1578563884294623": {
+   "fingerprint": "fdfa468381ce48ec3d4c",
+   "link": "https://www.facebook.com/story.php?story_fbid=1578563884294623&id=100064230806326",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-03 19:30",
    "status": "used"
   },
   "post:100064230806326_1579363957547949": {
