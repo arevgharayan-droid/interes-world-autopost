@@ -1572,8 +1572,10 @@ def start_now(cfg, g: str, now=None, at: str = "") -> str:
     tz = ZoneInfo(cfg.tz)
     if at:
         dt = datetime.strptime(at, "%Y-%m-%d %H:%M").replace(tzinfo=tz)
-        if Pipeline.key(dt) in st.slots:
+        old = st.slots.get(Pipeline.key(dt))
+        if old and not (old.get("status") == "cancelled" and not old.get("langs")):
             return f"выпуск {at} уже есть"
+        # отменённый (пропущенный) выпуск без постов можно вернуть
         st.slots[at] = {"status": "new", "langs": {}, "slot_iso": dt.isoformat(), "adhoc": True}
         st.save()
         return f"выпуск {at} — возьмёт ссылку из очереди и выйдет в {at[-5:]}"
