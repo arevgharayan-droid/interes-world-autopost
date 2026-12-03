@@ -91,6 +91,7 @@
   "6fcb14f617ec70672575": "2026-11-21T19:44:57+00:00",
   "6fdb81f8ffabd1194b8f": "2026-11-30T00:04:18+00:00",
   "71261dc1524c8f04c4de": "2026-11-21T22:45:45+00:00",
+  "71a8ad1b42dbe426674a": "2026-12-03T00:17:05+00:00",
   "73914feb54b9948b8d97": "2026-11-27T21:19:12+00:00",
   "7477c933eb22d1c2c473": "2026-11-22T21:27:39+00:00",
   "74cb8a3919c38796fd81": "2026-12-02T13:20:03+00:00",
@@ -103,6 +104,7 @@
   "7f712453ca750cd21feb": "2026-11-25T22:45:52+00:00",
   "82c4ef85daea167f4a95": "2026-11-21T17:04:07+00:00",
   "83e2e572016ee8c98bac": "2026-12-03T00:04:09+00:00",
+  "844ba021adf26b7f04ba": "2026-12-03T00:17:05+00:00",
   "87c5e5d9fc96a2ef4a39": "2026-11-25T22:45:52+00:00",
   "8daa63ca87eb93cfa9ef": "2026-11-25T20:00:00+00:00",
   "8e1a632606399aa39a06": "2026-11-29T23:49:27+00:00",
@@ -140,6 +142,7 @@
   "c54a17434aa2ccb93cde": "2026-11-29T17:23:58+00:00",
   "c745d1c3b1645febfcde": "2026-11-24T16:41:51+00:00",
   "c781fc188aef314962b8": "2026-11-29T17:55:56+00:00",
+  "c790b3d8578e95628b49": "2026-12-03T00:17:05+00:00",
   "cda4a9c0ba0b01ac967a": "2026-11-19T17:35:36+00:00",
   "ce9e8c4fb84a1b3faa01": "2026-12-02T23:37:11+00:00",
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
@@ -23094,9 +23097,112 @@
   },
   "2026-12-03 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Wir verschuldeten uns, um unsere Tochter zu retten – doch als wir sie abholten, flüsterte sie: „Mama würde mir nie verzeihen, was ich unterschrieben habe",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1828,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Wij stonden duizenden dollars in de schulden om onze dochter te redden, maar wat ze half versuft fluisterde, veranderde alles",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1827,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gastamos milhares para salvar nossa filha, mas quando fomos buscá-la na clínica, ela sussurrou: \"Minha mãe nunca me perdoaria se visse o que assinei",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1209,
+     "wp_media_id": 1208,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261203-1930-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939605280_1734573021394723_1321076333715095532_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=EYi9V2Lx8s8Q7kNvwGHEylI&_nc_oc=AdoI3uuRLch6MjMNUcYFTGknBhJmSKIE3ft8ssaCujMXGdHBaIPuxLkOS9cb3IlIwbU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qarmx8ZXC6mHxXZuz0MjnQ&_nc_tpa=Q5bMBQLaOWxRZuqqOVVBbp_dCarL_wfDWTJnqeSd8TkzG7HUIbNv8MRJEmv3JImDUFW6lm9_JbCSg3cCig&oh=00_AQX2QqCdEzpsYSDL-LnUYZ9x1OFGo9Cz-kZYtdp7BSFTPw&oe=6B169046",
+    "link": "https://www.facebook.com/story.php?story_fbid=1734573194728039&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My ex-husband and I went thousands of dollars into debt to keep our only daughter alive — when we came to take her home, she was still groggy from anesthesia, whispering, \"My mom would never forgive me if she saw what I signed.\"\n\nMy daughter, Maren, came home from college one Sunday afternoon and asked me to call her father.\n\n\"Mom, please don't fight with Dad today. I really need you both.\"\n\nRussell and I have been divorced for eight years. But that afternoon, we sat at my kitchen table, listening to our 22-year-old daughter tell us she needed surgery.\n\nShe'd been having terrible headaches and dizzy spells. She said a specialist had found something that couldn't wait.\n\n\"Daddy, I'm scared. I don't want to die.\"\n\nRussell got up and wrapped his arms around her.\n\nThe clinic could operate within two weeks, but even with insurance, the amount Maren said we needed was more than either of us could afford.\n\nRussell took out a personal loan. I emptied my savings and borrowed another $4,000 from my older brother.\n\nI even started picking up Saturday shifts at work.\n\nWhenever I asked Maren to send me the doctor's number, Russell told me not to overwhelm her.\n\n\"Let the kid breathe, Colleen. She's got enough on her plate.\"\n\nFor the first time in years, we were acting like a family again. Russell called me every evening, and the night before surgery, he came over with dinner.\n\"We're not losing our little girl. Whatever it costs.\"\n\nMaren insisted on handling the arrangements herself. On the day of her surgery, Russell and I drove to the clinic together as soon as we got the call.\n\nA nurse warned us that Maren was still coming around from anesthesia and might say some odd things.\n\nWhen we walked in, almost her entire head was wrapped in bandages.\n\nI sat beside her and took her hand.\n\n\"My mom would never forgive me if she saw what I signed,\" she mumbled.\n\n\"What did you sign, sweetheart?\"\n\nRussell put his hand on my shoulder.\n\n\"Honey, she doesn't even know we're here. Don't listen to her.\"\n\nBut I couldn't leave it alone.\n\nI asked the nurse if there was any paperwork we needed to review before taking Maren home. A few minutes later, the surgeon walked in with a folder.",
+    "wp_media_id": 1826,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1930-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1734573194728039",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-03 21:00": {
    "langs": {},
@@ -23166,6 +23272,7 @@
    "link": "https://www.facebook.com/share/p/1FwBkJ6oyp/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122142009807234406&id=61587032195586"
   },
+  "link:3ef2e0f7f0693559cfd0": {},
   "link:41b9759aad8c6eda8473": {},
   "link:4641f72e29ea81e2bfc8": {},
   "link:479ca39a15b415f68e8f": {},
@@ -23986,6 +24093,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 17:00",
+   "status": "used"
+  },
+  "post:100045261260562_1734573194728039": {
+   "fingerprint": "14a384cd728542c1fdf2",
+   "link": "https://www.facebook.com/story.php?story_fbid=1734573194728039&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-03 19:30",
    "status": "used"
   },
   "post:100050386034442_1714848903537961": {
