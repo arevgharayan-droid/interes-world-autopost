@@ -45,6 +45,7 @@
   "7bbd45bb3720aca00393": "2026-12-03T20:29:19+00:00",
   "7d694355ab614d6b31be": "2026-11-21T17:03:39+00:00",
   "7d755a737c32ba747a14": "2026-11-22T21:16:58+00:00",
+  "81fad94990cfc3b09cf7": "2026-12-03T20:50:26+00:00",
   "843813733e80d27549fe": "2026-11-30T00:17:19+00:00",
   "8648bbc7843e34f85a8c": "2026-11-28T11:41:19+00:00",
   "89ab918ace448787c123": "2026-11-22T16:31:44+00:00",
@@ -20320,7 +20321,74 @@
   },
   "2026-12-04 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Secretly Promised Our House to His Parents and Expected Me to Move Into Their Tiny Apartment, So I Made a Move None of Them Saw Coming",
+     "warnings": [
+      "длина статьи 956 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1950,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/931845867_1733032561548769_7882342948933870888_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=19GwRtjtvUUQ7kNvwHOwyYD&_nc_oc=Adq5Nk74pq-L1TBU2CtlqHzOTzCqa5lvW3PibaUL7ZcHmhJ7WU2nb8DDjf2hG-kt9aM&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=t9MCrRMEilEAEHy0K38wsQ&_nc_tpa=Q5bMBQJQsU3th_m9DF-bozId9r6IYJMP7IRpwX0RFR9bTm5ly4xuRtBQcmPisa-el8vOdAQiPfurPqcCjA&oh=00_AQXgz5wygONPqh43yaWHzwO_6zYieOOz3fxZ98aqk5BimA&oe=6B17BD7A",
@@ -20332,7 +20400,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-2330-en2.jpg"
    },
    "source_key": "post:100045261260562_1733032634882095",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20877,7 +20945,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1734872941364731": {
    "fingerprint": "d23ce3c5f406dd37f9f0",
