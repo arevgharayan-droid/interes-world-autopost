@@ -50,6 +50,7 @@
   "8ebaa28352d458314228": "2026-11-30T23:44:38+00:00",
   "8f0a589baae01754cb02": "2026-12-03T20:09:41+00:00",
   "8fd78aebecc1f0d7caae": "2026-11-25T18:00:15+00:00",
+  "949c8fa26efad6ce1d40": "2026-12-03T20:19:50+00:00",
   "95d9b0a8b734256ffb0b": "2026-11-22T19:48:27+00:00",
   "99ac782568fe4999df83": "2026-11-22T14:03:59+00:00",
   "a59fe12d80bab2b1a53f": "2026-11-29T00:05:09+00:00",
@@ -19487,7 +19488,72 @@
   },
   "2026-12-04 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Slapped Me for Sending My Mother $400, and Three Days Later I Walked Back In Carrying Two Folders",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1922,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/936245891_1735553657963326_3792632725668926232_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CuNd9yWqPHUQ7kNvwGBD-Xh&_nc_oc=AdpeSE_Y4nhjD4MdNuSEPOj7Q0n1n631SmsbRVcXSCX9O1TWdLjMU6fPN1JSi1vTh2c&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=582sLf8oF-kdwbu_a21Pqw&_nc_tpa=Q5bMBQLD89plvGjcc1MzcozFl05pbfpDmbEDG5UP7Sd4nmdCNgdLJy9DzgRPQSxBuIfE5aQbaugcxOhbpA&oh=00_AQXiuS8hW_mXp35WXZ25kR1gCmFHDkjU7UxWZwDZRXJv1w&oe=6B17A922",
@@ -19499,7 +19565,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1700-en2.jpg"
    },
    "source_key": "post:100045261260562_1735553687963323",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20022,7 +20088,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
