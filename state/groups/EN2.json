@@ -41,6 +41,7 @@
   "77a2675a36b36f452fea": "2026-12-02T09:08:30+00:00",
   "792876180a4579d638af": "2026-11-29T17:23:21+00:00",
   "79cf8fa41b4824284387": "2026-11-28T13:38:57+00:00",
+  "7bbd45bb3720aca00393": "2026-12-03T20:29:19+00:00",
   "7d694355ab614d6b31be": "2026-11-21T17:03:39+00:00",
   "7d755a737c32ba747a14": "2026-11-22T21:16:58+00:00",
   "843813733e80d27549fe": "2026-11-30T00:17:19+00:00",
@@ -19769,7 +19770,72 @@
   },
   "2026-12-04 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Collapsed in My Newborn's Nursery While My Husband Celebrated His Birthday in Aspen. Three Days Later, He Came Home to an Empty Bassinet",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1933,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/939673338_1735369871315038_3251453442048182896_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FgN_Bq8DG7cQ7kNvwEwxon5&_nc_oc=AdrnBe-Bx4oQvpu-071eiikE4WQodVqeiURGNAEKgK4wd8uQ6UquAJPQxO7hoSaJuQY&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kAMlrd374EEiKCbw_AqMNA&_nc_tpa=Q5bMBQJj8Ng6XYdIIjDQL4KXa4z9RBEWcGquuLVTppKj_Tznl4iSnHdTUNQnkczB7CbtjZKlP2q4NN1Aag&oh=00_AQWckYhKNb8DzftJzNjEDgj3X6d_7dkf72YUXrbR9kcfYw&oe=6B1796F6",
@@ -19781,7 +19847,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261204-1930-en2.jpg"
    },
    "source_key": "post:100045261260562_1735380057980686",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20293,7 +20359,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1735553687963323": {
    "fingerprint": "1d710807e3dcdc97aab9",
