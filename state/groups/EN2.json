@@ -19799,6 +19799,11 @@
    "slot": "2026-11-12 15:00",
    "status": "used"
   },
+  "post:ead3o_1411872534493364": {
+   "error": "не удалось прочитать пост: ead3o_1411872534493364: FB 100/33: Unsupported get request. Object with ID 'ead3o_1411872534493364' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 1411872534493364: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher | 1411872534493364: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+   "link": "https://www.facebook.com/share/p/19tHsZvWwU/",
+   "status": "failed"
+  },
   "post:photo_122140194015225301": {
    "fingerprint": "a60aeab4d1856bf6dba7",
    "link": "https://www.facebook.com/photo/?fbid=122140194015225301&set=a.122127086457225301",
