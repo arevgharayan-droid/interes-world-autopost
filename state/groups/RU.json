@@ -33125,12 +33125,14 @@
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149268319384851_1181078774276544",
        "error": null,
        "last_attempt": "2026-12-04T01:00:03+04:00",
        "mode": "schedule",
        "photo_id": "122149268289384851",
        "post_id": "1205654249300186_122149268319384851",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Oğlu 25 yıllık tabelayı dizinde kırıp attı, Noel arifesinde kapısına bir polis çıkageldi",
@@ -33159,7 +33161,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1700-ru.jpg"
    },
    "source_key": "post:100044802900629_1690211842482230",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
