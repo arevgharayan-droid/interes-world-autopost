@@ -32644,12 +32644,14 @@
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149266207384851_2595324490947558",
        "error": null,
        "last_attempt": "2026-12-04T00:39:47+04:00",
        "mode": "schedule",
        "photo_id": "122149266177384851",
        "post_id": "1205654249300186_122149266207384851",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Kocam Doğum Odasında Bana 250 Bin Dolarlık Çek Uzattı, Ertesi Gün Yeni Doğmuş İkizlerimizi Görünce Dondu Kaldı",
@@ -32679,7 +32681,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-1430-ru.jpg"
    },
    "source_key": "post:100044802900629_1693609222142492",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
