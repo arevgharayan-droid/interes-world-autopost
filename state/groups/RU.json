@@ -34878,7 +34878,66 @@
   },
   "2026-12-05 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "gen_attempts": 1,
+     "gen_error": "RU: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
+     "pages": {}
+    },
+    "TR": {
+     "gen_attempts": 1,
+     "gen_error": "TR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
+     "pages": {}
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-05T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/929644588_1576710514479960_7117645016721892213_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=kUmgPANa_RgQ7kNvwHyNMhr&_nc_oc=AdoMcuIMq_UtpfPcI119LwUe2N648chniRrg4kQT_SHd7HaOu6Dw3mR3ncJy1Tdak7U&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ZO9Hm2PMYUPhP0O2WHzZlA&_nc_tpa=Q5bMBQLH6gUBP0MzixJuD59-IEvT3XfEn8cjJaIbEXwUYRbxzNbCAWJh_7rkNAT2rx3an4xCmDZXOvHOyw&oh=00_AQUD7fBTlp0sEEc5Jow3rgdcQaELL9HLURZMvptQa4P64w&oe=6B18DDC7",
