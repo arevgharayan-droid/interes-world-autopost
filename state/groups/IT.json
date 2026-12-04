@@ -35821,7 +35821,67 @@
    "status": "cancelled"
   },
   "2026-12-05 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "gen_attempts": 1,
+     "gen_error": "CS: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets Dec 5, 11am (UTC)",
+     "pages": {}
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "gen_attempts": 1,
+     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets Dec 5, 11am (UTC)",
+     "pages": {}
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "gen_attempts": 1,
+     "gen_error": "PL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets Dec 5, 11am (UTC)",
+     "pages": {}
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-05T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/921969988_1032007336612885_4584822678413695997_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=deSfiVPf7scQ7kNvwGDW00F&_nc_oc=AdoXUGXJRR7qH60iDLzOTRpxuYpT9XDNiVlRpXeMBgvn0cDujvJqWbdErqK5sUAfDNs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nNsagqGLWESfL_ok7g1uKA&_nc_tpa=Q5bMBQKPQEH7pgzlVp2KmS4sI8r04o_Lurs2W5sKJ4i20Rk4xQOs8TzcstJuGKe9Ltutdt47b4opU-StqA&oh=00_AQXj4PxBe_hzLq66WK99BNmTYtAqWMCJk_zueDnU1Fin2Q&oe=6B183BCA",
