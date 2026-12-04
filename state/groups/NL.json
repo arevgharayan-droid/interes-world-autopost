@@ -516,7 +516,7 @@
   "1138572272664180_122130769959306316": "2026-12-04T17:31:09+00:00",
   "1138572272664180_122130772995306316": "2026-12-04T17:44:20+00:00",
   "1138572272664180_122130773859306316": "2026-12-04T17:54:14+00:00",
-  "1138572272664180_122130774921306316": "2026-12-03T21:14:28+00:00",
+  "1138572272664180_122130774921306316": "2026-12-04T19:50:40+00:00",
   "1144269682096701_122125613871304553": "2026-11-20T20:36:10+00:00",
   "1144269682096701_122125623711304553": "2026-11-21T08:36:21+00:00",
   "1144269682096701_122125665261304553": "2026-11-21T11:35:53+00:00",
@@ -24314,12 +24314,14 @@
       },
       "1343243972194882": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135685687427348_4717080728612645",
        "error": null,
        "last_attempt": "2026-12-04T01:13:11+04:00",
        "mode": "schedule",
        "photo_id": "122135685657427348",
        "post_id": "1343243972194882_122135685687427348",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ein verängstigter Junge flehte mich in der Notaufnahme an, ihn nicht mit nach Hause zu schicken – dann entdeckte ich das Muttermal meines vor sieben Jahren verlorenen Sohnes",
@@ -24460,7 +24462,7 @@
        "mode": "schedule",
        "photo_id": "122130774891306316",
        "post_id": "1138572272664180_122130774921306316",
-       "status": "scheduled"
+       "status": "published"
       },
       "1326260617244165": {
        "attempts": 1,
@@ -24503,6 +24505,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 1304,
+     "wp_live": true,
      "wp_media_id": 1303,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261204-2330-nl.jpg",
      "wp_site": {
