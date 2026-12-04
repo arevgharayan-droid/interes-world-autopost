@@ -37336,8 +37336,8 @@
   "2026-12-05 12:00": {
    "langs": {
     "AR": {
-     "gen_attempts": 1,
-     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets Dec 5, 11am (UTC)",
+     "gen_attempts": 2,
+     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
      "pages": {}
     },
     "CS": {
@@ -37353,13 +37353,13 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
-     "gen_attempts": 1,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets Dec 5, 11am (UTC)",
+     "gen_attempts": 2,
+     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
      "pages": {}
     },
     "FR": {
-     "gen_attempts": 1,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets Dec 5, 11am (UTC)",
+     "gen_attempts": 2,
+     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
      "pages": {}
     },
     "IT": {
@@ -37379,8 +37379,8 @@
      "skipped": "нет подключённых страниц"
     },
     "RO": {
-     "gen_attempts": 1,
-     "gen_error": "RO: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets Dec 5, 11am (UTC)",
+     "gen_attempts": 2,
+     "gen_error": "RO: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
      "pages": {}
     },
     "RU": {
