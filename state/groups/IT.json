@@ -35820,6 +35820,27 @@
    "slot_iso": "2026-12-05T00:00:00+04:00",
    "status": "cancelled"
   },
+  "2026-12-05 12:00": {
+   "langs": {},
+   "slot_iso": "2026-12-05T12:00:00+04:00",
+   "source": {
+    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/921969988_1032007336612885_4584822678413695997_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=deSfiVPf7scQ7kNvwGDW00F&_nc_oc=AdoXUGXJRR7qH60iDLzOTRpxuYpT9XDNiVlRpXeMBgvn0cDujvJqWbdErqK5sUAfDNs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nNsagqGLWESfL_ok7g1uKA&_nc_tpa=Q5bMBQKPQEH7pgzlVp2KmS4sI8r04o_Lurs2W5sKJ4i20Rk4xQOs8TzcstJuGKe9Ltutdt47b4opU-StqA&oh=00_AQXj4PxBe_hzLq66WK99BNmTYtAqWMCJk_zueDnU1Fin2Q&oe=6B183BCA",
+    "link": "https://www.facebook.com/story.php?story_fbid=1032007349946217&id=100094108842537",
+    "origin": "manual",
+    "page_id": "100094108842537",
+    "text": "My wife, who works as a flight attendant, had to be on duty for our wedding anniversary, leading me to secretly buy a ticket on her flight — but a surprising announcement from the pilot left me shaken.\n\nOver our twelve years of marriage, my wife has spent most of our anniversaries high above the clouds.\n\nWe were used to video calls for birthdays.\n\nWe managed Christmas celebrations around her work schedule.\n\nAnniversaries were often marked by quick dinners after late arrivals.\n\nThis had become normal for us.\n\nThis time, I planned a surprise.\n\nWithout saying anything, I reserved a seat on the flight she was assigned to.\n\nThe thought of her reaction filled me with anticipation.\n\nWould she start laughing? Would she become emotional?\n\nJust thinking about it made me happy.\n\nAfter boarding, I saw her busy helping passengers take their seats.\n\nShe was so focused that she missed me at first.\n\nI kept my head down, struggling to hide my eagerness.\n\nAfter everyone boarded and the doors closed,\n\nshe noticed me at last.\n\nOur eyes locked.\n\nShe looked at me in shock, then broke into a wide smile.\n\nIt was the same smile I fell for twelve years ago.\n\nShe silently mouthed:\n\n\"You idiot.\"\n\nI found it impossible to stop smiling too.\n\nThe plane began to push back soon after.\n\nWith the engines starting, the captain addressed the cabin.\n\n\"Ladies and gentlemen, thank you for choosing to fly with us today.\"\n\nHe covered the typical preflight information.\n\nI barely registered any of it.\n\nAll my focus was on my wife as she worked her way down the aisle.\n\nSuddenly, the captain paused mid-announcement.\n\nHis tone changed, becoming stern.\n\n\"Before we depart...\"\n\nPassengers looked up from their devices.\n\n\"There's someone very special working today's flight I'd like to acknowledge.\"\n\nMy wife halted.\n\nShe slowly turned toward the front.\n\nThe cabin became silent.\n\nI grinned, thinking her coworkers had planned an anniversary surprise.\n\nThe following announcement from the captain, however, took me by surprise.\n\n\"Today is the last flight for a crew member who, after many years of keeping passengers safe, has been quietly bearing a burden almost no one on board knows about.\"\n\nMy wife's smile vanished.\n\nShe looked at the ground.\n\nTwo other crew members shared uneasy glances.\n\nSomething seemed very wrong.",
+    "wp_media_id": 1989,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1200-it.jpg"
+   },
+   "source_key": "post:100094108842537_1032007349946217",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
+  },
   "2026-12-05 14:30": {
    "adhoc": true,
    "langs": {},
@@ -35926,6 +35947,7 @@
    "link": "https://www.facebook.com/share/p/1AXW5YjEgk/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122139787689244044&id=61587321322233"
   },
+  "link:4b21c13ea561beab2eb2": {},
   "link:4b4df60002338cb9299b": {},
   "link:4cbc04b3ec5b60ca6dc6": {},
   "link:4f931efaedd7f8187ed4": {},
@@ -36637,6 +36659,14 @@
    "page_id": "100092328442705",
    "slot": "2026-11-01 15:00",
    "status": "used"
+  },
+  "post:100094108842537_1032007349946217": {
+   "fingerprint": "d5c0fdc7cbbb186cc92e",
+   "link": "https://www.facebook.com/story.php?story_fbid=1032007349946217&id=100094108842537",
+   "origin": "manual",
+   "page_id": "100094108842537",
+   "slot": "2026-12-05 12:00",
+   "status": "reserved"
   },
   "post:1011074408765807_122102718824536431": {
    "fingerprint": "1aadbfc55db56b408ad5",
