@@ -137,6 +137,7 @@
   "a4cf7ce45dfeb46bbbed": "2026-11-29T00:05:37+00:00",
   "a4feb8e0e4e961583eb8": "2026-11-30T23:44:52+00:00",
   "a6059f77f1d98cc28411": "2026-12-01T12:47:15+00:00",
+  "a6feb26d0485b2cd520c": "2026-12-05T14:09:05+00:00",
   "a710265e7eb7797bade3": "2026-11-22T21:49:48+00:00",
   "a765d24ab8654ed52e7f": "2026-12-03T21:43:38+00:00",
   "a86e3899e1ed3c8707a3": "2026-12-05T11:37:52+00:00",
@@ -191,6 +192,7 @@
   "df8ea9185be343bcd566": "2026-12-03T21:28:29+00:00",
   "e09d7a59d0a928f41a19": "2026-11-30T19:28:59+00:00",
   "e1055ad7c596dbc275fa": "2026-11-29T23:49:50+00:00",
+  "e1747b9e697681322650": "2026-12-05T14:09:05+00:00",
   "e208604bf8b78057b531": "2026-12-03T00:04:56+00:00",
   "e31fa552f6a7750c0f04": "2026-11-26T22:26:25+00:00",
   "e567cd66f61757d19ef9": "2026-12-03T20:30:10+00:00",
@@ -200,11 +202,13 @@
   "e775ac694139793d7552": "2026-12-02T13:19:43+00:00",
   "e82685e0d4983bf07b71": "2026-11-26T09:51:07+00:00",
   "e969a35ff432517c89e7": "2026-12-05T11:39:04+00:00",
+  "e9a58b540b36a24612a5": "2026-12-05T14:09:05+00:00",
   "e9c3fea644f3b8cc933e": "2026-12-01T00:03:45+00:00",
   "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
   "eaeb6b48e4a3f7c52125": "2026-12-03T00:56:16+00:00",
   "eb9342c14ff8a2946005": "2026-12-02T09:08:51+00:00",
   "ec49d7379efe9990bae9": "2026-12-02T13:45:03+00:00",
+  "ed3ca8f6b477220ae03d": "2026-12-05T14:09:05+00:00",
   "edc03ecd19e4df47fcac": "2026-11-28T11:41:58+00:00",
   "ee62f03c1fa95fa05d94": "2026-11-30T17:33:21+00:00",
   "f0de6209bc2c04ae4ddf": "2026-11-22T21:25:14+00:00",
@@ -40250,9 +40254,26 @@
   "2026-12-06 00:00": {
    "langs": {
     "AR": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "في ليلة عيد الميلاد اتصلت المدرسة: ابنه ذو الأربعة عشر عامًا ينتظر منذ ست ساعات، وسؤاله لي كشف سرًّا لم أتوقعه",
+     "warnings": [
+      "длина текста FB 1048 слов (исходник 1261, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1409,
+     "wp_media_id": 1406,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -40267,14 +40288,36 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido decoraba el árbol mientras su hijo de 14 años esperaba solo en el internado en Nochebuena, y lo que me preguntó al subir al coche lo cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1407,
+     "wp_media_id": 1406,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le soir de Noël, l'école m'a appelée : le fils de mon mari attendait seul depuis six heures, et sa question m'a glacée",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2104,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -40293,9 +40336,24 @@
      "skipped": "нет подключённых страниц"
     },
     "RO": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "RO: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Băiatul de 14 ani aștepta de șase ore în fața școlii în Ajunul Crăciunului, iar soțul meu împodobea bradul. Ce m-a întrebat Owen lângă mașină mi-a dezvăluit un secret de familie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1408,
+     "wp_media_id": 1406,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -40310,6 +40368,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939740248_1579225050895173_7412103333627652387_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3fl1MNgX78UQ7kNvwGx2Gz1&_nc_oc=AdpzCvdz7CjWcrvnd4Qs9afkBa11Dsg3T8AMm4PY2z020xJJtOvWLQbTwjoY0n4S6ek&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3gyeNDDSGfVDvlFpgKEWUg&_nc_tpa=Q5bMBQIg6VKQYezUFxsc9JdhVCp_qWaGpg7YMbO2cI0hTYynRHBcFHnJv1SZpfBCodYctvrJYk4vboXQBA&oh=00_AQXTep3kyzsAEksesa4fmlbhRVNl-ce0cUKhAsexf8NWLQ&oe=6B19301D",
@@ -40321,7 +40380,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-0000-fr.jpg"
    },
    "source_key": "post:100064230806326_1579225584228453",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -41180,7 +41239,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-06 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1579363957547949": {
    "fingerprint": "31f65ec2289d91001422",
