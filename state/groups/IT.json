@@ -32,6 +32,7 @@
   "1a947a24721897f55b91": "2026-11-30T00:08:03+00:00",
   "1bafe9e4eb48ae562ba3": "2026-11-25T18:01:07+00:00",
   "1d44b588ca3125b8ca56": "2026-12-03T21:15:01+00:00",
+  "1e1610a99758380b6571": "2026-12-05T12:08:55+00:00",
   "1fbf0f67f16c61ac3e0b": "2026-11-25T19:59:57+00:00",
   "20a11149af6c5503382f": "2026-11-22T16:32:05+00:00",
   "227c0bc7a9c0998d2c9e": "2026-11-24T09:25:10+00:00",
@@ -146,6 +147,7 @@
   "a039c2b3b6271d92ae64": "2026-11-30T00:27:37+00:00",
   "a0b1dd480454b6267d0d": "2026-11-29T00:05:33+00:00",
   "a12bccfefd1406fd1a02": "2026-11-30T17:33:43+00:00",
+  "a250f0c27085ad5ce13e": "2026-12-05T12:08:55+00:00",
   "a2a1f3c0a19964c78743": "2026-11-25T14:02:30+00:00",
   "a4373529bbd7354227c1": "2026-11-25T19:59:57+00:00",
   "a4c8a85e7db7d89e2752": "2026-11-21T22:45:36+00:00",
@@ -195,6 +197,7 @@
   "dd185918df0a4d046977": "2026-11-28T17:29:38+00:00",
   "e0d2b86ff72b8ee60c3c": "2026-11-30T23:45:31+00:00",
   "e15833912a16ff6fe9ab": "2026-11-25T22:46:14+00:00",
+  "e22813770a0553f5f8ad": "2026-12-05T12:08:55+00:00",
   "e46c36b86771ade1427e": "2026-11-24T12:29:28+00:00",
   "e4d634875950303ab02e": "2026-11-23T13:49:59+00:00",
   "e55ae14c1db2f800eeff": "2026-12-02T13:44:49+00:00",
@@ -35191,9 +35194,18 @@
      "skipped": "нет подключённых страниц"
     },
     "CS": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "CS: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dvanáct hodin po porodu mi manžel hodil na deku rozvodové papíry a 500 dolarů. Prodal prý dům za 2,4 milionu, jenže netušil, co skutečně prodal",
+     "warnings": [
+      "длина текста FB 282 слов (исходник 384, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2079,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -35212,18 +35224,34 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dodici ore dopo il parto, mio marito mi ha lasciato i documenti del divorzio e 500 dollari: \"Non sai cosa hai venduto davvero",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2077,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PL": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "PL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sprzedali mój dom za 2,4 mln dolarów, gdy rodziłam, a mąż rzucił mi na kołdrę papiery rozwodowe i 500 dolarów. Uśmiechnęłam się i powiedziałam, że nie wie, co naprawdę sprzedał",
+     "warnings": [
+      "длина текста FB 294 слов (исходник 384, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2078,
+     "wp_status": "future"
     },
     "PT": {
      "pages": {},
@@ -35246,6 +35274,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935878865_1619163313577062_8579229005508237610_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kEzkv8pQcp0Q7kNvwFQSUVX&_nc_oc=Adrtelqi4FOE8PxiEoalqIQtYCqyuUEa6yQdRMvs4oXfAnmiPm8-Tr_S96KiMpbGhB8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=D3NibePE8_Hpn-kv91Ux0g&_nc_tpa=Q5bMBQKI21qRyfSV0QCa4gQeLX4TDsFaAwEq-z01NXscyxWIVBZRVjh1JRRaDH0vyQpLSgnYj9bGFGhNhg&oh=00_AQVI_I-uC6zIX6uOmSLGRsO2LCqxeS97alcoTBmTK8x8QQ&oe=6B18CE19",
@@ -35257,7 +35286,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1700-it.jpg"
    },
    "source_key": "post:100064502274900_1619222630237797",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -36206,7 +36235,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-05 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1621305110029549": {
    "fingerprint": "527c63fff2ef23f460d8",
