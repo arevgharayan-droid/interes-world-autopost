@@ -24,6 +24,7 @@
   "4e1d8542254b3f717b83": "2026-11-25T14:02:08+00:00",
   "4e7256c42b1e98b4c758": "2026-12-03T20:01:11+00:00",
   "4f19decc965fecf3be52": "2026-11-29T11:14:36+00:00",
+  "4f6821fb3fd986a7eb96": "2026-12-05T11:46:40+00:00",
   "52c928b71eb9c5a030a6": "2026-11-24T12:28:56+00:00",
   "53b5a94573008025aba4": "2026-11-28T17:29:15+00:00",
   "58aa71d61f415b2fc811": "2026-11-22T21:33:03+00:00",
@@ -19719,9 +19720,19 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Parents Left My Grandmother a Frozen Dinner on Her 79th Birthday and Flew Off to Party, But the Next Morning Two Men in Suits Showed Up With a $2.4 Million Contract",
+     "warnings": [
+      "длина текста FB 1201 слов (исходник 1580, цель ±10%)",
+      "длина статьи 1007 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2070,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -19764,6 +19775,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937990070_1622249743268419_91371269410665757_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=S9ZzZjxEVkEQ7kNvwGqR-bz&_nc_oc=AdpvhNW6THTN4S7_iBUfT54GEs8O6j_8nPCXVKcBMHjt_nEIBcSRmgmfCJZ0TnpxXfQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bS_ZKhffv495NeY74bm8oQ&_nc_tpa=Q5bMBQLMY6TD_0e3lehxMk7f1TjJBXkd9yO9CSy5svoOPXIQ9xr7-NPwY3oL-HDDWyY5cL0sWVOCKvSZ7Q&oh=00_AQUiF8PRU1HLgMpc9hjM9uUKEChY3hgX20VV9W5OF_yL5w&oe=6B18E77A",
@@ -19775,7 +19787,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1700-en2.jpg"
    },
    "source_key": "post:100064502274900_1622366273256766",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20639,7 +20651,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-05 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1622574323235961": {
    "fingerprint": "659d44b94371dd68f5f5",
