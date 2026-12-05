@@ -19415,7 +19415,15 @@
      "gen_attempts": 8,
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "233545296514172": {
+       "attempts": 1,
+       "last_attempt": "2026-12-05T15:37:10+04:00",
+       "mode": "immediate",
+       "publish_ts": 1796470630,
+       "status": "sending"
+      }
+     },
      "title": "She Whispered in German That I Wouldn't Last Until Christmas, Not Knowing I Was Born in Munich",
      "warnings": [],
      "wp_error": null,
