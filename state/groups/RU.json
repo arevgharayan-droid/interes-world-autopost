@@ -33631,23 +33631,27 @@
       },
       "1180583925128715": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125560063305562_2904501963283804",
        "error": null,
        "last_attempt": "2026-12-05T17:19:14+04:00",
        "mode": "immediate",
        "photo_id": "122125560039305562",
        "post_id": "1180583925128715_122125560063305562",
        "publish_ts": 1796476754,
-       "status": "published"
+       "status": "done"
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149594179384851_2219037525632087",
        "error": null,
        "last_attempt": "2026-12-05T17:19:55+04:00",
        "mode": "immediate",
        "photo_id": "122149594149384851",
        "post_id": "1205654249300186_122149594179384851",
        "publish_ts": 1796476795,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Üç Yıldır Felçli Sandığım Kocamı Gece Yarısı Mutfakta Ayakta Gördüm, Telefondaki Sözleri Kanımı Dondurdu",
@@ -33676,7 +33680,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1700-ru.jpg"
    },
    "source_key": "post:61585117295331_122157800631170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
