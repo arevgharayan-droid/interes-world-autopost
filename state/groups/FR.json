@@ -15,6 +15,7 @@
   "0ca359f869e904e93d83": "2026-11-27T22:16:32+00:00",
   "0d213e384efb7333d7cd": "2026-12-02T13:45:03+00:00",
   "0da2d24e53bc052c949b": "2026-11-28T17:30:05+00:00",
+  "0dc6ce72b257c9f84f46": "2026-12-05T11:39:04+00:00",
   "0dd7828291d778501a87": "2026-11-26T22:42:47+00:00",
   "0df99e0ea1695c4c7515": "2026-11-27T21:19:29+00:00",
   "0eae76a4b0a9fac31d88": "2026-11-22T19:48:31+00:00",
@@ -100,6 +101,7 @@
   "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
   "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
+  "7ea215a7a7bc1f55bc3a": "2026-12-05T11:39:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "849eef6b9643b051fdd7": "2026-11-27T22:16:32+00:00",
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
@@ -187,6 +189,7 @@
   "e74c48d9805792066531": "2026-11-23T13:49:24+00:00",
   "e775ac694139793d7552": "2026-12-02T13:19:43+00:00",
   "e82685e0d4983bf07b71": "2026-11-26T09:51:07+00:00",
+  "e969a35ff432517c89e7": "2026-12-05T11:39:04+00:00",
   "e9c3fea644f3b8cc933e": "2026-12-01T00:03:45+00:00",
   "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
   "eaeb6b48e4a3f7c52125": "2026-12-03T00:56:16+00:00",
@@ -198,6 +201,7 @@
   "f1eac39b188c6beb54d1": "2026-11-27T18:38:11+00:00",
   "f2325858dc8c0e165c95": "2026-11-28T19:39:09+00:00",
   "f6609e092d39cfe5e936": "2026-11-25T22:46:12+00:00",
+  "f6c7a5113b435cedfbf7": "2026-12-05T11:39:04+00:00",
   "f86eae272b54f4e0774e": "2026-11-26T22:03:13+00:00",
   "fa30ae48ea3a0c99640b": "2026-11-26T19:37:01+00:00",
   "fa3a89f98b5ae5904f16": "2026-11-30T23:44:52+00:00",
@@ -37088,9 +37092,26 @@
    "adhoc": true,
    "langs": {
     "AR": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد 9 سنوات من تركي بـ 68 دولارًا، ضحكت عليّ في منتجع فاخر، لكن في الصباح التالي وجدني طليقي على رأس طاولة اجتماعه",
+     "warnings": [
+      "длина текста FB 665 слов (исходник 821, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1378,
+     "wp_media_id": 1375,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -37105,14 +37126,38 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me dejó con 68 dólares y se quedó con mi herencia; nueve años después, entró en una sala de juntas y me encontró en la cabecera de la mesa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1376,
+     "wp_media_id": 1375,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Neuf ans après m'avoir laissée avec 68 dollars, mon ex a découvert à qui appartenait le resort de luxe où il venait chercher 50 millions",
+     "warnings": [
+      "длина статьи 987 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2068,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -37131,9 +37176,24 @@
      "skipped": "нет подключённых страниц"
     },
     "RO": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "RO: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La nouă ani după ce soțul meu mi-a luat moștenirea de la bunicul și m-a lăsat cu 68 de dolari, am intrat într-un resort de lux de Crăciun și am auzit același râs: al femeii pentru care mă părăsise",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1377,
+     "wp_media_id": 1375,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "RU": {
      "pages": {},
@@ -37148,6 +37208,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939721129_122154544569043653_7333055105940133986_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PmGZzdwiuy4Q7kNvwH7n_cF&_nc_oc=AdrHwJhIYzOfh0n6KAOQkKa6qrgOX0ERntrR40K4mmnfR7jCoLNA2X37Yj9YvbH6t7I&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=icUL1HEDmSzeymbZsukMxw&_nc_tpa=Q5bMBQLlZ7CXMBdNGKkBmOmQCxA7H6mTm3c7jrvDNvcERY4CaRp5yszNtRYUKqGx-UVuQyhqdbhp9K1M7g&oh=00_AQWy3ARxiCb_6XTaiZ8pyIZ1N4udbkEXIEU86nenyAEI5g&oe=6B18C4F6",
@@ -37159,7 +37220,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1430-fr.jpg"
    },
    "source_key": "post:61581309613138_122154544653043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -38849,7 +38910,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-05 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61584229563994_122124243879140985": {
    "fingerprint": "ed4c72895a3d1d16ccfe",
