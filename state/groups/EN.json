@@ -17,6 +17,7 @@
   "27dd65572418038bd73e": "2026-11-27T18:37:44+00:00",
   "2a0cbf93c2fbaca9f063": "2026-11-22T21:39:52+00:00",
   "2a8601ebfdafb76ab3e8": "2026-11-26T19:36:39+00:00",
+  "2afc97e2b8e5d895eb5a": "2026-12-05T12:16:13+00:00",
   "38055818501158ba6f80": "2026-11-29T11:14:38+00:00",
   "38f8de53e49c820ca3fd": "2026-12-03T00:13:42+00:00",
   "3c1775c1163394ec38af": "2026-11-22T21:28:12+00:00",
@@ -22774,9 +22775,16 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The Barber Whispered \"Check Behind His Left Ear\" — Twenty Minutes Later, Police Cars Were Outside My House",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2082,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -22819,6 +22827,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/930455978_122157595335170576_7068740359194594603_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OgvUkvHiRugQ7kNvwHKhZ-h&_nc_oc=AdocOepnSsnxyu5DF4RVr4bUIzZ8H5LOzbWc_LziUnOy-J9UF_LAplaY_BLdJEI1VOA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xWZhcDXj7gf-ARptcv9Jnw&_nc_tpa=Q5bMBQLNAhSkLkn2Koc36Bkz_kH3v9VHCjTphYWbtfPynYm__HKr8vp5rUPGKsrtMCg9bmOMMd5PfxTm7Q&oh=00_AQXkZipsCoJHOgkzDntRakOcuBDrYMGv5iiFcDP9IZGp5Q&oe=6B193253",
@@ -22830,7 +22839,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-0000-en.jpg"
    },
    "source_key": "post:61585117295331_122157595503170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23940,7 +23949,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-06 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157877371170576": {
    "fingerprint": "f4c9fb97bd9f3a7ac028",
