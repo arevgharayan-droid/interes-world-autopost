@@ -59,6 +59,7 @@
   "a945700c8661a2c3c2af": "2026-11-29T23:49:10+00:00",
   "b820f9dc6dc0aec23808": "2026-11-24T09:24:38+00:00",
   "bc0d742a9b86d072899e": "2026-12-05T11:57:04+00:00",
+  "bdc03c39679fa92ebdd8": "2026-12-05T16:00:15+00:00",
   "c7831b6d2353221562a2": "2026-11-26T16:23:57+00:00",
   "c7a45c8f63998059cd8f": "2026-11-21T22:45:17+00:00",
   "cbeff48cc7f73d2a9bb0": "2026-11-30T19:28:14+00:00",
@@ -19928,7 +19929,74 @@
    }
   },
   "2026-12-06 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Told My Dad I Was Engaged to His Best Friend, and He Asked One Question I Never Saw Coming",
+     "warnings": [
+      "длина статьи 960 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2115,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/915350433_1028941856919433_170342535845288541_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kQptsogjsNwQ7kNvwHRYiMD&_nc_oc=AdpooSGrck3P2B1DgGGJYxaAWPI-SvYY2eM8enFRn3cvhj7-0OTwxsXjeU8EekJRhi4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=d4bt8LYgHN573FhyZqw9gg&_nc_tpa=Q5bMBQI4_kqrek8qV-w76QM0PgLYXEiFRgCQHIi8VxSBH05Oj2JS_Fa4J9TDQY2MvlcwzfCTzKY8y3eWmw&oh=00_AQW40uRg6QE1OeeFUe9vM4zVkyUvaIMbj6j-KqFgStoJmQ&oe=6B19F7F1",
@@ -19940,7 +20008,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-0000-en2.jpg"
    },
    "source_key": "post:100094108842537_1028941863586099",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20778,7 +20846,7 @@
    "origin": "manual",
    "page_id": "100094108842537",
    "slot": "2026-12-06 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100094108842537_1028941863586099#2026-12-05 12:00": {
    "fingerprint": "e82408b7b5c744d34c4c",
