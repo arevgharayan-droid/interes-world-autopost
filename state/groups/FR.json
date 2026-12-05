@@ -63,6 +63,7 @@
   "437393fdc78b86a58315": "2026-11-26T09:51:07+00:00",
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "498c91d04df318e271a0": "2026-12-02T13:19:43+00:00",
+  "4b176edf0c65c6a1b813": "2026-12-05T13:19:42+00:00",
   "4bc4dacea6526b7a3a41": "2026-11-22T14:04:08+00:00",
   "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
   "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
@@ -71,10 +72,12 @@
   "52c8fa65eeef8fa3be64": "2026-12-03T00:46:02+00:00",
   "54ebd57090e9aebf72d3": "2026-12-03T21:28:29+00:00",
   "5740380fa27f0d6e50e5": "2026-12-03T20:01:41+00:00",
+  "580f877154497d8aa368": "2026-12-05T13:19:42+00:00",
   "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
   "5a5aba6eeb2ae9b04442": "2026-12-01T17:39:07+00:00",
   "5bc11f25af91800821dd": "2026-11-28T13:39:03+00:00",
+  "5ec67165b09b8d638953": "2026-12-05T13:19:42+00:00",
   "5ef1f516b3dad974e555": "2026-12-01T00:03:45+00:00",
   "6057fcd515b3e13d3584": "2026-12-02T23:36:54+00:00",
   "60b8bc5d4883ae07228a": "2026-11-26T09:51:07+00:00",
@@ -165,6 +168,7 @@
   "d29098e89f4fac848002": "2026-12-03T00:56:16+00:00",
   "d45b14874bd6a0d83fad": "2026-12-03T00:04:56+00:00",
   "d569f66d8f4a5a2cc4e8": "2026-12-03T00:56:16+00:00",
+  "d60f5285dddcce8577af": "2026-12-05T13:19:42+00:00",
   "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
   "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
   "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
@@ -37931,9 +37935,26 @@
    "adhoc": true,
    "langs": {
     "AR": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أعطيتُ ابني ثمانية آلاف دولار لعيد الميلاد، وقضيتُ العيد وحيدة، وفي صباح عودتهم وقف والد زوجته على بابي بظرف أبيض سميك",
+     "warnings": [
+      "длина текста FB 833 слов (исходник 1199, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1393,
+     "wp_media_id": 1390,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -37948,14 +37969,36 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le di mis ahorros a mi hijo para la Navidad de mis nietas y la pasé sola, hasta que el padre de mi nuera llamó a mi puerta con un sobre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1391,
+     "wp_media_id": 1390,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a donné 8 000 dollars à son fils pour Noël, puis a passé les fêtes seule pendant que sa belle-fille skiait à Vail, jusqu'à ce que le père de celle-ci frappe à sa porte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2092,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -37974,9 +38017,24 @@
      "skipped": "нет подключённых страниц"
     },
     "RO": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "RO: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fiul meu mi-a cerut 8.000 de dolari pentru Crăciunul nepoatelor, iar nora m-a lăsat singură acasă. Dimineața de după întoarcerea lor, tatăl ei era la ușa mea cu un plic gros",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1392,
+     "wp_media_id": 1390,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "RU": {
      "pages": {},
@@ -37991,6 +38049,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939705031_1467552802172254_5011630823519031076_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4w8mM3-r_MUQ7kNvwHRCnRH&_nc_oc=AdorzizlxWJlWfpTMrGAUK9vyr7UAZSEYSOguArtVvfCmxPzyTVKDVSUtIg-8042wEI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=KpMpVbiNmsUAbml1wHuzlw&_nc_tpa=Q5bMBQJYu5aq0X7Uutfq7O-C4die4Oio8YZJ04fCbWAXxAZUyyJAcWZsSNLT3nPyyIR9oSj_b5nPknP3wQ&oh=00_AQXlGOspWC2iAYurS2f8tUeOFFUg35ssD5Uv-xOSEbo2OQ&oe=6B18C3E2",
@@ -38002,7 +38061,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1700-fr.jpg"
    },
    "source_key": "post:100067526447776_1467553055505562",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -39287,7 +39346,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-05 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1468021978792003": {
    "fingerprint": "0bbee12041d3eeded089",
