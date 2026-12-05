@@ -115,10 +115,12 @@
   "7712a2168b1fe8f97b15": "2026-11-29T11:15:09+00:00",
   "7725f2cc36d38838ceef": "2026-11-28T11:41:43+00:00",
   "7839094c6b992a717699": "2026-12-03T21:55:47+00:00",
+  "7ea25350c996cc6a4ca7": "2026-12-05T13:25:49+00:00",
   "7f79f6768b543d36eb1a": "2026-11-25T09:44:27+00:00",
   "7fea441c9d07f1a5d6e4": "2026-11-30T00:27:37+00:00",
   "83e80deda1aeb52d7933": "2026-11-29T00:05:33+00:00",
   "8431196ad4f0ec423464": "2026-12-03T20:41:17+00:00",
+  "852c75eba596657caf9a": "2026-12-05T13:25:49+00:00",
   "86093904880cf3cad799": "2026-11-29T11:15:09+00:00",
   "89634b5b85f8d320653a": "2026-11-29T11:15:09+00:00",
   "89d53285f98e115a2ce7": "2026-11-30T19:28:20+00:00",
@@ -211,6 +213,7 @@
   "ecfb65fce65440f35e58": "2026-11-27T21:19:18+00:00",
   "ee2221f33d0d3f4843fd": "2026-12-03T20:41:17+00:00",
   "eef7fb12d61f4b0cc528": "2026-12-03T21:15:01+00:00",
+  "f0707ec7125ad3b72565": "2026-12-05T13:25:49+00:00",
   "f0ca2d52305b88a9c2ce": "2026-11-24T09:25:10+00:00",
   "f87bb94496a7ea05dd24": "2026-12-03T20:21:56+00:00",
   "f8b74b7a2d0b11f1f37c": "2026-11-22T22:13:01+00:00",
@@ -35774,9 +35777,16 @@
      "skipped": "нет подключённых страниц"
     },
     "CS": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "CS: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Desetiletý syn mi před odletem pošeptal, že když odjedu, táta domů vodí cizí ženu a bere mi peníze. Tak jsem v tajnosti vyměnila hotovost ve skříni za falešné bankovky",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2095,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -35795,18 +35805,35 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio figlio di dieci anni mi ha sussurrato: \"Mamma, quando parti papà porta a casa un'altra donna e ti prende i soldi\". Così ho sostituito di nascosto i contanti nell'armadio con banconote false",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2093,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PL": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "PL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mój dziesięcioletni syn szepnął: „Mamo, gdy wyjeżdżasz, tata przyprowadza obcą kobietę i zabiera twoje pieniądze”. Zrobiłam coś, czego nikt się nie spodziewał",
+     "warnings": [
+      "длина текста FB 869 слов (исходник 1137, цель ±10%)",
+      "длина статьи 560 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2094,
+     "wp_status": "future"
     },
     "PT": {
      "pages": {},
@@ -35829,6 +35856,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939673325_1733703574815001_6723972806704726244_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XtxalU4kS4UQ7kNvwGb9lm1&_nc_oc=Ado5pc3ryt6w2JRnkrzbOVhl1u0JsVUaCKq_omPhkXVyIZ5qolV2cwDFrDyYuNRzd3w&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=dIqANUCHiOj0GcNecuX7iw&_nc_tpa=Q5bMBQK6PuXxR1Lb7UvJDcm0pDov_yC1iiwbSL1vnptw4hoKMhn5inYRpsV2zUR_qq57Y-zGRJpgWicc3Q&oh=00_AQWp4NR0DQWW-IJUMX3EY5lDNOB_V8hTkqTBBocAOArB0A&oe=6B18D249",
@@ -35840,7 +35868,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1930-it.jpg"
    },
    "source_key": "post:100045261260562_1733834918135200",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -36509,7 +36537,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-05 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1734029641449061": {
    "fingerprint": "6bb486c11f8897e96ea8",
