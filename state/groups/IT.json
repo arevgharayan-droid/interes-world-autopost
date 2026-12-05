@@ -151,6 +151,7 @@
   "a12bccfefd1406fd1a02": "2026-11-30T17:33:43+00:00",
   "a250f0c27085ad5ce13e": "2026-12-05T12:08:55+00:00",
   "a2a1f3c0a19964c78743": "2026-11-25T14:02:30+00:00",
+  "a31b3676d6ae7233a845": "2026-12-05T13:59:41+00:00",
   "a4373529bbd7354227c1": "2026-11-25T19:59:57+00:00",
   "a4c8a85e7db7d89e2752": "2026-11-21T22:45:36+00:00",
   "a940c32221a9479702d2": "2026-11-26T19:36:51+00:00",
@@ -217,6 +218,7 @@
   "f0bd59b1a91b1c1553b3": "2026-12-05T13:39:54+00:00",
   "f0ca2d52305b88a9c2ce": "2026-11-24T09:25:10+00:00",
   "f87bb94496a7ea05dd24": "2026-12-03T20:21:56+00:00",
+  "f8a2eae8ac45f2f2a6d0": "2026-12-05T13:59:41+00:00",
   "f8b74b7a2d0b11f1f37c": "2026-11-22T22:13:01+00:00",
   "fe06a02ccb05b09a0efa": "2026-11-21T17:04:20+00:00"
  },
@@ -35998,9 +36000,18 @@
      "skipped": "нет подключённых страниц"
     },
     "CS": {
+     "backend": "subscription",
      "gen_attempts": 6,
-     "gen_error": "CS: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tři týdny před Vánoci mi manžel vybral celé spoření na stáří a odletěl s jinou do Mexika. Když se o pět dní později objevil na prahu, třásly se mu ruce",
+     "warnings": [
+      "длина текста FB 788 слов (исходник 994, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2102,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -36019,9 +36030,16 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 6,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tre settimane prima di Natale mio marito mi ha svuotato i risparmi di una vita ed è volato a Cabo con un'altra: ha scoperto presto cosa può fare il mio \"lavoretto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2101,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -36063,6 +36081,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741132_1577843617699983_3794762262452851772_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KixEvSq1-pYQ7kNvwHDyiAe&_nc_oc=Ado1QlYS6beQlHbNq6rugb_3fvkbIbKvSrXuIWMn_lvfJs0c-SXV9-OPH-WsWM3j_go&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OTD0zLbcbcxb9K0icuzQwA&_nc_tpa=Q5bMBQLI7--cpPZTQ1_g8zLZYH-s4Fth8v5M0mWn1S62y9-k8fNOZvJK71Rh_2EsVNGP2pZpRXksliBx2A&oh=00_AQU4YztQ_fTLqi6FMcPJqoIQA1ELQTUVzNYrxX8jlXub8w&oe=6B191E58",
@@ -36074,7 +36093,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-0000-it.jpg"
    },
    "source_key": "post:100064230806326_1577843847699960",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -36753,7 +36772,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-06 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1614648984028495": {
    "fingerprint": "ee7ffb545c2cdbab26ca",
