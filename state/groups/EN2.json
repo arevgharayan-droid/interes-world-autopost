@@ -19257,13 +19257,15 @@
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142060728776189_1636825700800538",
        "error": null,
        "last_attempt": "2026-12-05T15:37:28+04:00",
        "mode": "immediate",
        "photo_id": "122142060704776189",
        "post_id": "994273113779575_122142060728776189",
        "publish_ts": 1796470648,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "She Whispered in German That I Wouldn't Last Until Christmas, Not Knowing I Was Born in Munich",
@@ -19326,7 +19328,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1430-en2.jpg"
    },
    "source_key": "post:100064502274900_1619096156917111",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
