@@ -33,6 +33,7 @@
   "68330c057c219f011714": "2026-12-03T20:39:12+00:00",
   "6dd8b62e4caf1f14abce": "2026-11-29T23:57:26+00:00",
   "7166e5b0a6ebd9a32ff9": "2026-11-29T17:55:47+00:00",
+  "720bc3c7d31b63f5cd7b": "2026-12-05T11:36:23+00:00",
   "74ab785575ee6e14f3bd": "2026-11-24T16:41:49+00:00",
   "74ef1140e1fac2b8b493": "2026-12-02T23:55:37+00:00",
   "77a2675a36b36f452fea": "2026-12-02T09:08:30+00:00",
@@ -19252,9 +19253,16 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "When I Told My Father I Was Engaged to His Best Friend, He Didn't Congratulate Me. He Asked One Question Instead.",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2054,
+     "wp_status": "publish"
     },
     "ES": {
      "pages": {},
@@ -19297,6 +19305,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/915350433_1028941856919433_170342535845288541_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7bhR-4smFw8Q7kNvwH5FlhR&_nc_oc=AdrHKRYVRk8w3r65e7au71J4s6fhksALTWDWH-2I2W6rptIiyQyVjrrcEv53hCZ-2O8&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=rQKbFgJ1pg31MPYpm_AgvQ&_nc_tpa=Q5bMBQIqch3YeqmhJ4jIx_NY0WKzpaxTRHRXUD89WHrpIKZtXj9Ai5OVq3OuGX1wa0DhsRPeqsDdowuwyQ&oh=00_AQVuzLJySghjfKKyakCrI_jndcl3rmAKNKp5ZelLiTCyeA&oe=6B1835F1",
@@ -19308,7 +19317,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1200-en2.jpg"
    },
    "source_key": "post:100094108842537_1028941863586099",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20474,7 +20483,7 @@
    "origin": "manual",
    "page_id": "100094108842537",
    "slot": "2026-12-05 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:1011074408765807_122102295536536431": {
    "fingerprint": "abe1f9853a8335e60c0e",
