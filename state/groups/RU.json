@@ -34856,7 +34856,15 @@
      "gen_attempts": 8,
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1129620776897151": {
+       "attempts": 1,
+       "last_attempt": "2026-12-05T17:35:52+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796485800,
+       "status": "sending"
+      }
+     },
      "title": "Kocamı toprağa verdikten beş gün sonra gelinim beni evden kovdu; cebimde eski bir pirinç anahtarla çıktım, 28 milyon dolarlık sırrı ikisi de bilmiyordu",
      "warnings": [
       "длина текста FB 647 слов (исходник 942, цель ±10%)",
