@@ -90,12 +90,14 @@
   "61501ec1d9980cb444d6": "2026-12-01T12:46:50+00:00",
   "631d5706ffd5ede3fab5": "2026-12-03T00:29:48+00:00",
   "67a1af36132f7ae75c63": "2026-11-21T19:44:57+00:00",
+  "6bfd676504c6bc956d91": "2026-12-05T11:38:06+00:00",
   "6ccf422906658e0653ba": "2026-11-24T16:41:51+00:00",
   "6e25a0bf37a4e173316a": "2026-11-29T11:15:23+00:00",
   "6fbeb29187e4a5934191": "2026-11-26T16:24:15+00:00",
   "6fcb14f617ec70672575": "2026-11-21T19:44:57+00:00",
   "6fdb81f8ffabd1194b8f": "2026-11-30T00:04:18+00:00",
   "71261dc1524c8f04c4de": "2026-11-21T22:45:45+00:00",
+  "713bae66b0eea31431c3": "2026-12-05T11:38:06+00:00",
   "71a8ad1b42dbe426674a": "2026-12-03T00:17:05+00:00",
   "73914feb54b9948b8d97": "2026-11-27T21:19:12+00:00",
   "7477c933eb22d1c2c473": "2026-11-22T21:27:39+00:00",
@@ -156,6 +158,7 @@
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
   "d2c10790c87504109d74": "2026-12-03T20:28:20+00:00",
+  "d62352d2ac6a9fd3421a": "2026-12-05T11:38:06+00:00",
   "d92a624445550bb428cd": "2026-12-05T11:36:44+00:00",
   "dd884bcf88863a284a4f": "2026-11-26T16:24:15+00:00",
   "dfd893b9cd0833acacce": "2026-11-26T19:37:56+00:00",
@@ -24508,9 +24511,16 @@
      "skipped": "нет подключённых страниц"
     },
     "DE": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "DE: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drei Wochen vor Weihnachten leerte mein Mann nach 34 Jahren Ehe mein Rentenkonto und flog mit einer anderen nach Cabo – doch fünf Tage später stand er sonnenverbrannt und zitternd vor meiner Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2064,
+     "wp_status": "publish"
     },
     "EN": {
      "pages": {},
@@ -24529,18 +24539,40 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drie weken voor Kerst leegde mijn man mijn pensioen van $186.000 en vertrok met een andere vrouw naar Cabo, maar vijf dagen later stond hij trillend voor mijn deur",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2063,
+     "wp_status": "publish"
     },
     "PL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PT": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "PT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Três semanas antes do Natal, meu marido esvaziou minha poupança de aposentadoria e fugiu para Cabo com outra, mas cinco dias depois ele bateu à minha porta, assustado, com uma carta do banco na mão",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1372,
+     "wp_media_id": 1371,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "RO": {
      "pages": {},
@@ -24559,6 +24591,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939741132_1577843617699983_3794762262452851772_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KixEvSq1-pYQ7kNvwHtKRw7&_nc_oc=AdomSYcLSp7va58HXIM-AVx2MbinI609_17_Dr3KA0EV_H15tU1jtjYnA0DIGzEuuiw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YOAFhxgTie3b7a5XuO8OmQ&_nc_tpa=Q5bMBQLO8u48IVCIsGAYRduAajP8-G1rSGG0htb87R8_-9-EKhON9j2pZ2iBVtmwZ5q_LdZcw2DZ1GBvbg&oh=00_AQU3_UXlagCgK8jXYm68R4C5S-axZ8E-UXKTO_yT8dsINQ&oe=6B18E618",
@@ -24570,7 +24603,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1430-nl.jpg"
    },
    "source_key": "post:100064230806326_1577843847699960",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26030,7 +26063,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-05 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1578398774311134": {
    "fingerprint": "3e292c9556973112605f",
