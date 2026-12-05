@@ -112,6 +112,7 @@
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
   "8a260a1d560c22ae228b": "2026-12-03T00:46:02+00:00",
+  "8be9cea934785896498f": "2026-12-05T17:48:25+00:00",
   "8c4b6a1bed1dfa600530": "2026-12-03T00:04:56+00:00",
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
   "8e28b6b0f8ba41344d75": "2026-12-03T00:04:56+00:00",
@@ -40330,9 +40331,24 @@
      "skipped": "нет подключённых страниц"
     },
     "RO": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "RO: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu m-a lăsat cu un bilet pe frigider și a plecat în Cabo cu amanta, după ce mi-a golit contul de pensie de 186.000 de dolari. Cinci zile mai târziu, bătea disperat la ușa mea",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1430,
+     "wp_media_id": 1421,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -40347,6 +40363,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939721085_1732573548261337_5028091255281934730_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XtA4TP6HzO4Q7kNvwGYN80u&_nc_oc=AdpPJxvnt5SoIXMk_GWSElgB_z5tQSreyXu2UK0Vhy8FTkt_dY0jCnDjhONfPeIxwC8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ccyEPVFomYa8gxwE6Rxk9A&_nc_tpa=Q5bMBQLLS-xvcQ83kUXVRn8reF5ljAKntBKL9FrSN2rmMkxc-5ALov0_BRvpbn4JycsrmMCbEx7KfSc4Ww&oh=00_AQVDpN8bvZSXf4RM9qDdYmYvFRhj0tVhdgN6UIx-r5dOsA&oe=6B1A006C",
@@ -40358,7 +40375,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1732687058249986",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -40935,7 +40952,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-06 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1732687058249986#2026-12-05 12:00": {
    "fingerprint": "03ee25a209b39b5cdc8f",
