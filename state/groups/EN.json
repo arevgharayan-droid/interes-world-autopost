@@ -37,6 +37,7 @@
   "68f1d9f58cb2655f68e9": "2026-11-26T09:50:37+00:00",
   "6bfef76090381eda7ae8": "2026-11-24T16:41:51+00:00",
   "6c4b76a418d4153ed908": "2026-11-22T21:17:03+00:00",
+  "6c8d8397993f6a773f64": "2026-12-05T11:56:45+00:00",
   "6cdc2642b6f344f55709": "2026-12-05T11:37:12+00:00",
   "6f64420f5b8340375b07": "2026-11-26T16:23:54+00:00",
   "6fbf7ee75243c74a7e94": "2026-11-26T22:02:48+00:00",
@@ -22178,9 +22179,19 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The Grocery Manager Hung Up on the Police and Called Me Instead After My Grandson Told Him Why a 77-Year-Old Grandmother Had No Bread",
+     "warnings": [
+      "длина текста FB 570 слов (исходник 690, цель ±10%)",
+      "длина статьи 1003 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2071,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -22223,6 +22234,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/926158978_122157945639170576_4260627875745707308_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1oLxSbfjtSoQ7kNvwGDdcE5&_nc_oc=AdrUXm8jK5vTbOgOlk7UF55MjiBgdEKmA2I9V11Y6WH5GL3HjFuV4ozY4tIEBAQJXBk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sFwXeAP3ixZTvrJtEj0SCg&_nc_tpa=Q5bMBQKevCx3AOwnbOOQoMfURiQlpTa-T8ibWOAbaYLmrO6IasKOTwOtTqGq2uRIf8L6AyH5DSGmTjXQWg&oh=00_AQXTK427ZhKvm38Q9cIzq8KEFwVhHWhth_ybilisJMwp1w&oe=6B18B823",
@@ -22234,7 +22246,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1930-en.jpg"
    },
    "source_key": "post:61585117295331_122157945663170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23533,7 +23545,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-05 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122144249169210709": {
    "fingerprint": "e5d68479642997b336d5",
