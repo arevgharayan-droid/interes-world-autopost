@@ -12,6 +12,7 @@
   "0a8a4ac1cc522c55bc9f": "2026-11-23T13:49:42+00:00",
   "0b0f9cdce6eed730a7b3": "2026-12-02T13:45:09+00:00",
   "0d0cd9bb54eea1f0f80c": "2026-12-03T19:25:20+00:00",
+  "0dc0a7edeff0eecbbe33": "2026-12-05T13:24:01+00:00",
   "0e2e73caa3abd8781b88": "2026-11-24T12:29:27+00:00",
   "102b17db958240009886": "2026-11-27T21:19:36+00:00",
   "12ecfa4926d7c6b5b5e1": "2026-11-25T22:46:35+00:00",
@@ -64,6 +65,7 @@
   "4bd3043f8258f375a670": "2026-11-29T11:15:08+00:00",
   "4e9601af837f58910b9e": "2026-12-03T00:16:04+00:00",
   "4eb137f1b2e39b2c8546": "2026-11-22T22:13:48+00:00",
+  "4fd4b82e6f9863c0c1db": "2026-12-05T13:24:01+00:00",
   "51ba57e157b253b5188f": "2026-11-22T22:13:48+00:00",
   "5366c44dda82799d6cb7": "2026-11-30T23:44:53+00:00",
   "54baca88079960edc372": "2026-11-25T09:44:23+00:00",
@@ -34499,20 +34501,40 @@
      "skipped": "нет подключённых страниц"
     },
     "RU": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "RU: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Плачь сколько хочешь и убирайся из дома!» — сказала невестка вдове через пять дней после похорон, а старый латунный ключ в её кармане хранил тайну состояния в 28 миллионов долларов",
+     "warnings": [
+      "длина текста FB 785 слов (исходник 942, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1394,
+     "wp_status": "future"
     },
     "TR": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "TR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocamı toprağa verdikten beş gün sonra gelinim beni evden kovdu; cebimde eski bir pirinç anahtarla çıktım, 28 milyon dolarlık sırrı ikisi de bilmiyordu",
+     "warnings": [
+      "длина текста FB 647 слов (исходник 942, цель ±10%)",
+      "длина статьи 597 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1395,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939604591_1579323534218658_7396762806098470212_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=w1ZNk9hEqdkQ7kNvwF5K_0d&_nc_oc=AdotXyCf-ZOOW5Sy_qHqS0Cb74mEzvSRdab8jP-LiMNSSKxvS6tVSKsQvgxx0rdFVZY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dPbPUquyDuJBS0qO3Jf9Mg&_nc_tpa=Q5bMBQL9iX6lv-cfSGwfU5oU_7JRdr5o7jhHp0HmRrUwwkugEv1WT0r2KTlJilJ7TCjYUHekAzUKuuKueg&oh=00_AQWAtFt8EGyFbRQetAwzQBK5vD-cUA_KKzlDJKRWeRCMsg&oe=6B18E1FC",
@@ -34524,7 +34546,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1930-ru.jpg"
    },
    "source_key": "post:100064230806326_1579471080870570",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -35522,7 +35544,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-05 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1605697694922092": {
    "fingerprint": "7aa9a9d1f00ac27915f6",
