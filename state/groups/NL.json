@@ -60,12 +60,14 @@
   "3ae14c0c9e1edf830d58": "2026-11-26T09:50:46+00:00",
   "40278064d02aa67ea3ab": "2026-12-03T00:04:09+00:00",
   "41785a8156191c35fc95": "2026-11-28T17:29:21+00:00",
+  "432f6b22da43cb22e845": "2026-12-05T11:57:48+00:00",
   "445103598471e521a6c1": "2026-11-28T13:39:17+00:00",
   "45c68f0334511e5fef33": "2026-11-30T00:18:15+00:00",
   "472bfedd86a2968fb21d": "2026-11-27T22:16:26+00:00",
   "475406aa2bf98728669e": "2026-11-28T19:39:06+00:00",
   "4a22e3c20c6e10a07661": "2026-11-26T22:02:57+00:00",
   "4a5fe2d79fed772117a3": "2026-11-29T00:05:17+00:00",
+  "4a87512b859bd6fe250c": "2026-12-05T11:57:48+00:00",
   "4aaac929d5dc04ea2262": "2026-11-28T17:29:21+00:00",
   "4ae86c947c690623763c": "2026-11-30T00:04:18+00:00",
   "4c158a8054060b54df2f": "2026-12-01T12:46:50+00:00",
@@ -105,6 +107,7 @@
   "74f739531dc7122fe49c": "2026-11-30T00:18:15+00:00",
   "766abb8c58c682143c9b": "2026-11-26T22:02:57+00:00",
   "7c832c96e17e71d9605b": "2026-11-28T13:39:17+00:00",
+  "7cae2605f23146f08097": "2026-12-05T11:57:48+00:00",
   "7e1bae8a5db77fec5d27": "2026-11-26T22:17:44+00:00",
   "7e44583f8de642c29216": "2026-12-02T09:09:08+00:00",
   "7f3c0da24bd7e5d62d05": "2026-11-26T22:31:17+00:00",
@@ -24933,9 +24936,18 @@
      "skipped": "нет подключённых страниц"
     },
     "DE": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "DE: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er flüsterte mir auf der Gala zu, ich solle sitzen bleiben, um ihn nicht zu blamieren – dann kniete ein Tango-Legende vor mir nieder",
+     "warnings": [
+      "длина текста FB 864 слов (исходник 1063, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2074,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24954,18 +24966,40 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man zei dat ik met mijn knie beter kon blijven zitten, tot een legendarische tangomeester voor me op zijn knieën zakte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2073,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PT": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "PT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido sussurrou que eu o envergonharia na pista de dança, até que um lendário mestre do tango se ajoelhou diante de mim",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1380,
+     "wp_media_id": 1379,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -24984,6 +25018,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935741268_1619201646906562_3492521809015965769_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uD9ewoOuD4EQ7kNvwGPGeqZ&_nc_oc=AdovxxdhBC3OS00dMCLYBpVtU7FakrNnpx3u8HX8aVIQnPXcTgKnVSwVZJUoMM8CNFQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=jj-IWNOAfWu510F-MPxJzg&_nc_tpa=Q5bMBQLUXC1H0V5bEke-uTlBolpl_svjY7dfR6qj5wREamwaD_yAzoyl_T-Hbf2ekcvs0gvu3DemDCSMKw&oh=00_AQUqoH2IbM5w0DI21TYb4dBWfOmM0vnCQSx_poov_tob1w&oe=6B18E230",
@@ -24995,7 +25030,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1700-nl.jpg"
    },
    "source_key": "post:100064502274900_1619307436895983",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26419,7 +26454,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-05 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1620313236795403": {
    "fingerprint": "6d8d909001c38badefb8",
