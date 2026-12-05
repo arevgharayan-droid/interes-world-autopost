@@ -28,6 +28,7 @@
   "1d69d7146a97f8def963": "2026-11-29T17:55:54+00:00",
   "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
   "1e7e0e4813411e51b562": "2026-11-25T19:59:45+00:00",
+  "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
   "257eec644da23ef7d3ca": "2026-11-21T14:13:00+00:00",
   "27c68c846bc4be467b2b": "2026-11-22T21:17:23+00:00",
   "29dc86d47c4a12258f52": "2026-11-27T18:38:41+00:00",
@@ -138,6 +139,7 @@
   "ce9b469d5e589f4050b1": "2026-11-22T19:48:34+00:00",
   "cf5d3bf34f83d3b78dea": "2026-11-28T11:41:42+00:00",
   "d115ac9fb3c556afac42": "2026-12-02T09:08:55+00:00",
+  "d2c89b780f9ffb2ef22c": "2026-12-05T11:38:11+00:00",
   "d3b265356ed39c6b6179": "2026-11-25T09:44:23+00:00",
   "d48c2dbbcfc95e0d96d6": "2026-11-29T17:23:54+00:00",
   "d5063735eab851ab4b5f": "2026-11-27T22:16:38+00:00",
@@ -33379,20 +33381,39 @@
      "skipped": "нет подключённых страниц"
     },
     "RU": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "RU: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Лучшие пять лет в моей жизни», — усмехнулся бывший муж на свадьбе, но тут девочка бросилась ко мне с криком «Мама!», и его улыбка исчезла",
+     "warnings": [
+      "длина текста FB 323 слов (исходник 391, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1373,
+     "wp_status": "publish"
     },
     "TR": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "TR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hayatımın En Güzel Beş Yılıydı\" Diyen Eski Kocam, Küçük Kız \"Anne!\" Diye Kollarıma Koşunca Dilini Yuttu",
+     "warnings": [
+      "длина текста FB 257 слов (исходник 391, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1374,
+     "wp_status": "publish"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939706467_122154467673043653_6086670529863290912_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2tlWaoJ6OL4Q7kNvwFqAM5k&_nc_oc=Adr7AKm4eIk2XGz6o-8qxCbKwBnmQgGbkWyulIl8TBJSUNeXIzTJ35jQdUZ_2XJZggU&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Og0FmWPy9FZBvD737fhM_g&_nc_tpa=Q5bMBQK4X3dwIj4wXTJqdzovx6QvgIVw87xki7MPVSC8ABYT8CXg2ToqD3t02tq_b2js40g2Ffs-z6AI0g&oh=00_AQWGjDZAQng7YbNnW3Lc214V3VPyiLUtXGatmwUg7V-9dA&oe=6B18C417",
@@ -33404,7 +33425,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1430-ru.jpg"
    },
    "source_key": "post:61581309613138_122154467823043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -34994,7 +35015,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-05 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61584229563994_122123923815140985": {
    "fingerprint": "937e282b3f57a6ab4a9d",
