@@ -72,7 +72,8 @@
   "f3ba727cbf71fe486d6b": "2026-12-02T13:44:53+00:00",
   "f702b99551dc88a9c658": "2026-11-21T10:17:03+00:00",
   "f7408cf8665a82541a95": "2026-11-27T21:19:01+00:00",
-  "f8b7f0690bf228456238": "2026-11-28T11:41:30+00:00"
+  "f8b7f0690bf228456238": "2026-11-28T11:41:30+00:00",
+  "f9dedee464d84e132f50": "2026-12-05T12:06:44+00:00"
  },
  "outputs": {
   "1016419758218222_122147965749204972": "2026-11-21T08:36:21+00:00",
@@ -22481,9 +22482,16 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Sold My $2.4 Million Home While I Was in Labor, Then Handed Me $500 and Divorce Papers in My Hospital Bed",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2075,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -22526,6 +22534,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/929376636_122157877281170576_6983592099471182965_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Joo0O8C3TtAQ7kNvwHRwXoX&_nc_oc=Adp-wKlKMZxq8nvZiSnngDfq8hfxhH4wByRpZGyw3OiQvr5OXVA7wXBH_oScjftxWmM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=N-fuc7RgpcOlZC3lDzoPUA&_nc_tpa=Q5bMBQKqJ8OVAp1u_iAyjzlTWRcrXnmlrj4xmmxbxUGZJchvERHuyrRXekp4--zsbV7UDk8uLYgWmfDS1g&oh=00_AQWQyhf9OCTRPR6Sl_pBVAU5n_9AyXhwzP-rxNoMNl-E1Q&oe=6B18D699",
@@ -22537,7 +22546,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-2130-en.jpg"
    },
    "source_key": "post:61585117295331_122157877371170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23734,7 +23743,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-05 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157940029170576": {
    "fingerprint": "12681c604662bc7fe79d",
