@@ -22,12 +22,14 @@
   "17ca941ac2cbc795e501": "2026-11-30T00:30:47+00:00",
   "18bff4a7a082f4b49152": "2026-12-01T17:39:01+00:00",
   "191d13153306eb5a73a6": "2026-11-29T17:23:58+00:00",
+  "19372c4841b5dff7dcf3": "2026-12-05T11:36:44+00:00",
   "1a2b81e644a3178c5112": "2026-11-22T21:56:46+00:00",
   "1a64bb75f849e0a6ea29": "2026-12-03T19:25:06+00:00",
   "1b611cc50216f8888d60": "2026-11-22T21:48:03+00:00",
   "1c395c6ac1633c1bdf48": "2026-11-26T13:38:41+00:00",
   "1c4128882d6fdc456e35": "2026-11-25T22:45:52+00:00",
   "1c98d8cb7aca2caa77e1": "2026-12-03T20:28:20+00:00",
+  "1d184ba0b5cb6661cad2": "2026-12-05T11:36:44+00:00",
   "1e3eefe5f028b5c99382": "2026-11-29T17:23:58+00:00",
   "1e7f0f3f0c66aa1212ba": "2026-12-03T00:04:09+00:00",
   "20b850b163cc836cd2c4": "2026-11-30T23:44:55+00:00",
@@ -154,6 +156,7 @@
   "cf89a0e4ac2742bccae6": "2026-11-26T22:02:57+00:00",
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
   "d2c10790c87504109d74": "2026-12-03T20:28:20+00:00",
+  "d92a624445550bb428cd": "2026-12-05T11:36:44+00:00",
   "dd884bcf88863a284a4f": "2026-11-26T16:24:15+00:00",
   "dfd893b9cd0833acacce": "2026-11-26T19:37:56+00:00",
   "e18518c82b2c91d9bede": "2026-11-21T17:04:07+00:00",
@@ -24298,9 +24301,16 @@
      "skipped": "нет подключённых страниц"
     },
     "DE": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "DE: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nach dem Tod unseres Sohnes adoptierten wir ein kleines Mädchen – am zweiten Abend sah sie sein Foto an und sagte: „Ich kenne ihn",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2057,
+     "wp_status": "publish"
     },
     "EN": {
      "pages": {},
@@ -24319,18 +24329,40 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na het overlijden van onze zoon adopteerden we een meisje, tot ze op een avond zijn foto zag en fluisterde: \"Ik ken hem",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2056,
+     "wp_status": "publish"
     },
     "PL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PT": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "PT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Depois que nosso filho morreu, adotamos uma menininha — numa noite, ela viu a foto dele e disse: \"Eu conheço ele. Ele me pediu para não esquecer.",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1365,
+     "wp_media_id": 1364,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "RO": {
      "pages": {},
@@ -24349,6 +24381,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/932419165_1732471218271570_439819605990644107_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lGRzBF85U-gQ7kNvwFysoK7&_nc_oc=Adpa8BREukhJrG5eIAyiBvSUW_smx4L028HX6gAH9PDzuAiz-lYoplQoc_tABa6U7fM&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=q9Jhi3piS_DAJpt83D2-kA&_nc_tpa=Q5bMBQK5EE3b20rpErc845y7R8QlC_rnZiSAGytrlwcKe3QPcXF14pI4-onqv6Rq4t_pcHJp6AtKN0j5Zg&oh=00_AQUzHPqfmZgseTPzRSj3htHk6SNF5fndAY6ZjGnMRRjK5Q&oe=6B183C22",
@@ -24360,7 +24393,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1200-nl.jpg"
    },
    "source_key": "post:100045261260562_1732471261604899",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25580,7 +25613,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-05 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1732471261604899#2026-12-01 21:37": {
    "fingerprint": "17e2106b22ea05dd7545",
