@@ -44,6 +44,7 @@
   "7507e1d9ceabd7c0d1f3": "2026-11-30T19:28:25+00:00",
   "762b05fc81f55f3da8bd": "2026-12-01T17:38:51+00:00",
   "7a46d5b7bada01e64e77": "2026-12-03T19:24:47+00:00",
+  "7a480e4dec86b339b745": "2026-12-05T11:46:34+00:00",
   "7cae7b76574eee7a1f11": "2026-11-25T22:45:39+00:00",
   "7d049bb82bf1aae6df38": "2026-11-22T16:31:33+00:00",
   "8a452f1c94b2229058bb": "2026-11-28T13:39:00+00:00",
@@ -21878,9 +21879,16 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Parents Spent the $4,200 I Gave Them for My Disabled Daughter's Wheelchair on a Gaming Computer, So I Told Them They'd Be Losing Their House",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2069,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -21923,6 +21931,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928229509_122157336603170576_3613704381871789632_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VE7sgWxoGf8Q7kNvwG0vilz&_nc_oc=Adrj2KmhY6qjAfhnGjurikc9YhstrLrATPZQYaURuZXqVPFi5LsFODxLqEoqE-KCrPo&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=j3Hw3YbB95T_RrhM1MqFxw&_nc_tpa=Q5bMBQKSmX00IyE6IaQQDnYfSEjc0ZM0DDsgHWnRc9wPhG-L3_NilbGzBrcajJ6e-XgFeDK-vMV_tCc-Yw&oh=00_AQUdJUoxO8AobUrZoALLzOEZt2xhjovTA6IPpN-KTAiWXQ&oe=6B18B521",
@@ -21934,7 +21943,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1700-en.jpg"
    },
    "source_key": "post:61585117295331_122157336723170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23279,7 +23288,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-05 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157368643170576": {
    "fingerprint": "a3e81d10a9b0b2b5f12e",
