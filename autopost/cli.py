@@ -19,7 +19,7 @@ from . import config as config_mod
 from .config import LANG_ORDER
 from .fb import FacebookError, Graph, redact
 from .generate import GenerationError, Generator, words
-from .pipeline import AuthProblem, Pacer, Pipeline, Report
+from .pipeline import LIVE_PAGE, AuthProblem, Pacer, Pipeline, Report
 from .sources import (SourceError, fetch_post, google_sheet_links, link_key, manual_links, normalize_link, parse_link,
                       pick_source, resolve_share_link, sheet_baseline, source_key)
 from .state import State
@@ -801,6 +801,55 @@ def cmd_ops(cfg, args, req=None) -> int:
                     st.save()
                 out.append(f"- {cfg.group_label(g)} {key}: пропущено {len(got)}" + (f" ({', '.join(got)})" if got else ""))
         summary("\n".join(out) + "\n", "previews/skip-pages.md", cfg)
+        return 0
+    if cmd == "comment-backlog":
+        # {"slots": ["2026-12-01 12:00", ...], "gap_seconds": 12, "minutes": 22} — дописать комментарий со
+        # ссылкой под уже вышедшими постами, где его нет (в т.ч. пропущенные skip-pages с allow_posted).
+        # Не чаще одного комментария в gap_seconds, не дольше minutes; остальное — следующим запуском.
+        from .tokens import token_origins
+        tokens = load_tokens(cfg)
+        try:
+            owners = {pid: _owner_name(cfg, o) for pid, o in token_origins(cfg).items()}
+        except Exception:  # noqa: BLE001
+            owners = {}
+        gap = float(a.get("gap_seconds", 12))
+        pacer = Pacer(2, owners=owners, path=cfg.path("state/fb_guard.json"),
+                      per_owner={o: gap for o in set(owners.values())})
+        stop_at = time.monotonic() + 60 * float(a.get("minutes", 22))
+        pacer.deadline = stop_at
+        out = ["## Комментарии со ссылкой под старыми постами", ""]
+        for g, st in _group_states(cfg).items():
+            gcfg = config_mod.group_view(cfg, g)
+            g_graph, g_wp, g_http = real_services(gcfg)
+            for key in a.get("slots") or []:
+                sl = st.slots.get(key)
+                if not sl or not sl.get("prepared"):
+                    continue
+                n = 0
+                for L in (sl.get("langs") or {}).values():
+                    for e in (L.get("pages") or {}).values():
+                        if e.get("status") == "skipped" and e.get("post_id") and not e.get("comment_id"):
+                            e["status"] = "published"
+                            e.pop("note", None)
+                            n += 1
+                before = sum(1 for L in sl["langs"].values() for e in (L.get("pages") or {}).values()
+                             if e.get("comment_id"))
+                if n:
+                    sl["status"] = "in_progress"
+                    st.save()
+                if time.monotonic() < stop_at:
+                    pl = Pipeline(gcfg, st, g_graph, g_wp, Generator(gcfg), tokens, http=g_http, pacer=pacer)
+                    dt = datetime.fromisoformat(sl["slot_iso"])
+                    pl.finish_after_release(dt, sl)
+                    pl.close_slot(dt)
+                    st.save()
+                after = sum(1 for L in sl["langs"].values() for e in (L.get("pages") or {}).values()
+                            if e.get("comment_id"))
+                left = sum(1 for L in sl["langs"].values() for e in (L.get("pages") or {}).values()
+                           if e.get("post_id") and not e.get("comment_id") and e.get("status") in LIVE_PAGE)
+                if n or after != before or left:
+                    out.append(f"- {cfg.group_label(g)} {key}: добавлено {after - before}, осталось {left}")
+        summary("\n".join(out) + "\n", "previews/comment-backlog.md", cfg)
         return 0
     if cmd == "reopen-pages":
         # страницы, которые были без доступа, когда готовился выпуск, а теперь подключены, — получают его пост
