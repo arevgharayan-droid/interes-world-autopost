@@ -30,8 +30,6 @@
 - 2026-12-06 00:00 RO: RO: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-06 00:00 AR: AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 
-### Ход работы
-- 2026-12-06 00:00: выбрана история (manual) https://www.facebook.com/story.php?story_fbid=1579225584228453&id=100064230806326
 
 ### IT+PL+CS · 34 стр.
 
@@ -57,8 +55,6 @@
 - 2026-12-06 00:00 PL: PL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-06 00:00 CS: CS: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 
-### Ход работы
-- 2026-12-06 00:00: выбрана история (manual) https://www.facebook.com/story.php?story_fbid=1577843847699960&id=100064230806326
 
 ### EN-1 · 17 стр.
 
@@ -72,8 +68,6 @@
 - 2026-12-05 21:30 EN: EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-06 00:00 EN: EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 
-### Ход работы
-- 2026-12-06 00:00: выбрана история (manual) https://www.facebook.com/story.php?story_fbid=122157595503170576&id=61585117295331
 
 ### EN-2 · 17 стр.
 
@@ -85,7 +79,6 @@
 - 2026-12-05 17:00 EN: EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-05 19:30 EN: EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-05 21:30 EN: EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
-- 2026-12-06 00:00: нет новой истории для публикации (очередь пуста)
 
 
 ### NL+DE+PT · 23 стр.
@@ -108,7 +101,6 @@
 - 2026-12-05 21:30 NL: NL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-05 21:30 DE: DE: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-05 21:30 PT: PT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
-- 2026-12-06 00:00: нет новой истории для публикации (очередь пуста)
 
 
 ### RU+TR · 34 стр.
@@ -126,5 +118,4 @@
 - 2026-12-05 19:30 TR: TR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-05 21:30 RU: RU: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
 - 2026-12-05 21:30 TR: TR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)
-- 2026-12-06 00:00: нет новой истории для публикации (очередь пуста)
 
