@@ -24294,25 +24294,27 @@
       },
       "1220855754440320": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146835883392187_1450528103455890",
        "error": null,
        "last_attempt": "2026-12-01T03:59:41+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122146835847392187",
        "post_id": "1220855754440320_122146835883392187",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132409795399398_29365251319844027",
        "error": null,
        "last_attempt": "2026-12-01T03:59:52+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122132409765399398",
        "post_id": "1240142009184080_122132409795399398",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       }
      },
      "title": "Po manželově smrti mi sestra z nemocnice omylem prozradila, že za ním chodila jiná žena. Pár dní nato stála u mých dveří a zeptala se: „Opravdu nevíte, co vám nechal?",
@@ -24358,15 +24360,15 @@
       },
       "1030877436782212": {
        "attempts": 1,
-       "comment_attempts": 4,
-       "error": "комментарий (Facebook ограничил частоту — пауза 240 мин): FB 368/1390008: Մենք սահմանափակում ենք սահմանված ժամկետում Ձեր կողմից գրառումներ, մեկնաբանություններ և այլ քայլեր կատարելու հաճախականությունը՝ համայնքին սպամից պաշտպանելուն աջակցելու նպատակով։ Կարող եք ավելի ուշ կրկին փորձել։ Իմանալ ավելին",
+       "comment_attempts": 5,
+       "comment_id": "122142835190808945_1743629024145054",
+       "error": null,
        "last_attempt": "2026-12-01T03:50:36+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122142835160808945",
        "post_id": "1030877436782212_122142835190808945",
        "prev_status": "published",
-       "status": "skipped"
+       "status": "done"
       },
       "1064982806700854": {
        "attempts": 1,
@@ -24557,25 +24559,27 @@
       },
       "1163062863564866": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126760495416803_1215528814327597",
        "error": null,
        "last_attempt": "2026-12-01T03:57:07+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122126760465416803",
        "post_id": "1163062863564866_122126760495416803",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1174674892385169": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127536865301482_1924196855697757",
        "error": null,
        "last_attempt": "2026-12-01T03:56:10+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122127536835301482",
        "post_id": "1174674892385169_122127536865301482",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1191480207389219": {
        "attempts": 1,
@@ -24601,14 +24605,15 @@
       },
       "1229344506930563": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130908007430122_1620996066722300",
        "error": null,
        "last_attempt": "2026-12-01T03:57:41+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122130907977430122",
        "post_id": "1229344506930563_122130908007430122",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1266426573217032": {
        "attempts": 1,
@@ -36883,13 +36888,13 @@
    "slot": "2026-11-01 15:00",
    "status": "used"
   },
-  "post:100094108842537_1032007349946217": {
+  "post:100094108842537_1032007349946217#2026-12-05 12:00": {
    "fingerprint": "d5c0fdc7cbbb186cc92e",
    "link": "https://www.facebook.com/story.php?story_fbid=1032007349946217&id=100094108842537",
    "origin": "manual",
    "page_id": "100094108842537",
    "slot": "2026-12-05 12:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:1011074408765807_122102718824536431": {
    "fingerprint": "1aadbfc55db56b408ad5",

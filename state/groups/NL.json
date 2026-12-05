@@ -17138,14 +17138,15 @@
      "pages": {
       "1028186380387490": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122122055013321332_1709168723954700",
        "error": null,
        "last_attempt": "2026-12-01T03:53:50+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122122054983321332",
        "post_id": "1028186380387490_122122055013321332",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1028964020310052": {
        "attempts": 1,
@@ -17193,14 +17194,15 @@
       },
       "1174913505713830": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136769125399122_2322119868639792",
        "error": null,
        "last_attempt": "2026-12-01T03:53:16+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122136769095399122",
        "post_id": "1174913505713830_122136769125399122",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1208422892355505": {
        "attempts": 1,
@@ -17290,26 +17292,27 @@
       },
       "1180417388497186": {
        "attempts": 1,
-       "comment_attempts": 4,
-       "error": "комментарий (Facebook ограничил частоту — пауза 240 мин): FB 368/1390008: Մենք սահմանափակում ենք սահմանված ժամկետում Ձեր կողմից գրառումներ, մեկնաբանություններ և այլ քայլեր կատարելու հաճախականությունը՝ համայնքին սպամից պաշտպանելուն աջակցելու նպատակով։ Կարող եք ավելի ուշ կրկին փորձել։ Իմանալ ավելին",
+       "comment_attempts": 5,
+       "comment_id": "122132985255424769_1150597294616027",
+       "error": null,
        "last_attempt": "2026-12-01T03:48:42+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122132985225424769",
        "post_id": "1180417388497186_122132985255424769",
        "prev_status": "published",
-       "status": "skipped"
+       "status": "done"
       },
       "1205543595981082": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132894163430924_1468345804709667",
        "error": null,
        "last_attempt": "2026-12-01T03:48:09+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122132894133430924",
        "post_id": "1205543595981082_122132894163430924",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1210451145474950": {
        "attempts": 1,
@@ -17324,14 +17327,15 @@
       },
       "1239848699214091": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129066793439695_2820085765131956",
        "error": null,
        "last_attempt": "2026-12-01T03:47:35+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122129066763439695",
        "post_id": "1239848699214091_122129066793439695",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1247269808471997": {
        "attempts": 1,
@@ -17385,14 +17389,15 @@
      "pages": {
       "1138572272664180": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130401535306316_1799799604467661",
        "error": null,
        "last_attempt": "2026-12-01T03:55:43+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122130401505306316",
        "post_id": "1138572272664180_122130401535306316",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       },
       "1326260617244165": {
        "attempts": 1,
@@ -17429,14 +17434,15 @@
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122124982071505599_1574626877757810",
        "error": null,
        "last_attempt": "2026-12-01T03:54:59+04:00",
        "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 01.12 21:30",
        "photo_id": "122124982011505599",
        "post_id": "1448441201677530_122124982071505599",
        "prev_status": "scheduled",
-       "status": "skipped"
+       "status": "done"
       }
      },
      "title": "Paguei R$ 12.500 por um Natal em família, mas meu filho me deixou em casa sozinha — e o que fiz depois mudou tudo",
@@ -26250,20 +26256,20 @@
    "slot": "2026-11-30 21:31",
    "status": "used"
   },
-  "post:100045261260562_1732471261604899": {
-   "fingerprint": "17e2106b22ea05dd7545",
-   "link": "https://www.facebook.com/story.php?story_fbid=1732471261604899&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-05 12:00",
-   "status": "used"
-  },
-  "post:100045261260562_1732471261604899#2026-12-01 21:37": {
+  "post:100045261260562_1732471261604899#2026-12-01 21:37#2026-12-01 21:37": {
    "fingerprint": "17e2106b22ea05dd7545",
    "link": "https://www.facebook.com/story.php?story_fbid=1732471261604899&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-01 21:37",
+   "status": "used_before"
+  },
+  "post:100045261260562_1732471261604899#2026-12-05 12:00": {
+   "fingerprint": "17e2106b22ea05dd7545",
+   "link": "https://www.facebook.com/story.php?story_fbid=1732471261604899&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-05 12:00",
    "status": "used_before"
   },
   "post:100045261260562_1733513884833970": {
