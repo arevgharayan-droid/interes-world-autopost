@@ -48,6 +48,7 @@
   "2aa7b211311ac724f32e": "2026-11-22T22:07:10+00:00",
   "2aa9f772fe9ff6d1ed19": "2026-11-21T10:17:43+00:00",
   "2c438c73654e092be11a": "2026-11-30T23:45:31+00:00",
+  "2d2aca6642f841d94944": "2026-12-05T13:50:27+00:00",
   "2edb7fffc7935274526d": "2026-11-22T21:51:29+00:00",
   "2ffa9d62a31c5b132d27": "2026-11-27T22:16:33+00:00",
   "311df45a922ede90e2cc": "2026-12-02T13:44:49+00:00",
@@ -36822,8 +36823,8 @@
      "skipped": "нет подключённых страниц"
     },
     "CS": {
-     "gen_attempts": 5,
-     "gen_error": "CS: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
+     "gen_attempts": 6,
+     "gen_error": "CS: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
      "pages": {}
     },
     "DE": {
@@ -36843,8 +36844,8 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
-     "gen_attempts": 5,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
+     "gen_attempts": 6,
+     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
      "pages": {}
     },
     "NL": {
@@ -36852,9 +36853,19 @@
      "skipped": "нет подключённых страниц"
     },
     "PL": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "PL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Trzy tygodnie przed Bożym Narodzeniem mąż opróżnił moje oszczędności emerytalne i wyjechał do Cabo z inną. Pięć dni później stał pod moimi drzwiami ze zmiętym listem z banku",
+     "warnings": [
+      "длина текста FB 757 слов (исходник 994, цель ±10%)",
+      "длина статьи 535 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2100,
+     "wp_status": "future"
     },
     "PT": {
      "pages": {},
@@ -36895,6 +36906,11 @@
     "url": "https://hetaqrqir.com",
     "wp_auth": "make_connector"
    }
+  },
+  "2026-12-06 12:00": {
+   "langs": {},
+   "slot_iso": "2026-12-06T12:00:00+04:00",
+   "status": "no_source"
   }
  },
  "source_cutoff": "2026-10-29T16:36:25+00:00",
@@ -37026,6 +37042,7 @@
   },
   "link:7ec829650dbc49e75c04": {},
   "link:8141fb6186e41f996746": {},
+  "link:858fd0a60ad0d4005aac": {},
   "link:8916c0dab5e3930926d8": {},
   "link:8d7282a1be7ebfab7443": {
    "link": "https://www.facebook.com/share/p/154dyHtpHLG/",
