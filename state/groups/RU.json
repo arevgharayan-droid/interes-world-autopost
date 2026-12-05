@@ -102,6 +102,7 @@
   "8d7353d6c83382a78be4": "2026-11-25T18:00:40+00:00",
   "8f0c6fea6ae58ae86b21": "2026-11-21T22:45:41+00:00",
   "8fd7453c0acd814d36ec": "2026-11-23T13:49:42+00:00",
+  "904177d5b1b5486c5322": "2026-12-05T11:37:04+00:00",
   "9109a64e2d8aaba5687a": "2026-11-26T16:25:43+00:00",
   "936ca69d5c4f8a9e5957": "2026-11-22T14:04:32+00:00",
   "9523321af3dc29439788": "2026-12-03T20:01:41+00:00",
@@ -120,6 +121,7 @@
   "af5ee0425deab202345d": "2026-11-30T00:23:53+00:00",
   "b1680cdec1912d8e7c7c": "2026-11-30T23:44:53+00:00",
   "b1f5409ea12f9f7638f8": "2026-12-03T00:31:42+00:00",
+  "b4a4c2857faa5808f7af": "2026-12-05T11:37:04+00:00",
   "b4a4da2fd710e4b38e6e": "2026-12-03T00:43:43+00:00",
   "b58a29091274d9f85dbb": "2026-11-27T21:19:36+00:00",
   "b6225e1c5b6eac025a4f": "2026-11-30T17:33:15+00:00",
@@ -33139,20 +33141,39 @@
      "skipped": "нет подключённых страниц"
     },
     "RU": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "RU: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Узнав о почти годовой измене мужа, я забрала троих детей и поехала к родителям, но отец закрыл перед нами дверь",
+     "warnings": [
+      "длина текста FB 1080 слов (исходник 1400, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1366,
+     "wp_status": "publish"
     },
     "TR": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "TR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocamın Yıllık Aldatmasını Öğrenince Üç Çocuğumla Ailemin Kapısını Çaldım, Babam Yüzümüze Kapıyı Kapattı",
+     "warnings": [
+      "длина текста FB 973 слов (исходник 1400, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1367,
+     "wp_status": "publish"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/913176295_1733225518196140_6167871696172939783_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yi-hJUd3nk4Q7kNvwHe_Rbu&_nc_oc=AdoY8cELAvziU8jsAUs-Mh0mR8sVqdTs5UULqsb3LMHUirYWnVxq0A_tdttDQJ9Wz1g&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=uxe36ilycGBEVAdd61x1Tw&_nc_tpa=Q5bMBQL8ZEXYl60nKFOMijSrTHHA-_-Wh-TC8NkTrTrVUuw0ppR5oo2nmqFE_ny79pGXwehjKWRIOYRXGQ&oh=00_AQVxx5_9thK6LQ40-fMXuUm77sR3vRGOzdoEG14cCgnKBQ&oe=6B1860CF",
@@ -33164,7 +33185,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1733226034862755",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -34175,7 +34196,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-05 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1733368151515210": {
    "fingerprint": "0e0697eb644968e41077",

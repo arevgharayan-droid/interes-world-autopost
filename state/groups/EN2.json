@@ -52,6 +52,7 @@
   "8fd78aebecc1f0d7caae": "2026-11-25T18:00:15+00:00",
   "949c8fa26efad6ce1d40": "2026-12-03T20:19:50+00:00",
   "95d9b0a8b734256ffb0b": "2026-11-22T19:48:27+00:00",
+  "979b615ad72e9f425072": "2026-12-05T11:37:05+00:00",
   "99ac782568fe4999df83": "2026-11-22T14:03:59+00:00",
   "a59fe12d80bab2b1a53f": "2026-11-29T00:05:09+00:00",
   "a72790fd485139f688cb": "2026-12-02T23:45:40+00:00",
@@ -19410,9 +19411,13 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "She Whispered in German That I Wouldn't Last Until Christmas, Not Knowing I Was Born in Munich",
+     "warnings": []
     },
     "ES": {
      "pages": {},
