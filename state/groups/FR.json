@@ -37209,13 +37209,15 @@
       },
       "1145996375255489": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135012103310364_1140640702112820",
        "error": null,
        "last_attempt": "2026-12-05T16:06:51+04:00",
        "mode": "immediate",
        "photo_id": "122135012079310364",
        "post_id": "1145996375255489_122135012103310364",
        "publish_ts": 1796472411,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "بعد 9 سنوات من تركي بـ 68 دولارًا، ضحكت عليّ في منتجع فاخر، لكن في الصباح التالي وجدني طليقي على رأس طاولة اجتماعه",
@@ -37911,7 +37913,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1430-fr.jpg"
    },
    "source_key": "post:61581309613138_122154544653043653",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
