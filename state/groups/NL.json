@@ -74,6 +74,7 @@
   "4d2e414d0863afdbc571": "2026-11-24T12:29:41+00:00",
   "4e4ec12b80a379a95f91": "2026-12-03T19:25:06+00:00",
   "4e880a9d6ce880d97b15": "2026-12-02T09:09:08+00:00",
+  "50dd74f9deb9c810eb12": "2026-12-05T13:19:23+00:00",
   "51ed2d668f83bd64e5b9": "2026-11-21T14:13:09+00:00",
   "5215bc8037371581d0af": "2026-11-22T16:32:11+00:00",
   "52c333f3bb544857c942": "2026-11-25T20:00:00+00:00",
@@ -91,6 +92,7 @@
   "5ebf3909511d230ac6b8": "2026-11-30T19:28:45+00:00",
   "61501ec1d9980cb444d6": "2026-12-01T12:46:50+00:00",
   "631d5706ffd5ede3fab5": "2026-12-03T00:29:48+00:00",
+  "63e030e9937d0444b924": "2026-12-05T13:19:23+00:00",
   "67a1af36132f7ae75c63": "2026-11-21T19:44:57+00:00",
   "6bfd676504c6bc956d91": "2026-12-05T11:38:06+00:00",
   "6ccf422906658e0653ba": "2026-11-24T16:41:51+00:00",
@@ -171,6 +173,7 @@
   "e18518c82b2c91d9bede": "2026-11-21T17:04:07+00:00",
   "e1a92102b2c4c35c7feb": "2026-11-28T11:41:46+00:00",
   "e3c72a4c770a4d792577": "2026-11-26T22:17:44+00:00",
+  "e52653a34b698457bedc": "2026-12-05T13:19:23+00:00",
   "e8013580c18c12f39749": "2026-11-26T13:38:41+00:00",
   "e8d7e9461145de9a9d0d": "2026-11-29T17:55:56+00:00",
   "eb1c6e3a859c1066c58c": "2026-12-02T23:37:11+00:00",
@@ -25770,9 +25773,16 @@
      "skipped": "нет подключённых страниц"
     },
     "DE": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "DE: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Du kannst warten und essen, was übrig bleibt“: Als mein Sohn mich beim Osteressen übergehen wollte, packte ich alles ein und fuhr nach Hause",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2091,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -25791,18 +25801,40 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zoon zei dat ik mocht wachten tot de familie van zijn vrouw klaar was met eten, dus nam ik het hele paasdiner mee naar huis",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2090,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PT": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "PT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu filho disse que a família da esposa comeria primeiro e eu esperaria 30 minutos pelas sobras, então levei todo o jantar de Páscoa embora",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1389,
+     "wp_media_id": 1388,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-2130-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -25821,6 +25853,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/921769434_1578165444334467_7833767694250124755_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xdvMvMUyVqIQ7kNvwEACBMl&_nc_oc=AdoiNvYpaVpDcUiPowGyAzsCwQ7BzhvL7AYczdw2gMYf0jCYA4pxeMIXfqjuDHRWReQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=kS0ebunaela6Jq6Vx9V1aQ&_nc_tpa=Q5bMBQKQ2JVySiZTav1khULX5u45yBLhj96uGX2m2I4nfQMEp5bXsPf2ucHUKlij3mCvDL0yetYzEuB8fg&oh=00_AQUV_adRgv8R9gUJPxOFOy3To3l3xt8AU_Xlt6AHFjESxA&oe=6B18C81A",
@@ -25832,7 +25865,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-2130-nl.jpg"
    },
    "source_key": "post:100064230806326_1578398774311134",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27036,7 +27069,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-05 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1599735255518336": {
    "fingerprint": "c319c595abd42758fc88",
