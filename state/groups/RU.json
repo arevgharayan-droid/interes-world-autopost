@@ -38,6 +38,7 @@
   "2d579748cf6d06dfa790": "2026-11-26T22:22:32+00:00",
   "2d8dfdcca7b3aaf10ee6": "2026-11-21T19:44:41+00:00",
   "2f8be1924d57710eb51d": "2026-11-24T16:42:26+00:00",
+  "2fc0cf92bb26a3f3b3a1": "2026-12-05T13:38:15+00:00",
   "35e1af845fc34530458d": "2026-11-26T09:51:32+00:00",
   "3620d3bcd043d8dfe42b": "2026-12-02T09:08:55+00:00",
   "3805fc902e0de2be6e6c": "2026-11-25T14:02:26+00:00",
@@ -157,6 +158,7 @@
   "e777e1ad0183d7b61f9b": "2026-11-24T09:25:07+00:00",
   "e93004ed1a3c6e6570cd": "2026-12-01T00:03:41+00:00",
   "ed651dd4ef8f1e73b864": "2026-11-23T13:49:42+00:00",
+  "ee98f479296b5d940871": "2026-12-05T13:38:15+00:00",
   "f1f1897f294bbbd74a1b": "2026-11-22T14:04:32+00:00",
   "f409314ee4c8e226005b": "2026-11-23T13:59:07+00:00",
   "f4fc42d5903ec1aaf16d": "2026-12-03T00:31:42+00:00",
@@ -35018,14 +35020,27 @@
      "skipped": "нет подключённых страниц"
     },
     "RU": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "RU: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "За десять минут до свадьбы семья выбрала сестру, и я пошла к алтарю без них, а ночью отец звонил 23 раза из-за одного снимка",
+     "warnings": [
+      "длина текста FB 650 слов (исходник 778, цель ±10%)"
+     ]
     },
     "TR": {
+     "backend": "subscription",
      "gen_attempts": 8,
-     "gen_error": "TR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Düğünümden On Dakika Önce Ailem Kardeşimin Yanında Kalmayı Seçti, Ben de Beş Boş Koltukla Kapıdan Yürüdüm; Gece Yarısı Babam 23 Kez Aradı",
+     "warnings": [
+      "длина текста FB 489 слов (исходник 778, цель ±10%)",
+      "длина статьи 533 слов"
+     ]
     },
     "UK": {
      "pages": {},
