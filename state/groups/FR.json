@@ -37575,23 +37575,27 @@
       },
       "1343822765471049": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135239179420861_2229218381310116",
        "error": null,
        "last_attempt": "2026-12-05T16:01:44+04:00",
        "mode": "immediate",
        "photo_id": "122135239155420861",
        "post_id": "1343822765471049_122135239179420861",
        "publish_ts": 1796472104,
-       "status": "published"
+       "status": "done"
       },
       "1373965575792725": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140786875471071_2276582613236805",
        "error": null,
        "last_attempt": "2026-12-05T16:00:01+04:00",
        "mode": "immediate",
        "photo_id": "122140786851471071",
        "post_id": "1373965575792725_122140786875471071",
        "publish_ts": 1796472001,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Me dejó con 68 dólares y se quedó con mi herencia; nueve años después, entró en una sala de juntas y me encontró en la cabecera de la mesa",
@@ -37841,13 +37845,15 @@
      "pages": {
       "1017413568132885": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127574917301832_1789112955488330",
        "error": null,
        "last_attempt": "2026-12-05T16:05:49+04:00",
        "mode": "immediate",
        "photo_id": "122127574893301832",
        "post_id": "1017413568132885_122127574917301832",
        "publish_ts": 1796472349,
-       "status": "published"
+       "status": "done"
       },
       "1150924154761110": {
        "attempts": 1,
@@ -37864,6 +37870,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 1377,
+     "wp_live": true,
      "wp_media_id": 1375,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1430-fr.jpg",
      "wp_site": {
