@@ -1,8 +1,1 @@
-{"id":"missed-1200-and-backlog-0112a","cmd":"batch","args":{"steps":[
-{"cmd":"allow-repeat","args":{"group":"EN","link":"https://www.facebook.com/story.php?story_fbid=1733400988178593&id=100045261260562"}},
-{"cmd":"allow-repeat","args":{"group":"EN2","link":"https://www.facebook.com/story.php?story_fbid=1028941863586099&id=100094108842537"}},
-{"cmd":"allow-repeat","args":{"group":"FR","link":"https://www.facebook.com/story.php?story_fbid=1732687058249986&id=100045261260562"}},
-{"cmd":"allow-repeat","args":{"group":"NL","link":"https://www.facebook.com/story.php?story_fbid=1732471261604899&id=100045261260562"}},
-{"cmd":"allow-repeat","args":{"group":"IT","link":"https://www.facebook.com/story.php?story_fbid=1032007349946217&id=100094108842537"}},
-{"cmd":"allow-repeat","args":{"group":"RU","link":"https://www.facebook.com/story.php?story_fbid=1733226034862755&id=100045261260562"}},
-{"cmd":"comment-backlog","args":{"slots":["2026-12-01 12:00"],"gap_seconds":15,"minutes":20}}]}}
+{"id":"backlog-0112b","cmd":"comment-backlog","args":{"slots":["2026-12-01 15:30","2026-12-01 17:20"],"gap_seconds":15,"minutes":22}}
