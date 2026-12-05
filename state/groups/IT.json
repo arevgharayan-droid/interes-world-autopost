@@ -34583,23 +34583,27 @@
       },
       "1220855754440320": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147668701392187_2693924244357794",
        "error": null,
        "last_attempt": "2026-12-05T17:19:26+04:00",
        "mode": "immediate",
        "photo_id": "122147668677392187",
        "post_id": "1220855754440320_122147668701392187",
        "publish_ts": 1796476766,
-       "status": "published"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133049881399398_1486914613656550",
        "error": null,
        "last_attempt": "2026-12-05T17:19:43+04:00",
        "mode": "immediate",
        "photo_id": "122133049857399398",
        "post_id": "1240142009184080_122133049881399398",
        "publish_ts": 1796476783,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Dvanáct hodin po porodu mi manžel hodil na deku rozvodové papíry a 500 dolarů. Prodal prý dům za 2,4 milionu, jenže netušil, co skutečně prodal",
@@ -35066,7 +35070,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1700-it.jpg"
    },
    "source_key": "post:100064502274900_1619222630237797",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
