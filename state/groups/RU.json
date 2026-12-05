@@ -33914,13 +33914,15 @@
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149582857384851_1155151354172050",
        "error": null,
        "last_attempt": "2026-12-05T15:57:01+04:00",
        "mode": "immediate",
        "photo_id": "122149582833384851",
        "post_id": "1205654249300186_122149582857384851",
        "publish_ts": 1796471821,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Hayatımın En Güzel Beş Yılıydı\" Diyen Eski Kocam, Küçük Kız \"Anne!\" Diye Kollarıma Koşunca Dilini Yuttu",
@@ -33949,7 +33951,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261205-1430-ru.jpg"
    },
    "source_key": "post:61581309613138_122154467823043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
