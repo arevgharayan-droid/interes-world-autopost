@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:15:14+04:00",
  "output_fps": {
+  "01e10d71dd51246df208": "2026-12-05T11:36:48+00:00",
   "020b5aec85073f4a0381": "2026-11-25T18:01:07+00:00",
   "02c45daf513c9a8ec932": "2026-11-21T22:45:36+00:00",
   "076fbf3bd2635236b8c1": "2026-11-29T17:56:01+00:00",
@@ -62,6 +63,7 @@
   "3c236cf56d9e0d0649fe": "2026-11-26T22:03:08+00:00",
   "3f62142a218418288411": "2026-11-22T16:32:05+00:00",
   "408ddc65df6fc377d91c": "2026-12-03T19:25:12+00:00",
+  "4420fec045c61f8e4a25": "2026-12-05T11:36:48+00:00",
   "44c3c60c876f9ebca70f": "2026-12-03T21:15:01+00:00",
   "458f4a010ea102d977e2": "2026-11-26T22:40:32+00:00",
   "459bbfad275aecbd52c3": "2026-11-21T14:12:51+00:00",
@@ -100,6 +102,7 @@
   "69e45ababd72b495381d": "2026-11-27T18:38:04+00:00",
   "6a2e04919d260aaa5182": "2026-12-01T12:46:58+00:00",
   "6a521e8e5c67cf6d1b61": "2026-11-29T17:24:04+00:00",
+  "6c478cde0f62f7dbc7ff": "2026-12-05T11:36:48+00:00",
   "6e42fd8e012db45f2a50": "2026-11-30T19:28:20+00:00",
   "72ce9facbd1da96cb346": "2026-12-03T00:43:57+00:00",
   "73144f26d3565a7432d4": "2026-12-03T21:55:47+00:00",
@@ -34374,9 +34377,16 @@
      "skipped": "нет подключённых страниц"
     },
     "CS": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "CS: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Koupil jsem si tajně letenku na let své ženy letušky, ale po oznámení kapitána mi ztuhla krev v žilách",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2060,
+     "wp_status": "publish"
     },
     "DE": {
      "pages": {},
@@ -34395,18 +34405,32 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ho comprato di nascosto un biglietto sul volo di mia moglie, l'assistente di volo, per il nostro anniversario, ma l'annuncio del comandante mi ha lasciato senza fiato",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2058,
+     "wp_status": "publish"
     },
     "NL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PL": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "PL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kupiłem bilet na lot żony stewardesy, by zrobić jej niespodziankę w rocznicę ślubu, a słowa kapitana zmroziły mi krew w żyłach",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2059,
+     "wp_status": "publish"
     },
     "PT": {
      "pages": {},
@@ -34429,6 +34453,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/921969988_1032007336612885_4584822678413695997_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=deSfiVPf7scQ7kNvwGDW00F&_nc_oc=AdoXUGXJRR7qH60iDLzOTRpxuYpT9XDNiVlRpXeMBgvn0cDujvJqWbdErqK5sUAfDNs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nNsagqGLWESfL_ok7g1uKA&_nc_tpa=Q5bMBQKPQEH7pgzlVp2KmS4sI8r04o_Lurs2W5sKJ4i20Rk4xQOs8TzcstJuGKe9Ltutdt47b4opU-StqA&oh=00_AQXj4PxBe_hzLq66WK99BNmTYtAqWMCJk_zueDnU1Fin2Q&oe=6B183BCA",
@@ -34440,7 +34465,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1200-it.jpg"
    },
    "source_key": "post:100094108842537_1032007349946217",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -35687,7 +35712,7 @@
    "origin": "manual",
    "page_id": "100094108842537",
    "slot": "2026-12-05 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:1011074408765807_122102718824536431": {
    "fingerprint": "1aadbfc55db56b408ad5",
