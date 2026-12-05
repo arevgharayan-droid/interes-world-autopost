@@ -19417,7 +19417,10 @@
      "generated": true,
      "pages": {},
      "title": "She Whispered in German That I Wouldn't Last Until Christmas, Not Knowing I Was Born in Munich",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2061,
+     "wp_status": "publish"
     },
     "ES": {
      "pages": {},
@@ -19460,6 +19463,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935906625_1617712323722161_5912437170793865572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=28OSrL5oE2QQ7kNvwGc7XhC&_nc_oc=AdqAn8wBoa_1E_pfoao1x28cPeK0SUWcT6_WTP9xdNhgFg0re1jVDrdx4byILfQEZmk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ww0Ads3WT-__vFsFg7Iuxg&_nc_tpa=Q5bMBQJjXmNWAE-jvLFOFCGGN3cbsV4JqvjltezocrAJLmyGGjxMwzarF_JX_m-ppY5Wdk8sesKUjIz5kA&oh=00_AQWz5XdfutfoDwj_BZItMxzy1Pk_tn4ph1XnxAYiISb-sA&oe=6B18DAB2",
@@ -19471,7 +19475,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261205-1430-en2.jpg"
    },
    "source_key": "post:100064502274900_1619096156917111",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20413,7 +20417,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-05 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1622366273256766": {
    "fingerprint": "f72830ad3e489c7aa1cd",
