@@ -81,6 +81,7 @@
   "5ec67165b09b8d638953": "2026-12-05T13:19:42+00:00",
   "5ef1f516b3dad974e555": "2026-12-01T00:03:45+00:00",
   "6057fcd515b3e13d3584": "2026-12-02T23:36:54+00:00",
+  "608abebd9a71f3c4224c": "2026-12-05T16:13:27+00:00",
   "60b8bc5d4883ae07228a": "2026-11-26T09:51:07+00:00",
   "6387429c75b928f7f5d2": "2026-12-03T21:43:38+00:00",
   "63e40831ef6646675ba8": "2026-11-28T11:41:58+00:00",
@@ -129,6 +130,7 @@
   "9d54d70ccc9951ee1aca": "2026-11-26T22:26:25+00:00",
   "9ef96b9844d697405d68": "2026-11-26T19:37:01+00:00",
   "9f2d19625a7c81418e84": "2026-12-03T21:16:15+00:00",
+  "9f5593e3deb9d3a56900": "2026-12-05T16:13:27+00:00",
   "9fa10a2804beba1aaaa2": "2026-11-27T22:16:32+00:00",
   "a05ef237e23a3e84e4b7": "2026-11-26T13:38:36+00:00",
   "a09c1085341a544d31dc": "2026-12-03T00:30:23+00:00",
@@ -176,6 +178,7 @@
   "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
   "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
   "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
+  "dbc66c5f974127754dcd": "2026-12-05T16:13:27+00:00",
   "dbd1d87aa487c1409cf9": "2026-11-26T16:24:11+00:00",
   "dbf4604f9b7245eaba7a": "2026-12-05T13:48:12+00:00",
   "dc10101e122d4edef5c4": "2026-12-03T21:16:15+00:00",
@@ -40424,7 +40427,107 @@
    }
   },
   "2026-12-06 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قبل عيد الميلاد بثلاثة أسابيع، أفرغ زوجي حساب تقاعدي وسافر مع حبيبته، وبعد خمسة أيام وقف على بابي متوسلاً",
+     "warnings": [
+      "длина текста FB 581 слов (исходник 832, цель ±10%)",
+      "длина статьи 542 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1423,
+     "wp_media_id": 1421,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tres semanas antes de Navidad, mi esposo vació mis ahorros de jubilación y se fue a Cabo con su amante, pero cinco días después lo vi en mi porche con una carta del banco",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1422,
+     "wp_media_id": 1421,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Trois semaines avant Noël, il a vidé mon compte retraite de 186 000 $ et s'est envolé pour Cabo avec sa maîtresse, mais cinq jours plus tard, il frappait à ma porte, brûlé par le soleil et paniqué",
+     "warnings": [
+      "длина текста FB 960 слов (исходник 832, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2125,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "gen_attempts": 1,
+     "gen_error": "RO: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
+     "pages": {}
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-06T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939721085_1732573548261337_5028091255281934730_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XtA4TP6HzO4Q7kNvwGYN80u&_nc_oc=AdpPJxvnt5SoIXMk_GWSElgB_z5tQSreyXu2UK0Vhy8FTkt_dY0jCnDjhONfPeIxwC8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ccyEPVFomYa8gxwE6Rxk9A&_nc_tpa=Q5bMBQLLS-xvcQ83kUXVRn8reF5ljAKntBKL9FrSN2rmMkxc-5ALov0_BRvpbn4JycsrmMCbEx7KfSc4Ww&oh=00_AQVDpN8bvZSXf4RM9qDdYmYvFRhj0tVhdgN6UIx-r5dOsA&oe=6B1A006C",
