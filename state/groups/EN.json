@@ -32,6 +32,7 @@
   "5f58a0af05d4affe909f": "2026-12-02T23:36:23+00:00",
   "666834f493df2a1ce2a1": "2026-11-30T00:19:28+00:00",
   "66aed6998c56db7df46e": "2026-12-01T00:03:15+00:00",
+  "6767849a2a58dbba27c2": "2026-12-06T14:35:13+00:00",
   "68f1d9f58cb2655f68e9": "2026-11-26T09:50:37+00:00",
   "6bfef76090381eda7ae8": "2026-11-24T16:41:51+00:00",
   "6c4b76a418d4153ed908": "2026-11-22T21:17:03+00:00",
@@ -21681,7 +21682,72 @@
   },
   "2026-12-06 18:34": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Mother-in-Law Showed Up to Visit Her Grandchildren, Unaware Her Son Had Left Us for Another Woman, Until She Walked Through the Door and Saw the Truth",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2161,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T18:34:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937038586_1470613408532860_3925614624903132657_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WXV25qUQSPAQ7kNvwGcmLXL&_nc_oc=AdocD-imlGDcMuR54x7i8LgKPEg6LIzvFig0sYAJyhynC4AUR-azo_XkzAtWsl4Z4fA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jNczW1SqVAaKRrzZT4-AoQ&_nc_tpa=Q5bMBQLytS8h-BU686M1VVNTJwvOG1pXx49rnVuyOAJggbW1xRqIZ8BASdOGyB4_lOYThsvJQlKUwDOFcw&oh=00_AQXGyZE9BrbsFhxjK9u7T34dfqwr2wMifrDNldtXo53Nhg&oe=6B1B49EE",
@@ -21693,7 +21759,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-1834-en.jpg"
    },
    "source_key": "post:100067526447776_1472464311681103",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22552,7 +22618,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-06 18:34",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100081660603136_1088006870597990": {
    "fingerprint": "2c6c535d56910cdd0475",
