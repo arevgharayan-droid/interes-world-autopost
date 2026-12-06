@@ -119,13 +119,12 @@ def setup_facebook(cfg, graph, app_id: str, app_secret: str, user_token) -> dict
             per_user.append(f"{labels[idx] if idx < len(labels) else idx + 1}: ошибка ({e.short()})")
             continue
         who = ""
-        if not pages:   # 0 страниц — показать, чей это токен и с какими разрешениями (id не секрет)
-            try:
-                info = graph.debug_token(long_user, app_id, app_secret) or {}
-                who = f" (токен пользователя {info.get('user_id', '?')}, разрешения: " \
-                      f"{', '.join(info.get('scopes') or []) or 'нет'})"
-            except Exception:  # noqa: BLE001
-                who = ""
+        try:            # чей это токен (id не секрет); при 0 страниц — ещё и разрешения
+            info = graph.debug_token(long_user, app_id, app_secret) or {}
+            who = f" (id {info.get('user_id', '?')}" + (
+                f", разрешения: {', '.join(info.get('scopes') or []) or 'нет'}" if not pages else "") + ")"
+        except Exception:  # noqa: BLE001
+            who = ""
         per_user.append(f"{labels[idx] if idx < len(labels) else idx + 1}: {len(pages)}{who}")
         for p in pages:
             if p["id"] not in by_id:
