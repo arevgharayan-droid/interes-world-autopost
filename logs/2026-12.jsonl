@@ -9422,3 +9422,14 @@
 {"slot": "2026-12-07 12:00", "lang": "TR", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 462 слов (исходник 654, цель ±10%)", "длина статьи 552 слов"], "t": "2026-12-06T22:53:55+00:00", "group": "RU"}
 {"slot": "2026-12-07 12:00", "lang": "RU", "action": "wp_post", "id": 1469, "status": "future", "t": "2026-12-06T22:53:56+00:00", "group": "RU"}
 {"slot": "2026-12-07 12:00", "lang": "TR", "action": "wp_post", "id": 1470, "status": "future", "t": "2026-12-06T22:53:57+00:00", "group": "RU"}
+{"slot": "2026-12-07 12:00", "lang": "EN", "page": "1165836896614851", "action": "fb_schedule", "photo_id": "122149326651384677", "post_id": "1165836896614851_122149326705384677", "t": "2026-12-06T22:53:59+00:00", "group": "EN"}
+{"slot": "2026-12-07 12:00", "lang": "EN", "page": "994273113779575", "action": "fb_schedule", "photo_id": "122142264632776189", "post_id": "994273113779575_122142264662776189", "t": "2026-12-06T22:54:04+00:00", "group": "EN2"}
+{"slot": "2026-12-07 12:00", "lang": "FR", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-06T22:54:06+00:00", "group": "FR"}
+{"slot": "2026-12-07 12:00", "lang": "ES", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-06T22:54:06+00:00", "group": "FR"}
+{"slot": "2026-12-07 12:00", "lang": "RO", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-06T22:54:06+00:00", "group": "FR"}
+{"slot": "2026-12-07 12:00", "lang": "AR", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 509 слов (исходник 622, цель ±10%)"], "t": "2026-12-06T22:54:06+00:00", "group": "FR"}
+{"slot": "2026-12-07 12:00", "lang": "FR", "action": "wp_post", "id": 2193, "status": "future", "t": "2026-12-06T22:54:06+00:00", "group": "FR"}
+{"slot": "2026-12-07 12:00", "lang": "ES", "action": "wp_post", "id": 1472, "status": "future", "t": "2026-12-06T22:54:09+00:00", "group": "FR"}
+{"slot": "2026-12-07 12:00", "lang": "NL", "page": "633031599904551", "action": "fb_schedule", "photo_id": "122226340136930012", "post_id": "633031599904551_122226340172930012", "t": "2026-12-06T22:54:10+00:00", "group": "NL"}
+{"slot": "2026-12-07 12:00", "lang": "RO", "action": "wp_post", "id": 1473, "status": "future", "t": "2026-12-06T22:54:11+00:00", "group": "FR"}
+{"slot": "2026-12-07 12:00", "lang": "AR", "action": "wp_post", "id": 1474, "status": "future", "t": "2026-12-06T22:54:12+00:00", "group": "FR"}

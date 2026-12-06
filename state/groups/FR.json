@@ -8,6 +8,7 @@
   "02cd325c4d9b70480ba6": "2026-11-27T21:19:29+00:00",
   "04136b1f3838f7cbaadf": "2026-11-28T17:30:05+00:00",
   "059e56ea3c57981471d2": "2026-11-29T23:49:50+00:00",
+  "0882b06b8d18ce1c8f2a": "2026-12-06T22:54:06+00:00",
   "08b1e048a46388189b92": "2026-12-01T00:03:45+00:00",
   "0a31e0623f7cccb8f35b": "2026-12-03T20:30:10+00:00",
   "0c148fe9b7bbcaa57001": "2026-12-01T17:39:07+00:00",
@@ -76,6 +77,7 @@
   "5ec67165b09b8d638953": "2026-12-05T13:19:42+00:00",
   "5ef1f516b3dad974e555": "2026-12-01T00:03:45+00:00",
   "6057fcd515b3e13d3584": "2026-12-02T23:36:54+00:00",
+  "605894aa1ddc43e3ef74": "2026-12-06T22:54:06+00:00",
   "608abebd9a71f3c4224c": "2026-12-05T16:13:27+00:00",
   "60b8bc5d4883ae07228a": "2026-11-26T09:51:07+00:00",
   "6387429c75b928f7f5d2": "2026-12-03T21:43:38+00:00",
@@ -84,6 +86,7 @@
   "676a53f37d08a3f7dca8": "2026-11-25T22:46:12+00:00",
   "67edc63c990b3b25205a": "2026-11-29T17:55:59+00:00",
   "68940a483378bb93e2bd": "2026-11-28T11:41:58+00:00",
+  "69fab165d8ade85116cc": "2026-12-06T22:54:06+00:00",
   "6bc11208f1f5019dd4b9": "2026-11-25T18:00:28+00:00",
   "6de00f387405e984eb7e": "2026-11-29T17:55:59+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
@@ -119,6 +122,7 @@
   "9696106a5e96dda0d801": "2026-12-05T14:01:21+00:00",
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
+  "9998febb250ba4cb3c61": "2026-12-06T22:54:06+00:00",
   "9a5818ae52fdf20b6123": "2026-11-30T00:39:39+00:00",
   "9a5adbb9b85b4baea1ca": "2026-12-05T14:01:21+00:00",
   "9aeb076f9df39bf96b86": "2026-12-03T00:46:02+00:00",
@@ -41348,7 +41352,119 @@
    "status": "missed"
   },
   "2026-12-07 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عملتُ سرًا بزيّ بابا نويل في المول لأشتري هدية أحلام ابنتي، لكن حين جلست على ركبتي وهمست بأمنيتها تجمّد الدم في عروقي",
+     "warnings": [
+      "длина текста FB 509 слов (исходник 622, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1474,
+     "wp_media_id": 1471,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Empecé a trabajar en secreto como Santa Claus en un centro comercial para comprarle a mi hija el regalo de sus sueños, pero cuando se subió a mi regazo y me susurró su deseo, se me heló la sangre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1472,
+     "wp_media_id": 1471,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis devenu Père Noël en cachette pour offrir à ma fille son cadeau de rêve, mais quand elle m'a chuchoté son souhait à l'oreille, mon sang s'est glacé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2193,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "M-am angajat în secret Moș Crăciun la mall ca să-i cumpăr fetiței mele cadoul visat, dar când s-a urcat în poala mea și mi-a șoptit dorința, mi s-a făcut sânge gheață",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1473,
+     "wp_media_id": 1471,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/934142575_1737799777738714_5498582452307229709_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=l1Kqh1NyQLYQ7kNvwGIlm5h&_nc_oc=AdrY2c-IlWBQanb_1gMxHR-vH4msmSeC6xJJvkpTYBgRnhmltMC-yIu3kY46c2ASxHM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=IZva-ZwIFkf6ti2ItliJmA&_nc_tpa=Q5bMBQKGCuINdLeen_VfsCEgW8gzWvbJpC_tYj64h_5m40wsMwk27pcm64bxFztjr7xPNGxqv_GhM1pKeQ&oh=00_AQUJRF6WrvEr_wicgOPZPQO4p3SmFRyA-Mb2D7LgsdeFTw&oe=6B1BB83E",
@@ -41360,7 +41476,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1737799844405374",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -42043,7 +42159,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-07 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1738166531035372": {
    "fingerprint": "2c786bb76d0d02af3ec6",
