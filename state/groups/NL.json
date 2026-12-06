@@ -68,6 +68,7 @@
   "4aaac929d5dc04ea2262": "2026-11-28T17:29:21+00:00",
   "4ae86c947c690623763c": "2026-11-30T00:04:18+00:00",
   "4c158a8054060b54df2f": "2026-12-01T12:46:50+00:00",
+  "4c82f1182ae48c924c14": "2026-12-06T23:05:20+00:00",
   "4d2e414d0863afdbc571": "2026-11-24T12:29:41+00:00",
   "4e4ec12b80a379a95f91": "2026-12-03T19:25:06+00:00",
   "4e880a9d6ce880d97b15": "2026-12-02T09:09:08+00:00",
@@ -91,6 +92,7 @@
   "64715dce11287fc77b4f": "2026-12-05T16:01:27+00:00",
   "647fb91a19660a7dbe00": "2026-12-06T14:35:18+00:00",
   "67848c8e2913a3e4e0ce": "2026-12-06T22:53:49+00:00",
+  "68bac6d51c4d49d0d196": "2026-12-06T23:05:20+00:00",
   "6bfd676504c6bc956d91": "2026-12-05T11:38:06+00:00",
   "6ccf422906658e0653ba": "2026-11-24T16:41:51+00:00",
   "6db09c87deebbc325a74": "2026-12-05T16:01:27+00:00",
@@ -161,6 +163,7 @@
   "d92a624445550bb428cd": "2026-12-05T11:36:44+00:00",
   "dd884bcf88863a284a4f": "2026-11-26T16:24:15+00:00",
   "dfd893b9cd0833acacce": "2026-11-26T19:37:56+00:00",
+  "e0470a1b5fe465332d57": "2026-12-06T23:05:20+00:00",
   "e1a92102b2c4c35c7feb": "2026-11-28T11:41:46+00:00",
   "e3c72a4c770a4d792577": "2026-11-26T22:17:44+00:00",
   "e52653a34b698457bedc": "2026-12-05T13:19:23+00:00",
@@ -25762,7 +25765,94 @@
   },
   "2026-12-07 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Neffe sprang in die Geburtstagstorte meines Sohnes – neunzig Sekunden später stoppte ich jede Zahlung an meine Schwester",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2214,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn neefje sprong met beide schoenen in de verjaardagstaart van mijn zoon, terwijl de kaarsjes nog brandden. Negentig seconden later draaide ik de geldkraan dicht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2213,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu sobrinho pulou no bolo de aniversário do meu filho com as velas acesas, e 90 segundos depois cortei tudo o que sustentava o estilo de vida da minha irmã",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1488,
+     "wp_media_id": 1487,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939705846_1738147201037305_3376816435287661097_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wOP8YeG8AiIQ7kNvwESnSP0&_nc_oc=AdoDABwi4PquxdUpfsxrLdV05qnZkXMD5doYmZSr3TwtGX9WR7KNb3Fpy_xI4wg7GM0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CRvlJhMTSP4rGFGB1Jy1rg&_nc_tpa=Q5bMBQISKQNCZevKlDN9HSOkox2Vhg8Andfy4wcaa0cnqnegeG0Y51gFan690snpb4n7VLAADwwplnCbAw&oh=00_AQVQ5buPzreH77D9ZfrqQIekZg18iWfIQchZEP3ros8LPA&oe=6B1BD13A",
@@ -25774,7 +25864,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1700-nl.jpg"
    },
    "source_key": "post:100045261260562_1738289627689729",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26781,7 +26871,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-07 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1738794874305871": {
    "fingerprint": "6820f450b6dca9abf7e7",
