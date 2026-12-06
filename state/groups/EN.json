@@ -10,6 +10,7 @@
   "0d009ae684d85cb89093": "2026-11-29T17:23:12+00:00",
   "11c4950bb0dd19535fc6": "2026-11-30T17:32:54+00:00",
   "164d0de39787bdc82d8b": "2026-11-23T13:49:53+00:00",
+  "1b6aa828f3834bc88ed4": "2026-12-06T23:03:13+00:00",
   "1d1fd74d13c32d6f6573": "2026-12-03T20:39:59+00:00",
   "245df4e1f2b054d10e57": "2026-12-02T23:44:00+00:00",
   "27dd65572418038bd73e": "2026-11-27T18:37:44+00:00",
@@ -21625,7 +21626,72 @@
   },
   "2026-12-07 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Said He Couldn't Afford Gas to Visit Me for Christmas, Then I Found Out He Was in Costa Rica on My Emergency Credit Card",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2209,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/938439264_1471697838424417_7944427567403043200_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=heEhK3gTSScQ7kNvwHDT5AI&_nc_oc=AdqUquGrjWwkcpKlnjxtkyNwGqjRWn-zI2f1IBYDiLBWQKa_UesDCTEXMDhGh_oG5nU&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=c5bNRfU3ZUym5gL-wUrJaw&_nc_tpa=Q5bMBQJGBivF3CxkWYYIWOLCVA1OFCGvdoTq-d0zpXsxdKtgz04Nkng9-aHzLTpthCcgRoo68N_bAcGd6g&oh=00_AQVs8-NAqR1SJT9HvDDTdRkOckGYEU07q3AEipAfF0JiWA&oe=6B1BA746",
@@ -21637,7 +21703,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1700-en.jpg"
    },
    "source_key": "post:100067526447776_1471698051757729",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22533,7 +22599,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-07 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1472464311681103": {
    "fingerprint": "1e75ada0d5ad6ddf14f8",
