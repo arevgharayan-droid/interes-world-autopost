@@ -21883,13 +21883,15 @@
       },
       "975714512286925": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122152402863209153_1631024261558497",
        "error": null,
        "last_attempt": "2026-12-06T20:41:23+04:00",
        "mode": "immediate",
        "photo_id": "122152402839209153",
        "post_id": "975714512286925_122152402863209153",
        "publish_ts": 1796575283,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "I Woke at 2 A.M. to My Husband Whispering \"She Has No Idea\" — Hours Later, I Found a Hidden Box and the Spot Where My Name Had Been Erased",
@@ -21952,7 +21954,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-2037-en.jpg"
    },
    "source_key": "post:100045261260562_1738376024347756",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
