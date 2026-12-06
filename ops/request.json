@@ -1,1 +1,1 @@
-{"id":"skip-0612-1834-a5","cmd":"skip-pages","args":{"slots":["2026-12-06 18:34"],"statuses":["new","failed"],"owner":"autopost5"}}
+{"id":"now-0612-2038","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-06 21:00"}},{"cmd":"start-now","args":{}}]}}
