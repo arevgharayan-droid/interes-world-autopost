@@ -60,6 +60,7 @@
   "41785a8156191c35fc95": "2026-11-28T17:29:21+00:00",
   "432f6b22da43cb22e845": "2026-12-05T11:57:48+00:00",
   "445103598471e521a6c1": "2026-11-28T13:39:17+00:00",
+  "44e29e4b5a7a86444b4c": "2026-12-06T23:23:20+00:00",
   "45c68f0334511e5fef33": "2026-11-30T00:18:15+00:00",
   "472bfedd86a2968fb21d": "2026-11-27T22:16:26+00:00",
   "475406aa2bf98728669e": "2026-11-28T19:39:06+00:00",
@@ -120,6 +121,7 @@
   "8199be934dcf1e9321fd": "2026-12-03T20:41:24+00:00",
   "83e2e572016ee8c98bac": "2026-12-03T00:04:09+00:00",
   "844ba021adf26b7f04ba": "2026-12-03T00:17:05+00:00",
+  "8484ad081f3763b3e51e": "2026-12-06T23:23:20+00:00",
   "87c5e5d9fc96a2ef4a39": "2026-11-25T22:45:52+00:00",
   "8a17ec50d13ebbea81c5": "2026-12-05T23:13:09+00:00",
   "8daa63ca87eb93cfa9ef": "2026-11-25T20:00:00+00:00",
@@ -142,6 +144,7 @@
   "a96de0392f1dcb0789c3": "2026-12-03T20:01:32+00:00",
   "aa6510a028a99368dbb1": "2026-11-26T19:37:56+00:00",
   "ac7a3811c7d096980f6d": "2026-12-02T09:09:08+00:00",
+  "ac810138cf75854e2154": "2026-12-06T23:23:20+00:00",
   "ae320777aae4e25e92ee": "2026-11-27T21:19:12+00:00",
   "b081f8930f4c68c5b720": "2026-11-30T17:33:05+00:00",
   "b224ddeeb5ca2e4482f7": "2026-11-27T18:38:12+00:00",
@@ -26478,7 +26481,94 @@
    }
   },
   "2026-12-08 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vier Tage nach der Beerdigung ihres Vaters stand ein Feuerwehrmann mit zwei Geschenken für die Zwillinge vor der Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2246,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vier dagen na de begrafenis van onze zoon, de brandweerman, stond zijn collega met twee cadeaus voor de deur",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2245,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Poucos dias após enterrarmos meu filho bombeiro, o padrinho de uma das gêmeas bateu à porta com dois embrulhos e disse: \"Ele queria que elas tivessem isto quando sentissem saudade",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1510,
+     "wp_media_id": 1509,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-0000-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939767206_1739260010926024_6401426979847833111_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jGQ4YZvd1DIQ7kNvwFqW-ly&_nc_oc=AdoTDZA7muu2U13jlh1qwjCAN3gUJXcEh33wakvN7C1rhbZ13rqfOCg9cmRKl5p2tXg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_37jqMgqTvAqEqSj6KZndg&_nc_tpa=Q5bMBQIJgIBZ2ZG6fbjMI208tmkA02QQoT4VTUA1_nZVdtpQbVWHcixEDB40vVQLw3wfpL7qmzJ1qGyG0g&oh=00_AQU-yYoZHTsGgp0RqOnOPgY8TTAsbnic5m4JD8ESl0XqUg&oe=6B1BD4DA",
@@ -26490,7 +26580,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-0000-nl.jpg"
    },
    "source_key": "post:100045261260562_1739323660919659",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27511,7 +27601,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739373580914667": {
    "fingerprint": "44519f41d430588dc223",
