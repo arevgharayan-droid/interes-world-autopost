@@ -778,6 +778,10 @@ def cmd_ops(cfg, args, req=None) -> int:
         only = set(str(x) for x in a.get("page_ids") or [])
         tz = ZoneInfo(cfg.tz)
         names = {p.page_id: p.name for p in cfg.all_pages}
+        owner = a.get("owner")       # все страницы этого системного пользователя (и те, где записи ещё нет)
+        if owner:
+            from .tokens import token_origins
+            only = {pid for pid, o in token_origins(cfg).items() if _owner_name(cfg, o) == owner}
         for g, st in _group_states(cfg).items():
             if a.get("groups") and g not in a["groups"]:
                 continue
@@ -786,6 +790,11 @@ def cmd_ops(cfg, args, req=None) -> int:
                 if not sl:
                     continue
                 got = []
+                if owner:          # создать записи для ещё не тронутых страниц этого пользователя
+                    for lang, L in (sl.get("langs") or {}).items():
+                        for p in cfg.pages:
+                            if p.group == g and p.page_id in only and p.lang == lang:
+                                (L.setdefault("pages", {})).setdefault(p.page_id, {"status": "new"})
                 for lang, L in (sl.get("langs") or {}).items():
                     for pid, e in (L.get("pages") or {}).items():
                         if only and pid not in only:
