@@ -35803,6 +35803,13 @@
        "publish_ts": 1796567960,
        "status": "published"
       },
+      "1212646305268160": {
+       "attempts": 1,
+       "last_attempt": "2026-12-06T18:46:23+04:00",
+       "mode": "immediate",
+       "publish_ts": 1796568383,
+       "status": "sending"
+      },
       "997772916762884": {
        "attempts": 1,
        "error": null,
