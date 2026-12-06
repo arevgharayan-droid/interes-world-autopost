@@ -32,6 +32,7 @@
   "1ba9f6b48348d6e6902a": "2026-11-28T13:39:03+00:00",
   "1edaeed3aefe236f34d6": "2026-11-30T17:33:21+00:00",
   "20844c845d821020f2f7": "2026-11-28T13:39:03+00:00",
+  "20aa77c94902f72f0979": "2026-12-06T23:15:24+00:00",
   "20ba938aedc81831f8b5": "2026-12-03T19:25:10+00:00",
   "232a8feecfbdb980abc3": "2026-11-26T22:26:25+00:00",
   "23a3558891c82ebecbeb": "2026-12-02T23:36:54+00:00",
@@ -133,6 +134,7 @@
   "9aeb076f9df39bf96b86": "2026-12-03T00:46:02+00:00",
   "9c307388c225dd9bd137": "2026-11-25T22:46:12+00:00",
   "9d54d70ccc9951ee1aca": "2026-11-26T22:26:25+00:00",
+  "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
   "9ef96b9844d697405d68": "2026-11-26T19:37:01+00:00",
   "9f2d19625a7c81418e84": "2026-12-03T21:16:15+00:00",
   "9f5593e3deb9d3a56900": "2026-12-05T16:13:27+00:00",
@@ -177,6 +179,7 @@
   "cdb533a7b4d62a21ea74": "2026-11-29T11:15:04+00:00",
   "ce0695a9360af29e4512": "2026-12-05T13:48:12+00:00",
   "ce12fbbaf04fb7f75391": "2026-12-03T19:25:10+00:00",
+  "ce556111fcaad19683f7": "2026-12-06T23:15:24+00:00",
   "d29098e89f4fac848002": "2026-12-03T00:56:16+00:00",
   "d45b14874bd6a0d83fad": "2026-12-03T00:04:56+00:00",
   "d569f66d8f4a5a2cc4e8": "2026-12-03T00:56:16+00:00",
@@ -228,6 +231,7 @@
   "f3bb02179a1bdf9ded98": "2026-12-05T13:48:12+00:00",
   "f6609e092d39cfe5e936": "2026-11-25T22:46:12+00:00",
   "f6c7a5113b435cedfbf7": "2026-12-05T11:39:04+00:00",
+  "f6fa46e1da76fa7443ab": "2026-12-06T23:15:24+00:00",
   "f86eae272b54f4e0774e": "2026-11-26T22:03:13+00:00",
   "fa30ae48ea3a0c99640b": "2026-11-26T19:37:01+00:00",
   "fa3a89f98b5ae5904f16": "2026-11-30T23:44:52+00:00",
@@ -42169,9 +42173,137 @@
   },
   "2026-12-07 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أحضر \"أخته بالتبنّي\" لتشهد على أوراق طلاقنا وهو واثق أنني سأعود زاحفة خلال أسبوع، لكنه بعد ثلاثين يومًا عاد إلى بيت فارغ واكتشف أنه دمّر حياته من أجل كاذبة",
+     "warnings": [
+      "длина текста FB 358 слов (исходник 480, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1503,
+     "wp_media_id": 1500,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Llevó a su \"hermana\" a firmar nuestro divorcio, seguro de que volvería suplicando en una semana, pero treinta días después volvió a una casa vacía",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1501,
+     "wp_media_id": 1500,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il a amené sa « sœur adoptive » signer notre divorce, sûr que je reviendrais en rampant : trente jours plus tard, il a découvert une maison vide et une enveloppe qui a tout changé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2234,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Și-a adus „sora adoptivă\" să semneze divorțul, sigur că voi veni înapoi în o săptămână. După 30 de zile, a găsit o casă goală și un plic care i-a distrus încrederea",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1502,
+     "wp_media_id": 1500,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938842407_1471702941757240_2997103848508803034_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=t56wTUMaG9AQ7kNvwGl0im4&_nc_oc=Ado6nt-xtd09U6QbRlcLPD8KhsDkEZQvOgJzUN47c71BGgQgcPtBs8F8C5qZAbVaOYk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=swMYyxt77C80ttS3KDpQCA&_nc_tpa=Q5bMBQKi12-5xNZJHu13dcyfZC_ojUbzoWhpVWrRZfW8T6KHdmw3utcO_6JZCe_BTQHabitqfk0RMCROTA&oh=00_AQWPYgcDdv4XMzkHfDrr0PUuUVKlhPHrnUrk2HQxXPHuzg&oe=6B1BB9AE",
+    "link": "https://www.facebook.com/story.php?story_fbid=1471703165090551&id=100067526447776",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My husband brought his adopted \"sister\" to sign our divorce papers, convinced I would come crawling back begging for him within a week. Thirty days later, he came home to an empty house and realized he had ruined his life for a liar.\n\nOn the day I filed for divorce, my husband Ethan arrived with Sophia, the woman who had slowly destroyed our marriage. His family took her in when she was sixteen, and he used the word \"sister\" to justify everything. He used it for the nights he spent at her house, for leaving me alone when I was sick, and even when her son, Leo, started calling him Dad.\n\n\"Do you confirm that you wish to voluntarily initiate the divorce proceedings?\" the clerk asked.\n\n\"Yes,\" I replied, signing calmly.\n\nEthan laughed. \"You are really taking this show seriously this time.\"\n\nHe had no idea I had already requested a job transfer, sold my late mother’s apartment, and booked a flight out of the city for the exact day our thirty-day waiting period ended.\n\nJust three nights earlier, on our fourth anniversary, I had waited three hours alone at a restaurant while our dinner grew cold. Then, Sophia posted a photo in Ethan’s car with her son and a cake, captioned: \"Even if the whole world abandons us, we will always have you.\"\n\nWhen I finally reached him on the phone, he brushed me off. \"Leo had trouble at school, and Sophia needed help. She just got divorced and her son needs a father figure. I am staying with them tonight.\"\n\nI told the waitress to throw our anniversary cake away, and the next morning, I told Ethan we were done.\n\nWalking out of the registry office in the rain, I overheard Sophia ask him, \"Are you not going after her? She looks determined.\"\n\n\"Give her a week. She always comes back,\" Ethan said confidently. \"Hannah does not know how to live without me.\"\n\nFor the next thirty days, I never called him once. On the final day, we signed the definitive papers, I left my ring in a drawer, and my plane took off at 6:30 PM.\n\nAt 7:00 PM, Ethan came home with Sophia, expecting to find me crying and regretful. Instead, he found an empty closet, our wedding photos gone, and a thick envelope on the dining table containing a letter and four years' worth of receipts and chat logs.\n\nAfter reading them, Ethan dropped his keys on the floor and stared at Sophia with a look she had never seen before.\n\n\"Tell me this is a lie,\" he demanded.\n\nSophia turned pale. For the first time, Ethan realized he had been protecting the wrong person all along.\n\n👉 Want to know what was inside that envelope and why my whole body went numb? Type 'LOVE' in the comments for PART 2!",
+    "wp_media_id": 2233,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1930-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1471703165090551",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-07 21:00": {
    "langs": {},
@@ -42439,6 +42571,7 @@
   "link:ed4e6482d027c86c2165": {},
   "link:ee43413e5129442b0233": {},
   "link:eff956299d76ab4eb36b": {},
+  "link:f627421b91e7eb12eb3d": {},
   "link:f76a73bee349d543788b": {
    "link": "https://www.facebook.com/share/p/1EhW2gK6ca/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122141835273225301&id=61586759032853"
@@ -43276,6 +43409,14 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-03 23:23",
+   "status": "used"
+  },
+  "post:100067526447776_1471703165090551": {
+   "fingerprint": "92cc34cbade8e74413b1",
+   "link": "https://www.facebook.com/story.php?story_fbid=1471703165090551&id=100067526447776",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-07 19:30",
    "status": "used"
   },
   "post:100069122846749_1464103662570381": {
