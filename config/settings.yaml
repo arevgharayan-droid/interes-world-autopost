@@ -41,6 +41,11 @@ fb_pacing_by_user:
   # 06.12.2026: Facebook дважды за день ставил autopost5 паузу на комментарии (FB 368) — не чаще раза в 30 с;
   # его страницы идут после остальных и не задерживают их
   autopost5: 30
+  # 07.12.2026: страницы поделены на 6 пользователей по 28–31 (autopost6/7/8 созданы 07.12) — у новых
+  # спокойный темп с самого начала
+  autopost6: 20
+  autopost7: 20
+  autopost8: 20
 slow_owner_minutes: 35
 
 site:
@@ -140,10 +145,11 @@ sources:
 
 facebook:
   graph_version: v26.0
-  # Секреты FB_USER_TOKEN, _2, _3, _4 → autopost2, autopost3, autopost4, autopost5 (с 03.12.2026).
+  # Секреты FB_USER_TOKEN, _2, _3, _4 → autopost2, autopost3, autopost4, autopost5 (с 03.12.2026);
+  # _5, _6, _7 → autopost6, autopost7, autopost8 (с 07.12.2026: каждому по 28 страниц от autopost2/3/5).
   # Если страница назначена нескольким, её берёт первый по этому списку: autopost5 забирает свои страницы,
   # не снимая их с прежнего пользователя.
-  user_priority: [autopost5, autopost2, autopost3, autopost4]
+  user_priority: [autopost6, autopost7, autopost8, autopost5, autopost2, autopost3, autopost4]
   # Старый системный пользователь autopost отключён 16.11.2026: все страницы — у autopost2/3/4.
   # Чтобы снова брать у него страницы, которых нет у новых, раскомментируйте:
   # extra_token_files: [state/page_tokens_autopost1.enc]

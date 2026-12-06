@@ -92,13 +92,14 @@ def setup_facebook(cfg, graph, app_id: str, app_secret: str, user_token) -> dict
 
     user_token — один токен или список: несколько системных пользователей (autopost2, autopost3…) делят страницы
     между собой; страница берётся у первого, кому она назначена."""
-    # позиция в списке = кто это (FB_USER_TOKEN → autopost2, _2 → autopost3, _3 → autopost4, _4 → autopost5), пустые пропускаем
+    # позиция в списке = кто это (FB_USER_TOKEN → autopost2, _2 → autopost3, _3 → autopost4, _4 → autopost5, _5/_6/_7 → autopost6/7/8), пустые пропускаем
     user_tokens = [(i, t) for i, t in enumerate([user_token] if isinstance(user_token, str) else list(user_token)) if t]
     if not (app_id and app_secret and user_tokens):
         raise TokenError("нужны секреты FB_APP_ID, FB_APP_SECRET и FB_USER_TOKEN")
     by_id, per_user, owner_of = {}, [], {}
     fbs = cfg.settings.get("facebook") or {}
-    labels = list(fbs.get("user_labels") or ["autopost2", "autopost3", "autopost4", "autopost5"])
+    labels = list(fbs.get("user_labels") or ["autopost2", "autopost3", "autopost4", "autopost5",
+                                                   "autopost6", "autopost7", "autopost8"])
     # user_priority: чей токен берётся, если страница назначена нескольким (по умолчанию — по порядку секретов).
     # Так страницу можно перевести на нового пользователя, не снимая её со старого.
     prio = [str(x) for x in (fbs.get("user_priority") or [])]

@@ -166,7 +166,9 @@ def cmd_setup_facebook(cfg, args) -> int:
     try:
         rep = setup_facebook(cfg, graph, os.environ.get("FB_APP_ID", ""), os.environ.get("FB_APP_SECRET", ""),
                              [os.environ.get("FB_USER_TOKEN", ""), os.environ.get("FB_USER_TOKEN_2", ""),
-                              os.environ.get("FB_USER_TOKEN_3", ""), os.environ.get("FB_USER_TOKEN_4", "")])
+                              os.environ.get("FB_USER_TOKEN_3", ""), os.environ.get("FB_USER_TOKEN_4", ""),
+                              os.environ.get("FB_USER_TOKEN_5", ""), os.environ.get("FB_USER_TOKEN_6", ""),
+                              os.environ.get("FB_USER_TOKEN_7", "")])
     except (TokenError, FacebookError) as e:
         msg = e.short() if isinstance(e, FacebookError) else str(e)
         summary(f"## Подключение Facebook\n\n❌ {msg}\n\nЧастая причина: токен из Graph API Explorer действует "
