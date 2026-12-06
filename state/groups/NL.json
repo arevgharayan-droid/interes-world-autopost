@@ -54,6 +54,7 @@
   "36a77bf001d220dc5c5e": "2026-12-03T21:06:45+00:00",
   "38c747862b5987573e5e": "2026-11-25T11:44:43+00:00",
   "3ae14c0c9e1edf830d58": "2026-11-26T09:50:46+00:00",
+  "3ed371b5fc877fb55dee": "2026-12-06T23:11:45+00:00",
   "40278064d02aa67ea3ab": "2026-12-03T00:04:09+00:00",
   "41785a8156191c35fc95": "2026-11-28T17:29:21+00:00",
   "432f6b22da43cb22e845": "2026-12-05T11:57:48+00:00",
@@ -82,12 +83,14 @@
   "5a1f3ca16aa665ed15ba": "2026-12-01T12:46:50+00:00",
   "5a6d8dc75e10abe3f5c2": "2026-11-24T09:25:06+00:00",
   "5b2395bddbc05cb4aca4": "2026-11-28T11:41:46+00:00",
+  "5bf49fed388f0261c8fe": "2026-12-06T23:11:45+00:00",
   "5c12f0d7355e742fe768": "2026-12-06T22:59:47+00:00",
   "5db9da0ad7e6cdc4bf69": "2026-11-25T09:44:24+00:00",
   "5ebf3909511d230ac6b8": "2026-11-30T19:28:45+00:00",
   "60974228d6bf45db613f": "2026-12-06T14:35:18+00:00",
   "61501ec1d9980cb444d6": "2026-12-01T12:46:50+00:00",
   "631d5706ffd5ede3fab5": "2026-12-03T00:29:48+00:00",
+  "633418b7064e3c24234c": "2026-12-06T23:11:45+00:00",
   "63e030e9937d0444b924": "2026-12-05T13:19:23+00:00",
   "64715dce11287fc77b4f": "2026-12-05T16:01:27+00:00",
   "647fb91a19660a7dbe00": "2026-12-06T14:35:18+00:00",
@@ -26003,9 +26006,112 @@
   },
   "2026-12-07 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann warf mich vom VIP-Tisch für seine Geliebte – doch als ich zurückkam, erhoben sich die Flutüberlebenden für mich, und ein geheimes Dokument enthüllte seinen schlimmsten Verrat",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2226,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man joeg me van onze plek aan de VIP-tafel voor zijn maîtresse, maar toen driehonderd gasten zagen wie de overlevenden van de overstroming eerden, kwam zijn donkerste geheim aan het licht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2225,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido me tirou da mesa VIP para dar lugar à amante, mas quando atravessei o salão, os sobreviventes da enchente se levantaram por mim e um documento secreto revelou a pior traição dele",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1493,
+     "wp_media_id": 1492,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1930-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933409206_1737871031064922_5195383849179831714_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XGuJiJ_nKBcQ7kNvwGEllbX&_nc_oc=AdrWhfoRw_dbqsGV2WXvfpscv51lq2AxpJZg-oo6ISM3gmJ3jaK73nWrhcqgEmNHc2U&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=d7WCeW69qqtZafeSzQhnpA&_nc_tpa=Q5bMBQL2XJ2uxb4o6TgOXZRdC2BlFkBkt41BsZQV5nbvVrwkKScBx4IWaUTu5_UwxlSu5DP9cu0QDxOHkw&oh=00_AQVuMAiBRXa2CqNf_WgeNPwihAim-hN2J1wT3WTUQoIGGQ&oe=6B1BA8D9",
+    "link": "https://www.facebook.com/story.php?story_fbid=1737871151064910&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My Husband Forced Me Out of the VIP Table to Make Room for His Mistress—But When I Returned, 300 Guests Watched the Flood Survivors Rise in My Honor, Before a Secret Document Revealed My Husband's Darkest Betrayal...\n\n\"\"Get up, Eliza. That chair belongs to Camille. You're embarrassing me.\"\"\n\nMy husband's harsh words rang across the ballroom, causing the string quartet to stop playing.\n\nThree hundred people had gathered beneath the magnificent crystal chandeliers of Pittsburgh's Ashcroft Grand Hotel. Suddenly, it felt as though every guest was watching us.\n\nI looked at Bennett Sloane, the man I'd loved for eight years and been married to for six.\n\nHe was completely serious.\n\nStanding beside his mistress, he gripped the back of my chair as if preparing to drag it away.\n\n\"\"Bennett,\"\" I said quietly, \"\"I'm your wife.\"\"\n\n\"\"And Camille is the guest of honor tonight.\"\" His jaw tightened. \"\"She's the reason these people are here. Don't make this difficult.\"\"\n\nCamille Varden stood beside him in a champagne-colored gown, wearing a glittering diamond bracelet.\n\nI knew that bracelet.\n\nThree weeks before, Bennett had explained a $28,000 purchase on our shared credit card as an essential business gift.\n\nNow its recipient was standing right in front of me.\n\nCamille rested a hand on his arm.\n\n\"\"Oh, Bennett, perhaps Eliza would be more comfortable sitting with the volunteers. I'm sure she'd enjoy their company.\"\"\n\nShe almost managed to sound sympathetic.\n\nAlmost.\n\nAt the next table, a woman lifted her phone. A businessman leaned toward his wife, whispering behind his napkin.\n\nI could feel the embarrassment spreading throughout the ballroom.\n\nBennett spoke more quietly, though his words were still audible.\n\n\"\"Look at yourself, Eliza. You're wearing a dress from three years ago. You don't belong at this table with people who actually matter.\"\"\n\nSomething inside me became unusually calm.\n\nI was forty-one.\n\nFor six years, I'd defended Bennett whenever he belittled my work, criticized my friendships, or treated my concern for others as a personal weakness.\n\nBut this humiliation was different.\n\nHe wasn't simply choosing his mistress over me.\n\nHe wanted me to vanish so he could proudly display her in front of everyone.\n\nI held his gaze.\n\n\"\"Are you absolutely certain you want to do this?\"\"\n\nHe laughed impatiently.\n\n\"\"For God's sake, it's a chair.\"\"\n\n\"\"No,\"\" I replied. \"\"It's a choice.\"\"\n\nI stood up.\n\nCamille immediately occupied my seat.\n\nA photographer lifted his camera.\n\nBennett adjusted his tuxedo and smiled as though he'd successfully settled a minor seating dispute.\n\nI slipped off my wedding ring, turned it between my fingers, and placed it inside my evening purse.\n\nThen I walked away.\n\nI didn't shed a tear.\n\nI didn't make a scene.\n\nAnd when someone behind me murmured, \"\"Poor woman,\"\" I kept walking without turning around.\n\nBecause nobody attending that gala knew what had happened twelve years earlier.\n\nNobody knew about the photograph concealed inside a wooden box in my closet.\n\nNobody understood why heavy rain against my bedroom windows still caused me to wake trembling.\n\nAnd Bennett had no idea that the flood being commemorated at his charity event had nearly taken my life.\n\nBut someone there remembered.\n\nAs I walked past the tables assigned to flood survivors, an elderly woman suddenly got to her feet.\n\nHer gray hair was loosely gathered into a bun, and her shaking hands held an old red handkerchief.\n\nShe stared at me as though someone had returned from the dead.\n\n\"\"Eliza?\"\"\n\nI stopped walking.\n\nShe took an unsteady step closer.\n\n\"\"Eliza Merrick?\"\"\n\nI recognized her voice before her appearance.\n\n\"\"Ruth?\"\"\n\nRuth Alden covered her mouth.\n\n\"\"Oh, sweetheart.\"\"\n\nThe handkerchief slipped from her fingers.\n\nA tall man beside her caught it before it hit the floor.\n\nWhen he straightened, I recognized him immediately.\n\nJonah Keene.\n\nThe last time I'd seen him covered in mud, he was struggling to steer a damaged rescue boat while I shouted a warning about a submerged electrical line.\n\nHis hair was now threaded with gray.\n\nHe looked at me, then toward the VIP table.\n\n\"\"Was that your husband?\"\"\n\nI nodded.\n\nHis expression tightened.\n\n\"\"And the woman sitting next to him?\"\"\n\n\"\"Camille Varden.\"\"\n\nHe glanced at Ruth.\n\nNeither said anything.\n\nTheir silence unsettled me more than an angry reaction would have.\n\nRuth took my hands.\n\n\"\"Sweetheart, do you know what that woman has been telling people about the flood?\"\"\n\n\"\"Yes,\"\" I whispered. \"\"I know.\"\"\n\n\"\"Then you know she's been taking credit for what you did.\"\"\n\nI turned toward the stage.\n\nA huge screen behind the podium displayed a rescue boat surrounded by muddy floodwater.\n\nCamille had featured that image in advertising campaigns, televised interviews, and fundraising appeals.\n\nBut an important part of the original photograph had been removed.\n\nA person.\n\nMe.\n\nTwelve years before, I'd been positioned at the front of that boat, gripping a rope with injured hands while Jonah steered us toward an apartment building surrounded by floodwater.\n\nSomeone had cropped me out of the image now displayed onstage.\n\nAnd Camille, the woman occupying my chair, had built a respected humanitarian reputation around that rescue.\n\n\"\"Eliza,\"\" Ruth said, tightening her grip, \"\"those people in there don't know who you are.\"\"\n\n\"\"That's probably for the best.\"\"\n\n\"\"No.\"\" Her voice shook. \"\"Not anymore.\"\"\n\nAcross the room, the event's host introduced Camille as the courageous woman responsible for evacuating forty-seven residents during the Hawthorn Bend flood.\n\nThe audience applauded.\n\nI shut my eyes.\n\nForty-seven.\n\nThat figure had come directly from the rescue log I'd written by hand.\n\nI remembered because I'd personally counted every survivor.\n\nJonah stepped closer.\n\n\"\"We're not letting her do this again.\"\"\n\n\"\"Jonah, please. There are families here who depend on her foundation.\"\"\n\n\"\"And that's exactly why she thinks she can get away with it.\"\"\n\nBefore I could reply, my phone vibrated.\n\nA message had arrived from Mara Denby, an attorney who'd spent the previous week reviewing documents related to the disaster.\n\nI'm at the hotel. We need to talk before the speeches. There's something new about Bennett.\n\nA cold feeling spread through my chest.\n\nI excused myself and stepped into the quiet corridor outside the ballroom.\n\nMara stood near the elevators with a thick folder in her hands.\n\nHer face looked unusually pale.\n\n\"\"Eliza, I found the missing reference to the old drainage project.\"\"\n\nI stared at her.\n\n\"\"What does that have to do with Bennett?\"\"\n\nShe opened the folder and presented a twelve-year-old document.\n\nAt the bottom was a signature I knew immediately.\n\nMy husband's.\n\nMara turned to another page.\n\n\"\"Two weeks before he approved the project, an engineer warned that the drainage system might fail under extreme flooding.\"\"\n\nMy mouth went dry.\n\n\"\"Did Bennett know?\"\"\n\nMara paused.\n\n\"\"That's what we have to establish. But the warning was addressed to his office.\"\"\n\nMore applause for Camille sounded from behind the ballroom doors.\n\nThen Mara said something that changed everything.\n\n\"\"Eliza, there's a possibility your husband helped approve the very drainage system that failed in the neighborhood where you nearly died.\"\"\n\nI stared at Bennett's signature.\n\nThroughout our six-year marriage, I'd believed he knew very little about the most traumatic night of my life.\n\nNow I wondered whether he'd known much more than he'd ever revealed.\n\nAnd whether the man who had just humiliated me in front of three hundred guests had spent our entire marriage concealing a secret tied to the very people I'd risked my life to rescue...\n\n👇\"",
+    "wp_media_id": 2224,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1930-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1737871151064910",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-07 21:00": {
    "langs": {},
@@ -26052,6 +26158,7 @@
   "link:14e51af44da34607a6b1": {},
   "link:173db82524d709ff6553": {},
   "link:1777867ebb742ec76f5d": {},
+  "link:19afe7d698292de473cd": {},
   "link:1b0e0e165770bf4c9334": {},
   "link:1da60f8c91d83c5e771f": {},
   "link:1e0d1f334da9a1d7c7a5": {
@@ -26978,6 +27085,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-04 17:00",
+   "status": "used"
+  },
+  "post:100045261260562_1737871151064910": {
+   "fingerprint": "3227c1ea8f954e6eda0d",
+   "link": "https://www.facebook.com/story.php?story_fbid=1737871151064910&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-07 19:30",
    "status": "used"
   },
   "post:100045261260562_1738207421031283": {
