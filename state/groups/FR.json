@@ -20,6 +20,7 @@
   "0dd7828291d778501a87": "2026-11-26T22:42:47+00:00",
   "0df99e0ea1695c4c7515": "2026-11-27T21:19:29+00:00",
   "0eb0bf7b3a5fcae7d7cc": "2026-11-30T00:17:13+00:00",
+  "0fca07b8b039b565bd71": "2026-12-06T23:24:41+00:00",
   "11d28e1e296ff7131720": "2026-12-03T00:56:16+00:00",
   "136f47ccad638f9d0a51": "2026-12-01T12:47:15+00:00",
   "147579ec35934753f6ac": "2026-12-05T11:37:52+00:00",
@@ -114,11 +115,13 @@
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
+  "87be620603b9a7c24e89": "2026-12-06T23:24:41+00:00",
   "8a260a1d560c22ae228b": "2026-12-03T00:46:02+00:00",
   "8be9cea934785896498f": "2026-12-05T17:48:25+00:00",
   "8c4b6a1bed1dfa600530": "2026-12-03T00:04:56+00:00",
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
   "8e28b6b0f8ba41344d75": "2026-12-03T00:04:56+00:00",
+  "9071b79d3980b033a2ba": "2026-12-06T23:24:41+00:00",
   "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
   "90f1e9d4ff12620de960": "2026-12-06T23:14:42+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
@@ -152,6 +155,7 @@
   "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
   "aaaac351b377485f3951": "2026-12-03T21:43:38+00:00",
   "aaf417cb588aab5ff4b4": "2026-12-06T16:38:52+00:00",
+  "ab65afaeb349f8afd505": "2026-12-06T23:24:41+00:00",
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
   "acaa92090d8e280bf4ca": "2026-12-03T19:25:10+00:00",
@@ -42519,9 +42523,139 @@
   },
   "2026-12-07 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قبل زفافها بأسبوعين اتهمها أبوها بأن لديها طفلًا سريًا، فوضعت أمامه ظرفًا كشف ما أخفاه عن الجميع",
+     "warnings": [
+      "длина текста FB 421 слов (исходник 636, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1514,
+     "wp_media_id": 1511,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dos semanas antes de mi boda, mi padre usó la foto de un niño huérfano para destruirme, pero no imaginaba lo que yo tenía guardado en un sobre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1512,
+     "wp_media_id": 1511,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deux semaines avant mon mariage, mon père a brandi la photo d'un orphelin pour me détruire, sans se douter de ce que je gardais dans une enveloppe",
+     "warnings": [
+      "длина текста FB 754 слов (исходник 636, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2248,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cu două săptămâni înainte de nuntă, tatăl meu i-a spus logodnicului meu că am un copil secret. Nu se aștepta la ce avea să urmeze",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1513,
+     "wp_media_id": 1511,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T21:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931315694_1737906887728003_4451355451027900044_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ppRRrd0e75EQ7kNvwHP36_3&_nc_oc=AdopfCwzMldg2WRfbuOe1HSuL7wUUiOI84xheJyREyGJrTx83E2bbtygmuSYweYJZto&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Pbq1bgDtJvNFxUIUWdSZ5g&_nc_tpa=Q5bMBQInqeejDnO2s3tW-JUiFcjSFoqieh330p3sSP4zHbLu2EAQH5wfvofakrkxR_KuolyaFfJTnRRE1g&oh=00_AQUQ0zmOzJPGLVNAjC0jG6wtF3_p7sZTM95lFYsuq4KY1A&oe=6B1BAD30",
+    "link": "https://www.facebook.com/story.php?story_fbid=1737906924394666&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"“She’s a liar. Always has been,” Dad told my fiancé two weeks before our wedding. “She has a secret child.” Mom warned, “Don’t let her trap you too.” I stayed quiet until my fiancé showed them a picture. “You mean this orphan she’s been supporting for five years?” My parents went still. Then he added, “Interesting, because I also discovered where her missing charity money went.” I smiled, set an envelope on the table, and said, “Now, shall we discuss your little secret?”\n\nTwo weeks before my wedding, my father attempted to ruin my relationship using a photograph of an eight-year-old orphan.\n\nHe never imagined that the child he tried to exploit would ultimately threaten everything he'd built.\n\nMy name is Emily Bennett. For thirty-one years, I'd been considered the family disappointment despite growing up in a wealthy household in Greenwich, Connecticut.\n\nMy father, Richard, ran a construction business. My mother, Patricia, cared deeply about appearances and social standing.\n\nMy younger sister, Vanessa, shared their sense of entitlement.\n\nI, however, had inherited my grandmother's kindness.\n\nWhen Grandma passed away, she left me a considerable sum of money.\n\nRather than spend it on expensive cars or extravagant possessions, I used the inheritance to create a foundation helping children from disadvantaged backgrounds.\n\nMy parents dismissed it as a foolish pastime.\n\nFive years earlier, I'd met Noah, a frightened three-year-old boy who had lost both parents in a car accident.\n\nThrough an approved foster care program, I covered his schooling, medical treatment, and counseling.\n\nOver time, he became an important part of my life.\n\nMy fiancé, Daniel Mitchell, knew everything about him.\n\nWe visited Noah together, celebrated his birthdays, and had even discussed welcoming him permanently into our family.\n\nBut when my parents found photographs of us with the boy, they twisted the innocent relationship into something shameful.\n\nThat Sunday evening, Dad invited Daniel to our family home for dinner.\n\nBefore dessert was served, he made his accusation.\n\n“She’s a liar. Always has been,” he announced before dessert. “She has a secret child.”\n\nMom leaned toward Daniel with a look of false concern.\n\n“Don't let her trap you too.”\n\nVanessa covered her mouth, pretending to be shocked.\n\n“Emily, how could you?”\n\nI said nothing.\n\nDaniel calmly lowered his wineglass, took out his phone, and brought up a photograph.\n\n“Is this the child?”\n\nDad smiled with satisfaction.\n\n“Exactly!”\n\n“You mean Noah? The orphan Emily has supported for five years?”\n\nThe dining room fell completely silent.\n\nDaniel continued without raising his voice.\n\n“Interesting, because I also discovered where her missing charity money went.”\n\nMy father's confident expression vanished.\n\nMom gripped her napkin more tightly.\n\nI quietly placed a sealed envelope beside Dad's dinner plate.\n\n“Now, shall we discuss your little secret?”\n\nHe immediately pushed it away.\n\n“I don't know what you're talking about.”\n\n“Then opening it shouldn't frighten you.”\n\nVanessa suddenly rose from her seat.\n\n“This dinner is becoming ridiculous.”\n\nDaniel looked at her.\n\n“No,” Daniel replied. “It's becoming educational.”\n\nDad snatched the envelope, ripped it open, and began reading the first page.\n\nHis face turned ashen.\n\nThe document was a financial report showing questionable transactions amounting to $786,000.\n\nThose payments had been approved through a charity administration company controlled by my parents.\n\n“You investigated us?” he whispered.\n\nI gave him a slight smile.\n\n“You investigated an innocent child to ruin my marriage. I investigated missing money to protect hundreds of children.”\n\nDad slammed the paperwork onto the table.\n\n“You have absolutely no idea who you're threatening!”\n\nBut I knew exactly what kind of man my father was.\n\nAnd the documents he'd just opened were only the beginning of what I had uncovered...\n\n**To be continued in C0mments 👇**\"",
+    "wp_media_id": 2247,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1737906924394666",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 00:00": {
    "langs": {},
@@ -42768,6 +42902,7 @@
   "link:e0567956e7586836197a": {},
   "link:e33882b931ccdb5d50a8": {},
   "link:e3d268fd741db2fba2e5": {},
+  "link:e48637f072adc7e0d2e9": {},
   "link:e74052c26ceb5aecf500": {},
   "link:e8bb3e9f3e0863ecb52f": {
    "link": "https://www.facebook.com/share/p/1FQis1qTD6/",
@@ -43159,6 +43294,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-07 12:00",
+   "status": "used"
+  },
+  "post:100045261260562_1737906924394666": {
+   "fingerprint": "b4cef2d5b70832ff7109",
+   "link": "https://www.facebook.com/story.php?story_fbid=1737906924394666&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-07 21:30",
    "status": "used"
   },
   "post:100045261260562_1738166531035372": {
