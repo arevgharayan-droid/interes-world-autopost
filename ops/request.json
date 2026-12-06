@@ -1,1 +1,1 @@
-{"id":"skip-0612-2037-a5","cmd":"skip-pages","args":{"slots":["2026-12-06 20:37"],"statuses":["new","failed"],"owner":"autopost5"}}
+{"id":"slots-0712","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-07 15:00"}},{"cmd":"skip-slot","args":{"slot":"2026-12-07 18:00"}},{"cmd":"skip-slot","args":{"slot":"2026-12-07 21:00"}},{"cmd":"start-now","args":{"at":"2026-12-07 14:30"}},{"cmd":"start-now","args":{"at":"2026-12-07 17:00"}},{"cmd":"start-now","args":{"at":"2026-12-07 19:30"}},{"cmd":"start-now","args":{"at":"2026-12-07 21:30"}}]}}
