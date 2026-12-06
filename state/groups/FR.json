@@ -102,6 +102,7 @@
   "7a0d15e191369c7bb03c": "2026-12-03T20:59:11+00:00",
   "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
+  "7dabd638486cc2dce0af": "2026-12-06T14:35:35+00:00",
   "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
   "7ea215a7a7bc1f55bc3a": "2026-12-05T11:39:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
@@ -150,10 +151,12 @@
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
   "b1b76d5b33db03a81641": "2026-11-25T11:44:24+00:00",
   "b44c83a3ad2c8aa1e365": "2026-12-03T20:30:10+00:00",
+  "b45374b87b8a8e5240a6": "2026-12-06T14:35:35+00:00",
   "b49a02c5166b8be40b9a": "2026-11-26T22:03:13+00:00",
   "b4ab33bdde980ba4e56b": "2026-12-02T13:19:43+00:00",
   "b6303843dd2d66678877": "2026-11-30T00:51:23+00:00",
   "b6cad00cfa1dd0c91a6f": "2026-11-26T09:51:07+00:00",
+  "ba6fa35bde1b8e45c689": "2026-12-06T14:35:35+00:00",
   "bc675e48e89709144c43": "2026-11-24T16:42:05+00:00",
   "bc72e0d70e14d1abbab2": "2026-12-03T20:01:41+00:00",
   "c0006e36c8e2a0adc284": "2026-12-03T20:59:11+00:00",
@@ -212,6 +215,7 @@
   "ee62f03c1fa95fa05d94": "2026-11-30T17:33:21+00:00",
   "f0de6209bc2c04ae4ddf": "2026-11-22T21:25:14+00:00",
   "f1d04e3102eea81182d8": "2026-12-05T13:48:12+00:00",
+  "f1dde317f9bc2872bb93": "2026-12-06T14:35:35+00:00",
   "f1eac39b188c6beb54d1": "2026-11-27T18:38:11+00:00",
   "f2325858dc8c0e165c95": "2026-11-28T19:39:09+00:00",
   "f3bb02179a1bdf9ded98": "2026-12-05T13:48:12+00:00",
@@ -40758,7 +40762,83 @@
   },
   "2026-12-06 18:34": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "جاء زوجي بتذكرتَي سفر إلى كندا له ولعشيقته منذ تسع سنوات، وطلب مني أن أُبقي شقتنا بانتظاره، فقلت له: اذهب معها!",
+     "warnings": [
+      "длина текста FB 828 слов (исходник 1223, цель ±10%)",
+      "длина статьи 551 слов"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo compró dos pasajes a Canadá para irse con su amante de nueve años y esperaba que yo le guardara el departamento: \"Ve con ella\", le dije",
+     "warnings": []
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari a acheté deux billets pour le Canada, pour lui et sa maîtresse depuis neuf ans, et voulait que je garde l'appartement au chaud en attendant son retour",
+     "warnings": []
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu a cumpărat bilete spre Canada pentru el și amanta de nouă ani, apoi a vrut să-i țin apartamentul „la păstrare”. Eu i-am spus doar: „Du-te cu ea!",
+     "warnings": []
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-06T18:34:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933878763_1737772041074821_8879769150654902328_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ShTIjt_EgSAQ7kNvwEuj4oY&_nc_oc=AdrYbRNdwZ44A9akfpcy3UsgOpgAX55T8LwfBJdC0UQXZ_rfboLFXauM_RxbvT_TKdQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=OSH9sTXpc5U0br69REbjVw&_nc_tpa=Q5bMBQKPfjvjre5RCrllAcOxXG2qM2AKazosTRPp7k0KpUwjuk8aB66otOPz0HHKBw6slLy9M0eKBiub_g&oh=00_AQX5QO-T--noU8GTuJ1JIpUAGSAi_GAgGTZR7Usz1Ap1yQ&oe=6B1B55F7",
