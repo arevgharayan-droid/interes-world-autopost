@@ -41228,7 +41228,18 @@
      "warnings": [
       "длина текста FB 459 слов (исходник 576, цель ±10%)",
       "длина статьи 595 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1463,
+     "wp_media_id": 1459,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-2037-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -41249,6 +41260,8 @@
      "pages": {},
      "title": "Transferí mi herencia de 3 millones a un fideicomiso en mi cumpleaños 18, todos se burlaron, y a la mañana siguiente mis padres me dieron la razón",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1461,
      "wp_media_id": 1459,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-2037-fr.jpg",
      "wp_site": {
@@ -41256,7 +41269,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "publish"
     },
     "FR": {
      "backend": "subscription",
@@ -41293,7 +41307,18 @@
      "generated": true,
      "pages": {},
      "title": "Am mutat în secret moștenirea de 3 milioane de dolari în trust la 18 ani, iar a doua zi dimineață părinții mei mi-au dovedit că am făcut alegerea corectă",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1462,
+     "wp_media_id": 1459,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-2037-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "RU": {
      "pages": {},
@@ -41308,6 +41333,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T20:37:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939650750_1738140531037972_8548790870140085815_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tgDRVv_2JgIQ7kNvwFdtBMj&_nc_oc=AdpIk9eT3QRtzsX8__l8GlDt4pKoQlRPniMR0YZ431QwhxpLPhlz2UNGBCIfKktDg-s&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mtJJn6toLfX-cWI4k-yTyg&_nc_tpa=Q5bMBQLImxDBdV5b-paYm1DS7IbRR7xctGvgJyhnW1sWIpoNxKSvDL8j5-fttLqPrLXbj4s-HSwJELY43Q&oh=00_AQUlybk8oBG-ilE8ANjg52sURi7WfGfzOqQCqPyQwWvh_Q&oe=6B1B4C63",
@@ -41319,7 +41345,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-2037-fr.jpg"
    },
    "source_key": "post:100045261260562_1738166531035372",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -41980,7 +42006,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-06 20:37",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
