@@ -146,10 +146,13 @@ sources:
 facebook:
   graph_version: v26.0
   # Секреты FB_USER_TOKEN, _2, _3, _4 → autopost2, autopost3, autopost4, autopost5 (с 03.12.2026);
-  # _5, _6, _7 → autopost6, autopost7, autopost8 (с 07.12.2026: каждому по 28 страниц от autopost2/3/5).
+  # С 07.12.2026: _5 → autopost8, _6 → autopost6, _7 → autopost7 (первым сгенерирован токен autopost8 и
+  # положен в _5); каждому новому — по 28 страниц от autopost2/3/5.
   # Если страница назначена нескольким, её берёт первый по этому списку: autopost5 забирает свои страницы,
   # не снимая их с прежнего пользователя.
   user_priority: [autopost6, autopost7, autopost8, autopost5, autopost2, autopost3, autopost4]
+  # чей токен в каком секрете: FB_USER_TOKEN, _2, _3, _4, _5, _6, _7
+  user_labels: [autopost2, autopost3, autopost4, autopost5, autopost8, autopost6, autopost7]
   # Старый системный пользователь autopost отключён 16.11.2026: все страницы — у autopost2/3/4.
   # Чтобы снова брать у него страницы, которых нет у новых, раскомментируйте:
   # extra_token_files: [state/page_tokens_autopost1.enc]
