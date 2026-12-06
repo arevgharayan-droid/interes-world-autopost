@@ -21,6 +21,7 @@
   "38f8de53e49c820ca3fd": "2026-12-03T00:13:42+00:00",
   "3cfa84a4a29841f4aebd": "2026-11-29T23:59:33+00:00",
   "40f71f55d9a39b7877c1": "2026-12-03T20:50:44+00:00",
+  "411791eb4f3b547c9f99": "2026-12-06T23:12:52+00:00",
   "417d32820196171c0629": "2026-11-26T22:14:10+00:00",
   "4390c419f240501c4bc9": "2026-12-05T11:36:24+00:00",
   "45d0bcb637fb381be04a": "2026-12-03T20:29:51+00:00",
@@ -22033,7 +22034,72 @@
   },
   "2026-12-07 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Mother Made Me Cook Christmas Dinner Alone, Until a Billionaire in a Charcoal Suit Walked In, Kissed My Hand, and Called Me His Fiancée",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2229,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933673009_1625487332944660_7632312195473122974_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mfZFz_6H4uoQ7kNvwGtNbUd&_nc_oc=AdoodRMIW7jugDYnrmfaC1XZNVRiy07_pTgFbobdc8OE6jO2c0GE8UAVv9ORuGRqJVw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=fhR80bvh3dQcpqqUNRh8TQ&_nc_tpa=Q5bMBQJlgpjJQTId9lX--EE90j60RxUdOW2JqTRjDzOUYtD1KgjzJ8a7yOjnYvdZp7ehvj_E4PB5dhe6xg&oh=00_AQW7ek_oJfyLM-46CU6Cviiee8UYOnAzlRtajbI1R6oXMw&oe=6B1BC74C",
@@ -22045,7 +22111,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-2130-en.jpg"
    },
    "source_key": "post:100064502274900_1625487956277931",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22831,7 +22897,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-07 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1627202176106509": {
    "fingerprint": "f9043318f553f2aff96b",
