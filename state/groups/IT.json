@@ -35636,7 +35636,10 @@
      "title": "Můj syn zemřel dva dny po porodu, ale před osmnácti lety jsem jeho ledvinu daroval chlapci, který vypadal přesně jako on",
      "warnings": [
       "длина текста FB 336 слов (исходник 419, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2177,
+     "wp_status": "publish"
     },
     "DE": {
      "pages": {},
@@ -35703,6 +35706,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T20:37:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932592973_1738970987621593_7815333831362337242_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hThfdKXfa6cQ7kNvwFtb0pt&_nc_oc=AdoVWJdv-7IDqZY9uZVqImB98UgOXJGt81RqB042XfM5ySJaNs56MThFEPKbrwPOz3A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5kK-NThqwi0GLA4Z_mXuNQ&_nc_tpa=Q5bMBQK9z_SSO7VlATx8sYLamtaQtYMzp-TShclSkSbcgwibR9eulLiD3jhM963ikT4cYjXiUaji0tlY2A&oh=00_AQXZTVnxewLW8fJpWQ3lUpEMZ3UGXiVYt-b6MK82yOUA4Q&oe=6B1B76E4",
@@ -35714,7 +35718,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-2037-it.jpg"
    },
    "source_key": "post:100045261260562_1738971054288253",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -36314,7 +36318,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-06 20:37",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
