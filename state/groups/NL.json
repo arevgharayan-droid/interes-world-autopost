@@ -72,6 +72,7 @@
   "50dd74f9deb9c810eb12": "2026-12-05T13:19:23+00:00",
   "52c333f3bb544857c942": "2026-11-25T20:00:00+00:00",
   "56aae08a5ff75628c1b1": "2026-11-26T13:38:41+00:00",
+  "580da5141945e16dfa85": "2026-12-06T22:53:49+00:00",
   "58b570fc62cbddcd8332": "2026-11-28T13:39:17+00:00",
   "590f04a45f39d39443be": "2026-12-03T20:14:47+00:00",
   "59a1bfd7b977b6403f14": "2026-11-26T22:31:17+00:00",
@@ -86,6 +87,7 @@
   "63e030e9937d0444b924": "2026-12-05T13:19:23+00:00",
   "64715dce11287fc77b4f": "2026-12-05T16:01:27+00:00",
   "647fb91a19660a7dbe00": "2026-12-06T14:35:18+00:00",
+  "67848c8e2913a3e4e0ce": "2026-12-06T22:53:49+00:00",
   "6bfd676504c6bc956d91": "2026-12-05T11:38:06+00:00",
   "6ccf422906658e0653ba": "2026-11-24T16:41:51+00:00",
   "6db09c87deebbc325a74": "2026-12-05T16:01:27+00:00",
@@ -118,6 +120,7 @@
   "8f2a7b5fbf085324398e": "2026-12-02T23:37:11+00:00",
   "8f5ac8603b19906c5109": "2026-11-28T17:29:21+00:00",
   "8f9eb1dc719b69b13cc3": "2026-12-02T23:50:40+00:00",
+  "9432330fe896944dcbc1": "2026-12-06T22:53:49+00:00",
   "982f25e943c52dfff96b": "2026-11-29T23:49:27+00:00",
   "99b8b86c012d2d3f62dd": "2026-11-29T23:49:27+00:00",
   "9a1951a0eba384b372e0": "2026-11-27T18:38:12+00:00",
@@ -25284,7 +25287,88 @@
    "status": "missed"
   },
   "2026-12-07 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ein Jahr nach der Scheidung verhöhnte mich mein Ex im Krankenhaus als „unfruchtbar“ – doch dann kam ein Arzt mit einem versiegelten Umschlag",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2188,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een jaar na onze scheiding noemde hij me waardeloos in het ziekenhuis, tot de man met de envelop uit de lift stapte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2187,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Um ano após o divórcio, ele me humilhou no hospital por eu \"não poder ter filhos\" — até um médico chegar com um envelope e revelar a verdade",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-07T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939605029_1739243280927697_4022338132421854901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=W2wZG9db2NgQ7kNvwG2z3Si&_nc_oc=Adpbgqqu_HKwQPzlsc3KPnU0er9OgLgZ6463ieyYzsa4uOBGETCr-kr-yHBXGdpIhuQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WYWg4ANGkpYyhsDOf1BrLQ&_nc_tpa=Q5bMBQLpdCPjWU0K0cw8qgoeOk-dp-p2GOTMsfZ7fE6th0a268GA5Sa_43kH6RQt3ny5uuUMTi33FacFBA&oh=00_AQVlPl4pWMonYNBL6NA6H_8PJIm-anQuSazqZqS4I5FYxg&oe=6B1BCCED",

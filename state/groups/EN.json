@@ -21238,7 +21238,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1167352663135230": {
+       "attempts": 1,
+       "last_attempt": "2026-12-07T02:53:48+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796631000,
+       "status": "sending"
+      }
+     },
      "title": "He Told the Waitress Not to Feed His Wife at His Sister's Wedding, Then a Stranger Walked Over With a Folder That Changed Everything",
      "warnings": [
       "длина текста FB 707 слов (исходник 849, цель ±10%)",
