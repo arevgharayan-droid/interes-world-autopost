@@ -82,6 +82,7 @@
   "77f500ffa7602715ef3b": "2026-12-02T23:56:50+00:00",
   "7845b9e89cef8e0790f5": "2026-11-25T11:44:31+00:00",
   "7cf040179641b0a5ba08": "2026-12-02T23:56:50+00:00",
+  "7e5f843731fe17ed8775": "2026-12-06T23:09:45+00:00",
   "7e977dbcfa971fe9ccbc": "2026-12-06T22:53:55+00:00",
   "809419e594cadff9295f": "2026-12-02T13:19:38+00:00",
   "8188f89d6313d7a3b41c": "2026-12-03T00:43:43+00:00",
@@ -133,6 +134,7 @@
   "e777e1ad0183d7b61f9b": "2026-11-24T09:25:07+00:00",
   "e8dda545b29ab7b23036": "2026-12-06T14:35:51+00:00",
   "e93004ed1a3c6e6570cd": "2026-12-01T00:03:41+00:00",
+  "ebeb8c31b4885e3b6c36": "2026-12-06T23:09:45+00:00",
   "ed651dd4ef8f1e73b864": "2026-11-23T13:49:42+00:00",
   "ee98f479296b5d940871": "2026-12-05T13:38:15+00:00",
   "f409314ee4c8e226005b": "2026-11-23T13:59:07+00:00",
@@ -33729,7 +33731,81 @@
   },
   "2026-12-07 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ты нам не семья, ты папина медсестра с кольцом»: на поминках пасынок забрал урну с прахом отца, а наутро в его дверь постучали",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1490,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Üvey oğlu cenaze yemeğinde onu evden kovup kocasının urnünü aldı, ertesi sabah otel kapısını çalan adamın elinde mühürlü bir mektup vardı",
+     "warnings": [
+      "длина текста FB 556 слов (исходник 782, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1491,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/928081634_122158230573170576_8615753268306685127_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BQOAdXSzf30Q7kNvwEAS0KF&_nc_oc=AdpbdxtZy9JdHIhT1yIc8LEf9Jre0dq7b3r-wCvDrrbO2EadOnhtL-P9v0rF1VBFiiI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CG3TNKWLfWDaZUmGOvXS0Q&_nc_tpa=Q5bMBQJuxN8_I7zZKdE_Y3M1muMuN7UWRFJW9HYA_n7Yw-AKAyQRZS2jsAQ4rLbtNs80lcScUBYouwlbOg&oh=00_AQWP2RpoX9LQPgep_6IpNyO-yeXBB2dCugpLHQ4a_Aq2Ig&oe=6B1BA4C6",
@@ -33741,7 +33817,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1930-ru.jpg"
    },
    "source_key": "post:61585117295331_122158230597170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -35303,7 +35379,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-07 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122158284165170576": {
    "fingerprint": "d0a2e40bb728cd0fddb9",
