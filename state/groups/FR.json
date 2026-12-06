@@ -8,6 +8,7 @@
   "02cd325c4d9b70480ba6": "2026-11-27T21:19:29+00:00",
   "04136b1f3838f7cbaadf": "2026-11-28T17:30:05+00:00",
   "059e56ea3c57981471d2": "2026-11-29T23:49:50+00:00",
+  "05a93d756771579fdcba": "2026-12-06T23:14:42+00:00",
   "0882b06b8d18ce1c8f2a": "2026-12-06T22:54:06+00:00",
   "08b1e048a46388189b92": "2026-12-01T00:03:45+00:00",
   "0a31e0623f7cccb8f35b": "2026-12-03T20:30:10+00:00",
@@ -118,6 +119,7 @@
   "8d69cf794b012f201eba": "2026-11-27T22:16:32+00:00",
   "8e28b6b0f8ba41344d75": "2026-12-03T00:04:56+00:00",
   "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
+  "90f1e9d4ff12620de960": "2026-12-06T23:14:42+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
   "93991687ea18f0830ce9": "2026-12-03T21:16:15+00:00",
   "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
@@ -211,6 +213,7 @@
   "e969a35ff432517c89e7": "2026-12-05T11:39:04+00:00",
   "e9a58b540b36a24612a5": "2026-12-05T14:09:05+00:00",
   "e9c3fea644f3b8cc933e": "2026-12-01T00:03:45+00:00",
+  "e9d503a869ad45383ada": "2026-12-06T23:14:42+00:00",
   "eadbf74857c975253e09": "2026-11-29T11:15:04+00:00",
   "eaeb6b48e4a3f7c52125": "2026-12-03T00:56:16+00:00",
   "eb9342c14ff8a2946005": "2026-12-02T09:08:51+00:00",
@@ -42040,7 +42043,105 @@
   },
   "2026-12-07 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قبل زفافه بأسبوع، طالبتني خطيبة طليقي بالتنازل عن نفقتي الشهرية، فابتسمتُ وأعدتُ الشيك ووقّعتُ، وبعد أربعة أيام سأله محاميه في قاعة الاجتماعات: هل تفهم فعلاً ما الذي وافقت عليه طليقتك؟",
+     "warnings": [
+      "длина текста FB 601 слов (исходник 841, цель ±10%)",
+      "длина статьи 583 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1499,
+     "wp_media_id": 1497,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "gen_attempts": 1,
+     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: язык (статья) похож на FR, а нужен ES",
+     "pages": {}
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sept jours avant son mariage, la fiancée de mon ex-mari m'a lancé en plein restaurant : « Renoncez à vos 60 000 $ par mois ! » J'ai souri, signé… et quatre jours plus tard, tout a basculé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2232,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi-a cerut în fața tuturor să renunț la 60.000 de dolari pe lună, iar eu am semnat zâmbind. Patru zile mai târziu, avocatul lui a deschis un dosar confidențial",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1498,
+     "wp_media_id": 1497,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-07T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/928029364_122158223331170576_814712708800607299_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vZxIgUswh84Q7kNvwFSTCC0&_nc_oc=AdoZwV2opXYa2nfjKIsweGst5J4A097jw85aJSQM0yLoXXN6HadvBt9c6d1MPyVwfbE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=fvWlGqynSC4l-8HvD9JbiQ&_nc_tpa=Q5bMBQKDg1IMnDJ9A-6LAHVM9d6sZplg35t0wvFnN0VPRkga0gJxluo6Ua2BSmkZju2qrSqZZDLG9yFNFQ&oh=00_AQXuFULAzKK81fplLKyAqD39PZzBLMZvNLwfqVGeMR1M_w&oe=6B1BD33D",
