@@ -34122,13 +34122,15 @@
       },
       "1097710383424105": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122118401372343996_1171421948870746",
        "error": null,
        "last_attempt": "2026-12-06T18:38:06+04:00",
        "mode": "immediate",
        "photo_id": "122118401348343996",
        "post_id": "1097710383424105_122118401372343996",
        "publish_ts": 1796567886,
-       "status": "published"
+       "status": "done"
       },
       "1098718609991464": {
        "attempts": 1,
@@ -34212,6 +34214,7 @@
      ],
      "wp_error": null,
      "wp_id": 1456,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "UK": {
@@ -34231,7 +34234,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-1834-ru.jpg"
    },
    "source_key": "post:100045261260562_1737675991084426",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
