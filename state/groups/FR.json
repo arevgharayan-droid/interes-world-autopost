@@ -40852,6 +40852,13 @@
        "publish_ts": 1796568248,
        "status": "published"
       },
+      "1234716479729330": {
+       "attempts": 1,
+       "last_attempt": "2026-12-06T18:44:44+04:00",
+       "mode": "immediate",
+       "publish_ts": 1796568284,
+       "status": "sending"
+      },
       "1285042228018768": {
        "attempts": 1,
        "error": null,
