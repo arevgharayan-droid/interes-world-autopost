@@ -25707,6 +25707,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2180,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "EN": {
@@ -25742,13 +25743,15 @@
       },
       "1210451145474950": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137257075306170_2376107959807688",
        "error": null,
        "last_attempt": "2026-12-06T20:40:42+04:00",
        "mode": "immediate",
        "photo_id": "122137257051306170",
        "post_id": "1210451145474950_122137257075306170",
        "publish_ts": 1796575242,
-       "status": "published"
+       "status": "done"
       },
       "1247269808471997": {
        "attempts": 1,
@@ -25762,13 +25765,15 @@
       },
       "633031599904551": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122226301784930012_1546397950873589",
        "error": null,
        "last_attempt": "2026-12-06T20:39:32+04:00",
        "mode": "immediate",
        "photo_id": "122226301760930012",
        "post_id": "633031599904551_122226301784930012",
        "publish_ts": 1796575172,
-       "status": "published"
+       "status": "done"
       },
       "715935674934966": {
        "attempts": 1,
@@ -25834,6 +25839,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 1465,
+     "wp_live": true,
      "wp_media_id": 1464,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-2037-nl.jpg",
      "wp_site": {
@@ -25873,7 +25879,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-2037-nl.jpg"
    },
    "source_key": "post:100045261260562_1738922707626421",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
