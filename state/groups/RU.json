@@ -33175,7 +33175,10 @@
      "title": "В свой последний рейс капитан услышал по громкой связи слова лучшей подруги, а когда в дверях появился последний пассажир, он замер",
      "warnings": [
       "длина текста FB 510 слов (исходник 654, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1469,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -33186,13 +33189,17 @@
      "warnings": [
       "длина текста FB 462 слов (исходник 654, цель ±10%)",
       "длина статьи 552 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1470,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-07T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936628963_122238106034328214_5147091429448036223_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lbFG3xqtVZwQ7kNvwE1ICOz&_nc_oc=AdozIA1wv10HYbBuxtslfmee-YeJN0ZyJNeEG1jfvwFG2w_5-IW4jQMRvTljzbQQWL8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=U6AcDLf5r0pitNJAh-KYfw&_nc_tpa=Q5bMBQJxWygmfy1YDMphpamYHh3rrG4JhjDiGXFByYwGbfeaCwVaVD1gEuDDMNugzskqDZsCF48QuXcwkg&oh=00_AQWUiDzwR8ST85F9oGUHq2d8fbtyRzvjtfPgfF3XHJ0y5A&oe=6B1B9F0D",
@@ -33204,7 +33211,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1200-ru.jpg"
    },
    "source_key": "post:61559846438723_122238106238328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -34488,7 +34495,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-07 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61560353781750_122118837386345126": {
    "fingerprint": "b4c73313043f8644a411",
