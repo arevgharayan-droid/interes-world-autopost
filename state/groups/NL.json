@@ -30,6 +30,7 @@
   "20b850b163cc836cd2c4": "2026-11-30T23:44:55+00:00",
   "21a0e68a125186072c40": "2026-12-03T20:01:32+00:00",
   "21faab1f2fb40ad63e3f": "2026-12-05T23:13:09+00:00",
+  "23618b42fcbc399dc8ac": "2026-12-06T23:17:02+00:00",
   "24c55b2e7e28c5a778c0": "2026-11-29T17:55:56+00:00",
   "25859e26b6e422f893cd": "2026-11-25T11:44:43+00:00",
   "261d0f3d13113f0d8298": "2026-12-03T21:06:45+00:00",
@@ -128,6 +129,7 @@
   "8f2a7b5fbf085324398e": "2026-12-02T23:37:11+00:00",
   "8f5ac8603b19906c5109": "2026-11-28T17:29:21+00:00",
   "8f9eb1dc719b69b13cc3": "2026-12-02T23:50:40+00:00",
+  "932d9dbde5ce7db9f77c": "2026-12-06T23:17:02+00:00",
   "9432330fe896944dcbc1": "2026-12-06T22:53:49+00:00",
   "982f25e943c52dfff96b": "2026-11-29T23:49:27+00:00",
   "99b8b86c012d2d3f62dd": "2026-11-29T23:49:27+00:00",
@@ -176,6 +178,7 @@
   "ecaa110bf53ef0673dfe": "2026-11-25T18:00:41+00:00",
   "ed78542845995b27b5da": "2026-12-02T13:20:03+00:00",
   "ee1dd140472c39113624": "2026-11-30T00:04:18+00:00",
+  "f0665ab457be2f305029": "2026-12-06T23:17:02+00:00",
   "f0947ffee02ed1e84abf": "2026-12-06T16:39:00+00:00",
   "f0fbd07d1c382f525d2f": "2026-11-28T19:39:06+00:00",
   "f1672137a1be0ce34482": "2026-12-03T00:29:48+00:00",
@@ -26244,7 +26247,94 @@
   },
   "2026-12-07 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie warfen meiner achtjährigen Tochter einen abgenagten Knochen auf den Teller – doch am nächsten Morgen standen drei schwarze SUVs vor ihrer Villa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2239,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn broertje gooide een afgekloven kippenbot op het bord van mijn dochtertje van acht, en mijn ouders lachten. Ze hadden geen idee wie hun huis betaalde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2238,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele jogou um osso roído no prato da minha filha de 8 anos na festa de Ano Novo, e meus pais riram. Eu me levantei e avisei que cada um receberia o que merecia",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1505,
+     "wp_media_id": 1504,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-2130-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935987782_1739007177617974_6746582643256970819_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Di7y-G_xUy0Q7kNvwFUWPsR&_nc_oc=Adqulvx--mVzNcplzWJcfG91yfM8WHXEPQlbWfFEW5mM8s2vWDSqCMn3-TV-w6TWaLE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=G8EtB9Izr_12w4kt9SZwUw&_nc_tpa=Q5bMBQLp4ONQ2Td1Z9FgsscwAdgQKkFAMGFvnKIxjA94QHhst_OTN-IVlcpk_IfzRq_Yqw9IWkVb8qTijA&oh=00_AQV2hLIAkBjw7SG7zBlIUK3FMciw9GA3-_36i5INI1s6yg&oe=6B1BD42D",
@@ -26256,7 +26346,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-2130-nl.jpg"
    },
    "source_key": "post:100045261260562_1739007207617971",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27273,7 +27363,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-07 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739373580914667": {
    "fingerprint": "44519f41d430588dc223",
