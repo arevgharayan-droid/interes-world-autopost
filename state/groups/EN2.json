@@ -18,6 +18,7 @@
   "34c33c9f2440539cf1b3": "2026-11-25T09:44:31+00:00",
   "3b0566e4e526763e7059": "2026-12-02T23:36:35+00:00",
   "42f83a6636f8daec3ccc": "2026-11-25T11:44:21+00:00",
+  "453687b4ae476a1ccf83": "2026-12-06T23:13:39+00:00",
   "4e1d8542254b3f717b83": "2026-11-25T14:02:08+00:00",
   "4e7256c42b1e98b4c758": "2026-12-03T20:01:11+00:00",
   "4f19decc965fecf3be52": "2026-11-29T11:14:36+00:00",
@@ -20540,7 +20541,74 @@
    }
   },
   "2026-12-08 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Ex-Mother-in-Law Mocked Me at a Wedding, Then My Little Girl Pointed to Her Daddy and Her Glass Shattered",
+     "warnings": [
+      "длина статьи 965 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2231,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/931534616_1694364362066978_8924583501575292185_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Id26AFLR8QMQ7kNvwHrLTai&_nc_oc=AdoO9lM8gvpNqdQ6AhTGBGGfU3RRZ0OXmRsO14fbazyjco2B_YsN7k79NcG2OnA1bp8&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=nzHuZdS7WORE5skmmzV6qA&_nc_tpa=Q5bMBQLUWGpBqf-d1l5PyR04RDZGwlaGaZaM38v_KI5WUF56QfwR08iKEyFAxwiLsP7xcLrMtekIjw-BnA&oh=00_AQVvwW8gcdDl2P5BpfQ63TTQuNROi9VzWZSNSnjcj_yl6g&oe=6B1BCAE4",
@@ -20552,7 +20620,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-0000-en2.jpg"
    },
    "source_key": "post:100044802900629_1695297775306970",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20959,7 +21027,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-08 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1510385177146843": {
    "fingerprint": "4fdf948820c4215e587f",
