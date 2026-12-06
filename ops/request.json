@@ -1,1 +1,1 @@
-{"id":"backlog-0112b","cmd":"comment-backlog","args":{"slots":["2026-12-01 15:30","2026-12-01 17:20"],"gap_seconds":15,"minutes":22}}
+{"id":"now-0612-1835","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-06 18:00"}},{"cmd":"start-now","args":{}}]}}
