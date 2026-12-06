@@ -59,6 +59,7 @@
   "b820f9dc6dc0aec23808": "2026-11-24T09:24:38+00:00",
   "bc0d742a9b86d072899e": "2026-12-05T11:57:04+00:00",
   "bdc03c39679fa92ebdd8": "2026-12-05T16:00:15+00:00",
+  "c26d84e49eb3a1df0ced": "2026-12-06T16:38:47+00:00",
   "c7831b6d2353221562a2": "2026-11-26T16:23:57+00:00",
   "cbeff48cc7f73d2a9bb0": "2026-11-30T19:28:14+00:00",
   "d3b8c3a1c89ad0328e09": "2026-11-26T22:13:08+00:00",
@@ -19928,7 +19929,74 @@
   },
   "2026-12-06 20:37": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Backed His Truck Up to My Porch With His Recliner Eight Months After Leaving Me, and I Asked for Ten Minutes",
+     "warnings": [
+      "длина статьи 1024 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2176,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T20:37:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935414024_122158343049170576_1624546626660798551_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aT4f-W4FB4AQ7kNvwHEFjqf&_nc_oc=AdoftKSetOuGXqFRDHM0Fur3IEj1OujfCf2m5Ynn_fIqlz1Tt4MgrNZ4xjJasqlhefs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=BSpYssRAuzK5RhZG24hCCQ&_nc_tpa=Q5bMBQIWhLWBZSILFHFoKe9Kfr-ThlDekMXtFGdNuBy7r1TMZZsJdU49VmTV4Nrxswd1hPHsnM_m2eaD8A&oh=00_AQW36U1CqHmvJcJlNU4a_zh_S-NRgNdr32EfmuwunCm9cw&oe=6B1B4BAE",
@@ -19940,7 +20008,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-2037-en2.jpg"
    },
    "source_key": "post:61585117295331_122158343067170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21092,7 +21160,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-06 20:37",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143953849210709": {
    "fingerprint": "9c3d29c96b1e678cb01b",
