@@ -53,6 +53,7 @@
   "3a5d14f3765e3b6ff6f7": "2026-11-30T00:51:23+00:00",
   "3c12733a9a69c0083108": "2026-11-29T00:05:37+00:00",
   "3da4775069ee736a2d78": "2026-11-22T21:33:46+00:00",
+  "3dc54c19fe6647d4138f": "2026-12-06T16:38:52+00:00",
   "3e1715c9d1612f9d77ca": "2026-11-29T00:05:37+00:00",
   "3e7996204fff567bfad5": "2026-12-03T00:30:23+00:00",
   "3f1eb24da5849a5dbba3": "2026-11-27T21:19:29+00:00",
@@ -91,6 +92,7 @@
   "6de00f387405e984eb7e": "2026-11-29T17:55:59+00:00",
   "6ef6e1fee3c933942094": "2026-11-22T21:17:15+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
+  "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
   "756a0f6679eb9adfe24d": "2026-12-03T20:59:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
@@ -144,6 +146,7 @@
   "a912d5194f0b7c4c4777": "2026-11-30T00:39:39+00:00",
   "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
   "aaaac351b377485f3951": "2026-12-03T21:43:38+00:00",
+  "aaf417cb588aab5ff4b4": "2026-12-06T16:38:52+00:00",
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
   "acaa92090d8e280bf4ca": "2026-12-03T19:25:10+00:00",
@@ -192,6 +195,7 @@
   "df284d7e479ddc4b245a": "2026-11-30T00:51:23+00:00",
   "df8ea9185be343bcd566": "2026-12-03T21:28:29+00:00",
   "e09d7a59d0a928f41a19": "2026-11-30T19:28:59+00:00",
+  "e0bbc703984df947d61a": "2026-12-06T16:38:52+00:00",
   "e1055ad7c596dbc275fa": "2026-11-29T23:49:50+00:00",
   "e1747b9e697681322650": "2026-12-05T14:09:05+00:00",
   "e208604bf8b78057b531": "2026-12-03T00:04:56+00:00",
@@ -41214,7 +41218,96 @@
   },
   "2026-12-06 20:37": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "في عيد ميلادي الثامن عشر نقلتُ ميراثي البالغ 3 ملايين دولار إلى صندوق ائتماني سرًّا، وفي صباح اليوم التالي صدمني ما قاله والداي",
+     "warnings": [
+      "длина текста FB 459 слов (исходник 576, цель ±10%)",
+      "длина статьи 595 слов"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Transferí mi herencia de 3 millones a un fideicomiso en mi cumpleaños 18, todos se burlaron, y a la mañana siguiente mis padres me dieron la razón",
+     "warnings": [],
+     "wp_media_id": 1459,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-2037-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le jour de mes 18 ans, j'ai mis mon héritage de 3 millions à l'abri en secret : le lendemain matin, mes parents m'ont donné raison",
+     "warnings": [
+      "длина текста FB 673 слов (исходник 576, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2178,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am mutat în secret moștenirea de 3 milioane de dolari în trust la 18 ani, iar a doua zi dimineață părinții mei mi-au dovedit că am făcut alegerea corectă",
+     "warnings": []
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-06T20:37:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939650750_1738140531037972_8548790870140085815_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tgDRVv_2JgIQ7kNvwFdtBMj&_nc_oc=AdpIk9eT3QRtzsX8__l8GlDt4pKoQlRPniMR0YZ431QwhxpLPhlz2UNGBCIfKktDg-s&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mtJJn6toLfX-cWI4k-yTyg&_nc_tpa=Q5bMBQLImxDBdV5b-paYm1DS7IbRR7xctGvgJyhnW1sWIpoNxKSvDL8j5-fttLqPrLXbj4s-HSwJELY43Q&oh=00_AQUlybk8oBG-ilE8ANjg52sURi7WfGfzOqQCqPyQwWvh_Q&oe=6B1B4C63",

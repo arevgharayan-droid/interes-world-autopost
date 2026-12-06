@@ -27,6 +27,7 @@
   "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
   "1e7e0e4813411e51b562": "2026-11-25T19:59:45+00:00",
   "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
+  "255a1744e3fffe004b2b": "2026-12-06T16:38:54+00:00",
   "27c68c846bc4be467b2b": "2026-11-22T21:17:23+00:00",
   "29dc86d47c4a12258f52": "2026-11-27T18:38:41+00:00",
   "2c9ccbfd86e3d81d0124": "2026-12-03T00:16:04+00:00",
@@ -97,6 +98,7 @@
   "8378adb1145c6ce30b6a": "2026-12-03T21:25:11+00:00",
   "8d7353d6c83382a78be4": "2026-11-25T18:00:40+00:00",
   "8fd7453c0acd814d36ec": "2026-11-23T13:49:42+00:00",
+  "9012499680709a6c9f99": "2026-12-06T16:38:54+00:00",
   "904177d5b1b5486c5322": "2026-12-05T11:37:04+00:00",
   "9109a64e2d8aaba5687a": "2026-11-26T16:25:43+00:00",
   "9523321af3dc29439788": "2026-12-03T20:01:41+00:00",
@@ -33900,7 +33902,84 @@
   },
   "2026-12-06 20:37": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Свекровь потребовала мою банковскую карту при всей семье, а я протянула ей запечатанный конверт — и она побелела",
+     "warnings": [
+      "длина текста FB 507 слов (исходник 621, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1458,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınvalidem Banka Kartımı İstedi, Ben de Ona Kartın Yerine Mühürlü Bir Zarf Uzattım",
+     "warnings": [
+      "длина текста FB 376 слов (исходник 621, цель ±10%)",
+      "длина статьи 560 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1460,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T20:37:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939650860_1738509274334431_5261315206355504672_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6PSkwIldcegQ7kNvwGUwD_j&_nc_oc=AdoOaYax3c7a8mkIon3cnoJl87pH4qp8dN_RXhyhu9TCTDVOiYK_ySDRQ5JfRakQI8A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=L-H0dJvrLS8de7JldmEJjg&_nc_tpa=Q5bMBQJYMJ80m1jNDrycaqaybuvx3Vq65SmPyzzGRgXFbrBRIPXt54R2SMPLnPeDyk7eucNiwNeu37WYJQ&oh=00_AQXKjjGiJwCXIYotl0BWmkbFIS0CTIsF_KDdIahkXtbplg&oe=6B1B6D0B",
@@ -33912,7 +33991,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-2037-ru.jpg"
    },
    "source_key": "post:100045261260562_1738509301001095",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -34668,7 +34747,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-06 20:37",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
