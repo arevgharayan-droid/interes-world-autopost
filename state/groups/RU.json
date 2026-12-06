@@ -28,6 +28,7 @@
   "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
   "255a1744e3fffe004b2b": "2026-12-06T16:38:54+00:00",
   "29dc86d47c4a12258f52": "2026-11-27T18:38:41+00:00",
+  "2baed9498b8edde8dcc5": "2026-12-06T22:53:55+00:00",
   "2c9ccbfd86e3d81d0124": "2026-12-03T00:16:04+00:00",
   "2cfb4e442451ac45fdbd": "2026-11-23T13:59:07+00:00",
   "2d579748cf6d06dfa790": "2026-11-26T22:22:32+00:00",
@@ -79,6 +80,7 @@
   "77f500ffa7602715ef3b": "2026-12-02T23:56:50+00:00",
   "7845b9e89cef8e0790f5": "2026-11-25T11:44:31+00:00",
   "7cf040179641b0a5ba08": "2026-12-02T23:56:50+00:00",
+  "7e977dbcfa971fe9ccbc": "2026-12-06T22:53:55+00:00",
   "809419e594cadff9295f": "2026-12-02T13:19:38+00:00",
   "8188f89d6313d7a3b41c": "2026-12-03T00:43:43+00:00",
   "833add060cd1bd5d6721": "2026-11-26T22:03:22+00:00",
@@ -33120,7 +33122,77 @@
    "status": "missed"
   },
   "2026-12-07 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "В свой последний рейс капитан услышал по громкой связи слова лучшей подруги, а когда в дверях появился последний пассажир, он замер",
+     "warnings": [
+      "длина текста FB 510 слов (исходник 654, цель ±10%)"
+     ]
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Emekliliğimin Son Uçuşunda En Yakın Arkadaşım Anons Yaptı, Kapıdan Giren Son Yolcuyu Görünce Olduğum Yerde Donup Kaldım",
+     "warnings": [
+      "длина текста FB 462 слов (исходник 654, цель ±10%)",
+      "длина статьи 552 слов"
+     ]
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-07T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936628963_122238106034328214_5147091429448036223_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lbFG3xqtVZwQ7kNvwE1ICOz&_nc_oc=AdozIA1wv10HYbBuxtslfmee-YeJN0ZyJNeEG1jfvwFG2w_5-IW4jQMRvTljzbQQWL8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=U6AcDLf5r0pitNJAh-KYfw&_nc_tpa=Q5bMBQJxWygmfy1YDMphpamYHh3rrG4JhjDiGXFByYwGbfeaCwVaVD1gEuDDMNugzskqDZsCF48QuXcwkg&oh=00_AQWUiDzwR8ST85F9oGUHq2d8fbtyRzvjtfPgfF3XHJ0y5A&oe=6B1B9F0D",

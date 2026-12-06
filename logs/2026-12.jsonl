@@ -9415,3 +9415,8 @@
 {"slot": "2026-12-07 12:00", "lang": "PL", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 414 слов (исходник 606, цель ±10%)"], "t": "2026-12-06T22:53:53+00:00", "group": "IT"}
 {"slot": "2026-12-07 12:00", "lang": "CS", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 446 слов (исходник 606, цель ±10%)", "длина статьи 585 слов"], "t": "2026-12-06T22:53:53+00:00", "group": "IT"}
 {"slot": "2026-12-07 12:00", "lang": "PT", "action": "wp_post", "id": 1468, "status": "future", "t": "2026-12-06T22:53:53+00:00", "group": "NL"}
+{"slot": "2026-12-07 12:00", "lang": "IT", "action": "wp_post", "id": 2190, "status": "future", "t": "2026-12-06T22:53:54+00:00", "group": "IT"}
+{"slot": "2026-12-07 12:00", "lang": "PL", "action": "wp_post", "id": 2191, "status": "future", "t": "2026-12-06T22:53:54+00:00", "group": "IT"}
+{"slot": "2026-12-07 12:00", "lang": "CS", "action": "wp_post", "id": 2192, "status": "future", "t": "2026-12-06T22:53:55+00:00", "group": "IT"}
+{"slot": "2026-12-07 12:00", "lang": "RU", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 510 слов (исходник 654, цель ±10%)"], "t": "2026-12-06T22:53:55+00:00", "group": "RU"}
+{"slot": "2026-12-07 12:00", "lang": "TR", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 462 слов (исходник 654, цель ±10%)", "длина статьи 552 слов"], "t": "2026-12-06T22:53:55+00:00", "group": "RU"}
