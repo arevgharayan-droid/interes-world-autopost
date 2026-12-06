@@ -6,6 +6,7 @@
   "03515f7dddf24b61df41": "2026-11-30T17:33:05+00:00",
   "056b14ae5c187d7fe45b": "2026-11-29T00:05:17+00:00",
   "05e018afb4e3fae3bf06": "2026-11-27T18:38:12+00:00",
+  "07dc569bd62e8b544be2": "2026-12-06T22:59:47+00:00",
   "08948a9455d080606e99": "2026-11-25T09:44:24+00:00",
   "08ad896ac94bef0c4f71": "2026-11-26T16:24:15+00:00",
   "095bfa4e8d5da967a993": "2026-11-29T11:15:23+00:00",
@@ -60,6 +61,7 @@
   "45c68f0334511e5fef33": "2026-11-30T00:18:15+00:00",
   "472bfedd86a2968fb21d": "2026-11-27T22:16:26+00:00",
   "475406aa2bf98728669e": "2026-11-28T19:39:06+00:00",
+  "49073152430daf906d9e": "2026-12-06T22:59:47+00:00",
   "4a22e3c20c6e10a07661": "2026-11-26T22:02:57+00:00",
   "4a5fe2d79fed772117a3": "2026-11-29T00:05:17+00:00",
   "4a87512b859bd6fe250c": "2026-12-05T11:57:48+00:00",
@@ -79,6 +81,7 @@
   "5a1f3ca16aa665ed15ba": "2026-12-01T12:46:50+00:00",
   "5a6d8dc75e10abe3f5c2": "2026-11-24T09:25:06+00:00",
   "5b2395bddbc05cb4aca4": "2026-11-28T11:41:46+00:00",
+  "5c12f0d7355e742fe768": "2026-12-06T22:59:47+00:00",
   "5db9da0ad7e6cdc4bf69": "2026-11-25T09:44:24+00:00",
   "5ebf3909511d230ac6b8": "2026-11-30T19:28:45+00:00",
   "60974228d6bf45db613f": "2026-12-06T14:35:18+00:00",
@@ -25519,7 +25522,96 @@
   },
   "2026-12-07 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am ersten Abend in meinem Traumhaus am See verlangte mein Bruder, dass ich ausziehe – am nächsten Morgen standen zwei Polizisten auf meiner Veranda",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2200,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn eerste avond in mijn droomhuis aan het meer belde mijn broer dat ik moest verhuizen, maar de volgende ochtend stond hij voor een verrassing",
+     "warnings": [
+      "длина текста FB 499 слов (исходник 590, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2199,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na primeira noite na casa do lago dos meus sonhos, meu irmão mandou eu sair — mas na manhã seguinte, ele encontrou fechaduras novas e dois policiais na porta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1479,
+     "wp_media_id": 1478,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939604915_1738680334317325_8136809871893120393_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fCzp7k47dTsQ7kNvwEX2TOL&_nc_oc=AdoIOUsEUpD74PyryEHvh1tPlaD7_-B9YbdwryRXPK7ombEmU8iDqfGIvdCFd7oPo2I&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=PIMmSOIJ-CjIJkuey5S-Lg&_nc_tpa=Q5bMBQIS3Wjv_vUYMHNrwL2dZPBlkv6sRJ1WuKQ9CJqiKXfaQAgFzkLniGfsG7keXWcJIGme9LdQzosWbA&oh=00_AQXprV8bokhTB0GVuBXSWf-KWbvWr4_JWkyMveO67hJ5Tw&oe=6B1BD0EB",
@@ -25531,7 +25623,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1430-nl.jpg"
    },
    "source_key": "post:100045261260562_1738794874305871",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26549,7 +26641,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-07 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1738922707626421": {
    "fingerprint": "08a6e67577db8d5f4ca6",
