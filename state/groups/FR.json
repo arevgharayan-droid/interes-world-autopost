@@ -35,6 +35,7 @@
   "232a8feecfbdb980abc3": "2026-11-26T22:26:25+00:00",
   "23a3558891c82ebecbeb": "2026-12-02T23:36:54+00:00",
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
+  "253c5eb243503bc7ca93": "2026-12-06T23:03:55+00:00",
   "2677a3c2bff6843f6d65": "2026-11-25T09:44:38+00:00",
   "28167400c6c84a4cf8d8": "2026-11-25T22:46:12+00:00",
   "28c6bd63d693980458e8": "2026-12-01T12:47:15+00:00",
@@ -91,6 +92,7 @@
   "6de00f387405e984eb7e": "2026-11-29T17:55:59+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
   "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
+  "73956bce396ab5150431": "2026-12-06T23:03:55+00:00",
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
   "756a0f6679eb9adfe24d": "2026-12-03T20:59:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
@@ -105,6 +107,7 @@
   "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
   "7ea215a7a7bc1f55bc3a": "2026-12-05T11:39:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
+  "8227401b5af2f62e88e0": "2026-12-06T23:03:55+00:00",
   "849eef6b9643b051fdd7": "2026-11-27T22:16:32+00:00",
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
@@ -176,6 +179,7 @@
   "d45b14874bd6a0d83fad": "2026-12-03T00:04:56+00:00",
   "d569f66d8f4a5a2cc4e8": "2026-12-03T00:56:16+00:00",
   "d60f5285dddcce8577af": "2026-12-05T13:19:42+00:00",
+  "d64d1882afc191cbed00": "2026-12-06T23:03:55+00:00",
   "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
   "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
   "db32bd8d35f61176c57d": "2026-11-29T11:15:04+00:00",
@@ -41692,7 +41696,117 @@
   },
   "2026-12-07 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "جاء بابن عشيقته إلى بيتنا وقال لي إن ابنتي وأنا مجرد عبء، فلم يتوقع أن عقد زواجنا يخفي له مفاجأة",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1484,
+     "wp_media_id": 1481,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo llevó a casa al hijo de su amante y dijo que mi hija y yo éramos una carga, pero no sabía lo que firmó en nuestro acuerdo matrimonial",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1482,
+     "wp_media_id": 1481,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il a ramené son fils illégitime à la maison en traitant ma fille et moi de « fardeaux » – il ne savait pas ce que cachait notre contrat de mariage",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2210,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul a adus acasă copilul făcut cu amanta și mi-a spus că eu și fiica mea suntem doar o povară, dar nu știa ce semnase în urmă cu ani",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1483,
+     "wp_media_id": 1481,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939673577_1582689823882029_6217076176429255778_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=L-KeDmvf_x4Q7kNvwF4Fh98&_nc_oc=Adp58aUQZyaeafUppJ5-flhu2It0NniABjiG_ywt8T0hhEkdvw1ORHNcOg_YArSeync&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=PQNChqr1mN1--FsG8vwzSw&_nc_tpa=Q5bMBQLXaGE2X1-MzZKmOr5aCt80krDNhXIaCZ3IyO86FpSnW18k1AR8lEzxOEt_g5cLVqgJ5X5QWWuqcQ&oh=00_AQXNXB_XdJCp5sfJZi7tGU2SsLR4iah0lCIxhZkYAoFv0A&oe=6B1BA39F",
@@ -41704,7 +41818,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1430-fr.jpg"
    },
    "source_key": "post:100064230806326_1583017220515956",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -42656,7 +42770,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-07 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1604736138351581": {
    "fingerprint": "0eccef4783dee1812e93",
