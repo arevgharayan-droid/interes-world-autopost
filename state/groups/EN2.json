@@ -19845,7 +19845,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "994273113779575": {
+       "attempts": 1,
+       "last_attempt": "2026-12-07T02:58:15+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796640960,
+       "status": "sending"
+      }
+     },
      "title": "My Husband Came Home After 3 Years With Another Woman and Their Twins, Said \"Let's Get Divorced,\" Then Found the Fingerprint Scanner Wouldn't Let Him In",
      "warnings": [
       "длина текста FB 943 слов (исходник 1246, цель ±10%)"
