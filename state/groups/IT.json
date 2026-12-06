@@ -4543,7 +4543,7 @@
   "997772916762884_122114118662437662": "2026-12-05T16:00:29+00:00",
   "997772916762884_122114119478437662": "2026-12-05T18:12:51+00:00",
   "997772916762884_122114120630437662": "2026-12-05T20:35:32+00:00",
-  "997772916762884_122114125502437662": "2026-12-05T16:05:02+00:00"
+  "997772916762884_122114125502437662": "2026-12-06T08:28:51+00:00"
  },
  "slots": {
   "2026-11-22 15:00": {
@@ -35340,13 +35340,14 @@
       "1174674892385169": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122128097373301482_3820221241449443",
        "error": null,
        "last_attempt": "2026-12-05T20:13:57+04:00",
        "mode": "schedule",
        "photo_id": "122128097343301482",
        "post_id": "1174674892385169_122128097373301482",
        "publish_ts": 1796545380,
-       "status": "published"
+       "status": "done"
       },
       "1191480207389219": {
        "attempts": 1,
@@ -35406,13 +35407,14 @@
       },
       "997772916762884": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-05T20:04:59+04:00",
        "mode": "schedule",
        "photo_id": "122114125472437662",
        "post_id": "997772916762884_122114125502437662",
        "publish_ts": 1796545440,
-       "status": "scheduled"
+       "status": "published"
       }
      },
      "title": "Ho comprato di nascosto un biglietto sul volo di mia moglie per il nostro anniversario, ma l'annuncio del comandante mi ha lasciato senza fiato",
