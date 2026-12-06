@@ -5,6 +5,7 @@
   "003d0c92c8cd172497db": "2026-11-26T22:22:21+00:00",
   "004fda8b66fa2ddb8603": "2026-11-26T19:36:29+00:00",
   "0394fc451081a2e8bc47": "2026-11-26T09:50:40+00:00",
+  "0b3c30794eed0951f4da": "2026-12-06T22:57:51+00:00",
   "0bec25acc10d13089bde": "2026-12-01T17:38:54+00:00",
   "0d0e4ce6e9e2e9f4d5f0": "2026-11-30T17:33:03+00:00",
   "1464bc18943693590c28": "2026-11-27T22:16:01+00:00",
@@ -19827,7 +19828,74 @@
   },
   "2026-12-07 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Came Home After 3 Years With Another Woman and Their Twins, Said \"Let's Get Divorced,\" Then Found the Fingerprint Scanner Wouldn't Let Him In",
+     "warnings": [
+      "длина текста FB 943 слов (исходник 1246, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2195,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932738959_1739048047613887_5536835968107789561_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=n7IDVEHtRaIQ7kNvwHOeULP&_nc_oc=AdqkDWi_LQYspgPLK93RP_ybDV9kFekbjrjd34pHtGr2rumwYSx4yujCFiE_yg8HLX8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4aX5daQ0082aUoFGYOD-Fg&_nc_tpa=Q5bMBQJhvOwnRCUdq2em5lGbIQtXiadTMI0mIHt2OmgN7KNeHF5MlccwlPOd1TlI5nXkTcY0OB4ufIo7ww&oh=00_AQXo-1jeuyc0rMquM3Tm0r_D3dCf0sIDLpeJYUlyhNqMPQ&oe=6B1BA9F9",
@@ -19839,7 +19907,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1430-en2.jpg"
    },
    "source_key": "post:100045261260562_1739048094280549",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20443,7 +20511,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-07 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
