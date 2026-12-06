@@ -17,6 +17,7 @@
   "0f745b560df052299686": "2026-11-29T17:24:04+00:00",
   "11d28603369e02e784c2": "2026-11-30T17:33:43+00:00",
   "11d48d5c6191103c6aeb": "2026-12-01T12:46:58+00:00",
+  "1276ebc7007859b51391": "2026-12-06T23:01:43+00:00",
   "12d7a7fe84cd538435cf": "2026-11-24T12:29:28+00:00",
   "12f1cab6c337b73af88b": "2026-12-03T20:41:17+00:00",
   "1457fb73ae76ea6f800c": "2026-11-25T11:44:52+00:00",
@@ -195,8 +196,10 @@
   "f0707ec7125ad3b72565": "2026-12-05T13:25:49+00:00",
   "f0bd59b1a91b1c1553b3": "2026-12-05T13:39:54+00:00",
   "f0ca2d52305b88a9c2ce": "2026-11-24T09:25:10+00:00",
+  "f3be9fa04c41ea0e2f83": "2026-12-06T23:01:43+00:00",
   "f87bb94496a7ea05dd24": "2026-12-03T20:21:56+00:00",
-  "f8a2eae8ac45f2f2a6d0": "2026-12-05T13:59:41+00:00"
+  "f8a2eae8ac45f2f2a6d0": "2026-12-05T13:59:41+00:00",
+  "fa8bc896277fdfcd0b6c": "2026-12-06T23:01:43+00:00"
  },
  "outputs": {
   "1012250151981057_122133410271302250": "2026-11-23T08:35:59+00:00",
@@ -35318,7 +35321,88 @@
   },
   "2026-12-07 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ráno po svatbě mi tchyně hodila do obličeje uniformu pokojské. Netušili, kdo jim platí luxusní život",
+     "warnings": [
+      "длина текста FB 462 слов (исходник 614, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2206,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La mattina dopo le nozze mi lanciarono addosso una divisa da cameriera, ma non sapevano chi pagasse davvero la loro vita di lusso",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2204,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dzień po ślubie teща rzuciła mi w twarz strój pokojówki, a mąż się śmiał. Nie wiedzieli, kto naprawdę płaci za ich życie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2205,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932592969_1737836744401684_3399471856250160669_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=aPKqzHvTfrwQ7kNvwF5fk00&_nc_oc=AdroYORBo7Hsc0g05bILM0DxFPHiq7AHhcGwQDo9eYxRm6Dyv9PIOoixOJGjlOirz-k&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wWovRDcNozK_HOz9GbbwMg&_nc_tpa=Q5bMBQKGvAO7zfNaoRMr7BGtU7nWXUnLnj99d45ahru08a5QGjDBc9_tuTB-zX_XO-XlSTUfwTjisgruWg&oh=00_AQUApR_pBVlQBWg6O5YTBnjRFo5FSv7g7CLrwWmQXAapiA&oe=6B1BD5D6",
@@ -35330,7 +35414,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1430-it.jpg"
    },
    "source_key": "post:100045261260562_1737836787735013",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -35947,7 +36031,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-07 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1738837230968302": {
    "fingerprint": "77465267c351e1f37627",
