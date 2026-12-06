@@ -1,7 +1,7 @@
 ## Подключение Facebook
 
 ✅ Получены токены страниц: **174 из 174**
-Системные пользователи видят страниц — autopost6: 0, autopost5: 52, autopost2: 62, autopost3: 60, autopost4: 59
+Системные пользователи видят страниц — autopost6: 0 (токен пользователя 122102970447570254, разрешения: business_management, pages_read_engagement, pages_manage_metadata, pages_read_user_content, pages_manage_posts, pages_manage_engagement, public_profile), autopost5: 52, autopost2: 62, autopost3: 60, autopost4: 59
 Срок действия токенов страниц: бессрочно
 Разрешения: pages_show_list, business_management, pages_read_engagement, pages_read_user_content, pages_manage_posts, pages_manage_engagement, public_profile
 
