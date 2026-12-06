@@ -40772,7 +40772,18 @@
      "warnings": [
       "длина текста FB 828 слов (исходник 1223, цель ±10%)",
       "длина статьи 551 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1454,
+     "wp_media_id": 1451,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-1834-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -40792,7 +40803,18 @@
      "generated": true,
      "pages": {},
      "title": "Mi esposo compró dos pasajes a Canadá para irse con su amante de nueve años y esperaba que yo le guardara el departamento: \"Ve con ella\", le dije",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1452,
+     "wp_media_id": 1451,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-1834-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "FR": {
      "backend": "subscription",
@@ -40800,7 +40822,10 @@
      "generated": true,
      "pages": {},
      "title": "Mon mari a acheté deux billets pour le Canada, pour lui et sa maîtresse depuis neuf ans, et voulait que je garde l'appartement au chaud en attendant son retour",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2167,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -40824,7 +40849,18 @@
      "generated": true,
      "pages": {},
      "title": "Soțul meu a cumpărat bilete spre Canada pentru el și amanta de nouă ani, apoi a vrut să-i țin apartamentul „la păstrare”. Eu i-am spus doar: „Du-te cu ea!",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1453,
+     "wp_media_id": 1451,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261206-1834-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "RU": {
      "pages": {},
@@ -40839,6 +40875,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T18:34:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933878763_1737772041074821_8879769150654902328_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ShTIjt_EgSAQ7kNvwEuj4oY&_nc_oc=AdrYbRNdwZ44A9akfpcy3UsgOpgAX55T8LwfBJdC0UQXZ_rfboLFXauM_RxbvT_TKdQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=OSH9sTXpc5U0br69REbjVw&_nc_tpa=Q5bMBQKPfjvjre5RCrllAcOxXG2qM2AKazosTRPp7k0KpUwjuk8aB66otOPz0HHKBw6slLy9M0eKBiub_g&oh=00_AQX5QO-T--noU8GTuJ1JIpUAGSAi_GAgGTZR7Usz1Ap1yQ&oe=6B1B55F7",
@@ -40850,7 +40887,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-1834-fr.jpg"
    },
    "source_key": "post:100045261260562_1737772077741484",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -41496,7 +41533,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-06 18:34",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
