@@ -2848,7 +2848,7 @@
   "715935674934966_122205416300922316": "2026-12-05T15:56:26+00:00",
   "715935674934966_122205423422922316": "2026-12-05T18:09:57+00:00",
   "715935674934966_122205438740922316": "2026-12-05T20:26:22+00:00",
-  "715935674934966_122205476588922316": "2026-12-05T23:13:47+00:00"
+  "715935674934966_122205476588922316": "2026-12-06T08:36:01+00:00"
  },
  "slots": {
   "2026-11-22 15:00": {
@@ -25350,13 +25350,15 @@
       },
       "715935674934966": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122205476588922316_1465525818499328",
        "error": null,
        "last_attempt": "2026-12-06T03:13:43+04:00",
        "mode": "schedule",
        "photo_id": "122205476558922316",
        "post_id": "715935674934966_122205476588922316",
        "publish_ts": 1796545440,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Ik hoorde mijn man in de bank zeggen dat al ons geld weg moest, terwijl hij officieel op zakenreis zat",
@@ -25480,7 +25482,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261206-1200-nl.jpg"
    },
    "source_key": "post:61585117295331_122158207845170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
