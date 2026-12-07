@@ -47367,6 +47367,13 @@
        "publish_ts": 1796743800,
        "status": "scheduled"
       },
+      "1234716479729330": {
+       "attempts": 1,
+       "last_attempt": "2026-12-07T20:01:07+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796743800,
+       "status": "sending"
+      },
       "1236104599583009": {
        "attempts": 1,
        "error": null,
