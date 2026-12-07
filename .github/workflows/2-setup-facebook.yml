@@ -34,6 +34,7 @@ jobs:
           FB_USER_TOKEN_5: ${{ secrets.FB_USER_TOKEN_5 }}
           FB_USER_TOKEN_6: ${{ secrets.FB_USER_TOKEN_6 }}
           FB_USER_TOKEN_7: ${{ secrets.FB_USER_TOKEN_7 }}
+          FB_USER_TOKEN_8: ${{ secrets.FB_USER_TOKEN_8 }}
         run: python -m autopost setup-facebook
       - name: Сохранить
         if: always()
