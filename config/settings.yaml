@@ -36,8 +36,9 @@ fb_pacing_by_user:
   autopost: 45
   # С 03.12.2026: Facebook ограничивал autopost4 (FB 368) — не чаще одной записи в 3 минуты. Вечером 03.12
   # все его 52 страницы назначены новому autopost5 (он забирает их по user_priority), у autopost4 страниц нет.
-  # Медленный темп нужен, только если ему снова вернут страницы.
-  autopost4: 180
+  # 07.12.2026: autopost5 и с 30 страницами дважды за день получил FB 368 — его страницы снова у autopost4
+  # (он стоит перед autopost5 в user_priority, назначать ничего не нужно), темп как у новых.
+  autopost4: 25
   # 06.12.2026: Facebook дважды за день ставил autopost5 паузу на комментарии (FB 368) — не чаще раза в 30 с;
   # его страницы идут после остальных и не задерживают их
   autopost5: 30
@@ -150,7 +151,7 @@ facebook:
   # положен в _5); каждому новому — по 28 страниц от autopost2/3/5.
   # Если страница назначена нескольким, её берёт первый по этому списку: autopost5 забирает свои страницы,
   # не снимая их с прежнего пользователя.
-  user_priority: [autopost6, autopost7, autopost8, autopost5, autopost2, autopost3, autopost4]
+  user_priority: [autopost6, autopost7, autopost8, autopost4, autopost5, autopost2, autopost3]
   # чей токен в каком секрете: FB_USER_TOKEN, _2, _3, _4, _5, _6, _7
   user_labels: [autopost2, autopost3, autopost4, autopost5, autopost8, autopost6, autopost7]
   # Старый системный пользователь autopost отключён 16.11.2026: все страницы — у autopost2/3/4.
