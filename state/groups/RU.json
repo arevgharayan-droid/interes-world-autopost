@@ -9,6 +9,7 @@
   "07f9bfe61a5282a51065": "2026-11-24T12:29:27+00:00",
   "0a8a4ac1cc522c55bc9f": "2026-11-23T13:49:42+00:00",
   "0b0f9cdce6eed730a7b3": "2026-12-02T13:45:09+00:00",
+  "0b709550993b39e11a95": "2026-12-07T13:11:18+00:00",
   "0d0cd9bb54eea1f0f80c": "2026-12-03T19:25:20+00:00",
   "0dc0a7edeff0eecbbe33": "2026-12-05T13:24:01+00:00",
   "0e2e73caa3abd8781b88": "2026-11-24T12:29:27+00:00",
@@ -127,6 +128,7 @@
   "c708fd4971ca6460d7ea": "2026-12-06T22:59:18+00:00",
   "c83d38558a06b14f106c": "2026-12-06T23:04:15+00:00",
   "ca59ff6ae960ac558188": "2026-12-06T14:35:51+00:00",
+  "ca5aeac7d9b06cce5f07": "2026-12-07T13:11:18+00:00",
   "cc62d107f9981de642ba": "2026-12-07T12:46:54+00:00",
   "cf5d3bf34f83d3b78dea": "2026-11-28T11:41:42+00:00",
   "d115ac9fb3c556afac42": "2026-12-02T09:08:55+00:00",
@@ -35836,7 +35838,79 @@
   },
   "2026-12-08 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Учительница спросила, почему мой сын приносит из школы пустые контейнеры, а правда о его обеде разбила мне сердце",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1557,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Oğlumun Öğretmeni Neden Hep Boş Beslenme Çantasıyla Okula Geldiğini Sorunca Gerçeği Öğrenip Gözyaşlarımı Tutamadım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1558,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/925808782_1694500468720034_3160555409937831539_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VtpdQVa-uYUQ7kNvwF4vmkK&_nc_oc=AdroUaW3FJ8wTNDxoGsxZqZWpcm13dIAeYybsaJG4SH7hn_86cYeuISbYEqtFOb92uE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=usxXt4zN0xSDr0uYSkbx5w&_nc_tpa=Q5bMBQLiha0bfa6q89MNThtSROUbZWoxQy7K8D9wB_6wSua2vJIWEGJl2O7Vgvi0Kagp6HiaILKBj_nEWg&oh=00_AQW702adzPU86sw8qoz1-2G1MJguZiLwWiVEPZb0sV4e9A&oe=6B1C88FB",
@@ -35848,7 +35922,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1700-ru.jpg"
    },
    "source_key": "post:100044802900629_1694500545386693",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36277,7 +36351,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-08 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1475219943996700": {
    "fingerprint": "8dedce02f3415e702972",
