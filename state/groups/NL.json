@@ -56,6 +56,7 @@
   "36a77bf001d220dc5c5e": "2026-12-03T21:06:45+00:00",
   "38c747862b5987573e5e": "2026-11-25T11:44:43+00:00",
   "3ae14c0c9e1edf830d58": "2026-11-26T09:50:46+00:00",
+  "3b1c8e801176699d1910": "2026-12-07T12:53:39+00:00",
   "3ed371b5fc877fb55dee": "2026-12-06T23:11:45+00:00",
   "40278064d02aa67ea3ab": "2026-12-03T00:04:09+00:00",
   "41785a8156191c35fc95": "2026-11-28T17:29:21+00:00",
@@ -99,6 +100,7 @@
   "647fb91a19660a7dbe00": "2026-12-06T14:35:18+00:00",
   "67848c8e2913a3e4e0ce": "2026-12-06T22:53:49+00:00",
   "68bac6d51c4d49d0d196": "2026-12-06T23:05:20+00:00",
+  "6ac59c6ba70aabd0676e": "2026-12-07T12:53:39+00:00",
   "6bfd676504c6bc956d91": "2026-12-05T11:38:06+00:00",
   "6ccf422906658e0653ba": "2026-11-24T16:41:51+00:00",
   "6db09c87deebbc325a74": "2026-12-05T16:01:27+00:00",
@@ -169,6 +171,7 @@
   "cfd0e1acaf392f191a28": "2026-11-25T14:02:20+00:00",
   "d2c10790c87504109d74": "2026-12-03T20:28:20+00:00",
   "d62352d2ac6a9fd3421a": "2026-12-05T11:38:06+00:00",
+  "d78d755d3b93f6e4fb60": "2026-12-07T12:53:39+00:00",
   "d82ef848c76ca54adffe": "2026-12-05T12:11:27+00:00",
   "d92a624445550bb428cd": "2026-12-05T11:36:44+00:00",
   "dd884bcf88863a284a4f": "2026-11-26T16:24:15+00:00",
@@ -27423,7 +27426,94 @@
   },
   "2026-12-08 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine 72-jährige Mutter verliebte sich in einen jüngeren Mann, der jeden Sonntag vor dem Dessert verschwand – bis meine Tochter ihm folgte und weinend mit seiner Aktentasche zurückkam",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2294,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn 72-jarige moeder werd verliefd op een jongere man die elke zondag voor het toetje wegging, tot mijn dochter hem volgde en huilend terugkwam",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2293,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha mãe de 72 anos se apaixonou por um homem que sempre saía antes da sobremesa, até que minha filha o seguiu e voltou chorando com a pasta dele nos braços",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1545,
+     "wp_media_id": 1544,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/926158912_1694474698722611_351179464721476586_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LaJZIsXj2q0Q7kNvwFDUWQ1&_nc_oc=AdqXtXFRw3B9MGa4qfHMGFirSY1Do3qInW_JolmVihSiZnD7o0GFWuC5VWqlcKysJdM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=AhddoXUjBTAFlcCXOH_ExA&_nc_tpa=Q5bMBQLVEnqh_Itr473WxtTuSu015dC9YVbGtiSiwEWsSuwwk7MasJ_WYxgXrNpGx4Q58WT83r67T8EIlg&oh=00_AQUGBYf6cqOGfpgrjgkSkAnOrrBaaHXW99Cz4S4VCxfCoQ&oe=6B1C6859",
@@ -27435,7 +27525,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1430-nl.jpg"
    },
    "source_key": "post:100044802900629_1694474785389269",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27975,7 +28065,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-08 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1475219943996700": {
    "fingerprint": "8dedce02f3415e702972",
