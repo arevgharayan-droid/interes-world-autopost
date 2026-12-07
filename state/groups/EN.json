@@ -60,6 +60,7 @@
   "a82b548e4ce6a8c8694f": "2026-11-25T14:02:05+00:00",
   "afc81ed866e168da23d4": "2026-11-29T17:55:47+00:00",
   "b40bc288087c53e0b5bd": "2026-12-02T23:53:59+00:00",
+  "c188e16fcdb0e3ce3111": "2026-12-07T17:37:18+00:00",
   "d08fa78d06496d34cabd": "2026-11-25T11:44:19+00:00",
   "d2e6b687f65aba868de9": "2026-11-25T18:00:22+00:00",
   "d72128fee5e08158a9dc": "2026-11-26T13:38:01+00:00",
@@ -23336,7 +23337,74 @@
    }
   },
   "2026-12-08 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son Walked Into My New Villa Without Knocking and Announced I'd Be Living in the Guesthouse",
+     "warnings": [
+      "длина текста FB 1210 слов (исходник 1520, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2357,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939719745_1739239487594743_5978677449432013996_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GAMeIGFuOdMQ7kNvwGnzmXI&_nc_oc=Ado1FlDDTUE2P36L1a2lvk1zo-hoDll9bQNYErd3HWFWc9v662ldgB-2S8fvTmZ2ePs&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=2FH6mdm5wFTvCgjp5YTgWw&_nc_tpa=Q5bMBQL9glokdZDmeyIW-ZTELAI5QDx4CYn4V9Kd6AqTNjfP9JOdSz7YeQdNjkhGrWhAQF_0v5NTAqMAag&oh=00_AQU1ltXkNrCk1VS6jzJ9QBkgAZPA82IncRyRhkywVV0B_w&oe=6B1CB3B2",
@@ -23348,7 +23416,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1739503147568377",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23963,7 +24031,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740004254184933": {
    "fingerprint": "b71969bdbf4e397c35d4",
