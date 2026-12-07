@@ -28,6 +28,7 @@
   "147579ec35934753f6ac": "2026-12-05T11:37:52+00:00",
   "14dda820285a59534161": "2026-11-28T11:41:58+00:00",
   "1639d24b02fadac9299a": "2026-12-01T17:39:07+00:00",
+  "187a0ddda4cdbb0b2f1d": "2026-12-07T15:39:49+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
   "19dbd07cd1b178052eb8": "2026-12-03T20:59:11+00:00",
   "1aafdbd4a3c8717f481d": "2026-12-03T00:46:02+00:00",
@@ -54,6 +55,7 @@
   "30f4912b8bc54163056f": "2026-12-02T13:45:03+00:00",
   "335cc1e75a3baac08584": "2026-11-29T17:23:28+00:00",
   "33b6fe09ce466510a997": "2026-11-26T16:24:11+00:00",
+  "35bee31e9892adc1e0f8": "2026-12-07T15:39:49+00:00",
   "36d00f3b6cb2ff5b7aa3": "2026-11-26T13:38:36+00:00",
   "3a0bc5ba5c7d26edeb39": "2026-11-30T00:51:23+00:00",
   "3a41f959410d6b1fe9d0": "2026-11-26T16:24:11+00:00",
@@ -74,6 +76,7 @@
   "4b176edf0c65c6a1b813": "2026-12-05T13:19:42+00:00",
   "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
   "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
+  "4e39393600b67581eac0": "2026-12-07T15:39:49+00:00",
   "4ef96f8915ce5d0073d3": "2026-12-03T21:28:29+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
   "51a0ba3024a97f007b2c": "2026-12-07T00:11:11+00:00",
@@ -120,6 +123,7 @@
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "8227401b5af2f62e88e0": "2026-12-06T23:03:55+00:00",
   "82c329236f068df35df5": "2026-12-06T23:31:29+00:00",
+  "83cea6ce8e2f4d197c38": "2026-12-07T15:39:49+00:00",
   "849eef6b9643b051fdd7": "2026-11-27T22:16:32+00:00",
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
@@ -47156,7 +47160,121 @@
   },
   "2026-12-08 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "اتهم زوجُ أمي ابنتي المراهقة بسرقة 400 دولار أمام الجميع، وبعد سبعة صباحات من الجلوس في الكشك الأمامي دخل رجل يعرف أين ذهب المال فعلًا",
+     "warnings": [
+      "длина текста FB 576 слов (исходник 743, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1577,
+     "wp_media_id": 1574,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padrastro despidió a mi hija de 16 años y dijo que era una ladrona, hasta que un camionero entró por la puerta y señaló la caja registradora",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1575,
+     "wp_media_id": 1574,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon beau-père a accusé ma fille de 16 ans d'avoir volé 400 dollars, jusqu'au jour où un routier a pointé la caisse du doigt",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2342,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tatăl meu vitreg a dat-o afară pe fiica mea de 16 ani și a spus în tot orașul că a furat 400 de dolari, dar într-o dimineață un șofer a intrat pe ușă și a întrebat unde au ajuns banii",
+     "warnings": [
+      "длина статьи 1043 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1576,
+     "wp_media_id": 1574,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/929379149_1694473585389389_47134029315186679_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Bthop-D1lWUQ7kNvwHdLA3S&_nc_oc=AdrTiQ_YuW-PtAs8uwjs5tyISIJUNG-AALJtcgZDfn6W03DkBR40qmWTeLuC4X_EjPA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=A4r5OC8QRVhIaeA6CpmEYw&_nc_tpa=Q5bMBQL7yXW06VGuffS434lE_GLYVaf91gxwuZ0YWk0XvAUpPpnGNvwg4u4Ikbzu5IaCOdWJrTBl_w3Bvg&oh=00_AQXq0FiKOw3tMyZI3UW_NLue9xwh3Sf8qb0SSzkmsZTLYQ&oe=6B1CB6E9",
@@ -47168,7 +47286,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1930-fr.jpg"
    },
    "source_key": "post:100044802900629_1694473645389383",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47541,7 +47659,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-08 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1561429625375731": {
    "error": "заменена другой историей по вашей просьбе",
