@@ -29,6 +29,7 @@
   "45d0bcb637fb381be04a": "2026-12-03T20:29:51+00:00",
   "4a2028f7a48d4b82b725": "2026-11-25T09:44:10+00:00",
   "513f46b239d690288ca1": "2026-12-06T16:38:38+00:00",
+  "51407521b233ac33eba5": "2026-12-07T13:06:16+00:00",
   "559675d48c80ceea11a7": "2026-12-03T00:03:50+00:00",
   "55a56a634731682359f8": "2026-12-01T12:46:47+00:00",
   "5de590f0d938021f460d": "2026-11-29T23:49:21+00:00",
@@ -23042,7 +23043,72 @@
   },
   "2026-12-08 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Threw Me Out With a Suitcase and $15,000, Never Knowing the House Wasn't His to Keep",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2311,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/916913736_1694390445397703_7154123216669847439_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=s-uPz6MSt2gQ7kNvwGvKO2b&_nc_oc=AdrKLk4_0tJNpLt3VYxVqE0Ouf5G1FFZUzt2fVesVxoYEjAGOruyabiUR-wFE69mu48&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=olv2k_EqVx-P9TTYfwR9Sw&_nc_tpa=Q5bMBQJkFUiXAgzQXru3Tzq1hL0qEOT_tQjae3lO6xkI0BK6fCuWvedKfWE7zOo6HwjFU4USQjsV1njhCw&oh=00_AQVmxVKnFdTOVOeCTxroZmEoaCbCGtxXqnQBon4ycWT7fw&oe=6B1C81FB",
@@ -23054,7 +23120,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1700-en.jpg"
    },
    "source_key": "post:100044802900629_1696348295201918",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23462,7 +23528,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-08 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1265458214972875": {
    "fingerprint": "4446b48f10bd4217b706",
