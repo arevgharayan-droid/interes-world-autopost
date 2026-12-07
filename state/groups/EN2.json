@@ -25,6 +25,7 @@
   "4f6821fb3fd986a7eb96": "2026-12-05T11:46:40+00:00",
   "52c928b71eb9c5a030a6": "2026-11-24T12:28:56+00:00",
   "53b5a94573008025aba4": "2026-11-28T17:29:15+00:00",
+  "57d00c88e5fd3ffd35b0": "2026-12-07T12:49:10+00:00",
   "5cafa2fa9f43e7911067": "2026-11-27T21:18:58+00:00",
   "600acd9630a6b7c56bbb": "2026-12-01T12:47:07+00:00",
   "68330c057c219f011714": "2026-12-03T20:39:12+00:00",
@@ -21187,7 +21188,74 @@
   },
   "2026-12-08 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Adopted a Little Boy With Down Syndrome After Every Other Family Turned Him Away, but One Year Later a Lawyer Knocked on My Door With a Secret I Never Saw Coming",
+     "warnings": [
+      "длина текста FB 399 слов (исходник 496, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2289,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935080076_1488833736684297_8870562740407797841_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JRX4a9Sf5V0Q7kNvwHARpAG&_nc_oc=AdqzQ3zuBqKEdq4x6khvsbzk8Cr_gELJIUg3skXXzqe8eOg-zeEtkQ-bUEMG0M2OZW8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=_S3_U91RPpVwQjejklUGKQ&_nc_tpa=Q5bMBQI3KHhA2VMFI_fjP0qtN62IQnB7eYvRBNgRuPEL0Awe4IlH1_vkZqT6N45Z8htNG1D2no1OvFU47A&oh=00_AQVUfnEiVHUL-TX2wVVqRsCcIWE2rDbPoVUx5dt_Q6U0Eg&oe=6B1C982D",
@@ -21199,7 +21267,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1430-en2.jpg"
    },
    "source_key": "post:100066730531753_1489143319986672",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22036,7 +22104,7 @@
    "origin": "manual",
    "page_id": "100066730531753",
    "slot": "2026-12-08 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1311182747809261": {
    "fingerprint": "9811386dfa06e4527b06",
