@@ -105,6 +105,7 @@
   "a0787c1201ff955673e3": "2026-11-29T17:23:54+00:00",
   "a10a163b5d2102889326": "2026-12-06T23:14:27+00:00",
   "a65d89e157c26beb657d": "2026-11-26T22:37:54+00:00",
+  "a8f11d9bd55f0deaf710": "2026-12-07T19:39:53+00:00",
   "ad57c310e59de94c3f92": "2026-11-30T19:29:54+00:00",
   "af5ee0425deab202345d": "2026-11-30T00:23:53+00:00",
   "b1680cdec1912d8e7c7c": "2026-11-30T23:44:53+00:00",
@@ -138,6 +139,7 @@
   "d74c58ed258a64ce5859": "2026-11-30T00:23:53+00:00",
   "d873c2776e9b431af038": "2026-11-29T23:49:34+00:00",
   "d9bb405307faa89af7df": "2026-12-03T21:15:09+00:00",
+  "dc25aae16edfc5000b4a": "2026-12-07T19:39:53+00:00",
   "dc7ade0112c74ef59dc0": "2026-12-01T17:39:22+00:00",
   "e26b5141912c04614a1c": "2026-11-25T18:00:40+00:00",
   "e777e1ad0183d7b61f9b": "2026-11-24T09:25:07+00:00",
@@ -36096,7 +36098,81 @@
   },
   "2026-12-08 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Жених умолял меня не вставать при знакомстве с его родителями из-за моих 196 см, но к концу ужина я сделала то, что они запомнят навсегда",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1598,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nişanlım Ailesiyle Tanışırken 1,95 Boyundaki Beni Oturmaya Zorladı, Ama Yemeğin Sonunda Ayağa Kalkınca Herkes Sustu",
+     "warnings": [
+      "длина текста FB 329 слов (исходник 449, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1599,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939706261_1736129154572443_2684714638263530913_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0hLX8c_6Zc0Q7kNvwEsAkWm&_nc_oc=AdofOauvE-DxGRzN4ysmiBXgXAkqXhAGBXt_l8IuiyS6YweoZVNx-emdfnWsNE5zwS4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=AlnLKuRKkopJjzd10jbKgg&_nc_tpa=Q5bMBQLrfx4D2yjIDJM0WtM-jO90qwRnj9kv54sZDWYhFfkENYgVzJFX1I7KtwqRRwYvxns1-IIwk0fXRA&oh=00_AQUtKVzqwIfC1YIG85FrEikxZ-EFBQPHpBHBv-3w5tm3Ag&oe=6B1CDAC6",
@@ -36108,7 +36184,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2330-ru.jpg"
    },
    "source_key": "post:100045261260562_1736150314570327",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36856,7 +36932,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1737675991084426": {
    "fingerprint": "473d71107ebe2b1c75f1",
