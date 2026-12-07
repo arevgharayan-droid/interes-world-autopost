@@ -15,6 +15,7 @@
   "245df4e1f2b054d10e57": "2026-12-02T23:44:00+00:00",
   "27dd65572418038bd73e": "2026-11-27T18:37:44+00:00",
   "2896c011ce05150a34b8": "2026-12-06T23:08:19+00:00",
+  "2a3a6a6949268f3e0d12": "2026-12-07T12:46:34+00:00",
   "2a8601ebfdafb76ab3e8": "2026-11-26T19:36:39+00:00",
   "2afc97e2b8e5d895eb5a": "2026-12-05T12:16:13+00:00",
   "38055818501158ba6f80": "2026-11-29T11:14:38+00:00",
@@ -22463,7 +22464,72 @@
    }
   },
   "2026-12-08 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A 12-Year-Old Built a Ramp So His Wheelchair-Using Neighbor Could Play Outside, Then a Woman Smashed It, and the Next Morning Three Black SUVs Pulled Up",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2281,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hwTg718DFLkQ7kNvwES0aCz&_nc_oc=AdrFEdy9BKAWCshQwLs_IP5VeSQcOs-Sx1t3jkQFLk-GKHRTd6Rb239nsEZGn47KTXI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=iION_YO88zUfYQqPMbBlHQ&_nc_tpa=Q5bMBQJMFpyGxyqdfFWIfehSxbR8-951_vDnkOAxVNxyGXR2yAwWfLvvqC2BsqYkjk9Y74VyXO8FYjARcQ&oh=00_AQVBq57l58vrD-1tYwwmTA36y3hPmsfXcR6hBbfLNPv-MA&oe=6B1C7AFF",
@@ -22475,7 +22541,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1740004254184933",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23100,7 +23166,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
