@@ -98,6 +98,7 @@
   "9523321af3dc29439788": "2026-12-03T20:01:41+00:00",
   "96a186a8c3e24bca49c3": "2026-11-28T13:39:19+00:00",
   "978dfc8ab0f3b82fa2fd": "2026-12-05T23:13:01+00:00",
+  "97a9126c6418b42a7b26": "2026-12-07T17:37:40+00:00",
   "98a1e64a21d55c08a5c3": "2026-11-25T09:44:23+00:00",
   "98f2b66ca43852fa1305": "2026-11-24T12:29:27+00:00",
   "9b5897d60cb5df8fd4c3": "2026-11-24T09:25:07+00:00",
@@ -129,6 +130,7 @@
   "cc62d107f9981de642ba": "2026-12-07T12:46:54+00:00",
   "cf5d3bf34f83d3b78dea": "2026-11-28T11:41:42+00:00",
   "d115ac9fb3c556afac42": "2026-12-02T09:08:55+00:00",
+  "d1bb0474356ccc949321": "2026-12-07T17:37:40+00:00",
   "d2c89b780f9ffb2ef22c": "2026-12-05T11:38:11+00:00",
   "d3b265356ed39c6b6179": "2026-11-25T09:44:23+00:00",
   "d48c2dbbcfc95e0d96d6": "2026-11-29T17:23:54+00:00",
@@ -36116,7 +36118,83 @@
    }
   },
   "2026-12-08 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Мой сын умер через два дня после рождения, но 18 лет спустя я отдала почку подростку, как две капли воды похожему на него",
+     "warnings": [
+      "длина текста FB 335 слов (исходник 419, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1587,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "18 Yıl Önce Kaybettiğimi Sandığım Oğlumun Yaşındaki Bir Gence Böbreğimi Verdim, Sonra Kapım Çaldı",
+     "warnings": [
+      "длина текста FB 285 слов (исходник 419, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1588,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932592973_1738970987621593_7815333831362337242_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hThfdKXfa6cQ7kNvwHEnSZR&_nc_oc=Ado0Y2qFjyWUifGTRfDJ1NBWYS1CCqQEUFV34TMRMjWWjQWd5o9zhTE0ByMbxsAS7SM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pdeBbnc57FkteRhKwB8kUQ&_nc_tpa=Q5bMBQJpTy02QcL6tu0QZSp4bN39LwXTmm7PRnJdESVQGqQqI9Ho0W8-70UaUVJSMCMEAx8oRoNctLFgeQ&oh=00_AQVYkoe1xcUnpirrbH_Co89Uk2ce5FCdmmP-ggM_3sp0Ag&oe=6B1CC864",
@@ -36128,7 +36206,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1738971054288253",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36897,7 +36975,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739643370887688": {
    "fingerprint": "c71a230248193d21e618",
