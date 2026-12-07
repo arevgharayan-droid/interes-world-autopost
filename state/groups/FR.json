@@ -41488,7 +41488,7 @@
        "photo_id": "122129909199317111",
        "post_id": "1085853177948572_122129909229317111",
        "publish_ts": 1796631360,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1145996375255489": {
        "attempts": 1,
@@ -41581,7 +41581,7 @@
        "photo_id": "122127512787298778",
        "post_id": "1091526457386175_122127512817298778",
        "publish_ts": 1796630520,
-       "status": "published"
+       "status": "failed_final"
       },
       "1140011449205671": {
        "attempts": 1,
@@ -41615,7 +41615,7 @@
        "photo_id": "122134814535419127",
        "post_id": "1164564340084301_122134814571419127",
        "publish_ts": 1796630760,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1167098496495843": {
        "attempts": 1,
@@ -41793,7 +41793,7 @@
        "photo_id": "122132028147440882",
        "post_id": "1274568742402473_122132028177440882",
        "publish_ts": 1796631480,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1277107925482426": {
        "attempts": 1,
@@ -42141,7 +42141,7 @@
        "photo_id": "122142818115316765",
        "post_id": "1150924154761110_122142818145316765",
        "publish_ts": 1796631060,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "M-am angajat în secret Moș Crăciun la mall ca să-i cumpăr fetiței mele cadoul visat, dar când s-a urcat în poala mea și mi-a șoptit dorința, mi s-a făcut sânge gheață",
@@ -42184,7 +42184,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1737799844405374",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -42912,7 +42912,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-1430-fr.jpg"
    },
    "source_key": "post:100064230806326_1583017220515956",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",

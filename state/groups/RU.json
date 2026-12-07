@@ -32076,7 +32076,7 @@
        "photo_id": "122138107203311273",
        "post_id": "1117846738074068_122138107233311273",
        "publish_ts": 1796631540,
-       "status": "published"
+       "status": "failed_final"
       },
       "1118090254718709": {
        "attempts": 1,
@@ -32086,7 +32086,7 @@
        "photo_id": "122104229090556634",
        "post_id": "1118090254718709_122104229120556634",
        "publish_ts": 1796631780,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1125468037313193": {
        "attempts": 1,
@@ -32132,7 +32132,7 @@
        "photo_id": "122131929441300293",
        "post_id": "1146158698570676_122131929471300293",
        "publish_ts": 1796632080,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1167733113080371": {
        "attempts": 1,
@@ -32154,7 +32154,7 @@
        "photo_id": "122138279942733774",
        "post_id": "988042774402200_122138279972733774",
        "publish_ts": 1796631780,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "В свой последний рейс капитан услышал по громкой связи слова лучшей подруги, а когда в дверях появился последний пассажир, он замер",
@@ -32179,7 +32179,7 @@
        "photo_id": "122126686857304633",
        "post_id": "1083701291497481_122126686887304633",
        "publish_ts": 1796631900,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1129620776897151": {
        "attempts": 1,
@@ -32225,7 +32225,7 @@
        "photo_id": "122125728453305562",
        "post_id": "1180583925128715_122125728483305562",
        "publish_ts": 1796630460,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1205654249300186": {
        "attempts": 1,
@@ -32235,7 +32235,7 @@
        "photo_id": "122149862829384851",
        "post_id": "1205654249300186_122149862859384851",
        "publish_ts": 1796631060,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Emekliliğimin Son Uçuşunda En Yakın Arkadaşım Anons Yaptı, Kapıdan Giren Son Yolcuyu Görünce Olduğum Yerde Donup Kaldım",
@@ -32265,7 +32265,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1200-ru.jpg"
    },
    "source_key": "post:61559846438723_122238106238328214",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32775,7 +32775,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1430-ru.jpg"
    },
    "source_key": "post:61576792898556_122133472508893096",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
