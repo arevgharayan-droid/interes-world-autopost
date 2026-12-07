@@ -63,6 +63,7 @@
   "d3b8c3a1c89ad0328e09": "2026-11-26T22:13:08+00:00",
   "dd57465ad19a9adf6f8d": "2026-11-28T19:38:47+00:00",
   "df40a41118945d1bb1cb": "2026-11-25T19:59:49+00:00",
+  "e22d0f98eeee91f2d49c": "2026-12-07T12:46:30+00:00",
   "e23f50de07167f989fc7": "2026-12-06T23:05:23+00:00",
   "e835f619857b92e97889": "2026-12-06T22:53:51+00:00",
   "efbb2828e8408cc8e694": "2026-12-02T13:44:38+00:00",
@@ -21014,7 +21015,72 @@
    }
   },
   "2026-12-08 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Abandoned Me While I Was Pregnant With Twins, but 27 Years Later Our Sons Handed Him an Envelope at the Airport That Wiped the Smile Off His Face",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2280,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938418344_1471672015093666_4696280869729414664_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Cpk5024pkgUQ7kNvwHx53BF&_nc_oc=AdohCa27MpW4TwO7m8ANcdATonKm91uNdCm_IV1GM3qhXxZ2jQ9NuvT974N6H6A8dpQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=k1QI25_J5Qb90Pg1ct-XQg&_nc_tpa=Q5bMBQIHTIak4X6aO4DJZ8po57N4PhEGyvrho588JfzoUF0yaxnEQ8u-mgxtwJFl19Sts7VEkjbJKcuhAA&oh=00_AQV7aTV_xNnk3QadEjDBn-CwAl-Ptw38juPKSdft4VAtWQ&oe=6B1C86F5",
@@ -21026,7 +21092,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1200-en2.jpg"
    },
    "source_key": "post:100067526447776_1474638814796986",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21940,7 +22006,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-08 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070118924538_1411872534493364": {
    "fingerprint": "31280654571f034aabd3",
