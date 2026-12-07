@@ -27206,7 +27206,10 @@
      "generated": true,
      "pages": {},
      "title": "Mein Sohn gratulierte mir nicht zur neuen Villa – er bestimmte, dass ich ins Gästehaus ziehen soll",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2287,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -27245,7 +27248,18 @@
      "generated": true,
      "pages": {},
      "title": "Meu filho entrou na minha nova villa sem bater e já decidiu que ela seria dele, mas eu tinha uma resposta pronta",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1540,
+     "wp_media_id": 1539,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -27264,6 +27278,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-08T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939719745_1739239487594743_5978677449432013996_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GAMeIGFuOdMQ7kNvwHjCiRQ&_nc_oc=AdqJa2xgwyo2dluyeu_MTFcvR28FkQ2QvPdOHIp1eWrcPGEBkhrzAcS9EJWkf4yThmM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SBgQcLxY6sUgFcO3OyzD9A&_nc_tpa=Q5bMBQLE9ScN5wtgrKT6rhUTii-TT2GYTxrvD0Wef0_G5mQ8N4pD8tX8TT7R9dj67N3SCqZGyXA1YN9_Jw&oh=00_AQX4nErtP2fWVygic0P4OlteZ2P_k3R0mQd6EoQfmgxE8A&oe=6B1C7B72",
@@ -27275,7 +27290,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1200-nl.jpg"
    },
    "source_key": "post:100045261260562_1739503147568377",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -28355,7 +28370,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
