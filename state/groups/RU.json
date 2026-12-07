@@ -34,6 +34,7 @@
   "2baed9498b8edde8dcc5": "2026-12-06T22:53:55+00:00",
   "2c9ccbfd86e3d81d0124": "2026-12-03T00:16:04+00:00",
   "2d579748cf6d06dfa790": "2026-11-26T22:22:32+00:00",
+  "2f0907f6213e3a532119": "2026-12-07T15:40:02+00:00",
   "2f8be1924d57710eb51d": "2026-11-24T16:42:26+00:00",
   "2fc0cf92bb26a3f3b3a1": "2026-12-05T13:38:15+00:00",
   "35e1af845fc34530458d": "2026-11-26T09:51:32+00:00",
@@ -146,6 +147,7 @@
   "f9a41304668fd24ea416": "2026-11-28T17:29:28+00:00",
   "fa92b93aa379472a4605": "2026-11-30T00:07:00+00:00",
   "fb32f06db2ef23695b9f": "2026-12-03T20:01:41+00:00",
+  "fbb0a8c872a207664c1c": "2026-12-07T15:40:02+00:00",
   "fbf35e45f717f66de3f1": "2026-11-30T00:07:00+00:00",
   "fce71eb87e3059b51d18": "2026-11-24T16:42:26+00:00",
   "fd001cca1ab813e243a7": "2026-11-24T16:42:26+00:00",
@@ -35718,7 +35720,84 @@
   },
   "2026-12-08 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "В три часа ночи дочка сказала, что папа копает под клёном, а мой муж спал рядом со мной",
+     "warnings": [
+      "длина текста FB 1854 слов (исходник 2223, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1578,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gece 3'te Kızım \"Babam Bahçede Çukur Kazıyor\" Dedi, Oysa Kocam Yanımda Uyuyordu",
+     "warnings": [
+      "длина текста FB 1545 слов (исходник 2223, цель ±10%)",
+      "длина статьи 546 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1579,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939605176_1739642660887759_6902950211571021319_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lJVf77I70I4Q7kNvwFwrXGm&_nc_oc=AdrkZ1gW07w-IzT_YRbPoOBSRpZPJSUG0KxvtzX8MHpBw_eoug6Pb1_cTE0XpfW6G6Q&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=EGqEOvvLoRUxuZ-csN2HwA&_nc_tpa=Q5bMBQJNLbQPnM496CJezsf__Qi5v03UHy2c0ejrKR02b4kAXAOiOF80MK_uoJxMVIN5ehauDrkCgbwvFw&oh=00_AQUBlRaqz6n5uSm_r6agpu8WhvBu2nxnJhOsvkQrH4YhQA&oe=6B1CA18A",
@@ -35730,7 +35809,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1739643370887688",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36498,7 +36577,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
