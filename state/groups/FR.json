@@ -41,6 +41,7 @@
   "23a3558891c82ebecbeb": "2026-12-02T23:36:54+00:00",
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
   "253c5eb243503bc7ca93": "2026-12-06T23:03:55+00:00",
+  "2593f0f50e8374e77932": "2026-12-07T13:47:10+00:00",
   "25c6f2be200627c84a0f": "2026-12-07T12:57:06+00:00",
   "2677a3c2bff6843f6d65": "2026-11-25T09:44:38+00:00",
   "27c24fb9309a5ea2783a": "2026-12-07T12:46:56+00:00",
@@ -137,6 +138,7 @@
   "93991687ea18f0830ce9": "2026-12-03T21:16:15+00:00",
   "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
   "961e591ad2831b79f775": "2026-12-05T14:01:21+00:00",
+  "9628aab6bff04876a998": "2026-12-07T13:47:10+00:00",
   "9696106a5e96dda0d801": "2026-12-05T14:01:21+00:00",
   "98a84209747373400c32": "2026-11-29T17:23:28+00:00",
   "98c70d4dfe9f76db6ed8": "2026-11-26T16:24:11+00:00",
@@ -178,6 +180,7 @@
   "b4ab33bdde980ba4e56b": "2026-12-02T13:19:43+00:00",
   "b6303843dd2d66678877": "2026-11-30T00:51:23+00:00",
   "b6cad00cfa1dd0c91a6f": "2026-11-26T09:51:07+00:00",
+  "b8baf172e8febf1df7db": "2026-12-07T13:47:10+00:00",
   "ba6fa35bde1b8e45c689": "2026-12-06T14:35:35+00:00",
   "bc675e48e89709144c43": "2026-11-24T16:42:05+00:00",
   "bc72e0d70e14d1abbab2": "2026-12-03T20:01:41+00:00",
@@ -245,6 +248,7 @@
   "f1eac39b188c6beb54d1": "2026-11-27T18:38:11+00:00",
   "f2325858dc8c0e165c95": "2026-11-28T19:39:09+00:00",
   "f3bb02179a1bdf9ded98": "2026-12-05T13:48:12+00:00",
+  "f4c36302c13bf0ab489f": "2026-12-07T13:47:10+00:00",
   "f6609e092d39cfe5e936": "2026-11-25T22:46:12+00:00",
   "f6613f8e3803ad2a9c50": "2026-12-06T23:31:29+00:00",
   "f6c7a5113b435cedfbf7": "2026-12-05T11:39:04+00:00",
@@ -46488,7 +46492,122 @@
   },
   "2026-12-08 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بكيتُ في المطار وأنا أودّع زوجي المسافر إلى زيورخ، لكن دموعي كانت تخفي سراً لم يتخيله أحد",
+     "warnings": [
+      "длина текста FB 347 слов (исходник 470, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1564,
+     "wp_media_id": 1561,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Lloré en el aeropuerto al despedir a mi esposo, pero mis lágrimas ocultaban un secreto que él jamás imaginó",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1562,
+     "wp_media_id": 1561,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a pleuré dans les bras de son mari à l'aéroport, mais trois jours plus tôt, elle avait découvert son terrible secret",
+     "warnings": [
+      "длина текста FB 565 слов (исходник 470, цель ±10%)",
+      "длина статьи 972 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2321,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am plâns în brațele soțului la aeroport, dar lacrimile mele ascundeau un secret pe care el nu știa că îl aflasem",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1563,
+     "wp_media_id": 1561,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933424794_122133275726893096_1070367115472942572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DW9MNOtcB4wQ7kNvwEVEEjm&_nc_oc=AdrbozUIuKiqjl2Mq9EH8Jb--RTPY_puDGvOOeRTtNxAStkZ-4KfUtILGDmDoqllXHM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=zIEkRZBLxkeJvK_JSKhbtQ&_nc_tpa=Q5bMBQILxn-foocJJshVAPR6c6fmZZe_FVVYv_aBXZmvfFJ9UOmCqhqMl4tBrruAHZd2mGw3723OpAim8g&oh=00_AQXbGCoeCsOo8N5P8PYOpZoT0P4LTajSbquSs0p31w8lbw&oe=6B1C9A81",
@@ -46500,7 +46619,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1700-fr.jpg"
    },
    "source_key": "post:61576792898556_122133275816893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47956,7 +48075,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-08 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122154544653043653": {
    "fingerprint": "d459a6731048e3d6c172",
