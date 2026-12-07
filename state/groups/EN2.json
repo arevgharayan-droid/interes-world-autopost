@@ -29,6 +29,7 @@
   "57d00c88e5fd3ffd35b0": "2026-12-07T12:49:10+00:00",
   "5cafa2fa9f43e7911067": "2026-11-27T21:18:58+00:00",
   "600acd9630a6b7c56bbb": "2026-12-01T12:47:07+00:00",
+  "624530d4023ff7acf9ee": "2026-12-07T19:39:25+00:00",
   "68330c057c219f011714": "2026-12-03T20:39:12+00:00",
   "6dd8b62e4caf1f14abce": "2026-11-29T23:57:26+00:00",
   "7166e5b0a6ebd9a32ff9": "2026-11-29T17:55:47+00:00",
@@ -22066,7 +22067,72 @@
   },
   "2026-12-08 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Left My Son Home Alone for Three Hours and Found Him Cutting the Same Page From 66 Identical Magazines",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2369,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939604866_1737457344439624_4720345055418255425_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jcdG1eHobloQ7kNvwG8gt0X&_nc_oc=Adqan1qT5Wue1RwsQMo2pFJ3YD3U7ZZdgmMtcYrdST-ig4f1YBx8jJ0FCTIHRge3098&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8ML73_wkUc-WNvKkanwm-g&_nc_tpa=Q5bMBQJUlnMiK-f3IPCRgGng5-K8UL6dIwu5NEcKu_u-bo5TcmaV9q37Fp_ncFfBe6xHo5E4aabVIeJmPQ&oh=00_AQWgx2OrZy_tiAJbDWUnwbHXja1jwZcDeiOpDAVzMaLUQg&oe=6B1CD1A3",
@@ -22078,7 +22144,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2330-en2.jpg"
    },
    "source_key": "post:100045261260562_1737457424439616",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22665,7 +22731,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1738322231019802": {
    "fingerprint": "b7874243dd90f2d37067",
