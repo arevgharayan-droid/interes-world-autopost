@@ -71,6 +71,7 @@
   "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
   "4ef96f8915ce5d0073d3": "2026-12-03T21:28:29+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
+  "51a0ba3024a97f007b2c": "2026-12-07T00:11:11+00:00",
   "52c8fa65eeef8fa3be64": "2026-12-03T00:46:02+00:00",
   "54ebd57090e9aebf72d3": "2026-12-03T21:28:29+00:00",
   "5740380fa27f0d6e50e5": "2026-12-03T20:01:41+00:00",
@@ -42797,9 +42798,21 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов; язык (FB) похож на NL, а нужен ES; язык (статья) похож на FR, а нужен ES",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una semana antes de su boda, la prometida de mi exmarido me exigió renunciar a mis $60,000 al mes. Sonreí, firmé y les deseé una boda maravillosa",
+     "warnings": [],
+     "wp_media_id": 1497,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "FR": {
      "backend": "subscription",
