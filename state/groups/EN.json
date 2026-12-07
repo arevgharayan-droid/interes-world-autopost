@@ -21031,10 +21031,12 @@
        "error": "комментарий (Facebook ограничил частоту — пауза 240 мин): FB 368/1390008: Մենք սահմանափակում ենք սահմանված ժամկետում Ձեր կողմից գրառումներ, մեկնաբանություններ և այլ քայլեր կատարելու հաճախականությունը՝ համայնքին սպամից պաշտպանելուն աջակցելու նպատակով։ Կարող եք ավելի ուշ կրկին փորձել։ Իմանալ ավելին",
        "last_attempt": "2026-12-07T03:42:17+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "1174317878864773",
        "post_id": "117220714573166_1174317918864769",
+       "prev_status": "published",
        "publish_ts": 1796648820,
-       "status": "published"
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -21328,10 +21330,12 @@
        "error": null,
        "last_attempt": "2026-12-07T03:48:38+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "1174321592197735",
        "post_id": "117220714573166_1174321615531066",
+       "prev_status": "scheduled",
        "publish_ts": 1796658840,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -21627,10 +21631,12 @@
        "error": null,
        "last_attempt": "2026-12-07T03:53:17+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "1174324692197425",
        "post_id": "117220714573166_1174324718864089",
+       "prev_status": "scheduled",
        "publish_ts": 1796664900,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -21909,10 +21915,12 @@
        "error": null,
        "last_attempt": "2026-12-07T03:58:55+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "1174328772197017",
        "post_id": "117220714573166_1174328802197014",
+       "prev_status": "scheduled",
        "publish_ts": 1796674860,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -21989,10 +21997,12 @@
        "error": null,
        "last_attempt": "2026-12-07T03:20:51+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "122217951536909607",
        "post_id": "621364207735841_122217951566909607",
+       "prev_status": "scheduled",
        "publish_ts": 1796673840,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "708817825659143": {
        "attempts": 1,
@@ -22163,7 +22173,9 @@
       },
       "117220714573166": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -22240,10 +22252,12 @@
        "error": null,
        "last_attempt": "2026-12-07T16:49:21+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "122218069778909607",
        "post_id": "621364207735841_122218069808909607",
+       "prev_status": "scheduled",
        "publish_ts": 1796717640,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "708817825659143": {
        "attempts": 1,
@@ -22415,7 +22429,9 @@
       },
       "117220714573166": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -22492,10 +22508,12 @@
        "error": null,
        "last_attempt": "2026-12-07T16:54:40+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "122218071020909607",
        "post_id": "621364207735841_122218071056909607",
+       "prev_status": "scheduled",
        "publish_ts": 1796726820,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "708817825659143": {
        "attempts": 1,
@@ -22673,7 +22691,9 @@
       },
       "117220714573166": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -22750,10 +22770,12 @@
        "error": null,
        "last_attempt": "2026-12-07T17:08:42+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "122218073936909607",
        "post_id": "621364207735841_122218073972909607",
+       "prev_status": "scheduled",
        "publish_ts": 1796736240,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "708817825659143": {
        "attempts": 1,
@@ -22931,7 +22953,9 @@
       },
       "117220714573166": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -23008,10 +23032,12 @@
        "error": null,
        "last_attempt": "2026-12-07T19:40:42+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "122218091216909607",
        "post_id": "621364207735841_122218091246909607",
+       "prev_status": "scheduled",
        "publish_ts": 1796743860,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "708817825659143": {
        "attempts": 1,
@@ -23182,7 +23208,9 @@
       },
       "117220714573166": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1210639158790064": {
        "attempts": 1,
@@ -23259,10 +23287,12 @@
        "error": null,
        "last_attempt": "2026-12-07T21:39:47+04:00",
        "mode": "schedule",
+       "note": "комментарий не добавляется по просьбе 07.12 23:54",
        "photo_id": "122218132172909607",
        "post_id": "621364207735841_122218132202909607",
+       "prev_status": "scheduled",
        "publish_ts": 1796749560,
-       "status": "scheduled"
+       "status": "skipped"
       },
       "708817825659143": {
        "attempts": 1,
