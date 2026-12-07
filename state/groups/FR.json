@@ -47465,6 +47465,13 @@
        "publish_ts": 1796744220,
        "status": "scheduled"
       },
+      "1209115882290937": {
+       "attempts": 1,
+       "last_attempt": "2026-12-07T19:57:25+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796744160,
+       "status": "sending"
+      },
       "1250374694822508": {
        "attempts": 1,
        "error": null,
@@ -47494,6 +47501,10 @@
        "post_id": "1273732202484347_122119768683408219",
        "publish_ts": 1796744640,
        "status": "scheduled"
+      },
+      "1280413955154689": {
+       "attempts": 0,
+       "status": "new"
       }
      },
      "title": "Mon beau-père a accusé ma fille de 16 ans d'avoir volé 400 dollars, jusqu'au jour où un routier a pointé la caisse du doigt",
