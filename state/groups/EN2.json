@@ -59,6 +59,7 @@
   "b5e63493c6cb9b0d2d04": "2026-12-06T23:09:41+00:00",
   "b820f9dc6dc0aec23808": "2026-11-24T09:24:38+00:00",
   "bc0d742a9b86d072899e": "2026-12-05T11:57:04+00:00",
+  "bd9d46f202acbdf15b39": "2026-12-07T17:37:10+00:00",
   "bdc03c39679fa92ebdd8": "2026-12-05T16:00:15+00:00",
   "c26d84e49eb3a1df0ced": "2026-12-06T16:38:47+00:00",
   "c7831b6d2353221562a2": "2026-11-26T16:23:57+00:00",
@@ -21995,7 +21996,72 @@
    }
   },
   "2026-12-08 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Ordered Me to Pack My Things and Leave \"His\" House, But When He Came Home That Evening, He Froze in Shock",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2356,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741552_1739249647593727_7825910526273579373_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=usR0exdfHr8Q7kNvwEF7G47&_nc_oc=AdpD_aCuYI9XkUnL0aEPc6LAexpPpZt2OEpgoG_5w48Kxxp1vH7yTxRHxuuj9OIXBJY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=rjGEeXeOiWLvOxUYLeANcA&_nc_tpa=Q5bMBQLb7uI74SpsjE95eJUXBYgfuRtRoGtnwCXhgWA7PeQNJ4yekOIxP3gjpcHjiVqV2UOXVGcx6dVI7A&oh=00_AQWx2k4TlESH12lDMMDKkeqVrILvH4EIb7gGsoPKiYm4qg&oe=6B1CBE05",
@@ -22007,7 +22073,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2100-en2.jpg"
    },
    "source_key": "post:100045261260562_1739456010906424",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22623,7 +22689,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
