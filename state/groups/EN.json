@@ -13,6 +13,7 @@
   "1b6aa828f3834bc88ed4": "2026-12-06T23:03:13+00:00",
   "1d1fd74d13c32d6f6573": "2026-12-03T20:39:59+00:00",
   "245df4e1f2b054d10e57": "2026-12-02T23:44:00+00:00",
+  "266c488a15d5dec0ade2": "2026-12-07T12:51:04+00:00",
   "27dd65572418038bd73e": "2026-11-27T18:37:44+00:00",
   "2896c011ce05150a34b8": "2026-12-06T23:08:19+00:00",
   "2a3a6a6949268f3e0d12": "2026-12-07T12:46:34+00:00",
@@ -425,6 +426,7 @@
   "1167352663135230_122151914007384760": "2026-12-06T23:13:19+00:00",
   "1167352663135230_122151914583384760": "2026-12-06T23:17:47+00:00",
   "1167352663135230_122152010523384760": "2026-12-07T12:46:48+00:00",
+  "1167352663135230_122152011441384760": "2026-12-07T12:51:32+00:00",
   "1167397572890137": "2026-11-30T19:33:13+00:00",
   "1167573199539241": "2026-11-30T23:49:01+00:00",
   "1167584499538111": "2026-12-01T00:06:34+00:00",
@@ -1210,6 +1212,7 @@
   "122151972867209153": "2026-12-02T13:21:35+00:00",
   "122151976203209153": "2026-12-02T13:48:26+00:00",
   "122152010487384760": "2026-12-07T12:46:48+00:00",
+  "122152011411384760": "2026-12-07T12:51:32+00:00",
   "122152013091209153": "2026-12-02T23:37:43+00:00",
   "122152013715209153": "2026-12-02T23:47:48+00:00",
   "122152014531209153": "2026-12-02T23:57:25+00:00",
@@ -22660,9 +22663,101 @@
   },
   "2026-12-08 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "1167352663135230": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-07T16:51:29+04:00",
+       "mode": "schedule",
+       "photo_id": "122152011411384760",
+       "post_id": "1167352663135230_122152011441384760",
+       "publish_ts": 1796726820,
+       "status": "scheduled"
+      }
+     },
+     "title": "On My Final Flight as a Pilot, My Best Friend of 32 Years Made an Announcement Over the Intercom, and I Froze When the Last Passenger Stepped Aboard",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2291,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T14:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/936628963_122238106034328214_5147091429448036223_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lbFG3xqtVZwQ7kNvwGGi9a3&_nc_oc=Adq3FkjlESf-JA8k1m9_XwH_lm4KR0dkxSkDrtKg07IqDnF05WnEJRHuA4lrhZyU9Nw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RfdQAPUcGx-TzfHp7ErFsA&_nc_tpa=Q5bMBQKKhopQeXDCUT50jST-FRu5YN2Y_WZlRT1anJmiITRnDtLNoU-eXm69vCgqhpIC4yE06Uh3xjDfLg&oh=00_AQXYDtYrIKUx7kVRZjGYipFEBqmYedveG8o0uSAa7HTU0A&oe=6B1C800D",
+    "link": "https://www.facebook.com/story.php?story_fbid=122238106238328214&id=61559846438723",
+    "origin": "manual",
+    "page_id": "61559846438723",
+    "text": "On my final flight as a pilot, my closest friend of 32 years made an unexpected announcement over the intercom, and I froze when the last passenger walked through the door.\n\nLast Friday, I put on my pilot's uniform for the very last time.\n\nAfter 35 years in the cockpit, thousands of flights, and more airports than I could count, I was finally retiring.\n\nThat morning, as I buttoned my shirt and straightened my tie, I felt a lump rise in my throat.\n\nFlying had been my whole life.\n\nAnd the best part of those 35 years was my friendship with Sarah.\n\nSarah had been a flight attendant with our airline for 32 years.\n\nWe met on her very first flight. She was nervous, double-checking everything and apologizing every time she asked a question.\n\n\"Relax,\" I told her. \"Nobody expects you to know everything on your first day.\"\n\nShe laughed, and from that day on, we were inseparable. She became the little sister I never had.\n\nOver the years, we worked around a thousand flights together. We celebrated birthdays on board or during random layovers, and we leaned on each other through the hardest times in our lives.\n\nI never married. I figured that was the trade-off for a career in the sky, and Sarah truly became the closest person in my life.\n\nI still remember the year she lost her pregnancy. My heart broke for her, and I showed up every week to make sure she was never alone, just like she had always done for me.\n\nNow, we were about to work our final flight together.\n\nBefore boarding started, we took a photo beside the plane, recreating one we had taken back on her very first day.\n\n\"Look at us,\" Sarah said with a laugh. \"Same smiles, just a few more wrinkles.\"\n\nI chuckled. \"Speak for yourself.\"\n\nA little while later, passengers began boarding. I was in the cockpit reviewing preflight paperwork when Sarah appeared in the doorway.\n\n\"Arthur, can you come out here for a minute?\"\n\nI followed her to the front of the cabin. Most of the passengers were already in their seats, though a few stragglers were still coming down the aisle.\n\nSarah picked up the intercom microphone.\n\n\"Ladies and gentlemen, may I have your attention for a moment?\"\n\nI frowned slightly.\n\n\"Today is a special day. Our captain, Arthur, is retiring after 35 years of flying.\"\n\nThe cabin burst into applause. I gave an awkward laugh and a small wave. It was a wonderful surprise.\n\nI thought that was the end of it.\n\nBut Sarah kept speaking.\n\n\"I've had the honor of calling him my best friend for 32 of those years.\"\n\nMy eyes started to sting. Then Sarah looked straight at me.\n\n\"Arthur, please forgive me. I've been keeping something from you. I wanted you to finally know the truth I've had to keep hidden all this time.\"\n\nMy smile faded.\n\n\"What are you talking about?\" I whispered.\n\nShe took a deep breath.\n\n\"We have one more passenger joining us today. Someone who has been waiting a very long time to see you.\"\n\nI stared at her in confusion. \"Sarah, what are you talking about? What is going on?\"\n\nBarely holding back tears, Sarah turned toward the open boarding door.\n\n\"Come on in, please!\"\n\nA moment later, someone stepped into the doorway.\n\nI turned to look. The second I saw that face, I completely froze, and my heart nearly stopped.\n\nI grabbed the nearest headrest just to steady myself.\n\nStanding right in front of me was someone I never expected to see.\n\nI yelled loud enough that passengers across the aisle stopped talking and stared.\n\n\"No, this can't be happening! Sarah, what have you done?!\"\n\nPart 2 is already in the first comment 😉 Type “GOOD” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 2290,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1430-en.jpg"
+   },
+   "source_key": "post:61559846438723_122238106238328214",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 15:00": {
    "langs": {},
@@ -22761,6 +22856,7 @@
    "link": "https://www.facebook.com/share/p/1FSDCWVCXm/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122139819650778984&id=61573369523860"
   },
+  "link:38b1475d0446bbb6f4ad": {},
   "link:38fa54bc84067bb69fa6": {},
   "link:39e3b2eda5b4dc5010a1": {},
   "link:3bf07e57f220300c176a": {
@@ -23683,6 +23779,14 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-11-29 21:21",
+   "status": "used"
+  },
+  "post:61559846438723_122238106238328214": {
+   "fingerprint": "03f9a5312d3acb8004c8",
+   "link": "https://www.facebook.com/story.php?story_fbid=122238106238328214&id=61559846438723",
+   "origin": "manual",
+   "page_id": "61559846438723",
+   "slot": "2026-12-08 14:30",
    "status": "used"
   },
   "post:61560353781750_122119517852345126": {
