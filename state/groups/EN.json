@@ -55,6 +55,7 @@
   "92ea7c075576d89943a2": "2026-12-06T22:53:44+00:00",
   "932630bd3f0bf910795b": "2026-11-30T00:09:19+00:00",
   "9b983543b6c8d44bcc04": "2026-12-03T20:01:14+00:00",
+  "9c45032b9c7194c9d0a7": "2026-12-07T19:39:28+00:00",
   "9f6f1aa19efeb356e10a": "2026-11-30T23:44:36+00:00",
   "a3b4715d1ffd8fa934c3": "2026-12-03T20:20:27+00:00",
   "a82b548e4ce6a8c8694f": "2026-11-25T14:02:05+00:00",
@@ -23345,7 +23346,74 @@
   },
   "2026-12-08 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "She Brought Home a Heavily Tattooed Biker as Her Fiancé, Then Dad Saw the Portrait on His Arm and Went Pale",
+     "warnings": [
+      "длина статьи 975 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2370,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939604999_1739739094211449_2086153731983332227_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7o6R8lkZQZoQ7kNvwF4CcHi&_nc_oc=AdoFfOKSb2UjQPThHtkvLDASoVoXbZIl_PPAPLcy6vmtV4lNzzqB2goZK7yH5oR_il0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ozK8Hq_TJ9NTTZnGEgV_3A&_nc_tpa=Q5bMBQK9MpD3fRT-q9H3I-d3G68E4B4DRVcbiCAGGFwOGYiGBWd7oLTdMfQKQJVGp43NhSjzCqI16nUppA&oh=00_AQUF_WVto4kRAYxH7ZxSeBi4b5Ic8mTTPJEn4EnvQNbUnA&oe=6B1CF791",
@@ -23357,7 +23425,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2330-en.jpg"
    },
    "source_key": "post:100045261260562_1739768580875167",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23975,7 +24043,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740004254184933": {
    "fingerprint": "b71969bdbf4e397c35d4",
