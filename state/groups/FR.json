@@ -15,6 +15,7 @@
   "0a31e0623f7cccb8f35b": "2026-12-03T20:30:10+00:00",
   "0a7fdbc98f4a7e2b6cd0": "2026-12-06T23:31:29+00:00",
   "0c148fe9b7bbcaa57001": "2026-12-01T17:39:07+00:00",
+  "0c894c9442a34dda8803": "2026-12-07T19:39:59+00:00",
   "0ca359f869e904e93d83": "2026-11-27T22:16:32+00:00",
   "0d213e384efb7333d7cd": "2026-12-02T13:45:03+00:00",
   "0da2d24e53bc052c949b": "2026-11-28T17:30:05+00:00",
@@ -70,6 +71,7 @@
   "3f476b1d86f05de081aa": "2026-12-01T17:39:07+00:00",
   "4060a0b469322b35010c": "2026-11-29T23:49:50+00:00",
   "4122f70f34a8f303c7cf": "2026-11-30T00:39:39+00:00",
+  "42ec3b7381eb3b4821a7": "2026-12-07T19:39:59+00:00",
   "437393fdc78b86a58315": "2026-11-26T09:51:07+00:00",
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
@@ -82,6 +84,7 @@
   "4ef96f8915ce5d0073d3": "2026-12-03T21:28:29+00:00",
   "4f8f8a8e953131e65199": "2026-11-30T00:17:13+00:00",
   "51a0ba3024a97f007b2c": "2026-12-07T00:11:11+00:00",
+  "52aef3c1f4d2eaf280b8": "2026-12-07T19:39:59+00:00",
   "52c8fa65eeef8fa3be64": "2026-12-03T00:46:02+00:00",
   "54ebd57090e9aebf72d3": "2026-12-03T21:28:29+00:00",
   "554aba6104a8c38ccdca": "2026-12-07T17:37:43+00:00",
@@ -234,6 +237,7 @@
   "e1747b9e697681322650": "2026-12-05T14:09:05+00:00",
   "e208604bf8b78057b531": "2026-12-03T00:04:56+00:00",
   "e31fa552f6a7750c0f04": "2026-11-26T22:26:25+00:00",
+  "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
   "e567cd66f61757d19ef9": "2026-12-03T20:30:10+00:00",
   "e5d0e365065891a04e47": "2026-11-26T22:42:47+00:00",
   "e715d6dafc35b739efb2": "2026-11-28T19:39:09+00:00",
@@ -48444,7 +48448,121 @@
   },
   "2026-12-08 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قال زوجي إن أعمال البيت سهلة جداً، فتركتُ له كل شيء وخرجتُ، وفي المساء اتصلت حماتي: «عليكِ أن تري هذا",
+     "warnings": [
+      "длина текста FB 353 слов (исходник 451, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1603,
+     "wp_media_id": 1600,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido dijo que limpiar la casa era pan comido, así que me fui con mis amigas, hasta que su madre me llamó: \"Tienes que ver esto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1601,
+     "wp_media_id": 1600,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari jurait que le ménage ne demandait aucun effort, alors je lui ai laissé la maison pour la journée : à 17 h, ma belle-mère m'a appelée : « Tu ferais mieux de rentrer",
+     "warnings": [
+      "длина статьи 1031 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2373,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu credea că treburile casei se fac aproape singure, așa că i-am lăsat o zi totul pe mână, iar seara soacra m-a sunat să vin acasă",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1602,
+     "wp_media_id": 1600,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939741911_1739792044206154_2343760306295269003_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=abJ9d6aEZo4Q7kNvwHr7BXY&_nc_oc=AdqkuSVDk1kh49bmtUz9Orgrk71ehDRA1SxnadlXip1SMogW180K_yrEm5kwdF9BGn8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=pOB36IpREzEL0chWzznQsQ&_nc_tpa=Q5bMBQI0ebMD3BcL0zjHqZfyGpBbnzT9NLNILk4LEwxWT37T6ixJ5VpBoCchXPv9aiNUJJ2cHszoBs8rYQ&oh=00_AQWzJjPA0AHeWl1chZKEBOzF5wvK4QkF49fvQXJQGHLPbg&oe=6B1CECDD",
@@ -48456,7 +48574,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2330-fr.jpg"
    },
    "source_key": "post:100045261260562_1739856967532995",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -49149,7 +49267,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
