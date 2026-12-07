@@ -41,6 +41,7 @@
   "23a3558891c82ebecbeb": "2026-12-02T23:36:54+00:00",
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
   "253c5eb243503bc7ca93": "2026-12-06T23:03:55+00:00",
+  "25c6f2be200627c84a0f": "2026-12-07T12:57:06+00:00",
   "2677a3c2bff6843f6d65": "2026-11-25T09:44:38+00:00",
   "27c24fb9309a5ea2783a": "2026-12-07T12:46:56+00:00",
   "28167400c6c84a4cf8d8": "2026-11-25T22:46:12+00:00",
@@ -68,6 +69,7 @@
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
   "498c91d04df318e271a0": "2026-12-02T13:19:43+00:00",
+  "4a616d150326b553381f": "2026-12-07T12:57:06+00:00",
   "4b176edf0c65c6a1b813": "2026-12-05T13:19:42+00:00",
   "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
   "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
@@ -122,6 +124,7 @@
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
   "87be620603b9a7c24e89": "2026-12-06T23:24:41+00:00",
+  "897cb435d89a338bf6f4": "2026-12-07T12:57:06+00:00",
   "8a260a1d560c22ae228b": "2026-12-03T00:46:02+00:00",
   "8be9cea934785896498f": "2026-12-05T17:48:25+00:00",
   "8c4b6a1bed1dfa600530": "2026-12-03T00:04:56+00:00",
@@ -168,6 +171,7 @@
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
   "b1b76d5b33db03a81641": "2026-11-25T11:44:24+00:00",
+  "b3bd6bf0230ea38ff33f": "2026-12-07T12:57:06+00:00",
   "b44c83a3ad2c8aa1e365": "2026-12-03T20:30:10+00:00",
   "b45374b87b8a8e5240a6": "2026-12-06T14:35:35+00:00",
   "b49a02c5166b8be40b9a": "2026-11-26T22:03:13+00:00",
@@ -45642,9 +45646,137 @@
   },
   "2026-12-08 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قالت أمي: «أختكِ تبلغ الثامنة عشرة مرة واحدة فقط، اتركي ابنكِ مع زوجكِ»، وابني في العناية المركزة، فناولتُ زوجي الهاتف",
+     "warnings": [
+      "длина текста FB 1081 слов (исходник 1384, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1549,
+     "wp_media_id": 1546,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi madre me exigió dejar a mi hijo de 4 años en cuidados intensivos para ir a la fiesta de mi hermana, y lo que dijo mi esposo la dejó sin risas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1547,
+     "wp_media_id": 1546,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quand j'ai dit à ma mère que mon fils de 4 ans était en réanimation avec 40 °C de fièvre, elle a répondu : « Ta sœur n'a 18 ans qu'une fois",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2300,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mama mi-a spus că sora mea face 18 ani o singură dată și să-mi las băiatul de 4 ani din terapie intensivă pe mâna soțului. Atunci Connor a luat telefonul",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1548,
+     "wp_media_id": 1546,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T14:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939651083_1628592349300825_742781615790311630_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6okuwvdKoQsQ7kNvwHe_YWW&_nc_oc=Adr9uizx-iGjJzRwUJ5t7UymFOr0VA-rmVftSsP0cPI5iH56Q4qTS6XLyA_ASGYRzHw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YhQ6Bo-_QMZKKsMVJfRcrw&_nc_tpa=Q5bMBQK2ZEa5FeHVNgIvLT67H9nyBE10EcWcML9Jf1c5u33Xi8EPYdr9Ak62GKj2VWvUIb980Zhmv_Q2BA&oh=00_AQVmEgzSYah1MVXjqK2CCILeb4avL9fpx6LQ0SJC1jzV0g&oe=6B1C74E1",
+    "link": "https://www.facebook.com/story.php?story_fbid=1629183445908382&id=100064502274900",
+    "origin": "manual",
+    "page_id": "100064502274900",
+    "text": "When I Told My Mother That My 4-Year-Old Son Had a 104°F Fever in the ICU, She Replied, “Your Sister Turns 18 Only Once. Leave Him With Your Husband.” Fifty Relatives Were Waiting at the Party. I Didn't Argue. I Looked at My Husband and Handed Him the Phone. What He Said Next Made My Mother Stop Laughing.\nAt 7:30 that evening, I was sitting beside my 4-year-old son’s bed in the pediatric intensive care unit, watching his tiny chest struggle to draw in air.\nLiam had been running a fever for nearly 36 hours. Just 20 minutes earlier, his temperature had climbed to 104.3 degrees.\nAn oxygen mask covered half his face, an IV was inserted into his arm, and a sensor was clipped to a finger so tiny it seemed to disappear beneath the blue tape.\nEvery beep from the monitor sent a jolt through my body.\n“Come on, sweetheart,” I whispered, squeezing his hand. “Breathe. Mommy's right here.”\nMy husband, Connor, was sitting on the other side of the bed.\nHe wore old jeans, work boots, and a plaid shirt with the sleeves rolled up. To anyone looking at him, he seemed exactly like the man my family had always claimed he was: an ordinary guy who worked contract jobs and could never measure up to our standards.\nMy mother called him “the handyman.”\nMy sister Madison made fun of our apartment, our secondhand car, and even the wedding ring Connor had bought me.\nHe never talked back.\nThat night, he remained just as quiet.\nHe simply stroked Liam's leg gently while keeping his eyes on the monitor.\nThen my phone buzzed on the metal table.\nI looked at the name on the screen.\nMom.\nMy stomach tightened.\nConnor glanced up.\n“Don't answer, Hannah.”\n“Maybe she's worried about Liam.”\nConnor said nothing more.\nI still needed to believe that was true.\nSo I answered.\n“Mom, the doctors just changed his antibiotics. His fever has gone up again, and they're waiting for the test results to rule out a more serious infection...”\n“Where are you?”\nHer voice didn't sound worried.\nIt sounded furious.\n“At the hospital.”\n“I know you're at the hospital. I'm asking why you still haven't arrived at the Grand Biltmore.”\nI blinked.\nIn the distance, I could hear music, glasses clinking, and people chatting.\nThen I remembered.\nMadison's birthday party.\nHer 18th birthday.\nMy mother had been planning it for months.\nShe had reserved a huge ballroom, hired musicians and photographers, and brought in an entire decoration team. Nearly 50 relatives and important guests had been invited.\n“Mom, Liam is in intensive care.”\n“Hannah, don't start.”\nI looked at my son.\nHis breathing began to speed up again.\n“The doctor said that if his oxygen levels drop any further, they may have to intubate him.”\nMy mother let out an irritated sigh.\n“He has the flu. Children get sick. Stop turning everything into a tragedy.”\nI felt something inside me shrink.\n“This isn't the flu.”\n“Madison turns 18 only once.”\nI couldn't believe what I was hearing.\n“Liam might...”\nMy voice broke.\nMy mother cut me off.\n“Leave him with Connor. That man has to be good for something.”\nConnor slowly raised his eyes.\nHe had heard every word.\n“Mom...”\n“Put on the green dress I sent to your house and get here immediately. Your seat at the family table is empty, and people are already asking where you are.”\nI closed my eyes.\nFor 29 years, I had lived like this.\nMy mother had decided what I would study, how I would dress, who I should associate with, and what I was allowed to consider important.\nMadison had always been the perfect daughter.\nI was the one expected to fix everyone's problems.\nWhenever Madison cried, it was somehow my fault.\nWhenever my mother needed money, she called me.\nWhen Connor and I got married in a civil ceremony without throwing a huge celebration, my mother spent months telling me I had thrown my life away on a man with no future.\nAnd I had put up with it all because, somewhere in the back of my mind, I was still waiting for the day she would look at me and say:\n“I'm proud of you.”\nBut that night, she couldn't even treat my son like a human being.\n“Hannah,” she said coldly. “You have 15 minutes.”\n“I'm not leaving Liam.”\nThere was silence.\nThen I heard her say:\n“Then consider yourself no longer part of this family.”\nMy eyes flew open.\n“What?”\n“I'll cut you out of everything. Don't ever ask me for help again, don't ever show up at my house, and forget about getting a single dime when I die.”\nI swallowed hard.\n“Mom... he's your grandson.”\n“Tonight, he's nothing but an inconvenience.”\nThe call ended.\nI stared at the dark screen.\nI didn't cry.\nThat was the strange part.\nAfter years of crying over every cruel thing my mother said, this time I couldn't shed a tear.\nInstead, I felt something different.\nAs though a door had finally closed inside me.\nConnor stood up.\n“What did she say?”\n“She wants me to leave Liam with you and go hand out programs at the party.”\nConnor didn't move.\n“She also said that if I don't go, I'm no longer her daughter.”\nHe walked over to the bed and gently brushed a damp lock of hair away from Liam's forehead.\nThen he spoke.\n“For five years, I've allowed your family to believe I'm a failure.”\nI stared at him, confused.\n“What?”\n“I let your mother make fun of my clothes, my work, and our home because I knew you still needed to feel like you had a family.”\nConnor reached into his pocket.\nHe pulled out a small black wallet I had never seen before.\nFrom it, he took a metal card with no numbers printed on it.\nThen he placed a slim, dark-colored phone on the table.\n“Connor...”\n“I don't work on projects for other companies, Hannah.”\nHis voice had changed.\n“I'm the founder and majority shareholder of Summit Peak Capital.”\nI stared at him, unable to process what he had just said.\nI knew that name.\nEveryone in California knew Summit Peak Capital.\nReal estate funds, infrastructure, hotels, private banking.\nBillions.\nI let out a nervous laugh.\n“That's not funny.”\n“I'm not joking.”\nHe unlocked the phone.\nA financial platform appeared on the screen, displaying figures that took my brain several seconds to comprehend.\n“The group that controls a significant stake in the Grand Biltmore belongs to one of our funds. The credit line your mother uses to maintain her lifestyle is backed by a company I bought four years ago.”\nI could barely breathe.\n“Why didn't you ever tell me?”\n“Because I wanted to know whether you could love me when you thought I had nothing.”\nHe gently cupped my face in his hands.\n“And you did.”\nI felt tears finally welling up in my eyes.\n“I also quietly covered several of your family's debts. I did it without telling anyone because I didn't want you getting caught up in their problems.”\nHe looked toward Liam.\n“But your mother just called our son's life an inconvenience.”\nHis expression hardened.\n“That ends today.”\nHe picked up my phone.\n“In 20 minutes, I can take away everything they never truly owned in the first place.”\nHis thumb hovered over the screen.\n“But I need you to make the decision.”\nHe looked me straight in the eyes.\n“Are you still Gloria Foster's daughter?”\nThen he pointed toward Liam.\n“Or are you that little boy's mother?”\nI looked at my son.\nOne of his hands moved weakly against the bedsheet.\nAnd for the first time in 29 years, my answer didn't make me feel guilty.\n“Call her.”\nConnor turned on the speakerphone.\nPart 2 is already in the first comment 😉 Type “YES” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 2299,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1430-fr.jpg"
+   },
+   "source_key": "post:100064502274900_1629183445908382",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 15:00": {
    "langs": {},
@@ -45905,6 +46037,7 @@
    "link": "https://www.facebook.com/share/p/19ka49Q49J/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=1706170314234994&id=100045261260562"
   },
+  "link:d46443b2cbf212e99039": {},
   "link:d784e43d3ca28101892c": {
    "link": "https://www.facebook.com/share/p/14w3bHAJbBZ/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122235736226328214&id=61559846438723"
@@ -46646,6 +46779,14 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-03 21:00",
+   "status": "used"
+  },
+  "post:100064502274900_1629183445908382": {
+   "fingerprint": "bc2084e952a17ce710ce",
+   "link": "https://www.facebook.com/story.php?story_fbid=1629183445908382&id=100064502274900",
+   "origin": "manual",
+   "page_id": "100064502274900",
+   "slot": "2026-12-08 14:30",
    "status": "used"
   },
   "post:100066526927953_1230477055846514": {
