@@ -981,6 +981,22 @@ def cmd_ops(cfg, args, req=None) -> int:
             res += "\n- " + start_now(cfg, g)
         summary(f"## Повтор разрешён: {cfg.group_label(g)}\n\n- {res}\n", "previews/allow-repeat.md", cfg)
         return 0
+    if cmd == "rest-users":
+        # отдых системным пользователям по просьбе владелицы: {"users": [...], "until": "YYYY-MM-DD HH:MM"} —
+        # до этого времени их страницы ничего не публикуют и не комментируют (как пауза после FB 368)
+        tz = ZoneInfo(cfg.tz)
+        until_dt = datetime.strptime(a["until"], "%Y-%m-%d %H:%M").replace(tzinfo=tz)
+        path = cfg.path("state/fb_guard.json")
+        data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        out = [f"## Отдых до {until_dt:%d.%m %H:%M}", ""]
+        for u in a.get("users") or []:
+            b = data.setdefault(u, {})
+            b.update(until=until_dt.isoformat(timespec="seconds"),
+                     note=f"отдых по просьбе владелицы до {until_dt:%d.%m %H:%M}")
+            out.append(f"- {u}: на паузе до {until_dt:%d.%m %H:%M}")
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        summary("\n".join(out) + "\n", "previews/rest-users.md", cfg)
+        return 0
     if cmd == "fb-pause":
         # пауза публикаций во всех группах (Facebook ограничил частоту): minutes=0 — снять паузу
         mins = int(a.get("minutes", 60))
