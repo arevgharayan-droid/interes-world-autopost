@@ -75,6 +75,7 @@
   "6362ced8792a9d34f52d": "2026-11-28T19:39:17+00:00",
   "6496520d4e88736785ed": "2026-11-29T00:05:28+00:00",
   "6558b42ac1ce244af5a3": "2026-11-26T22:22:32+00:00",
+  "65fcd54f5ffcb6363afd": "2026-12-07T12:46:54+00:00",
   "6930e2842da0d20b09ee": "2026-11-27T18:38:41+00:00",
   "70848b778b95700cfa76": "2026-11-26T16:25:43+00:00",
   "72d67f1cc607780323cf": "2026-12-03T20:40:38+00:00",
@@ -124,6 +125,7 @@
   "c708fd4971ca6460d7ea": "2026-12-06T22:59:18+00:00",
   "c83d38558a06b14f106c": "2026-12-06T23:04:15+00:00",
   "ca59ff6ae960ac558188": "2026-12-06T14:35:51+00:00",
+  "cc62d107f9981de642ba": "2026-12-07T12:46:54+00:00",
   "cf5d3bf34f83d3b78dea": "2026-11-28T11:41:42+00:00",
   "d115ac9fb3c556afac42": "2026-12-02T09:08:55+00:00",
   "d2c89b780f9ffb2ef22c": "2026-12-05T11:38:11+00:00",
@@ -35097,7 +35099,79 @@
    }
   },
   "2026-12-08 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я двадцать два года растил трёх дочерей пропавшего брата, а на выпускном одна из них вернулась на сцену с документом, который всё изменил",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1533,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "22 Yıl Kardeşimin Üç Kızını Büyüttüm, Mezuniyet Günü Sahnede Okunan Belge Bütün Hayatımı Değiştirdi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1534,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928789092_1522502369743279_1752357229166013588_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=f1Ex37KVXSwQ7kNvwF0TifN&_nc_oc=Adr8EshyetY-QFqhgU4Op3uSEyJ9ZBZ_iSkjo50UlR52Ybxu-Oiy_UWU39soDmv-PyQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=jOO6oOWbjHcWWOcoEvsXZA&_nc_tpa=Q5bMBQJIYJV0JHtvVG0fb-mGMcUd8Cr1NUunvh9MV7YkZHXf6rodToyY5WV5R_BoFdqCN21ZgY2q6i5o3w&oh=00_AQUrk9JN_l8ZYJWJbakziExsOep0RdW9bFWT25TpcrFC9A&oe=6B1C7951",
@@ -35109,7 +35183,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1200-ru.jpg"
    },
    "source_key": "post:100059505912199_1522502476409935",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -35956,7 +36030,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-08 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1293976516086696": {
    "fingerprint": "56b7a5b61f202fe67f60",
