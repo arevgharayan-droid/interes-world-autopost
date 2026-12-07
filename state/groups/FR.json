@@ -47421,6 +47421,13 @@
        "publish_ts": 1796744820,
        "status": "scheduled"
       },
+      "1058598924006917": {
+       "attempts": 1,
+       "last_attempt": "2026-12-07T19:59:03+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796745000,
+       "status": "sending"
+      },
       "1079295351933311": {
        "attempts": 1,
        "error": null,
@@ -47460,6 +47467,10 @@
        "post_id": "1176150818923548_122124686157408530",
        "publish_ts": 1796745120,
        "status": "scheduled"
+      },
+      "1177965172074691": {
+       "attempts": 0,
+       "status": "new"
       },
       "1202025962997153": {
        "attempts": 1,
