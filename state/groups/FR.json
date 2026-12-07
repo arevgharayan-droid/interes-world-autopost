@@ -5,6 +5,7 @@
   "00c30d4a2f4c938cfadb": "2026-12-02T23:36:54+00:00",
   "01912b690a0e8ddf7dc4": "2026-12-03T21:16:15+00:00",
   "01b66b5eb0d625a00b9f": "2026-12-03T21:43:38+00:00",
+  "029790a26ae4f740d430": "2026-12-07T12:46:56+00:00",
   "02cd325c4d9b70480ba6": "2026-11-27T21:19:29+00:00",
   "04136b1f3838f7cbaadf": "2026-11-28T17:30:05+00:00",
   "059e56ea3c57981471d2": "2026-11-29T23:49:50+00:00",
@@ -41,6 +42,7 @@
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
   "253c5eb243503bc7ca93": "2026-12-06T23:03:55+00:00",
   "2677a3c2bff6843f6d65": "2026-11-25T09:44:38+00:00",
+  "27c24fb9309a5ea2783a": "2026-12-07T12:46:56+00:00",
   "28167400c6c84a4cf8d8": "2026-11-25T22:46:12+00:00",
   "28c6bd63d693980458e8": "2026-12-01T12:47:15+00:00",
   "2a22d6839b637f647151": "2026-11-26T19:37:01+00:00",
@@ -98,6 +100,7 @@
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
   "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
   "73956bce396ab5150431": "2026-12-06T23:03:55+00:00",
+  "749b4d580ea7d4f6e2b8": "2026-12-07T12:46:56+00:00",
   "7510941b0c0c506e143f": "2026-11-27T18:38:11+00:00",
   "756a0f6679eb9adfe24d": "2026-12-03T20:59:11+00:00",
   "760beeb4bcfcff07f9dc": "2026-11-28T13:39:03+00:00",
@@ -162,6 +165,7 @@
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
   "acaa92090d8e280bf4ca": "2026-12-03T19:25:10+00:00",
+  "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
   "b1b76d5b33db03a81641": "2026-11-25T11:44:24+00:00",
   "b44c83a3ad2c8aa1e365": "2026-12-03T20:30:10+00:00",
@@ -45296,7 +45300,115 @@
    }
   },
   "2026-12-08 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "جلست بجوار طليقي الثري في الدرجة الأولى وسخر من ملابسي البسيطة، لكن حين هبطت الطائرة ركضت نحوي ثلاث فتيات يصرخن: ماما!",
+     "warnings": [
+      "длина текста FB 774 слов (исходник 958, цель ±10%)"
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cinco años después del divorcio, mi exmarido millonario se burló de mi ropa sencilla en primera clase, hasta que tres niñas idénticas corrieron a mis brazos gritando «¡Mamá!",
+     "warnings": [
+      "длина текста FB 653 слов (исходник 958, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1536,
+     "wp_media_id": 1535,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a croisé son ex-mari milliardaire en première classe, il s'est moqué de ses vêtements, jusqu'à ce que trois fillettes lui sautent dans les bras en criant « Maman !",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2282,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi-a râs în față în clasa întâi, convins că mi-am distrus viața fără banii lui, dar la aterizare trei fetițe identice au strigat „Mami!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1537,
+     "wp_media_id": 1535,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-08T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935666147_1474628738131327_1178409964933964655_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bUiYVtCokuAQ7kNvwGucGAx&_nc_oc=AdqGdIIupcBSKqeiTkw_pUALfG2_VReSFXapmEXOwdWdChTFbunjGrDKQ33My4GbHIs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Q8bLzxGtJ5dq8-cUyGOOQQ&_nc_tpa=Q5bMBQICCsCWJzSRgFz-DdRx0cmOefTbDldeG78b4BWZpJ6ouRfBC4drQ_OAkRG6Gofv8eFzlC9l7ZiKTA&oh=00_AQU-r4g7GIgedNo0tL5yQK397kdGocj-bOu4OjvJZ2qNnw&oe=6B1C6FD3",
