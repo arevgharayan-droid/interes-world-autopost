@@ -47924,7 +47924,13 @@
      "title": "بعد عام على الطلاق، سخر منها طليقها في المستشفى قائلاً إنها امرأة عاقر لا نفع منها، وبعد دقيقتين ظهر رجل جعل صديقتها السابقة تُسقط زجاجة الحليب من يدها",
      "warnings": [
       "длина текста FB 445 слов (исходник 632, цель ±10%)"
-     ]
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "CS": {
      "pages": {},
@@ -47993,12 +47999,17 @@
      "pages": {},
      "title": "Mi-a spus în față că sunt o femeie inutilă, dar n-avea habar ce plic aducea doctorul care tocmai ieșea din lift",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1592,
+     "wp_media_id": 1589,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2100-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},

@@ -28542,12 +28542,17 @@
      "pages": {},
      "title": "Acordei careca no dia do casamento do meu filho, com um bilhete da noiva, mas quando levantei para o brinde, a humilhada já não era eu",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1593,
+     "wp_media_id": 1591,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2100-nl.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -28566,6 +28571,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-08T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939739852_1739246164260742_5864262264839077966_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dGmq6rN5sVcQ7kNvwFUTO3s&_nc_oc=AdoKYfFsjv1o__8xpa4z2fUnCOQE6EwsHUse6kwpgPLPnSMQtsQEtJsuaKSFUQ7h4bw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=lDQCCcvu4Bdnc6pHEYkgyg&_nc_tpa=Q5bMBQL89XhfWHZ0idgs1eXM9y74vL-ZjM2GuzuMo0eRHpxTILZkNv9kbHo7e3RHAk27f0roCVGMvdN4IA&oh=00_AQW0eW5uLe5nVOsPwkkZnuSMBIh0Ux9dK9Csi0v9bfDCPA&oe=6B1CA71E",
@@ -28577,7 +28583,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2100-nl.jpg"
    },
    "source_key": "post:100045261260562_1739418950910130",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -29639,7 +29645,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739503147568377": {
    "fingerprint": "1b2b131c7a677a7c74ae",
