@@ -101,6 +101,7 @@
   "a10a163b5d2102889326": "2026-12-06T23:14:27+00:00",
   "a65d89e157c26beb657d": "2026-11-26T22:37:54+00:00",
   "a8f11d9bd55f0deaf710": "2026-12-07T19:39:53+00:00",
+  "ab905ddf2d3ff2f41179": "2026-12-08T22:53:58+00:00",
   "ad57c310e59de94c3f92": "2026-11-30T19:29:54+00:00",
   "af5ee0425deab202345d": "2026-11-30T00:23:53+00:00",
   "b1680cdec1912d8e7c7c": "2026-11-30T23:44:53+00:00",
@@ -35284,7 +35285,74 @@
   },
   "2026-12-09 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж швырнул мне бумаги в пентхаусе, который я купила сама. Я молча подписала — а утром его адвокат кричал в трубку",
+     "warnings": [
+      "длина текста FB 460 слов (исходник 740, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1656,
+     "wp_status": "future"
+    },
+    "TR": {
+     "gen_attempts": 1,
+     "gen_error": "TR: не удалось получить корректный текст за 3 попытки: длина текста FB 407 слов при исходных 740",
+     "pages": {}
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-09T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932369401_1741102174075141_1541567210956602810_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=X1f3wPNYhW0Q7kNvwGj8ErQ&_nc_oc=Adp-XjeyuMvAC89JwX2DA_CVZ7IO-Azb4AiIyNviQf4VzDefm7eCkzrK2Nb30zCKrXE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=IuSKI_glz0iCyRe3pKxqKQ&_nc_tpa=Q5bMBQJYL_2Z3mfpBPxzYTa-kGghDWPnKTgR1wjcGpwv5h4uY3GB3N73zYzmUsgjRxIZGjai6_RGyET8BQ&oh=00_AQWgiS6r8iMl9XA0akkXEmlXz_LAsTOftk4GginBJA8j_w&oe=6B1E612A",
