@@ -35614,6 +35614,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932444680_1741013694083989_3056049054878792492_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=66D1726k_wMQ7kNvwFSPfKt&_nc_oc=AdqEIOC2D2q0Oc-qrWvkS3Pf9LcaXA_JSXRfnIAgGiuXq26uzlsTndZ_9hDGFWDfy9U&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=cTK5j0X3jZT4xgknM8jA1w&_nc_tpa=Q5bMBQIfTrzV9ByRuqNOjF-G6WtQ1o2wzFVFUK9VFbYhZLPUjcdnxfpg_DQb3IqVClfGUFxRn3RetwNTYw&oh=00_AQVwRyxYE71lIKHLN9ovWDmmeqWp718s_GrKCc9eH4WN7g&oe=6B1E6DAD",
@@ -35625,7 +35626,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1741014134083945",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36436,7 +36437,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741102394075119": {
    "fingerprint": "0cc6dc7de12e9246dd53",
