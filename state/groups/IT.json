@@ -37933,7 +37933,9 @@
       },
       "1240142009184080": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Pět minut po rozvodu jsem vzala děti a odletěla do Londýna. Jedna věta lékaře na ultrazvuku pak zničila celou Davidovu rodinu",
@@ -37971,10 +37973,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:40:00+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122135784315302250",
        "post_id": "1012250151981057_122135784339302250",
+       "prev_status": "published",
        "publish_ts": 1796758800,
-       "status": "published"
+       "status": "skipped"
       },
       "1030877436782212": {
        "attempts": 1,
@@ -37993,10 +37997,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:39:43+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122112696236456562",
        "post_id": "1064982806700854_122112696260456562",
+       "prev_status": "published",
        "publish_ts": 1796758783,
-       "status": "published"
+       "status": "skipped"
       },
       "1068567606345452": {
        "attempts": 1,
@@ -38060,11 +38066,15 @@
       },
       "1093003583899107": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1099258949937246": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1114015015119414": {
        "attempts": 1,
@@ -38083,8 +38093,10 @@
        "error": "публикация (Facebook ограничил частоту — пауза 120 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-09T00:48:10+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "failed",
        "publish_ts": 1796762890,
-       "status": "failed"
+       "status": "skipped"
       },
       "1140835409106424": {
        "attempts": 1,
@@ -38103,10 +38115,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:38:22+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122142038931311525",
        "post_id": "1142735408923607_122142038955311525",
+       "prev_status": "published",
        "publish_ts": 1796758702,
-       "status": "published"
+       "status": "skipped"
       },
       "1149681171551323": {
        "attempts": 1,
@@ -38149,10 +38163,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:38:51+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122141224329400586",
        "post_id": "1160223747182678_122141224359400586",
+       "prev_status": "published",
        "publish_ts": 1796758731,
-       "status": "published"
+       "status": "skipped"
       },
       "1160240797163045": {
        "attempts": 1,
@@ -38171,20 +38187,24 @@
        "error": null,
        "last_attempt": "2026-12-08T23:43:43+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122127807291416803",
        "post_id": "1163062863564866_122127807315416803",
+       "prev_status": "published",
        "publish_ts": 1796759023,
-       "status": "published"
+       "status": "skipped"
       },
       "1174674892385169": {
        "attempts": 1,
        "error": null,
        "last_attempt": "2026-12-08T23:41:46+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122128440645301482",
        "post_id": "1174674892385169_122128440669301482",
+       "prev_status": "published",
        "publish_ts": 1796758906,
-       "status": "published"
+       "status": "skipped"
       },
       "1191480207389219": {
        "attempts": 1,
@@ -38224,7 +38244,9 @@
       },
       "1266426573217032": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1304525059401414": {
        "attempts": 1,
@@ -38243,10 +38265,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:39:19+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122114273060437662",
        "post_id": "997772916762884_122114273084437662",
+       "prev_status": "published",
        "publish_ts": 1796758759,
-       "status": "published"
+       "status": "skipped"
       }
      },
      "title": "Cinque minuti dopo il divorzio ha preso i figli ed è partita per Londra, mentre la famiglia dell'ex festeggiava l'amante incinta, finché in clinica una sola frase del medico ha zittito tutti",
@@ -38267,7 +38291,9 @@
      "pages": {
       "1079800528556354": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1083785318156771": {
        "attempts": 1,
@@ -38295,7 +38321,9 @@
       },
       "1107966229066828": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Pięć minut po rozwodzie zabrała dzieci i pojechała na lotnisko, a rodzina męża w tym czasie świętowała z jego ciężarną kochanką, dopóki lekarz nie wypowiedział jednego zdania",
@@ -38359,20 +38387,47 @@
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-09 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-09 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-09 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-09 21:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T21:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 21:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T21:30:00+04:00",
+   "status": "new"
   },
   "2026-12-10 00:00": {
    "langs": {},

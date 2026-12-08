@@ -48191,7 +48191,9 @@
      "pages": {
       "1085853177948572": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1145996375255489": {
        "attempts": 1,
@@ -48254,15 +48256,21 @@
       },
       "1065418833325273": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "108179625709617": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1091526457386175": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1140011449205671": {
        "attempts": 1,
@@ -48290,7 +48298,9 @@
       },
       "1164564340084301": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1167098496495843": {
        "attempts": 1,
@@ -48333,10 +48343,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:38:33+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122126547471405002",
        "post_id": "1180769448457946_122126547495405002",
+       "prev_status": "published",
        "publish_ts": 1796758713,
-       "status": "published"
+       "status": "skipped"
       },
       "1183000514902787": {
        "attempts": 1,
@@ -48427,10 +48439,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:39:08+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122148154995387067",
        "post_id": "1236104599583009_122148155025387067",
+       "prev_status": "published",
        "publish_ts": 1796758748,
-       "status": "published"
+       "status": "skipped"
       },
       "1261706237023863": {
        "attempts": 1,
@@ -48449,14 +48463,18 @@
        "error": null,
        "last_attempt": "2026-12-08T23:39:55+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122142198327466852",
        "post_id": "1263459716855777_122142198351466852",
+       "prev_status": "published",
        "publish_ts": 1796758795,
-       "status": "published"
+       "status": "skipped"
       },
       "1274568742402473": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1277107925482426": {
        "attempts": 1,
@@ -48511,10 +48529,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:39:31+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122142314763470472",
        "post_id": "1334176279776969_122142314793470472",
+       "prev_status": "published",
        "publish_ts": 1796758771,
-       "status": "published"
+       "status": "skipped"
       },
       "1343822765471049": {
        "attempts": 1,
@@ -48533,8 +48553,10 @@
        "error": "публикация (Facebook ограничил частоту — пауза 120 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-09T00:48:22+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "failed",
        "publish_ts": 1796762902,
-       "status": "failed"
+       "status": "skipped"
       }
      },
      "title": "Mi marido dijo que limpiar la casa era pan comido, así que me fui con mis amigas, hasta que su madre me llamó: \"Tienes que ver esto",
@@ -48610,10 +48632,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:37:59+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122106283112536887",
        "post_id": "1103884436136482_122106283136536887",
+       "prev_status": "published",
        "publish_ts": 1796758679,
-       "status": "published"
+       "status": "skipped"
       },
       "1145306638657445": {
        "attempts": 1,
@@ -48644,10 +48668,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:43:13+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122138877495399095",
        "post_id": "1177965172074691_122138877525399095",
+       "prev_status": "published",
        "publish_ts": 1796758993,
-       "status": "published"
+       "status": "skipped"
       },
       "1202025962997153": {
        "attempts": 1,
@@ -48714,10 +48740,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:41:19+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122133007857425731",
        "post_id": "1280413955154689_122133007881425731",
+       "prev_status": "published",
        "publish_ts": 1796758879,
-       "status": "published"
+       "status": "skipped"
       },
       "1294138050440994": {
        "attempts": 1,
@@ -48788,7 +48816,9 @@
       },
       "1150924154761110": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Soțul meu credea că treburile casei se fac aproape singure, așa că i-am lăsat o zi totul pe mână, iar seara soacra m-a sunat să vin acasă",
@@ -48850,20 +48880,47 @@
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-09 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-09 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-09 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-09 21:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T21:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 21:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T21:30:00+04:00",
+   "status": "new"
   },
   "2026-12-10 00:00": {
    "langs": {},

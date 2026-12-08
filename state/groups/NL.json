@@ -27795,8 +27795,10 @@
        "error": "публикация (Facebook ограничил частоту — пауза 60 мин): FB 368/1390008: Մենք սահմանափակում ենք սահմանված ժամկետում Ձեր կողմից գրառումներ, մեկնաբանություններ և այլ քայլեր կատարելու հաճախականությունը՝ համայնքին սպամից պաշտպանելուն աջակցելու նպատակով։ Կարող եք ավելի ուշ կրկին փորձել։ Իմանալ ավելին",
        "last_attempt": "2026-12-08T23:44:17+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "failed",
        "publish_ts": 1796759057,
-       "status": "failed"
+       "status": "skipped"
       },
       "1028964020310052": {
        "attempts": 1,
@@ -27815,20 +27817,24 @@
        "error": null,
        "last_attempt": "2026-12-08T23:39:49+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122132934213321366",
        "post_id": "1089186904280406_122132934237321366",
+       "prev_status": "published",
        "publish_ts": 1796758789,
-       "status": "published"
+       "status": "skipped"
       },
       "1102464712951594": {
        "attempts": 1,
        "error": null,
        "last_attempt": "2026-12-08T23:39:26+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122129917839309032",
        "post_id": "1102464712951594_122129917869309032",
+       "prev_status": "published",
        "publish_ts": 1796758766,
-       "status": "published"
+       "status": "skipped"
       },
       "1129908326870761": {
        "attempts": 1,
@@ -27859,10 +27865,12 @@
        "error": null,
        "last_attempt": "2026-12-08T23:39:03+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122135578593418602",
        "post_id": "1208422892355505_122135578617418602",
+       "prev_status": "published",
        "publish_ts": 1796758743,
-       "status": "published"
+       "status": "skipped"
       },
       "1268633826332790": {
        "attempts": 1,
@@ -27878,15 +27886,19 @@
       },
       "1284638831394976": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1343243972194882": {
        "attempts": 0,
        "error": "публикация (Facebook ограничил частоту — пауза 120 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-09T00:48:16+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "failed",
        "publish_ts": 1796762896,
-       "status": "failed"
+       "status": "skipped"
       }
      },
      "title": "Meine Schwester starb an meinem Hochzeitstag – eine Woche später lag auf ihrem Bürotisch ein Handy mit einem Video, das alles veränderte",
@@ -27970,30 +27982,36 @@
        "error": null,
        "last_attempt": "2026-12-08T23:42:17+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122130143241439695",
        "post_id": "1239848699214091_122130143265439695",
+       "prev_status": "published",
        "publish_ts": 1796758937,
-       "status": "published"
+       "status": "skipped"
       },
       "1247269808471997": {
        "attempts": 1,
        "error": null,
        "last_attempt": "2026-12-08T23:38:28+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122133453171430469",
        "post_id": "1247269808471997_122133453195430469",
+       "prev_status": "published",
        "publish_ts": 1796758708,
-       "status": "published"
+       "status": "skipped"
       },
       "633031599904551": {
        "attempts": 1,
        "error": null,
        "last_attempt": "2026-12-08T23:38:16+04:00",
        "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
        "photo_id": "122226604772930012",
        "post_id": "633031599904551_122226604796930012",
+       "prev_status": "published",
        "publish_ts": 1796758696,
-       "status": "published"
+       "status": "skipped"
       },
       "715935674934966": {
        "attempts": 1,
@@ -28050,7 +28068,9 @@
       },
       "1338630212673029": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1384241228111675": {
        "attempts": 1,
@@ -28066,7 +28086,9 @@
       },
       "1448441201677530": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Minha irmã morreu no dia do meu casamento, e uma semana depois a colega dela me ligou: \"Ela deixou um celular e um bilhete para você",
@@ -28132,20 +28154,47 @@
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-09 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-09 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-09 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-09 21:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T21:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-09 21:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-09T21:30:00+04:00",
+   "status": "new"
   },
   "2026-12-10 00:00": {
    "langs": {},
