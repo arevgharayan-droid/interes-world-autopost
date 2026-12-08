@@ -48890,7 +48890,18 @@
      "warnings": [
       "длина текста FB 772 слов (исходник 1074, цель ±10%)",
       "длина статьи 541 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1654,
+     "wp_media_id": 1649,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -48957,6 +48968,8 @@
      "pages": {},
      "title": "Și-a mutat în secret cei 80 de milioane de dolari într-un trust, iar opt zile mai târziu, viitoarea noră a venit cu mama ei și un avocat să-i ceară casa „cadou de nuntă",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1653,
      "wp_media_id": 1649,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg",
      "wp_site": {
@@ -48964,7 +48977,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -48979,6 +48993,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939673936_1586221110195567_879122112727808135_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iVqYGU18iBcQ7kNvwFpsoo2&_nc_oc=AdrGNu2g048pO1fW44NDlXa2-poUL4T_n7ZCUoJ_2CyWJJkUeVdz5BKWaCC9T50Uahs&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=K5tH0x7sOLCJgufs7bIC-A&_nc_tpa=Q5bMBQI0fKLGL-2MQGCziRBdP7B-bLUSDbCPIHD7bJla7uIC03nRQKZk2NSMEOdpQCpxnNxU5kLIGVu6jA&oh=00_AQVlRRq7MoZ3K7O5juVTxTO2zxqlJab_oR-uGl6Lvu2aXw&oe=6B1E48EB",
@@ -48990,7 +49005,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg"
    },
    "source_key": "post:100064230806326_1586323556851989",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -49999,7 +50014,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-09 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1604736138351581": {
    "fingerprint": "0eccef4783dee1812e93",
