@@ -49137,6 +49137,11 @@
    "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T00:00:00+04:00",
    "status": "cancelled"
+  },
+  "2026-12-09 12:00": {
+   "langs": {},
+   "slot_iso": "2026-12-09T12:00:00+04:00",
+   "status": "no_source"
   }
  },
  "source_cutoff": "2026-10-29T16:35:35+00:00",
@@ -49210,6 +49215,7 @@
    "link": "https://www.facebook.com/share/p/14hXe1FrSdy/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122140459448778984&id=61573369523860"
   },
+  "link:499e27e59e617cf71d6d": {},
   "link:4a04ff8cf106aa411e36": {},
   "link:4baa2ac380e30cf823f5": {},
   "link:4bde7f7984ee3c4c7c0f": {
