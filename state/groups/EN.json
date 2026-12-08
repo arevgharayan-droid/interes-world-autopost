@@ -2561,7 +2561,7 @@
   "975714512286925_122152432833209153": "2026-12-07T15:52:27+00:00",
   "975714512286925_122152433319209153": "2026-12-07T17:54:22+00:00",
   "975714512286925_122152433703209153": "2026-12-07T20:44:43+00:00",
-  "975714512286925_122152493241209153": "2026-12-07T12:57:30+00:00",
+  "975714512286925_122152493241209153": "2026-12-08T08:45:25+00:00",
   "975714512286925_122152493889209153": "2026-12-07T13:01:57+00:00",
   "975714512286925_122152495557209153": "2026-12-07T13:13:09+00:00",
   "975714512286925_122152536531209153": "2026-12-07T15:46:15+00:00",
@@ -22035,23 +22035,27 @@
       },
       "921611111039858": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147016489200344_4624687894511879",
        "error": null,
        "last_attempt": "2026-12-07T16:56:58+04:00",
        "mode": "schedule",
        "photo_id": "122147016459200344",
        "post_id": "921611111039858_122147016489200344",
        "publish_ts": 1796716920,
-       "status": "published"
+       "status": "done"
       },
       "975714512286925": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122152493241209153_1473323730877369",
        "error": null,
        "last_attempt": "2026-12-07T16:57:26+04:00",
        "mode": "schedule",
        "photo_id": "122152493211209153",
        "post_id": "975714512286925_122152493241209153",
        "publish_ts": 1796718360,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "A 12-Year-Old Built a Ramp So His Wheelchair-Using Neighbor Could Play Outside, Then a Woman Smashed It, and the Next Morning Three Black SUVs Pulled Up",
@@ -22114,7 +22118,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1740004254184933",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
