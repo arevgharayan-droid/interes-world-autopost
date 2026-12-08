@@ -49588,7 +49588,18 @@
      "title": "يوم وقّعتُ أوراق طلاقي بعتُ بيت حماتي وأوقفتُ المال عن شقيق زوجي، وكان طليقي في إجازة مع عشيقته حين وصله الخبر",
      "warnings": [
       "длина текста FB 570 слов (исходник 788, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1682,
+     "wp_media_id": 1679,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -49659,12 +49670,17 @@
      "pages": {},
      "title": "Am semnat divorțul, am vândut casa soacrei și am oprit banii pentru cumnat, iar când fostul meu soț a aflat, era în vacanță cu amanta",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1681,
+     "wp_media_id": 1679,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1700-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -49679,6 +49695,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937990113_1474976391429895_6189773360940374075_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lCBpW2bp4j8Q7kNvwFai3yX&_nc_oc=Adp71U6jStJ7jJMyEgT4iRhUSmIB6KLLOl7tsuQNfn4M7OrGGECtVttwMpNchOlcC9I&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=pl3OZ2xhcNLr5ZkVmIMSqw&_nc_tpa=Q5bMBQLx7t32gUQYXDcjR9MqjaIRDLYTDJBsNXqvK6e21NyJuHBfzsiknYpr3uQcKja90nYCf4bfV9dv1A&oh=00_AQVDDxiw8Zo0owMP3tNrivFxTTOG7UjGuv8ass0QGSG-cg&oe=6B1E7134",
@@ -49690,7 +49707,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1700-fr.jpg"
    },
    "source_key": "post:100067526447776_1475714111356123",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50913,7 +50930,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-09 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
