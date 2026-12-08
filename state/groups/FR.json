@@ -3,6 +3,7 @@
  "fb_block_until": "2026-11-14T14:14:30+04:00",
  "output_fps": {
   "00c30d4a2f4c938cfadb": "2026-12-02T23:36:54+00:00",
+  "015b680c8a95b3b44cf4": "2026-12-08T22:59:24+00:00",
   "01912b690a0e8ddf7dc4": "2026-12-03T21:16:15+00:00",
   "01b66b5eb0d625a00b9f": "2026-12-03T21:43:38+00:00",
   "029790a26ae4f740d430": "2026-12-07T12:46:56+00:00",
@@ -14,6 +15,7 @@
   "08b1e048a46388189b92": "2026-12-01T00:03:45+00:00",
   "0a31e0623f7cccb8f35b": "2026-12-03T20:30:10+00:00",
   "0a7fdbc98f4a7e2b6cd0": "2026-12-06T23:31:29+00:00",
+  "0c05416af780e4c9055c": "2026-12-08T22:59:24+00:00",
   "0c148fe9b7bbcaa57001": "2026-12-01T17:39:07+00:00",
   "0c894c9442a34dda8803": "2026-12-07T19:39:59+00:00",
   "0ca359f869e904e93d83": "2026-11-27T22:16:32+00:00",
@@ -51,6 +53,7 @@
   "27c24fb9309a5ea2783a": "2026-12-07T12:46:56+00:00",
   "28167400c6c84a4cf8d8": "2026-11-25T22:46:12+00:00",
   "28c6bd63d693980458e8": "2026-12-01T12:47:15+00:00",
+  "298236ba0e21eee61e37": "2026-12-08T22:59:24+00:00",
   "2a22d6839b637f647151": "2026-11-26T19:37:01+00:00",
   "2b9d6c0dd4a76f7a1023": "2026-11-27T21:19:29+00:00",
   "2e3aa2b039800f87af36": "2026-12-03T20:30:10+00:00",
@@ -75,6 +78,7 @@
   "437393fdc78b86a58315": "2026-11-26T09:51:07+00:00",
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
+  "492a76ce7ab327ad41d4": "2026-12-08T22:59:24+00:00",
   "498c91d04df318e271a0": "2026-12-02T13:19:43+00:00",
   "4a616d150326b553381f": "2026-12-07T12:57:06+00:00",
   "4b176edf0c65c6a1b813": "2026-12-05T13:19:42+00:00",
@@ -49221,7 +49225,97 @@
   },
   "2026-12-09 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قال لي ابني إنني \"عجوز بخيل\" وألغى دعوتي لعشاء الميلاد، وفي 19 ديسمبر وقف أمام بابي ويداه ترتجفان",
+     "warnings": [
+      "длина текста FB 746 слов (исходник 989, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo me llamó \"viejo tacaño\" y me echó de la Nochebuena, pero el 19 de diciembre llegó a mi puerta con una carta y las manos temblando",
+     "warnings": [],
+     "wp_media_id": 1665,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils m'a traité de vieux radin et m'a rayé de Noël : le 19 décembre, il frappait à ma porte, la main tremblante",
+     "warnings": [
+      "длина статьи 1046 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2461,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fiul meu m-a numit „bătrân zgârcit” și m-a scos de la masa de Crăciun, dar pe 19 decembrie a venit la ușa mea cu mâinile tremurând",
+     "warnings": [
+      "длина статьи 980 слов"
+     ]
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-09T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/936830756_1475007571426777_2941140390713555179_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6wn60XZa1FoQ7kNvwHRikkB&_nc_oc=AdoIAMVIF551sfzYCcTNwnbTIsjTsz6KTxQx1KuNIF3vzCYqtR9TWmAAv3TqB50S4iA&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=81OFo57vgROUoscrMCTfIg&_nc_tpa=Q5bMBQLRBeCyFMtC_jE8bYNnBOKi0t1buAdz0c4Xz-HjkPEP4CMKx5yCpF_QUbLzwdgczbTlP29BKsqtZA&oh=00_AQU0XHsrZM1Ra8uH2fnRqnBhY5dinKnyJOZbYLHT4a6tbw&oe=6B1E6E28",
