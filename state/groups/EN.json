@@ -40,6 +40,7 @@
   "66aed6998c56db7df46e": "2026-12-01T00:03:15+00:00",
   "6767849a2a58dbba27c2": "2026-12-06T14:35:13+00:00",
   "68f1d9f58cb2655f68e9": "2026-11-26T09:50:37+00:00",
+  "6afdf3281a4468e47bd3": "2026-12-08T23:09:25+00:00",
   "6c8d8397993f6a773f64": "2026-12-05T11:56:45+00:00",
   "6cdc2642b6f344f55709": "2026-12-05T11:37:12+00:00",
   "6f64420f5b8340375b07": "2026-11-26T16:23:54+00:00",
@@ -23401,7 +23402,72 @@
   },
   "2026-12-09 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "She Taped a $550 Invoice to My Guest Room Door, Then the Title Company Called Me About the House I Helped Pay For",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2483,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/933917004_122158645065170576_3976539852503412908_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uq0BN4zl9wgQ7kNvwHlCTam&_nc_oc=Adqa_2--m19F6nTW0bhW26ECXOjPlL8JefqU_NVSo4KESiSNwVRzifqkHeXQdvG-fm0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=N2GiP5fPORW6UGc437-xdQ&_nc_tpa=Q5bMBQKPpzdEwV42rL_I8lhT2dy4YJedhwdkOJQWqXoGg6Fb4CHdNnPORgZGUKJ4fGpsOD6sippsmxl0Yg&oh=00_AQUsSaTLqU0XsG_XOWPuPvw5OGHMzm2j49w7k-EdIVeOdg&oe=6B1E5386",
@@ -23413,7 +23479,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-2130-en.jpg"
    },
    "source_key": "post:61585117295331_122158645089170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -24723,7 +24789,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-09 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122158659663170576": {
    "fingerprint": "df276715a750e6f47d93",
