@@ -21983,6 +21983,13 @@
        "publish_ts": 1796813880,
        "status": "scheduled"
       },
+      "101588396361082": {
+       "attempts": 1,
+       "last_attempt": "2026-12-09T03:24:32+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796813700,
+       "status": "sending"
+      },
       "104114086037068": {
        "attempts": 1,
        "error": null,
@@ -22042,6 +22049,10 @@
        "post_id": "1220745651126185_122131041321439195",
        "publish_ts": 1796812380,
        "status": "scheduled"
+      },
+      "1262322626965582": {
+       "attempts": 0,
+       "status": "new"
       },
       "233545296514172": {
        "attempts": 1,
