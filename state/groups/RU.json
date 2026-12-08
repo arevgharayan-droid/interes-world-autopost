@@ -46,6 +46,7 @@
   "3e29fc7533f004e49e4d": "2026-11-29T23:49:34+00:00",
   "3e5bb4cb60a31e85b118": "2026-11-25T18:00:40+00:00",
   "3e83923833a626dca498": "2026-11-30T00:38:05+00:00",
+  "3f18e712707f5df0fc6b": "2026-12-08T22:54:40+00:00",
   "403fa12e75cac8996efe": "2026-11-30T20:08:58+00:00",
   "409cf624760d81b6f48e": "2026-12-03T21:01:10+00:00",
   "40da2af78d7bd2522e68": "2026-11-29T11:15:08+00:00",
@@ -55,6 +56,7 @@
   "45c9cfce27f6d3029071": "2026-11-26T13:38:57+00:00",
   "46b220bb702d187cad08": "2026-11-26T19:37:06+00:00",
   "48452786dc1b3a712360": "2026-11-25T19:59:45+00:00",
+  "48717072e95b7f32600e": "2026-12-08T22:54:40+00:00",
   "4b503ae1dcdf51944db8": "2026-12-05T16:05:42+00:00",
   "4bab6abd276e12498279": "2026-12-03T20:21:25+00:00",
   "4bd3043f8258f375a670": "2026-11-29T11:15:08+00:00",
@@ -35380,7 +35382,83 @@
   },
   "2026-12-09 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Мама без спроса потратила $64 500 с моих накоплений на Range Rover для сестры. Я рассмеялась — ведь они не знали, чьё имя стоит в документах на их дом",
+     "warnings": [
+      "длина текста FB 595 слов (исходник 768, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1658,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Annem birikimimden 64.500 dolar çekip kız kardeşime Range Rover aldı, ben ise gülmeye başladım çünkü onların oturduğu evin sahibi bendim",
+     "warnings": [
+      "длина текста FB 574 слов (исходник 768, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1659,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939604666_1586098116874533_8444222131854773595_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r313jPLYvg4Q7kNvwFmMqaA&_nc_oc=AdrScG1TUOhqma-Az5OBPje7MB1jwlOQwDd3ebXpaxTmBYVtJSbs40cvgF95YCLCDso&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=cgHyQCuKA-bihtJ_Rw-Mqg&_nc_tpa=Q5bMBQIxSm9j4wFe5JPj2SyqIzflA7XJam9_2FG20yiK5s3FnlFuq6F1G6k7oAVHGEFFDYMnqEHTCw54lQ&oh=00_AQV5mM8jTcgOAVyGveFtycQcRCyeUpDmmmJ9Eu_HoxoTUA&oe=6B1E628A",
@@ -35392,7 +35470,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1700-ru.jpg"
    },
    "source_key": "post:100064230806326_1586098420207836",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36432,7 +36510,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-09 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1605697694922092": {
    "fingerprint": "7aa9a9d1f00ac27915f6",
