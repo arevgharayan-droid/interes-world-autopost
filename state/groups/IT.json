@@ -38095,8 +38095,11 @@
        "status": "scheduled"
       },
       "1160223747182678": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-08T23:38:51+04:00",
+       "mode": "immediate",
+       "publish_ts": 1796758731,
+       "status": "sending"
       },
       "1160240797163045": {
        "attempts": 1,
