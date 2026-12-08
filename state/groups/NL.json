@@ -27100,13 +27100,15 @@
       },
       "1384241228111675": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127756795498229_1014726994489058",
        "error": null,
        "last_attempt": "2026-12-07T17:07:36+04:00",
        "mode": "schedule",
        "photo_id": "122127756765498229",
        "post_id": "1384241228111675_122127756795498229",
        "publish_ts": 1796717040,
-       "status": "published"
+       "status": "done"
       },
       "1448441201677530": {
        "attempts": 0,
@@ -27159,7 +27161,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-1200-nl.jpg"
    },
    "source_key": "post:100045261260562_1739503147568377",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
