@@ -22615,7 +22615,10 @@
      "generated": true,
      "pages": {},
      "title": "One Week After Our Divorce, My Ex Showed Up at 6:30 A.M. With 12 Relatives and Suitcases, Demanding \"His Home\" — So I Invited Them All Upstairs",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2442,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -22658,6 +22661,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/934254515_1585585063592505_7536275885632358469_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nP5_VuzHp_oQ7kNvwHvhJpm&_nc_oc=AdqQXwOmI6WTxeZ_Cv1Tn_tNbOm4CZkL0c_q-RQHK6Ssi_jXe697ymBJhVTBumO54Q4&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Js0zPobkk7D3a8CIyC8tIQ&_nc_tpa=Q5bMBQLZIJhoxccESeM4r8K_ls7tf7VbMMjDRHCJA1JdzQRPlTboVpqlh5eNUVJPe4w3GTdWeFybGFgZJA&oh=00_AQV-5-JeSrTlI6hK8SWsPQZoEQoUhrXGY-ecEP_OVjGNSA&oe=6B1E6628",
@@ -22669,7 +22673,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1200-en.jpg"
    },
    "source_key": "post:100064230806326_1585585220259156",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23513,7 +23517,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-09 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1601632268663500": {
    "fingerprint": "e9fe174303ae5ce56ad7",

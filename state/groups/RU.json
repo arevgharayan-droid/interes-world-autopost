@@ -35189,7 +35189,10 @@
      "title": "Свекровь потребовала с меня 3000 долларов в месяц после повышения — я выбрала развод, и ровно через неделю она рыдала у моих ног",
      "warnings": [
       "длина текста FB 557 слов (исходник 658, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1647,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -35199,13 +35202,17 @@
      "title": "Kayınvalidem Her Ay 3.000 Dolar İstedi, Ben Boşanmayı Seçtim; Tam Yedi Gün Sonra Dizlerinin Üstüne Çöküp Ağlayarak Af Diledi",
      "warnings": [
       "длина текста FB 450 слов (исходник 658, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1648,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939741852_1740494530802572_2115127870799569689_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qjFhNDc19BwQ7kNvwFoTqUZ&_nc_oc=AdpwnKtKTjq0g868Xg75d3pPZIinxcHJHmdpZxwG6SXlhtwpxqjlGLw4Tnny4Vl4QQE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GhiAV1t1ke1rFD_wsgmlJA&_nc_tpa=Q5bMBQJVIN1b8rKJMqsjMvG38oib1uagSGj-tTN_IiZzpyr-vwMJ7vpODH7duWccqsMuTiR6bfVWbsFLsw&oh=00_AQUn_xOPYvqp8p7VTbUAS4SNbsLaTPCPM3KnuKw5kGPR6g&oe=6B1E4C0F",
@@ -35217,7 +35224,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1740796030772422",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36047,7 +36054,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
