@@ -84,6 +84,7 @@
   "4e880a9d6ce880d97b15": "2026-12-02T09:09:08+00:00",
   "4eabf175dad02e4bee84": "2026-12-08T22:55:43+00:00",
   "4ebe3c1e0b7b2add2792": "2026-12-07T15:39:44+00:00",
+  "4fccf20ccced71c2dc57": "2026-12-08T23:01:16+00:00",
   "50dd74f9deb9c810eb12": "2026-12-05T13:19:23+00:00",
   "52c333f3bb544857c942": "2026-11-25T20:00:00+00:00",
   "56aae08a5ff75628c1b1": "2026-11-26T13:38:41+00:00",
@@ -155,6 +156,7 @@
   "a3a0b1f9a48c4814e30f": "2026-12-03T20:01:32+00:00",
   "a4953f99ea48cffcd22d": "2026-11-26T22:17:44+00:00",
   "a96de0392f1dcb0789c3": "2026-12-03T20:01:32+00:00",
+  "a9d9f91a0746a1b3fcbd": "2026-12-08T23:01:16+00:00",
   "aa6510a028a99368dbb1": "2026-11-26T19:37:56+00:00",
   "ac7a3811c7d096980f6d": "2026-12-02T09:09:08+00:00",
   "ac810138cf75854e2154": "2026-12-06T23:23:20+00:00",
@@ -193,6 +195,7 @@
   "e8013580c18c12f39749": "2026-11-26T13:38:41+00:00",
   "e8d7e9461145de9a9d0d": "2026-11-29T17:55:56+00:00",
   "eb1c6e3a859c1066c58c": "2026-12-02T23:37:11+00:00",
+  "eb84a29744ee9be81e2b": "2026-12-08T23:01:16+00:00",
   "ecaa110bf53ef0673dfe": "2026-11-25T18:00:41+00:00",
   "ed78542845995b27b5da": "2026-12-02T13:20:03+00:00",
   "ee1dd140472c39113624": "2026-11-30T00:04:18+00:00",
@@ -28626,7 +28629,96 @@
   },
   "2026-12-09 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drei Tage nach den Flitterwochen erklärte mein Mann, sein Gehalt gehöre seiner Mutter – meines solle alles zahlen. Ich lächelte und hatte einen Plan",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2467,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drie dagen na onze huwelijksreis vertelde mijn man dat zijn salaris naar zijn moeder ging en het mijne voor alles moest zorgen, maar ik glimlachte en bedacht een plan",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2466,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Três dias depois da lua de mel, meu marido anunciou que o salário dele era da mãe e o meu sustentaria a casa inteira. Eu sorri e montei um plano",
+     "warnings": [
+      "длина текста FB 767 слов (исходник 931, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1673,
+     "wp_media_id": 1672,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932417569_1740896054095753_7468344326888195383_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8vBFHQ6rOWQQ7kNvwFk3gsT&_nc_oc=AdqJtPwPgJ2D0YiIjw1UC0AQfRra3cH5Xw8iacXoL_opl0aFzvnnmBBezrkvGGqsuTk&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Zh20F4f_v9BVE5xqO29AZQ&_nc_tpa=Q5bMBQIROIbz6Dab-cqgCmlA7fp-D1PiE-OOWGV3J-MPzWvpTHXmos07i6ZjmqmuwM0LRu_Jd0HNkKrbvQ&oh=00_AQWkssxZdbhQs9jTioRrTUAo_17oI4_zHbJ9nP55QYYCOw&oe=6B1E72EE",
@@ -28638,7 +28730,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1700-nl.jpg"
    },
    "source_key": "post:100045261260562_1740896464095712",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -29769,7 +29861,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
