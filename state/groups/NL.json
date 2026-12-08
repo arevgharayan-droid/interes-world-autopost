@@ -6,6 +6,7 @@
   "03515f7dddf24b61df41": "2026-11-30T17:33:05+00:00",
   "056b14ae5c187d7fe45b": "2026-11-29T00:05:17+00:00",
   "05e018afb4e3fae3bf06": "2026-11-27T18:38:12+00:00",
+  "06eef58abdaeadf34b0b": "2026-12-08T22:50:09+00:00",
   "07dc569bd62e8b544be2": "2026-12-06T22:59:47+00:00",
   "08948a9455d080606e99": "2026-11-25T09:44:24+00:00",
   "08ad896ac94bef0c4f71": "2026-11-26T16:24:15+00:00",
@@ -36,7 +37,9 @@
   "25859e26b6e422f893cd": "2026-11-25T11:44:43+00:00",
   "261d0f3d13113f0d8298": "2026-12-03T21:06:45+00:00",
   "26accd7fcdfb1572f571": "2026-11-27T21:19:12+00:00",
+  "270c3481cad4dbd885a1": "2026-12-08T22:50:09+00:00",
   "27e58ec2ed5f9e95b22d": "2026-11-26T09:50:46+00:00",
+  "28c919c7b873ccb442d6": "2026-12-08T22:50:09+00:00",
   "29025ad4cd64e69611fe": "2026-11-27T22:16:26+00:00",
   "2921049b79e9d011066d": "2026-11-30T00:18:15+00:00",
   "2a246e1545048d498b5c": "2026-12-01T17:39:01+00:00",
@@ -28150,7 +28153,94 @@
    "status": "cancelled"
   },
   "2026-12-09 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kurz vor der Hochzeit sah sie ihren Verlobten mit ihrer Brautjungfer – was sie vor 150 Gästen tat, ließ alle verstummen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2445,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik zag mijn verloofde zoenen met mijn bruidsmeisje, uren voor de bruiloft, en wat ik daarna voor 150 gasten deed, liet iedereen sprakeloos achter",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2444,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Flagrei meu noivo beijando minha madrinha horas antes do casamento, mas em vez de cancelar tudo, fiz algo diante de 150 convidados que deixou todos sem palavras",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1652,
+     "wp_media_id": 1650,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/935754459_1697908818379199_3234702446041455285_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gCJo2AOrmcQQ7kNvwFq9tFb&_nc_oc=AdrCc_i4xC6CbosRo8dpN4pJM8Zj3lFj2RPCAsWRNB8rYKuoQCoVwA5Uuu8NIOCgjzY&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Z6CzbsyXA_-wPSTnxdzTiQ&_nc_tpa=Q5bMBQJwjcR_LI5WOUdIju54OiNzvmjxvs2V_0ciDauPw8P66ERVNsVwc_o8OS-bReb8Z68hV-uPIMePbg&oh=00_AQX6tkoIpM9YyPHvwClCnAV35QGKgCHWKhX7WbjlztsE1g&oe=6B1E5835",
@@ -28162,7 +28252,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1200-nl.jpg"
    },
    "source_key": "post:100044802900629_1697908901712524",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -28726,7 +28816,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-09 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1475219943996700": {
    "fingerprint": "8dedce02f3415e702972",

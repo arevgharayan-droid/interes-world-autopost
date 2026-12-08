@@ -93,6 +93,7 @@
   "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
   "5a5aba6eeb2ae9b04442": "2026-12-01T17:39:07+00:00",
+  "5b7880815d48e8dd1d46": "2026-12-08T22:50:09+00:00",
   "5bc11f25af91800821dd": "2026-11-28T13:39:03+00:00",
   "5ec67165b09b8d638953": "2026-12-05T13:19:42+00:00",
   "5ef1f516b3dad974e555": "2026-12-01T00:03:45+00:00",
@@ -106,6 +107,7 @@
   "676a53f37d08a3f7dca8": "2026-11-25T22:46:12+00:00",
   "67edc63c990b3b25205a": "2026-11-29T17:55:59+00:00",
   "68940a483378bb93e2bd": "2026-11-28T11:41:58+00:00",
+  "69b999e28d1c9c722f1a": "2026-12-08T22:50:09+00:00",
   "69fab165d8ade85116cc": "2026-12-06T22:54:06+00:00",
   "6bc11208f1f5019dd4b9": "2026-11-25T18:00:28+00:00",
   "6de00f387405e984eb7e": "2026-11-29T17:55:59+00:00",
@@ -171,6 +173,7 @@
   "a6059f77f1d98cc28411": "2026-12-01T12:47:15+00:00",
   "a6feb26d0485b2cd520c": "2026-12-05T14:09:05+00:00",
   "a765d24ab8654ed52e7f": "2026-12-03T21:43:38+00:00",
+  "a7972e5987bcdda16658": "2026-12-08T22:50:09+00:00",
   "a86e3899e1ed3c8707a3": "2026-12-05T11:37:52+00:00",
   "a912d5194f0b7c4c4777": "2026-11-30T00:39:39+00:00",
   "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
@@ -206,6 +209,7 @@
   "ce0695a9360af29e4512": "2026-12-05T13:48:12+00:00",
   "ce12fbbaf04fb7f75391": "2026-12-03T19:25:10+00:00",
   "ce556111fcaad19683f7": "2026-12-06T23:15:24+00:00",
+  "d023ed3d06364fa15ec2": "2026-12-08T22:50:09+00:00",
   "d1930cb0e19c105fcfd1": "2026-12-07T17:37:43+00:00",
   "d29098e89f4fac848002": "2026-12-03T00:56:16+00:00",
   "d45b14874bd6a0d83fad": "2026-12-03T00:04:56+00:00",
@@ -48876,7 +48880,105 @@
    "status": "cancelled"
   },
   "2026-12-09 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قبل ثمانية أيام من الصدمة، نقلتُ ثروتي البالغة 80 مليون دولار إلى صندوق ائتماني سرّي، ثم جاءت خطيبة ابني بورقة \"هدية الزفاف",
+     "warnings": [
+      "длина текста FB 772 слов (исходник 1074, цель ±10%)",
+      "длина статьи 541 слов"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Se rió a carcajadas cuando su futura nuera le puso la escritura de su granja sobre la mesa: ella ya sabía algo que ellos ignoraban",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1651,
+     "wp_media_id": 1649,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Trois semaines avant le mariage de mon fils, j'ai caché ma fortune de 80 millions dans un trust. Huit jours plus tard, sa fiancée est venue me faire signer la ferme",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2443,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Și-a mutat în secret cei 80 de milioane de dolari într-un trust, iar opt zile mai târziu, viitoarea noră a venit cu mama ei și un avocat să-i ceară casa „cadou de nuntă",
+     "warnings": [],
+     "wp_media_id": 1649,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939673936_1586221110195567_879122112727808135_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iVqYGU18iBcQ7kNvwFpsoo2&_nc_oc=AdrGNu2g048pO1fW44NDlXa2-poUL4T_n7ZCUoJ_2CyWJJkUeVdz5BKWaCC9T50Uahs&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=K5tH0x7sOLCJgufs7bIC-A&_nc_tpa=Q5bMBQI0fKLGL-2MQGCziRBdP7B-bLUSDbCPIHD7bJla7uIC03nRQKZk2NSMEOdpQCpxnNxU5kLIGVu6jA&oh=00_AQVlRRq7MoZ3K7O5juVTxTO2zxqlJab_oR-uGl6Lvu2aXw&oe=6B1E48EB",
