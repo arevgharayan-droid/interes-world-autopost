@@ -29,6 +29,7 @@
   "5cafa2fa9f43e7911067": "2026-11-27T21:18:58+00:00",
   "600acd9630a6b7c56bbb": "2026-12-01T12:47:07+00:00",
   "624530d4023ff7acf9ee": "2026-12-07T19:39:25+00:00",
+  "660535b68155161efe52": "2026-12-08T23:05:32+00:00",
   "68330c057c219f011714": "2026-12-03T20:39:12+00:00",
   "6dd8b62e4caf1f14abce": "2026-11-29T23:57:26+00:00",
   "7166e5b0a6ebd9a32ff9": "2026-11-29T17:55:47+00:00",
@@ -22281,7 +22282,72 @@
   },
   "2026-12-09 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Brother-in-Law Dropped a Folder on My Comatose Husband's Bed and Said, \"Then You Won't Mind a DNA Test",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2472,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932419181_1741520464033312_7678030799356701445_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5jezHXw4SlsQ7kNvwGfDGe4&_nc_oc=AdpLNyczNCsEjB5cHYU_6QKRJDD4ffARyszmKFM0HDD4erYuhAJfX03xihTW8oCunPk&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=VODHPNJ3zaoiP-yM6X106w&_nc_tpa=Q5bMBQJGdTIZfKlykDcpV0hauyiWFk_5CcOPInFaT3gd4WxEWDEczev81d6NZREBABD6XJBoPVJgV9mAlA&oh=00_AQXGggu5wK-nXcHvnS64Xb6l8z6r4gjyr2NWoZconzd67w&oe=6B1E7AA3",
@@ -22293,7 +22359,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-2130-en2.jpg"
    },
    "source_key": "post:100045261260562_1741520524033306",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22924,7 +22990,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741691820682843": {
    "fingerprint": "fb9a593ba6404cb1ba4e",
