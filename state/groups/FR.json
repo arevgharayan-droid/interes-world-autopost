@@ -49,6 +49,7 @@
   "23a3558891c82ebecbeb": "2026-12-02T23:36:54+00:00",
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
   "253c5eb243503bc7ca93": "2026-12-06T23:03:55+00:00",
+  "25840a4c88c42a9f0377": "2026-12-08T23:30:15+00:00",
   "2593f0f50e8374e77932": "2026-12-07T13:47:10+00:00",
   "25c6f2be200627c84a0f": "2026-12-07T12:57:06+00:00",
   "2677a3c2bff6843f6d65": "2026-11-25T09:44:38+00:00",
@@ -66,6 +67,7 @@
   "33b6fe09ce466510a997": "2026-11-26T16:24:11+00:00",
   "35bee31e9892adc1e0f8": "2026-12-07T15:39:49+00:00",
   "36d00f3b6cb2ff5b7aa3": "2026-11-26T13:38:36+00:00",
+  "394cca8df8e6aa31c387": "2026-12-08T23:30:15+00:00",
   "3a0bc5ba5c7d26edeb39": "2026-11-30T00:51:23+00:00",
   "3a41f959410d6b1fe9d0": "2026-11-26T16:24:11+00:00",
   "3a5d14f3765e3b6ff6f7": "2026-11-30T00:51:23+00:00",
@@ -135,6 +137,7 @@
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
   "7dabd638486cc2dce0af": "2026-12-06T14:35:35+00:00",
   "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
+  "7e987df6678e68a252e5": "2026-12-08T23:30:15+00:00",
   "7ea215a7a7bc1f55bc3a": "2026-12-05T11:39:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
   "7f5d2ffb83e8828ea2e7": "2026-12-08T23:26:25+00:00",
@@ -189,6 +192,7 @@
   "a86e3899e1ed3c8707a3": "2026-12-05T11:37:52+00:00",
   "a912d5194f0b7c4c4777": "2026-11-30T00:39:39+00:00",
   "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
+  "a9d33d13a11a869dbc04": "2026-12-08T23:30:15+00:00",
   "aaaac351b377485f3951": "2026-12-03T21:43:38+00:00",
   "aaf417cb588aab5ff4b4": "2026-12-06T16:38:52+00:00",
   "ab65afaeb349f8afd505": "2026-12-06T23:24:41+00:00",
@@ -50626,7 +50630,119 @@
    }
   },
   "2026-12-10 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "طفلة حافية القدمين همست لي: «كوني أمي»، وحين رأيت ثلاث غرز سوداء على قفاز أصفر قديم، فهمت لماذا أرسلتها أمها إليّ",
+     "warnings": [
+      "длина текста FB 644 слов (исходник 876, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1698,
+     "wp_media_id": 1695,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una niña empapada entró descalza al hospital con su hermano bebé y me pidió que fuera su madre; al ver las tres puntadas negras en sus guantes amarillos, supe quién la enviaba",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1696,
+     "wp_media_id": 1695,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sois ma maman, prends le bébé » : une fillette trempée est entrée à l'hôpital, et trois médecins se sont moqués d'elle",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2510,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fii mama mea. Ia bebelușul”, a șoptit o fetiță ud până la piele, în timp ce trei medici râdeau. Când asistenta a văzut cele trei cusături negre de pe mănușă, a înțeles totul",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1697,
+     "wp_media_id": 1695,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/933409842_122158633935170576_3548978599471433487_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=imRbIvI1co4Q7kNvwHe5fsK&_nc_oc=Ado-QaUUMVRlpm1WD3HMth319zpI7DlDWxFjSPmymzTdY8uHKTqoTYlGHCHXBikCcQo&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=dSVCLBT9SjBO7ICZoQn5CA&_nc_tpa=Q5bMBQKrVJTs90ADanVYVMVH65NDl28XB-eph9-9BJJt0NXsXLCWet2sziphte6eux1yMDZh9yt49Vqmbg&oh=00_AQVCmPECfjsVmxOMiXrJd19MvTWSJFWzM3UjRDzV6B74Tw&oe=6B1E6ADE",
@@ -50638,7 +50754,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-0000-fr.jpg"
    },
    "source_key": "post:61585117295331_122158633959170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -52283,7 +52399,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-10 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122158735497170576": {
    "fingerprint": "a490a2f86f9c3a0e4c1c",
