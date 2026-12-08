@@ -67,6 +67,7 @@
   "405022943d61456bac9c": "2026-12-08T22:55:43+00:00",
   "41785a8156191c35fc95": "2026-11-28T17:29:21+00:00",
   "432f6b22da43cb22e845": "2026-12-05T11:57:48+00:00",
+  "43903f8082cff887d62e": "2026-12-08T23:06:48+00:00",
   "445103598471e521a6c1": "2026-11-28T13:39:17+00:00",
   "44e29e4b5a7a86444b4c": "2026-12-06T23:23:20+00:00",
   "45c68f0334511e5fef33": "2026-11-30T00:18:15+00:00",
@@ -123,6 +124,7 @@
   "74f739531dc7122fe49c": "2026-11-30T00:18:15+00:00",
   "766abb8c58c682143c9b": "2026-11-26T22:02:57+00:00",
   "7757a0a4d209f05f91b5": "2026-12-07T19:39:49+00:00",
+  "786f5f13b73d9e9176d5": "2026-12-08T23:06:48+00:00",
   "79e3c5fbd05a8f7880a3": "2026-12-05T16:01:27+00:00",
   "7c832c96e17e71d9605b": "2026-11-28T13:39:17+00:00",
   "7cae2605f23146f08097": "2026-12-05T11:57:48+00:00",
@@ -155,6 +157,7 @@
   "9ffd03fe0eb02240e9ef": "2026-11-30T23:44:55+00:00",
   "a3a0b1f9a48c4814e30f": "2026-12-03T20:01:32+00:00",
   "a4953f99ea48cffcd22d": "2026-11-26T22:17:44+00:00",
+  "a8f766aa2d5d433d938d": "2026-12-08T23:06:48+00:00",
   "a96de0392f1dcb0789c3": "2026-12-03T20:01:32+00:00",
   "a9d9f91a0746a1b3fcbd": "2026-12-08T23:01:16+00:00",
   "aa6510a028a99368dbb1": "2026-11-26T19:37:56+00:00",
@@ -28869,9 +28872,118 @@
   },
   "2026-12-09 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Eltern wollten mein Bauernhaus für 40 Gäste räumen lassen und meine kranke Tochter einsperren – am Samstag stand der Sheriff am Tor",
+     "warnings": [
+      "длина текста FB 550 слов (исходник 664, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2478,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn moeder zei: \"Sluit haar op op haar kamer.\" Op zaterdag stond de sheriff voor het hek",
+     "warnings": [
+      "длина текста FB 549 слов (исходник 664, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2477,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meus pais exigiram que eu esvaziasse minha casa para uma festa com 40 convidados, e minha mãe disse: \"Tranque-a lá em cima\". No sábado, o xerife já os esperava no portão",
+     "warnings": [
+      "длина текста FB 557 слов (исходник 664, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1678,
+     "wp_media_id": 1677,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1930-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939739686_1740492330802792_6380592984956002072_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_9iDZJ24ROYQ7kNvwEwVIId&_nc_oc=Adq3pYGBJ-3ABxvLJT2_RuPqlNMHPKtp3ANaVaioPHALi6nSCgQisJPWmjy0pc9WAfQ&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9jWYSijgWcfrbG8jb-T7Vg&_nc_tpa=Q5bMBQL6G1Nd7MBketleaeKRx_XFq5BHlsod-i79AEVtX3XRklJQ1Ri_6QrawB_KkPJXrPli4x_-9qbONQ&oh=00_AQXMsBJ4JUYVV_smcSUL5oxnvTvXxR_bCCfQhxygdeT8yQ&oe=6B1E73EA",
+    "link": "https://www.facebook.com/story.php?story_fbid=1740753190776706&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My parents demanded that I empty my farmhouse so they could celebrate their anniversary with 40 guests. I explained that my daughter had only recently come home after a bone-marrow transplant and couldn't safely be around crowds. Mom's response was chilling: “Lock her upstairs.” I calmly agreed. But when they arrived on Saturday, the sheriff was standing at the front gate.\n\nThe moment my mother suggested locking my twelve-year-old daughter in her bedroom so forty guests could party downstairs, an unexpected calm settled over me.\n\n“All right,” I said.\n\nMom assumed I'd finally given in.\n\nBut she had misunderstood my answer.\n\nBy Friday evening, I'd cleared the farmhouse just as she'd requested.\n\nEvery folding table my parents had kept in the barn was gone.\n\nSo were the anniversary decorations, champagne cases, and clothes they'd left in the guest bedrooms.\n\nI'd placed all their belongings in a rented storage unit registered under my father's name.\n\nAfterward, I changed the gate's access code, installed new exterior locks, and displayed a signed no-trespassing notice at the entrance.\n\nThe farmhouse belonged to me.\n\nIt wasn't shared family property.\n\nIt wasn't a vacation retreat for my parents.\n\nIt was legally mine.\n\nSeven years earlier, I'd bought the property from my late grandmother at its full appraised value.\n\nMy parents had declined to purchase it themselves.\n\nThey'd complained about the outdated plumbing and dismissed the surrounding twenty acres as worthless.\n\nOnly after I renovated the house did they start referring to it as “our farmhouse.”\n\nAt nine o'clock on Saturday morning, three charter buses traveled up the gravel driveway behind my parents' silver Cadillac.\n\nA catering vehicle followed them, along with a florist and a string quartet.\n\nBut instead of finding an open gate, they were greeted by Sheriff Daniel Brooks.\n\nHe stood beside the entrance, waiting.\n\nI watched from the living-room window.\n\nBehind me, my daughter Lily was sleeping in her carefully sanitized room.\n\nShe'd returned home from a bone-marrow transplant only eleven days earlier.\n\nHer medical team had warned us that even an ordinary infection could be life-threatening.\n\nMy mother climbed out of the Cadillac in an ivory dress, looking furious at the unexpected obstacle.\n\n“Why is the gate locked?” she demanded.\n\nSheriff Brooks raised the notice displayed at the entrance.\n\n“Mrs. Carter, the property owner has withdrawn permission for you and your guests to enter.”\n\nMom immediately protested.\n\n“I am her mother.”\n\nThe sheriff remained unmoved.\n\n“That does not make you the owner.”\n\nMy father pointed toward the farmhouse.\n\n“Emily agreed to clear the place.”\n\nI stepped onto the porch.\n\n“I did,” I said, walking onto the porch. “I cleared it of everything belonging to you.”\n\nMom stared at me while guests began stepping down from the buses.\n\nThen her expression settled into a cold smile.\n\n“You are embarrassing yourself. Open the gate.”\n\nI gave her one answer.\n\n“No.”\n\nHer smile vanished.\n\nShe seized the iron gate and began shouting that an ungrateful daughter had no right to steal family property.\n\nSheriff Brooks ordered her to move away.\n\nInstead, she reached between the bars and attempted to enter the access code she'd used for years.\n\nThen I noticed movement at an upstairs window.\n\nLily had appeared behind the glass.\n\nShe looked pale and frightened, with a medical mask covering her face.\n\nMy mother glanced up and spotted her.\n\n“See?” she shouted. “She’s already upstairs. There’s no problem.”\n\nEven Sheriff Brooks fell silent at those words.\n\nI took out my phone.\n\nThen I played the voicemail Mom had left the night before.\n\n“If Emily resists,” her recorded voice said, “we’ll go in through the kitchen. She won’t make a scene in front of everyone.”\n\nThe sheriff turned toward my mother.\n\nHis expression was serious.\n\n“Mrs. Carter,” he said, “put your hands behind your back.”\n\n**The rest of the story is below 👇**",
+    "wp_media_id": 2476,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1930-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1740753190776706",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-09 21:00": {
    "langs": {},
@@ -29120,6 +29232,7 @@
   "link:ceec846570d820d5f58b": {},
   "link:d2044d54183da0c9e636": {},
   "link:d485d22111069b0827f9": {},
+  "link:d4ed175b7e48ee721a1b": {},
   "link:d672b2f5e4eed1e5f929": {},
   "link:d7839abadc46b11b808c": {
    "link": "https://www.facebook.com/share/p/1EpcczRDxS/",
@@ -29976,6 +30089,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 14:30",
+   "status": "used"
+  },
+  "post:100045261260562_1740753190776706": {
+   "fingerprint": "29796a4f25122c6a2a74",
+   "link": "https://www.facebook.com/story.php?story_fbid=1740753190776706&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-09 19:30",
    "status": "used"
   },
   "post:100045261260562_1740896464095712": {
