@@ -59,6 +59,7 @@
   "2e3aa2b039800f87af36": "2026-12-03T20:30:10+00:00",
   "2e77eb52ca18d5940ea7": "2026-12-02T09:08:51+00:00",
   "30f4912b8bc54163056f": "2026-12-02T13:45:03+00:00",
+  "32a7e7e0bb3941b068bf": "2026-12-08T23:08:43+00:00",
   "335cc1e75a3baac08584": "2026-11-29T17:23:28+00:00",
   "33b6fe09ce466510a997": "2026-11-26T16:24:11+00:00",
   "35bee31e9892adc1e0f8": "2026-12-07T15:39:49+00:00",
@@ -90,6 +91,7 @@
   "51a0ba3024a97f007b2c": "2026-12-07T00:11:11+00:00",
   "52aef3c1f4d2eaf280b8": "2026-12-07T19:39:59+00:00",
   "52c8fa65eeef8fa3be64": "2026-12-03T00:46:02+00:00",
+  "541c03434f39b8fff18e": "2026-12-08T23:08:43+00:00",
   "54ebd57090e9aebf72d3": "2026-12-03T21:28:29+00:00",
   "554aba6104a8c38ccdca": "2026-12-07T17:37:43+00:00",
   "5740380fa27f0d6e50e5": "2026-12-03T20:01:41+00:00",
@@ -136,6 +138,7 @@
   "8227401b5af2f62e88e0": "2026-12-06T23:03:55+00:00",
   "82c329236f068df35df5": "2026-12-06T23:31:29+00:00",
   "83cea6ce8e2f4d197c38": "2026-12-07T15:39:49+00:00",
+  "83ef6a327354bbf8a760": "2026-12-08T23:08:43+00:00",
   "849eef6b9643b051fdd7": "2026-11-27T22:16:32+00:00",
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
@@ -241,6 +244,7 @@
   "e1055ad7c596dbc275fa": "2026-11-29T23:49:50+00:00",
   "e1747b9e697681322650": "2026-12-05T14:09:05+00:00",
   "e208604bf8b78057b531": "2026-12-03T00:04:56+00:00",
+  "e24404273c232c13b78f": "2026-12-08T23:08:43+00:00",
   "e31fa552f6a7750c0f04": "2026-11-26T22:26:25+00:00",
   "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
   "e567cd66f61757d19ef9": "2026-12-03T20:30:10+00:00",
@@ -49575,9 +49579,124 @@
   },
   "2026-12-09 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "يوم وقّعتُ أوراق طلاقي بعتُ بيت حماتي وأوقفتُ المال عن شقيق زوجي، وكان طليقي في إجازة مع عشيقته حين وصله الخبر",
+     "warnings": [
+      "длина текста FB 570 слов (исходник 788, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Firmé el divorcio, vendí la casa de mi suegra y corté la mesada de mi cuñado mientras mi ex celebraba en Miami con su amante",
+     "warnings": [
+      "длина текста FB 637 слов (исходник 788, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1680,
+     "wp_media_id": 1679,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le jour de mon divorce, j'ai vendu la maison de ma belle-mère et coupé les 850 $ de mon beau-frère pendant que mon ex trinquait à Miami avec sa maîtresse",
+     "warnings": [
+      "длина статьи 978 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2480,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am semnat divorțul, am vândut casa soacrei și am oprit banii pentru cumnat, iar când fostul meu soț a aflat, era în vacanță cu amanta",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-09T17:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937990113_1474976391429895_6189773360940374075_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lCBpW2bp4j8Q7kNvwFai3yX&_nc_oc=Adp71U6jStJ7jJMyEgT4iRhUSmIB6KLLOl7tsuQNfn4M7OrGGECtVttwMpNchOlcC9I&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=pl3OZ2xhcNLr5ZkVmIMSqw&_nc_tpa=Q5bMBQLx7t32gUQYXDcjR9MqjaIRDLYTDJBsNXqvK6e21NyJuHBfzsiknYpr3uQcKja90nYCf4bfV9dv1A&oh=00_AQVDDxiw8Zo0owMP3tNrivFxTTOG7UjGuv8ass0QGSG-cg&oe=6B1E7134",
+    "link": "https://www.facebook.com/story.php?story_fbid=1475714111356123&id=100067526447776",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "The Day I Signed My Divorce Papers, I Sold My Mother-in-Law’s House and Cut Off the Money I Gave My Brother-in-Law. My Ex-Husband Was on Vacation With His Mistress When He Received the News\n\nMy husband was celebrating our divorce at a luxury resort with his mistress, convinced that I would continue supporting his family.\n\nHe had no idea that while he was raising a toast by the ocean, I was selling his mother’s house and canceling the $850 I had been giving his brother every month.\n\nFifteen years of marriage had ended with a single signature.\n\n“Mom, what’s that paper?” my daughter Hannah asked.\n\n“It’s the document that will allow us to start a new life, sweetheart.”\n\nMy phone began ringing.\n\nIt was Brendan, my ex-husband, calling from Miami.\n\nI declined the call.\n\nFor fifteen years, I had spent my life catering to his needs. Now it was his turn to discover how much it cost to live without me.\n\nI met Brendan when I was twenty-three. I had just graduated and was working at an auditing firm. He was charming, attentive, and knew exactly what to say to win my heart.\n\nWhen our daughter was born, he promised that we would never go without anything.\n\nBut those promises quickly faded.\n\nHis supposed business meetings became more frequent. Weekends gradually became reserved for his friends.\n\nI worked, cooked, cleaned, and took care of our daughter.\n\nWhen my father-in-law suffered a stroke, I handed over all my savings to cover his treatment.\n\nWhen his brother Kevin couldn't find a job, we took him in.\n\nAt first, he asked me for small amounts of money. Eventually, he began demanding a monthly allowance.\n\nEight hundred and fifty dollars.\n\n“He's my brother, Rachel. Who's going to help him if we don't?” Brendan would say.\n\nThe funny thing was that whenever he said “we,” he always meant me.\n\nWhile my husband bought cars and designer clothes, I had been wearing the same pair of shoes for years.\n\nAfter my father-in-law passed away, my mother-in-law decided she wanted a new house.\n\nI took out a mortgage on our home and used my savings to buy her a three-bedroom property.\n\n“I have the best daughter-in-law in the world!” she would proudly tell her neighbors.\n\nYet she never once asked who was paying the loan installments.\n\nA year later, I discovered that Brendan was having an affair with a woman named Brooke.\n\nI found photographs, hotel reservations, and money transfers.\n\nHe had even bought her a handbag that cost more than several months of our daughter's school fees.\n\nWhen I confronted him, he didn't even bother apologizing.\n\n“I haven't felt anything for you in a long time. We should get divorced.”\n\nI agreed.\n\nBrendan was so eager to leave on vacation with Brooke that he signed the separation agreement after reviewing it with his lawyer, without stopping to consider all the consequences.\n\nI kept the properties and the debts attached to them. He got to keep his car, his bank accounts, and his personal belongings.\n\nHe thought he had secured an excellent deal.\n\nWhat he didn't know was that the house where his mother and brother lived was also legally registered in my name.\n\nThat afternoon, I called the real estate agent.\n\n“I accept the offer. Let's move forward with the sale and handover in accordance with the required notices.”\n\nThen I canceled Kevin's monthly transfer and revoked the authorization for the additional cards his family had been using.\n\nBarely two hours later, my phone started vibrating nonstop.\n\n“Rachel! Why was my card declined?” Kevin shouted.\n\n“Because I'm no longer responsible for your expenses.”\n\nMy mother-in-law called immediately afterward.\n\n“A real estate agent is here saying you're going to sell my house!”\n\n“The house belongs to me, Gloria. It always has.”\n\nFinally, Brendan sent me a message.\n\n“Don't do anything stupid! I'm coming back.”\n\nI smiled and placed my phone on the table.\n\nBut just when I thought nothing else could surprise me, I received a message from Brooke.\n\n“I need to talk to you. Brendan has been lying to me. I just discovered a massive debt.”\n\nBeneath the message was a photograph of a contract.\n\nAs soon as I enlarged the image, I immediately recognized my name.\n\nAnd a signature I had never written.\n\nMy divorce was officially over, but the real battle had only just begun.\n\nDo you want to know what happens next? Type 'ENJOY' and you'll see the the unexpected ending in the comments 👇👇",
+    "wp_media_id": 2479,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1700-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1475714111356123",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-09 18:00": {
    "langs": {},
@@ -49717,6 +49836,7 @@
   },
   "link:5e38b360944457d612d9": {},
   "link:60261c7fe07d2c82704e": {},
+  "link:645015edf3da936e98bc": {},
   "link:6495b94b8a5df7eb9973": {},
   "link:65cea38fbb0b3f996e90": {
    "link": "https://www.facebook.com/share/p/1KXpQz6j2s/",
@@ -50786,6 +50906,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-09 14:30",
    "status": "used"
+  },
+  "post:100067526447776_1475714111356123": {
+   "fingerprint": "5f1d1d731acb59027f32",
+   "link": "https://www.facebook.com/story.php?story_fbid=1475714111356123&id=100067526447776",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-09 17:00",
+   "status": "reserved"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
