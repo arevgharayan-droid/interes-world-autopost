@@ -33,6 +33,7 @@
   "1639d24b02fadac9299a": "2026-12-01T17:39:07+00:00",
   "180308c80f36c53f1963": "2026-12-07T17:37:43+00:00",
   "187a0ddda4cdbb0b2f1d": "2026-12-07T15:39:49+00:00",
+  "18f07bf054b300b18d3a": "2026-12-08T23:18:14+00:00",
   "19399b13f5fef4f2b2c6": "2026-11-27T18:38:11+00:00",
   "19dbd07cd1b178052eb8": "2026-12-03T20:59:11+00:00",
   "1aafdbd4a3c8717f481d": "2026-12-03T00:46:02+00:00",
@@ -43,6 +44,7 @@
   "20aa77c94902f72f0979": "2026-12-06T23:15:24+00:00",
   "20ba938aedc81831f8b5": "2026-12-03T19:25:10+00:00",
   "232a8feecfbdb980abc3": "2026-11-26T22:26:25+00:00",
+  "236fc9ac3b9a07491358": "2026-12-08T23:18:14+00:00",
   "239ac22ed34b8eae4770": "2026-12-07T17:37:43+00:00",
   "23a3558891c82ebecbeb": "2026-12-02T23:36:54+00:00",
   "242111f461b96288afa8": "2026-11-25T19:59:47+00:00",
@@ -154,6 +156,7 @@
   "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
   "90f1e9d4ff12620de960": "2026-12-06T23:14:42+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
+  "91f2cbe2c1f9f71f14c3": "2026-12-08T23:18:14+00:00",
   "93991687ea18f0830ce9": "2026-12-03T21:16:15+00:00",
   "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
   "961e591ad2831b79f775": "2026-12-05T14:01:21+00:00",
@@ -260,6 +263,7 @@
   "eaeb6b48e4a3f7c52125": "2026-12-03T00:56:16+00:00",
   "eb9342c14ff8a2946005": "2026-12-02T09:08:51+00:00",
   "ec49d7379efe9990bae9": "2026-12-02T13:45:03+00:00",
+  "ecabfeee004cdb149539": "2026-12-08T23:18:14+00:00",
   "ed3ca8f6b477220ae03d": "2026-12-05T14:09:05+00:00",
   "edc03ecd19e4df47fcac": "2026-11-28T11:41:58+00:00",
   "ee62f03c1fa95fa05d94": "2026-11-30T17:33:21+00:00",
@@ -49929,7 +49933,120 @@
   },
   "2026-12-09 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "دخلت ورشتي تبحث عن وظيفة، فقلت لها بلا تفكير: \"أحتاج زوجة لا موظفة\"... لم أكن أعلم أن تلك الجملة ستغيّر حياتنا معًا",
+     "warnings": [
+      "длина текста FB 633 слов (исходник 853, цель ±10%)",
+      "длина статьи 566 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1688,
+     "wp_media_id": 1685,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Entró a mi taller buscando trabajo y le solté: \"Lo que necesito es una esposa, no una empleada\". Aquellas palabras lo cambiaron todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1686,
+     "wp_media_id": 1685,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle cherchait un emploi dans mon garage, et j'ai lancé : « Ce qu'il me faut, c'est une épouse, pas une employée",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2496,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Când a intrat în atelierul meu după un loc de muncă, i-am spus fără să gândesc: „Am nevoie de o soție, nu de o angajată",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1687,
+     "wp_media_id": 1685,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939720886_1629479655878761_3639378089276387972_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hdz8-5dk56cQ7kNvwEMMPMI&_nc_oc=AdrHIMitYU1BZ1O-_B-BXFnxgZR_wlSUXh9VhiCCGNC4sSqnz_1UpqPPqnjgmjmbNVo&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=B-LRHk40PEBNI3YVir8K2w&_nc_tpa=Q5bMBQIWCTleooCaReD0LkUFie3MgTeTehGhFFbdf5BjGbfIg5DyfB4tJBLVzc9O9ar6g2feztc_NiEBAw&oh=00_AQVIs3FqKGkZcMAYb7PSdbZDyYe-Veu5lSwa15BNddmIIQ&oe=6B1E4B88",
@@ -49941,7 +50058,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1930-fr.jpg"
    },
    "source_key": "post:100064502274900_1630239772469416",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50987,7 +51104,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-09 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066526927953_1230477055846514": {
    "fingerprint": "3ffb836f972ddd299f2a",
