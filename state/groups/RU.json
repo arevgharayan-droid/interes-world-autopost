@@ -42,6 +42,7 @@
   "3acaaa63d46aa39fe2ab": "2026-11-28T19:39:17+00:00",
   "3ae0fcb2428bb6aef2ca": "2026-11-29T00:05:28+00:00",
   "3c844c0dca99911d235f": "2026-11-25T19:59:45+00:00",
+  "3cbdcde02d55a176086a": "2026-12-08T22:57:32+00:00",
   "3d5720e68e044fdf635c": "2026-11-26T22:37:54+00:00",
   "3e29fc7533f004e49e4d": "2026-11-29T23:49:34+00:00",
   "3e5bb4cb60a31e85b118": "2026-11-25T18:00:40+00:00",
@@ -137,6 +138,7 @@
   "d74c58ed258a64ce5859": "2026-11-30T00:23:53+00:00",
   "d873c2776e9b431af038": "2026-11-29T23:49:34+00:00",
   "d9bb405307faa89af7df": "2026-12-03T21:15:09+00:00",
+  "dba90e655ec4d9440ba1": "2026-12-08T22:57:32+00:00",
   "dc25aae16edfc5000b4a": "2026-12-07T19:39:53+00:00",
   "dc7ade0112c74ef59dc0": "2026-12-01T17:39:22+00:00",
   "e23f3951148eb298729e": "2026-12-08T22:50:02+00:00",
@@ -35536,7 +35538,82 @@
   },
   "2026-12-09 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Родители не пустили меня на День благодарения в дом, который принадлежал мне, а через 20 минут в дверь постучали",
+     "warnings": [
+      "длина текста FB 466 слов (исходник 632, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1663,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Şükran Günü'nde Sahibi Olduğum Evin Kapısından Beni Geri Çevirdiler, Yirmi Dakika Sonra Kapıları Çalan Kişi Her Şeyi Değiştirdi",
+     "warnings": [
+      "длина текста FB 402 слов (исходник 632, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1664,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-09T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932444680_1741013694083989_3056049054878792492_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=66D1726k_wMQ7kNvwFSPfKt&_nc_oc=AdqEIOC2D2q0Oc-qrWvkS3Pf9LcaXA_JSXRfnIAgGiuXq26uzlsTndZ_9hDGFWDfy9U&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=cTK5j0X3jZT4xgknM8jA1w&_nc_tpa=Q5bMBQIfTrzV9ByRuqNOjF-G6WtQ1o2wzFVFUK9VFbYhZLPUjcdnxfpg_DQb3IqVClfGUFxRn3RetwNTYw&oh=00_AQVwRyxYE71lIKHLN9ovWDmmeqWp718s_GrKCc9eH4WN7g&oe=6B1E6DAD",

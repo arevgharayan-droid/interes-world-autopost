@@ -54,6 +54,7 @@
   "a59fe12d80bab2b1a53f": "2026-11-29T00:05:09+00:00",
   "a72790fd485139f688cb": "2026-12-02T23:45:40+00:00",
   "a945700c8661a2c3c2af": "2026-11-29T23:49:10+00:00",
+  "ad845e99964cbfc46ca6": "2026-12-08T22:57:32+00:00",
   "b3997619e6294844abcd": "2026-12-05T23:12:49+00:00",
   "b3b7d1c41a06265707f7": "2026-12-08T22:49:59+00:00",
   "b5e63493c6cb9b0d2d04": "2026-12-06T23:09:41+00:00",
@@ -21923,7 +21924,72 @@
   },
   "2026-12-09 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Sister Stole My Fiancé and Tried to Move Into Our New Home, but the Truth About the Deed Left Her Speechless",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2455,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939720674_1741571814028177_8932587372153817747_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=l2s0CcHkX2sQ7kNvwE_hAcg&_nc_oc=AdpUx3vWaomA1oQNEtMEi3a0nLtFoXC_F3VhZ4aYMtUpJGTHPklULOnzygBm1Rhd2wA&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=G0BmwbD2KX5HpgN8kg31aQ&_nc_tpa=Q5bMBQINFKlplq83euhaUClsL9sW-QwUyJQSUEx0-gldF6sl68FqZBYOrwhtLlS-AVsG79mw5ItXqD-FmQ&oh=00_AQWYSN62RlRf3GwiVp_P92JfOKJy5cLVjVZk1QeKzCCuQw&oe=6B1E640F",
@@ -21935,7 +22001,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1700-en2.jpg"
    },
    "source_key": "post:100045261260562_1741829880669037",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22588,7 +22654,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
