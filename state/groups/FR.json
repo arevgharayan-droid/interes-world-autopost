@@ -137,12 +137,14 @@
   "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
   "7ea215a7a7bc1f55bc3a": "2026-12-05T11:39:04+00:00",
   "7f15a47b9e199a079e70": "2026-11-25T14:02:24+00:00",
+  "7f5d2ffb83e8828ea2e7": "2026-12-08T23:26:25+00:00",
   "8227401b5af2f62e88e0": "2026-12-06T23:03:55+00:00",
   "82c329236f068df35df5": "2026-12-06T23:31:29+00:00",
   "83cea6ce8e2f4d197c38": "2026-12-07T15:39:49+00:00",
   "83ef6a327354bbf8a760": "2026-12-08T23:08:43+00:00",
   "849eef6b9643b051fdd7": "2026-11-27T22:16:32+00:00",
   "84fac12b2fe9691969ce": "2026-11-26T22:42:47+00:00",
+  "867da6bbf64bc0d581d2": "2026-12-08T23:26:25+00:00",
   "86fa5c8b1c15ef88c32f": "2026-11-26T22:42:47+00:00",
   "872a8852276acd92aea2": "2026-11-29T00:05:37+00:00",
   "87be620603b9a7c24e89": "2026-12-06T23:24:41+00:00",
@@ -193,6 +195,7 @@
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
   "acaa92090d8e280bf4ca": "2026-12-03T19:25:10+00:00",
+  "aefa554ee4592e7ccbc0": "2026-12-08T23:26:25+00:00",
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
   "b1b76d5b33db03a81641": "2026-11-25T11:44:24+00:00",
@@ -209,6 +212,7 @@
   "c0006e36c8e2a0adc284": "2026-12-03T20:59:11+00:00",
   "c299499c8dc5ddf02d46": "2026-11-28T19:39:09+00:00",
   "c43889c65fd71113808c": "2026-12-06T23:31:29+00:00",
+  "c4abcf1ac399d93f4ac6": "2026-12-08T23:26:25+00:00",
   "c610b57c1bbf4bf387c2": "2026-11-30T19:28:59+00:00",
   "c6ddd8810031e6a83125": "2026-11-26T22:03:13+00:00",
   "c7e53660f5e956e045c4": "2026-12-02T09:08:51+00:00",
@@ -50280,7 +50284,122 @@
   },
   "2026-12-09 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "اتصل ليطرد عاملة النظافة بعد غيابها ثلاثة أيام، فأجابه طفلها ابن الخامسة باكياً: أمي لا تفتح عينيها",
+     "warnings": [
+      "длина текста FB 468 слов (исходник 695, цель ±10%)",
+      "длина статьи 588 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1694,
+     "wp_media_id": 1691,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Llamé para despedir a mi empleada, pero su hijo de 5 años contestó llorando: \"Mi mamá no abre los ojos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1692,
+     "wp_media_id": 1691,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je voulais licencier ma femme de ménage, mais son fils de 5 ans a décroché en pleurant : ce que j'ai découvert m'a glacé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2505,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi-a răspuns la telefon un băiețel de 5 ani, plângând: „Mama nu deschide ochii”. Voiam s-o concediez pe femeia de serviciu, dar scrisoarea din ghiozdanul lui m-a lăsat fără cuvinte",
+     "warnings": [
+      "длина текста FB 570 слов (исходник 695, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1693,
+     "wp_media_id": 1691,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/938795286_122158735473170576_1818329953303798539_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Lutr5EJ9w_MQ7kNvwEUPh5T&_nc_oc=Adr4wkoUYgM5Wz_NtkmK-s0Qeq83WcRFyj9aadEmoMDNt3h1EBYNrgBZfesYSxXePOU&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=twafY9Ny2jtObS_FzAq8yg&_nc_tpa=Q5bMBQKJ3YPgyzxh31ei0Ie7Xv2ERvHPcHM9qcCMlcmTa6G0QMS4jLrvs_fB4CG0UaJivWkcT4Io0TKDVg&oh=00_AQUY3_AqJTUwDKP744FrU78qMWqcpubVkU2Y6kuiQU68EQ&oe=6B1E67F0",
@@ -50292,7 +50411,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-2130-fr.jpg"
    },
    "source_key": "post:61585117295331_122158735497170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -51941,7 +52060,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-09 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586759032853_122141835273225301": {
    "fingerprint": "c5d2f7be97c376b3095e",

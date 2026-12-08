@@ -13688,3 +13688,12 @@
 {"slot": "2026-12-09 21:30", "lang": "IT", "page": "1266426573217032", "action": "fb_schedule", "photo_id": "122132966001429703", "post_id": "1266426573217032_122132966031429703", "t": "2026-12-08T23:25:51+00:00", "group": "IT"}
 {"slot": "2026-12-09 21:30", "lang": "PL", "page": "1107966229066828", "action": "fb_schedule", "photo_id": "122143631703313481", "post_id": "1107966229066828_122143631733313481", "t": "2026-12-08T23:25:56+00:00", "group": "IT"}
 {"slot": "2026-12-09 21:30", "lang": "PL", "page": "1079800528556354", "action": "fb_schedule", "photo_id": "122128387485304793", "post_id": "1079800528556354_122128387515304793", "t": "2026-12-08T23:26:03+00:00", "group": "IT"}
+{"slot": "2026-12-10 00:00", "action": "wp_media", "id": 2504, "t": "2026-12-08T23:26:06+00:00", "group": "IT"}
+{"slot": "2026-12-09 21:30", "lang": "FR", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-08T23:26:25+00:00", "group": "FR"}
+{"slot": "2026-12-09 21:30", "lang": "ES", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-08T23:26:25+00:00", "group": "FR"}
+{"slot": "2026-12-09 21:30", "lang": "RO", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 570 слов (исходник 695, цель ±10%)"], "t": "2026-12-08T23:26:25+00:00", "group": "FR"}
+{"slot": "2026-12-09 21:30", "lang": "AR", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 468 слов (исходник 695, цель ±10%)", "длина статьи 588 слов"], "t": "2026-12-08T23:26:25+00:00", "group": "FR"}
+{"slot": "2026-12-09 21:30", "lang": "FR", "action": "wp_post", "id": 2505, "status": "future", "t": "2026-12-08T23:26:26+00:00", "group": "FR"}
+{"slot": "2026-12-09 21:30", "lang": "ES", "action": "wp_post", "id": 1692, "status": "future", "t": "2026-12-08T23:26:28+00:00", "group": "FR"}
+{"slot": "2026-12-09 21:30", "lang": "RO", "action": "wp_post", "id": 1693, "status": "future", "t": "2026-12-08T23:26:29+00:00", "group": "FR"}
+{"slot": "2026-12-09 21:30", "lang": "AR", "action": "wp_post", "id": 1694, "status": "future", "t": "2026-12-08T23:26:30+00:00", "group": "FR"}
