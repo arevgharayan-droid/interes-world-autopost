@@ -32,6 +32,7 @@
   "2baed9498b8edde8dcc5": "2026-12-06T22:53:55+00:00",
   "2c9ccbfd86e3d81d0124": "2026-12-03T00:16:04+00:00",
   "2d579748cf6d06dfa790": "2026-11-26T22:22:32+00:00",
+  "2e586f520011fc708e87": "2026-12-08T22:50:02+00:00",
   "2f0907f6213e3a532119": "2026-12-07T15:40:02+00:00",
   "2fc0cf92bb26a3f3b3a1": "2026-12-05T13:38:15+00:00",
   "35e1af845fc34530458d": "2026-11-26T09:51:32+00:00",
@@ -135,6 +136,7 @@
   "d9bb405307faa89af7df": "2026-12-03T21:15:09+00:00",
   "dc25aae16edfc5000b4a": "2026-12-07T19:39:53+00:00",
   "dc7ade0112c74ef59dc0": "2026-12-01T17:39:22+00:00",
+  "e23f3951148eb298729e": "2026-12-08T22:50:02+00:00",
   "e26b5141912c04614a1c": "2026-11-25T18:00:40+00:00",
   "e8dda545b29ab7b23036": "2026-12-06T14:35:51+00:00",
   "e93004ed1a3c6e6570cd": "2026-12-01T00:03:41+00:00",
@@ -35134,7 +35136,76 @@
    "status": "cancelled"
   },
   "2026-12-09 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Свекровь потребовала с меня 3000 долларов в месяц после повышения — я выбрала развод, и ровно через неделю она рыдала у моих ног",
+     "warnings": [
+      "длина текста FB 557 слов (исходник 658, цель ±10%)"
+     ]
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınvalidem Her Ay 3.000 Dolar İstedi, Ben Boşanmayı Seçtim; Tam Yedi Gün Sonra Dizlerinin Üstüne Çöküp Ağlayarak Af Diledi",
+     "warnings": [
+      "длина текста FB 450 слов (исходник 658, цель ±10%)"
+     ]
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939741852_1740494530802572_2115127870799569689_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qjFhNDc19BwQ7kNvwFoTqUZ&_nc_oc=AdpwnKtKTjq0g868Xg75d3pPZIinxcHJHmdpZxwG6SXlhtwpxqjlGLw4Tnny4Vl4QQE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GhiAV1t1ke1rFD_wsgmlJA&_nc_tpa=Q5bMBQJVIN1b8rKJMqsjMvG38oib1uagSGj-tTN_IiZzpyr-vwMJ7vpODH7duWccqsMuTiR6bfVWbsFLsw&oh=00_AQUn_xOPYvqp8p7VTbUAS4SNbsLaTPCPM3KnuKw5kGPR6g&oe=6B1E4C0F",
