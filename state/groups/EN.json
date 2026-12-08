@@ -2491,7 +2491,7 @@
   "975714512286925_122152493889209153": "2026-12-08T10:45:30+00:00",
   "975714512286925_122152495557209153": "2026-12-08T13:47:06+00:00",
   "975714512286925_122152536531209153": "2026-12-08T15:59:01+00:00",
-  "975714512286925_122152559769209153": "2026-12-07T17:43:36+00:00",
+  "975714512286925_122152559769209153": "2026-12-08T17:44:44+00:00",
   "975714512286925_122152571481209153": "2026-12-07T19:44:45+00:00"
  },
  "slots": {
@@ -22529,23 +22529,27 @@
       },
       "921611111039858": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147043705200344_1626514265444624",
        "error": null,
        "last_attempt": "2026-12-07T21:42:54+04:00",
        "mode": "schedule",
        "photo_id": "122147043675200344",
        "post_id": "921611111039858_122147043705200344",
        "publish_ts": 1796750160,
-       "status": "published"
+       "status": "done"
       },
       "975714512286925": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122152559769209153_2699686287220370",
        "error": null,
        "last_attempt": "2026-12-07T21:43:34+04:00",
        "mode": "schedule",
        "photo_id": "122152559739209153",
        "post_id": "975714512286925_122152559769209153",
        "publish_ts": 1796750220,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Son Walked Into My New Villa Without Knocking and Announced I'd Be Living in the Guesthouse",
@@ -22610,7 +22614,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1739503147568377",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
