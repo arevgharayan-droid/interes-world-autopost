@@ -36355,6 +36355,11 @@
    "note": "пропущен по просьбе",
    "slot_iso": "2026-12-09T00:00:00+04:00",
    "status": "cancelled"
+  },
+  "2026-12-09 12:00": {
+   "langs": {},
+   "slot_iso": "2026-12-09T12:00:00+04:00",
+   "status": "no_source"
   }
  },
  "source_cutoff": "2026-10-29T16:40:38+00:00",
@@ -36468,6 +36473,7 @@
    "resolved": "https://www.facebook.com/story.php?story_fbid=122122770705444459&id=61593333781016"
   },
   "link:6632ac57ef8950be17b8": {},
+  "link:66665cf8a6278c02f89e": {},
   "link:67ee329136e839d25174": {},
   "link:6c59834ca3ac37f9ebc1": {},
   "link:6d031ce9c1fb537e4cf9": {},
