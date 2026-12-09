@@ -13,6 +13,7 @@
   "1464bc18943693590c28": "2026-11-27T22:16:01+00:00",
   "14e5781af3f8fffa702d": "2026-12-03T00:15:31+00:00",
   "160e340ae37223ae7d50": "2026-11-30T00:07:07+00:00",
+  "16fbffe7079ed92908f1": "2026-12-09T23:41:48+00:00",
   "22cea0d00e6d34035c86": "2026-11-27T18:37:54+00:00",
   "2930daa0d5991c770886": "2026-11-26T13:38:03+00:00",
   "2f21b8ca8ef0a1b46a2c": "2026-12-03T00:05:19+00:00",
@@ -22202,7 +22203,74 @@
    }
   },
   "2026-12-10 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "She Overheard Her Fiancé Laugh About a Prank on Their Wedding Invitations, So She Accepted the Name Printed on Them",
+     "warnings": [
+      "длина текста FB 774 слов (исходник 916, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2564,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936792463_1477192141208320_341090226735041196_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pfmKhHD_9RAQ7kNvwGHwlUz&_nc_oc=AdoBrAm7j8KuFC4o-dPdtvP6kOQsO-bT0bNqRlZ7V3HijUgjGBWp-JE3ZgF5yk24IEI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3KCoDQwmSE3Ve0NrwYTBtA&_nc_tpa=Q5bMBQKjnHflDziH0PiR0vdwZ0PG8bB7vE1nx1kFEF_ycmwFx3UURoyh4lMmf3evSDSETtUpqZ0ngkUk6A&oh=00_AQVsnE03uItCU24Sf8Pl2avbVd28njggIxOJlQTCjBCGzQ&oe=6B1FA3DF",
@@ -22214,7 +22282,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-1200-en2.jpg"
    },
    "source_key": "post:100067526447776_1477192314541636",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23206,7 +23274,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-10 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070118924538_1411872534493364": {
    "fingerprint": "31280654571f034aabd3",
