@@ -48918,7 +48918,7 @@
        "photo_id": "122130115347317111",
        "post_id": "1085853177948572_122130115377317111",
        "publish_ts": 1796813100,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1145996375255489": {
        "attempts": 1,
@@ -48987,7 +48987,7 @@
        "photo_id": "122129337969306971",
        "post_id": "1065418833325273_122129337999306971",
        "publish_ts": 1796813640,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "108179625709617": {
        "attempts": 1,
@@ -48997,7 +48997,7 @@
        "photo_id": "992491873943996",
        "post_id": "108179625709617_992491893943994",
        "publish_ts": 1796812800,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1091526457386175": {
        "attempts": 1,
@@ -49007,7 +49007,7 @@
        "photo_id": "122127705681298778",
        "post_id": "1091526457386175_122127705711298778",
        "publish_ts": 1796813700,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1140011449205671": {
        "attempts": 1,
@@ -49041,7 +49041,7 @@
        "photo_id": "122135221089419127",
        "post_id": "1164564340084301_122135221119419127",
        "publish_ts": 1796813160,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1167098496495843": {
        "attempts": 1,
@@ -49087,7 +49087,7 @@
        "photo_id": "122126597481405002",
        "post_id": "1180769448457946_122126597511405002",
        "publish_ts": 1796813820,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1183000514902787": {
        "attempts": 1,
@@ -49181,7 +49181,7 @@
        "photo_id": "122148177021387067",
        "post_id": "1236104599583009_122148177057387067",
        "publish_ts": 1796813940,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1261706237023863": {
        "attempts": 1,
@@ -49203,7 +49203,7 @@
        "photo_id": "122142226839466852",
        "post_id": "1263459716855777_122142226875466852",
        "publish_ts": 1796813160,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1274568742402473": {
        "attempts": 1,
@@ -49213,7 +49213,7 @@
        "photo_id": "122132381865440882",
        "post_id": "1274568742402473_122132381895440882",
        "publish_ts": 1796813040,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1277107925482426": {
        "attempts": 1,
@@ -49271,7 +49271,7 @@
        "photo_id": "122142343119470472",
        "post_id": "1334176279776969_122142343149470472",
        "publish_ts": 1796813340,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1343822765471049": {
        "attempts": 1,
@@ -49293,7 +49293,7 @@
        "photo_id": "122141730201471071",
        "post_id": "1373965575792725_122141730231471071",
        "publish_ts": 1796813100,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Mi hijo me llamó \"viejo tacaño\" y me echó de la Nochebuena, pero el 19 de diciembre llegó a mi puerta con una carta y las manos temblando",
@@ -49372,7 +49372,7 @@
        "photo_id": "122106287288536887",
        "post_id": "1103884436136482_122106287318536887",
        "publish_ts": 1796812500,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1145306638657445": {
        "attempts": 1,
@@ -49406,7 +49406,7 @@
        "photo_id": "122138944977399095",
        "post_id": "1177965172074691_122138945013399095",
        "publish_ts": 1796813760,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1202025962997153": {
        "attempts": 1,
@@ -49476,7 +49476,7 @@
        "photo_id": "122133063651425731",
        "post_id": "1280413955154689_122133063681425731",
        "publish_ts": 1796812800,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1294138050440994": {
        "attempts": 1,
@@ -49553,7 +49553,7 @@
        "photo_id": "122143105767316765",
        "post_id": "1150924154761110_122143105797316765",
        "publish_ts": 1796812440,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Fiul meu m-a numit „bătrân zgârcit” și m-a scos de la masa de Crăciun, dar pe 19 decembrie a venit la ușa mea cu mâinile tremurând",
@@ -49598,7 +49598,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1430-fr.jpg"
    },
    "source_key": "post:100067526447776_1475007781426756",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",

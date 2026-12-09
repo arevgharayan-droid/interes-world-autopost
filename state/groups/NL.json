@@ -27331,7 +27331,7 @@
        "photo_id": "122122854777321332",
        "post_id": "1028186380387490_122122854813321332",
        "publish_ts": 1796812380,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1028964020310052": {
        "attempts": 1,
@@ -27353,7 +27353,7 @@
        "photo_id": "122132979225321366",
        "post_id": "1089186904280406_122132979255321366",
        "publish_ts": 1796812980,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1102464712951594": {
        "attempts": 1,
@@ -27363,7 +27363,7 @@
        "photo_id": "122129930565309032",
        "post_id": "1102464712951594_122129930595309032",
        "publish_ts": 1796812200,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1129908326870761": {
        "attempts": 1,
@@ -27397,7 +27397,7 @@
        "photo_id": "122135606217418602",
        "post_id": "1208422892355505_122135606247418602",
        "publish_ts": 1796812620,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1268633826332790": {
        "attempts": 1,
@@ -27419,7 +27419,7 @@
        "photo_id": "122128851879430459",
        "post_id": "1284638831394976_122128851909430459",
        "publish_ts": 1796812620,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1343243972194882": {
        "attempts": 1,
@@ -27429,7 +27429,7 @@
        "photo_id": "122136398763427348",
        "post_id": "1343243972194882_122136398793427348",
        "publish_ts": 1796812200,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Meine Eltern warfen mich mit 100 Dollar raus und schwiegen fünf Jahre – dann stand mein Name in der Zeitung und sie riefen 88-mal an",
@@ -27516,7 +27516,7 @@
        "photo_id": "122130195249439695",
        "post_id": "1239848699214091_122130195279439695",
        "publish_ts": 1796812200,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1247269808471997": {
        "attempts": 1,
@@ -27526,7 +27526,7 @@
        "photo_id": "122133467709430469",
        "post_id": "1247269808471997_122133467739430469",
        "publish_ts": 1796812800,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "633031599904551": {
        "attempts": 1,
@@ -27536,7 +27536,7 @@
        "photo_id": "122226622418930012",
        "post_id": "633031599904551_122226622448930012",
        "publish_ts": 1796812200,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "715935674934966": {
        "attempts": 1,
@@ -27599,7 +27599,7 @@
        "photo_id": "122124855153471857",
        "post_id": "1338630212673029_122124855183471857",
        "publish_ts": 1796813160,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1384241228111675": {
        "attempts": 1,
@@ -27621,7 +27621,7 @@
        "photo_id": "122127303879505599",
        "post_id": "1448441201677530_122127303909505599",
        "publish_ts": 1796812560,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Meus pais me expulsaram com apenas 100 dólares e sumiram por cinco anos, até descobrirem que eu havia fechado uma venda de 180 milhões",
@@ -27668,7 +27668,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1430-nl.jpg"
    },
    "source_key": "post:100045261260562_1740612630790762",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
