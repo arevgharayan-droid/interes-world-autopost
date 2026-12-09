@@ -48463,7 +48463,7 @@
        "photo_id": "122130109089317111",
        "post_id": "1085853177948572_122130109119317111",
        "publish_ts": 1796803620,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1145996375255489": {
        "attempts": 1,
@@ -48533,7 +48533,7 @@
        "photo_id": "122129336637306971",
        "post_id": "1065418833325273_122129336667306971",
        "publish_ts": 1796803500,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "108179625709617": {
        "attempts": 1,
@@ -48543,7 +48543,7 @@
        "photo_id": "992485447277972",
        "post_id": "108179625709617_992485487277968",
        "publish_ts": 1796804460,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1091526457386175": {
        "attempts": 1,
@@ -48553,7 +48553,7 @@
        "photo_id": "122127704577298778",
        "post_id": "1091526457386175_122127704607298778",
        "publish_ts": 1796804820,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1140011449205671": {
        "attempts": 1,
@@ -48587,7 +48587,7 @@
        "photo_id": "122135212641419127",
        "post_id": "1164564340084301_122135212671419127",
        "publish_ts": 1796805000,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1167098496495843": {
        "attempts": 1,
@@ -48633,7 +48633,7 @@
        "photo_id": "122126596353405002",
        "post_id": "1180769448457946_122126596383405002",
        "publish_ts": 1796804580,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1183000514902787": {
        "attempts": 1,
@@ -48727,7 +48727,7 @@
        "photo_id": "122148174933387067",
        "post_id": "1236104599583009_122148174969387067",
        "publish_ts": 1796805000,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1261706237023863": {
        "attempts": 1,
@@ -48749,7 +48749,7 @@
        "photo_id": "122142225705466852",
        "post_id": "1263459716855777_122142225735466852",
        "publish_ts": 1796803560,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1274568742402473": {
        "attempts": 1,
@@ -48759,7 +48759,7 @@
        "photo_id": "122132379837440882",
        "post_id": "1274568742402473_122132379867440882",
        "publish_ts": 1796803260,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1277107925482426": {
        "attempts": 1,
@@ -48817,7 +48817,7 @@
        "photo_id": "122142341865470472",
        "post_id": "1334176279776969_122142341895470472",
        "publish_ts": 1796804100,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1343822765471049": {
        "attempts": 1,
@@ -48839,7 +48839,7 @@
        "photo_id": "122141727831471071",
        "post_id": "1373965575792725_122141727861471071",
        "publish_ts": 1796803860,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Se rió a carcajadas cuando su futura nuera le puso la escritura de su granja sobre la mesa: ella ya sabía algo que ellos ignoraban",
@@ -48919,7 +48919,7 @@
        "photo_id": "122106286880536887",
        "post_id": "1103884436136482_122106286910536887",
        "publish_ts": 1796804160,
-       "status": "published"
+       "status": "failed_final"
       },
       "1145306638657445": {
        "attempts": 1,
@@ -48953,7 +48953,7 @@
        "photo_id": "122138942391399095",
        "post_id": "1177965172074691_122138942427399095",
        "publish_ts": 1796803260,
-       "status": "published"
+       "status": "failed_final"
       },
       "1202025962997153": {
        "attempts": 1,
@@ -49023,7 +49023,7 @@
        "photo_id": "122133060933425731",
        "post_id": "1280413955154689_122133060963425731",
        "publish_ts": 1796804640,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1294138050440994": {
        "attempts": 1,
@@ -49098,7 +49098,7 @@
        "photo_id": "122143099917316765",
        "post_id": "1150924154761110_122143099947316765",
        "publish_ts": 1796803800,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Și-a mutat în secret cei 80 de milioane de dolari într-un trust, iar opt zile mai târziu, viitoarea noră a venit cu mama ei și un avocat să-i ceară casa „cadou de nuntă",
@@ -49141,7 +49141,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg"
    },
    "source_key": "post:100064230806326_1586323556851989",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
