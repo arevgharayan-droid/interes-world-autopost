@@ -72,6 +72,7 @@
   "3dc54c19fe6647d4138f": "2026-12-06T16:38:52+00:00",
   "3e1715c9d1612f9d77ca": "2026-11-29T00:05:37+00:00",
   "3e7996204fff567bfad5": "2026-12-03T00:30:23+00:00",
+  "3e7ee6dd326a3cce9f21": "2026-12-09T23:42:10+00:00",
   "3f1eb24da5849a5dbba3": "2026-11-27T21:19:29+00:00",
   "3f476b1d86f05de081aa": "2026-12-01T17:39:07+00:00",
   "4060a0b469322b35010c": "2026-11-29T23:49:50+00:00",
@@ -208,12 +209,14 @@
   "c0006e36c8e2a0adc284": "2026-12-03T20:59:11+00:00",
   "c299499c8dc5ddf02d46": "2026-11-28T19:39:09+00:00",
   "c43889c65fd71113808c": "2026-12-06T23:31:29+00:00",
+  "c49a8c9f1f3654d10b37": "2026-12-09T23:42:10+00:00",
   "c4abcf1ac399d93f4ac6": "2026-12-08T23:26:25+00:00",
   "c610b57c1bbf4bf387c2": "2026-11-30T19:28:59+00:00",
   "c6ddd8810031e6a83125": "2026-11-26T22:03:13+00:00",
   "c7e53660f5e956e045c4": "2026-12-02T09:08:51+00:00",
   "c8a0f236e297b8ca2855": "2026-11-29T17:23:28+00:00",
   "c9b8f24ba28266d05772": "2026-12-03T00:30:23+00:00",
+  "cc2631f7231325413fe7": "2026-12-09T23:42:10+00:00",
   "cca530d49e29b1ffbcb0": "2026-11-26T13:38:36+00:00",
   "cdb533a7b4d62a21ea74": "2026-11-29T11:15:04+00:00",
   "ce0695a9360af29e4512": "2026-12-05T13:48:12+00:00",
@@ -272,6 +275,7 @@
   "f1eac39b188c6beb54d1": "2026-11-27T18:38:11+00:00",
   "f2325858dc8c0e165c95": "2026-11-28T19:39:09+00:00",
   "f3bb02179a1bdf9ded98": "2026-12-05T13:48:12+00:00",
+  "f3c6b57a2a6ad7ed99e7": "2026-12-09T23:42:10+00:00",
   "f4c36302c13bf0ab489f": "2026-12-07T13:47:10+00:00",
   "f6613f8e3803ad2a9c50": "2026-12-06T23:31:29+00:00",
   "f6c7a5113b435cedfbf7": "2026-12-05T11:39:04+00:00",
@@ -52327,7 +52331,115 @@
    }
   },
   "2026-12-10 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "انتقلتُ إلى سنغافورة بعد الطلاق، وفي حفل زفاف طليقي من سكرتيرته نطق ضيف باسمي فتجمّد في مكانه",
+     "warnings": [
+      "длина текста FB 577 слов (исходник 773, цель ±10%)"
+     ],
+     "wp_media_id": 1736,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me fui a Singapur tras el divorcio y mi exmarido se casó con su secretaria, pero el comentario de un invitado lo dejó sin palabras",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1737,
+     "wp_media_id": 1736,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Après notre divorce, je suis partie à Singapour. Le jour de son mariage avec sa secrétaire, une phrase d'un invité l'a laissé sans voix",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2566,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Și-a luat secretara de nevastă, convins că fosta soție se va întoarce târâș, dar la nuntă un invitat a rostit numele ei și i-a înghețat sângele",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1738,
+     "wp_media_id": 1736,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-10T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931884642_122133758984893096_8469106406933987205_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ScOubJV1KkQQ7kNvwFTblLZ&_nc_oc=AdqUGQrrpLYiR6PRi3wo1A-wl_KjKj4XN9yh2UmsNUh44fdjQvE7nBVdbWmNFotAYNg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=703s2n3MBc2J7x_HTcIQhw&_nc_tpa=Q5bMBQLinAVo0RKBoy0xFQ6_ykmvzfibh64AvuLhZOoTMeo0g_V4KHPQtcTHcivbuIqkbHSg3rtAzsF_oQ&oh=00_AQXL_Efx_kEzTuoYkVtWd5uKrkbaD75s1q5osnN_LpYkIA&oe=6B1FA3A6",
