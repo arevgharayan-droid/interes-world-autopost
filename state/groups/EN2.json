@@ -22220,7 +22220,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "994273113779575": {
+       "attempts": 1,
+       "last_attempt": "2026-12-10T03:41:57+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796889720,
+       "status": "sending"
+      }
+     },
      "title": "She Overheard Her Fiancé Laugh About a Prank on Their Wedding Invitations, So She Accepted the Name Printed on Them",
      "warnings": [
       "длина текста FB 774 слов (исходник 916, цель ±10%)"

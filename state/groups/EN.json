@@ -26,6 +26,7 @@
   "40f71f55d9a39b7877c1": "2026-12-03T20:50:44+00:00",
   "411791eb4f3b547c9f99": "2026-12-06T23:12:52+00:00",
   "417d32820196171c0629": "2026-11-26T22:14:10+00:00",
+  "433031867ac35522eb75": "2026-12-09T23:41:59+00:00",
   "4390c419f240501c4bc9": "2026-12-05T11:36:24+00:00",
   "45d0bcb637fb381be04a": "2026-12-03T20:29:51+00:00",
   "513f46b239d690288ca1": "2026-12-06T16:38:38+00:00",
@@ -22897,7 +22898,74 @@
    }
   },
   "2026-12-10 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Six Years After My Daughter Cut Me Out of Her Life, I Walked Into Her Mother-in-Law's Gala in My Old Wool Suit and Heard Myself Announced as Guest of Honor",
+     "warnings": [
+      "длина статьи 1127 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2565,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/921468520_1477328397861361_5299730931063565390_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=76xj8rMRftMQ7kNvwHKZ_Xk&_nc_oc=AdoGFNqyiy2s8R-HPtb8cenlNf0NbCEzU8NpDPDLQj-qBZwpTQLL_8M0eZrvXMhuKRA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CJB_N1HpBCQ733pTajiu2g&_nc_tpa=Q5bMBQKUBFMyBpnZoD3H0Y4E_8IpNweSGcYbNNYLjS_oCXtVZ6zocHzXc6jstAkOzDWmpDVbBHjgjwtY7A&oh=00_AQUX7_WdBdmM0xOsGubzTqeRlbuj2PdjjCDeiod5pfA-aQ&oe=6B1FBE54",
@@ -22909,7 +22977,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-1200-en.jpg"
    },
    "source_key": "post:100067526447776_1477328561194678",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23908,7 +23976,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-10 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100081660603136_1088006870597990": {
    "fingerprint": "2c6c535d56910cdd0475",
