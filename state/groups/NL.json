@@ -2915,7 +2915,7 @@
   "1326260617244165_122124570879498184": "2026-12-08T19:46:11+00:00",
   "1326260617244165_122124831081498184": "2026-12-09T08:36:09+00:00",
   "1326260617244165_122124831819498184": "2026-12-09T10:37:56+00:00",
-  "1326260617244165_122124833007498184": "2026-12-08T23:06:12+00:00",
+  "1326260617244165_122124833007498184": "2026-12-09T13:38:27+00:00",
   "1326260617244165_122124833907498184": "2026-12-08T23:12:03+00:00",
   "1326260617244165_122124834507498184": "2026-12-08T23:18:04+00:00",
   "1326260617244165_122124835779498184": "2026-12-08T23:24:05+00:00",
@@ -28706,6 +28706,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2467,
+     "wp_live": true,
      "wp_status": "future"
     },
     "EN": {
@@ -28801,13 +28802,15 @@
       },
       "715935674934966": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122205835040922316_3566218143546666",
        "error": null,
        "last_attempt": "2026-12-09T03:02:21+04:00",
        "mode": "schedule",
        "photo_id": "122205835004922316",
        "post_id": "715935674934966_122205835040922316",
        "publish_ts": 1796822640,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Drie dagen na onze huwelijksreis vertelde mijn man dat zijn salaris naar zijn moeder ging en het mijne voor alles moest zorgen, maar ik glimlachte en bedacht een plan",
@@ -28838,13 +28841,15 @@
       },
       "1326260617244165": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122124833007498184_964947313216549",
        "error": null,
        "last_attempt": "2026-12-09T03:06:09+04:00",
        "mode": "schedule",
        "photo_id": "122124832977498184",
        "post_id": "1326260617244165_122124833007498184",
        "publish_ts": 1796822340,
-       "status": "scheduled"
+       "status": "done"
       },
       "1338630212673029": {
        "attempts": 1,
@@ -28883,6 +28888,7 @@
      ],
      "wp_error": null,
      "wp_id": 1673,
+     "wp_live": true,
      "wp_media_id": 1672,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1700-nl.jpg",
      "wp_site": {
