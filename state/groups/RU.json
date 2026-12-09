@@ -118,6 +118,7 @@
   "b58a29091274d9f85dbb": "2026-11-27T21:19:36+00:00",
   "b6225e1c5b6eac025a4f": "2026-11-30T17:33:15+00:00",
   "b6b4022b1b006b2d4903": "2026-12-05T23:13:01+00:00",
+  "b9c7de44574a89103ba8": "2026-12-09T05:38:51+00:00",
   "b9eb620345cd0ee6e662": "2026-12-03T20:40:38+00:00",
   "bae0e99eaf3f8fdb13ee": "2026-12-05T16:05:42+00:00",
   "bbb2cb12c671e8fefb34": "2026-12-06T23:18:53+00:00",
@@ -35752,15 +35753,26 @@
      "wp_status": "future"
     },
     "TR": {
+     "backend": "subscription",
      "gen_attempts": 1,
-     "gen_error": "TR: не удалось получить корректный текст за 3 попытки: длина текста FB 407 слов при исходных 740",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam Beni Kendi Aldığım Dairemden Kovdu, Ben Sessizce İmzaladım; Ertesi Sabah Avukatı Panik İçinde Aradı",
+     "warnings": [
+      "длина текста FB 423 слов (исходник 740, цель ±10%)",
+      "длина статьи 491 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1699,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932369401_1741102174075141_1541567210956602810_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=X1f3wPNYhW0Q7kNvwGj8ErQ&_nc_oc=Adp-XjeyuMvAC89JwX2DA_CVZ7IO-Azb4AiIyNviQf4VzDefm7eCkzrK2Nb30zCKrXE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=IuSKI_glz0iCyRe3pKxqKQ&_nc_tpa=Q5bMBQJYL_2Z3mfpBPxzYTa-kGghDWPnKTgR1wjcGpwv5h4uY3GB3N73zYzmUsgjRxIZGjai6_RGyET8BQ&oh=00_AQWgiS6r8iMl9XA0akkXEmlXz_LAsTOftk4GginBJA8j_w&oe=6B1E612A",
@@ -35772,7 +35784,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1430-ru.jpg"
    },
    "source_key": "post:100045261260562_1741102394075119",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -37662,7 +37674,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
