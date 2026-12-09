@@ -9,19 +9,19 @@
   - Visages de la Vie [FR] — autopost6
   - Vie en Stories [FR] — autopost2
   - Une Histoire Qui Vous Touchera [FR] — autopost7
-  - Cœurs en Images [FR] — autopost4
+  - Cœurs en Images [FR] — autopost9
   - Vies en Regard [FR] — autopost8
   - Au Fil des Vies [FR] — autopost8
-  - Instants du Cœur [FR] — autopost3
+  - Instants du Cœur [FR] — autopost7
   - Pages de Vie [FR] — autopost3
   - Fragments de Vie [FR] — autopost6
-  - Récits du Quotidien [FR] — autopost4
+  - Récits du Quotidien [FR] — autopost9
   - Moments Français | Paris [FR] — autopost6
-  - Secretos del Destino [ES] — autopost4
-  - Lágrimas de la Vida [ES] — autopost4
+  - Secretos del Destino [ES] — autopost9
+  - Lágrimas de la Vida [ES] — autopost9
   - La vida tal como es [ES] — autopost8
   - Mi planeta [ES] — autopost8
-  - La Verdad Sale a la Luz [ES] — autopost4
+  - La Verdad Sale a la Luz [ES] — autopost9
   - El Nombre Prohibido [ES] — autopost3
   - Cuando tú estás [ES] — autopost7
   - Una vez [ES] — autopost3
@@ -36,7 +36,7 @@
   - Historias que Impactan [ES] — autopost7
   - Miradas del Destino [ES] — autopost6
   - La Vida en Historias [ES] — autopost3
-  - Vidas al Descubierto [ES] — autopost4
+  - Vidas al Descubierto [ES] — autopost9
   - Cielo despejado [ES] — autopost2
   - Pensamientos [ES] — autopost7
   - Bienaventurados [ES] — autopost6
@@ -46,9 +46,9 @@
   - Episodios interesantes [ES] — autopost6
   - Sueño con volver a verte. [ES] — autopost8
   - Aquí y allá y en todas partes [ES] — autopost2
-  - Povești care Ating Inima [RO] — autopost4
+  - Povești care Ating Inima [RO] — autopost9
   - Momente din Viață [RO] — autopost7
-  - لحظات الحياة [AR] — autopost4
+  - لحظات الحياة [AR] — autopost9
   - قصص من القلب [AR] — autopost7
 - **IT+PL+CS**
   - Quand Tout Bascule [IT] — autopost2
@@ -71,10 +71,10 @@
   - Racconti del Destino [IT] — autopost6
   - Emozioni Italiane [IT] — autopost2
   - Momenti di Vita #2 [IT] — autopost6
-  - Storie del Cuore [IT] — autopost4
+  - Storie del Cuore [IT] — autopost9
   - Traccw di Vita [IT] — autopost3
   - luna piena [IT] — autopost3
-  - La Verità Quotidiana [IT] — autopost4
+  - La Verità Quotidiana [IT] — autopost9
   - Sguardi sul Mondo [IT] — autopost2
   - Momenti del Cuore [IT] — autopost8
   - Oltre Ogni Momento [IT] — autopost7
@@ -84,7 +84,7 @@
   - Życie, które porusza [PL] — autopost2
   - Příběhy ze Srdce [CS] — autopost7
   - Střípky Života [CS] — autopost8
-  - Jenom tohle [CS] — autopost4
+  - Jenom tohle [CS] — autopost9
 - **EN-1**
   - The Daily Report [EN] — autopost8
   - Human Life Stories [EN] — autopost3
@@ -95,7 +95,7 @@
   - Heartfelt Lessons [EN] — autopost7
   - The Golden Touch [EN] — autopost3
   - Pet Lover [EN] — autopost6
-  - Best Stories [EN] — autopost4
+  - Best Stories [EN] — autopost9
   - Sweet Paws #1 [EN] — autopost3
   - Sweet Paws #2 [EN] — autopost7
   - Love This World [EN] — autopost3
@@ -120,13 +120,13 @@
   - When Love Turned Cold [EN] — autopost2
   - The Lie That Broke Us [EN] — autopost8
   - Stories That Stay [EN] — autopost6
-  - Sweet paws #3 [EN] — autopost4
+  - Sweet paws #3 [EN] — autopost9
 - **NL+DE+PT**
   - Het is interessant [NL] — autopost2
   - Mooie kinderen [NL] — autopost3
   - Levensmomenten Nederland [NL] — autopost8
   - Verhalen uit het Hart [NL] — autopost6
-  - Leven in Beeld [NL] — autopost4
+  - Leven in Beeld [NL] — autopost9
   - Verhalen van het Leven [NL] — autopost7
   - Echte Levensverhalen [NL] — autopost7
   - Stemmen van Vandaag [NL] — autopost2
@@ -137,48 +137,48 @@
   - Momente des Lebens [DE] — autopost6
   - Herzgeschichten Deutschland [DE] — autopost2
   - Geschichten des Alltags [DE] — autopost6
-  - Schweizer Herzgeschichten [DE] — autopost4
+  - Schweizer Herzgeschichten [DE] — autopost9
   - Augenblicke des Herzens [DE] — autopost2
-  - Geschichten von Heute [DE] — autopost2
-  - Segredos que a Vida Guarda [PT] — autopost4
+  - Geschichten von Heute [DE] — autopost7
+  - Segredos que a Vida Guarda [PT] — autopost9
   - Histórias que Ninguém Esquece [PT] — autopost2
   - Vidas em História [PT] — autopost6
   - Por Trás de Cada Sorriso [PT] — autopost8
   - Vidas que Surpreendem [PT] — autopost3
 - **RU+TR**
-  - Из глубины сердца [RU] — autopost4
-  - Из глубины души [RU] — autopost4
+  - Из глубины сердца [RU] — autopost9
+  - Из глубины души [RU] — autopost9
   - Моменты жизни [RU] — autopost7
   - Истории [RU] — autopost8
-  - Правда жизни [RU] — autopost4
-  - Тайны Судьбы [RU] — autopost4
+  - Правда жизни [RU] — autopost9
+  - Тайны Судьбы [RU] — autopost9
   - Сердце Помнит [RU] — autopost6
-  - Сердце помнит [RU] — autopost4
-  - Между строк жизни [RU] — autopost4
+  - Сердце помнит [RU] — autopost9
+  - Между строк жизни [RU] — autopost9
   - Жизненные истории [RU] — autopost4
   - Осколки жизни [RU] — autopost8
-  - Судьбы и слёзы [RU] — autopost4
+  - Судьбы и слёзы [RU] — autopost9
   - Судьбы людей [RU] — autopost8
-  - То, что трогает душу [RU] — autopost4
+  - То, что трогает душу [RU] — autopost9
   - Судьба Расскажет [RU] — autopost7
   - Линии судьбы [RU] — autopost6
-  - Истории сердца [RU] — autopost4
-  - Жизнь без масок [RU] — autopost4
-  - Эхо души [RU] — autopost4
+  - Истории сердца [RU] — autopost9
+  - Жизнь без масок [RU] — autopost9
+  - Эхо души [RU] — autopost9
   - Голос сердца [RU] — autopost6
   - Жизнь в кадре Stories [RU] — autopost3
   - Жизнь в Кадре TV [RU] — autopost8
-  - Жизнь в Кадре [RU] — autopost3
+  - Жизнь в Кадре [RU] — autopost7
   - Тени Прошлого [RU] — autopost6
   - Жизнь как она есть [RU] — autopost6
-  - Следы судьбы [RU] — autopost4
-  - Там, де говорить серце [RU] — autopost4
-  - Життя без прикрас [RU] — autopost4
+  - Следы судьбы [RU] — autopost9
+  - Там, де говорить серце [RU] — autopost9
+  - Життя без прикрас [RU] — autopost9
   - Hayatın Anları [TR] — autopost3
-  - Kalpten Hikayeler [TR] — autopost2
-  - Hayatın Saklı Yüzü [TR] — autopost4
-  - Kalpte Kalan Hikayeler [TR] — autopost4
+  - Kalpten Hikayeler [TR] — autopost7
+  - Hayatın Saklı Yüzü [TR] — autopost9
+  - Kalpte Kalan Hikayeler [TR] — autopost9
   - Yaşamdan Kareler [TR] — autopost8
-  - Herkesin Hikayesi [TR] — autopost4
+  - Herkesin Hikayesi [TR] — autopost9
 
-Итого: autopost7: 23 · autopost3: 32 · autopost8: 28 · autopost6: 28 · autopost2: 29 · autopost4: 34
+Итого: autopost7: 27 · autopost3: 30 · autopost8: 28 · autopost6: 28 · autopost2: 27 · autopost9: 33 · autopost4: 1
