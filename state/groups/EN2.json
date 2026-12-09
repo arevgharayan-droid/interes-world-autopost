@@ -48,7 +48,6 @@
   "8d62b9ad1b420f2f721e": "2026-12-01T00:03:19+00:00",
   "8ebaa28352d458314228": "2026-11-30T23:44:38+00:00",
   "8f0a589baae01754cb02": "2026-12-03T20:09:41+00:00",
-  "8fd78aebecc1f0d7caae": "2026-11-25T18:00:15+00:00",
   "949c8fa26efad6ce1d40": "2026-12-03T20:19:50+00:00",
   "979b615ad72e9f425072": "2026-12-05T11:37:05+00:00",
   "a59fe12d80bab2b1a53f": "2026-11-29T00:05:09+00:00",
@@ -1031,7 +1030,6 @@
   "122135155479371776": "2026-12-09T05:49:49+00:00",
   "122135156133371776": "2026-12-09T05:55:54+00:00",
   "122135156937371776": "2026-12-09T06:02:49+00:00",
-  "122140649462776189": "2026-11-25T18:00:38+00:00",
   "122140660010776189": "2026-11-25T20:12:09+00:00",
   "122140676498776189": "2026-11-25T22:46:19+00:00",
   "122140737656776189": "2026-11-26T09:51:23+00:00",
@@ -1315,7 +1313,6 @@
   "122149904223387407": "2026-12-08T23:04:53+00:00",
   "122149905021387407": "2026-12-08T23:09:10+00:00",
   "122149905789387407": "2026-12-08T23:13:34+00:00",
-  "122176563182720509": "2026-11-25T18:00:28+00:00",
   "122176577780720509": "2026-11-25T20:11:28+00:00",
   "122176592912720509": "2026-11-25T22:46:04+00:00",
   "122176656146720509": "2026-11-26T09:51:00+00:00",
@@ -1675,7 +1672,6 @@
   "122247655610895613": "2026-12-09T05:47:57+00:00",
   "122247656180895613": "2026-12-09T05:53:58+00:00",
   "122247656804895613": "2026-12-09T06:01:15+00:00",
-  "122338383392241259": "2026-11-25T18:00:23+00:00",
   "122338396952241259": "2026-11-25T20:10:46+00:00",
   "122338427666241259": "2026-11-25T22:45:51+00:00",
   "122338500932241259": "2026-11-26T09:50:48+00:00",
@@ -1849,7 +1845,6 @@
   "1537795886075039": "2026-12-09T05:51:32+00:00",
   "1537806662740628": "2026-12-09T05:58:51+00:00",
   "1537815819406379": "2026-12-09T06:05:29+00:00",
-  "233545296514172_122338383416241259": "2026-11-25T18:00:23+00:00",
   "233545296514172_122338396976241259": "2026-11-25T20:10:46+00:00",
   "233545296514172_122338427696241259": "2026-11-26T08:39:34+00:00",
   "233545296514172_122338500962241259": "2026-11-26T10:38:59+00:00",
@@ -1921,7 +1916,6 @@
   "233545296514172_122340779804241259": "2026-12-09T15:58:19+00:00",
   "233545296514172_122340780632241259": "2026-12-09T05:52:18+00:00",
   "233545296514172_122340783920241259": "2026-12-09T05:59:44+00:00",
-  "530022363528890_122176563206720509": "2026-11-25T18:00:28+00:00",
   "530022363528890_122176577810720509": "2026-11-25T20:11:28+00:00",
   "530022363528890_122176592948720509": "2026-11-26T08:40:08+00:00",
   "530022363528890_122176656176720509": "2026-11-26T10:39:34+00:00",
@@ -2353,7 +2347,6 @@
   "892503027289970_122145412911219808": "2026-12-09T15:58:09+00:00",
   "892503027289970_122145413217219808": "2026-12-08T23:07:38+00:00",
   "892503027289970_122145413877219808": "2026-12-08T23:11:58+00:00",
-  "994273113779575_122140649486776189": "2026-11-25T18:00:38+00:00",
   "994273113779575_122140660034776189": "2026-11-25T20:12:09+00:00",
   "994273113779575_122140676528776189": "2026-11-26T08:43:33+00:00",
   "994273113779575_122140737686776189": "2026-11-26T10:42:57+00:00",
@@ -2427,238 +2420,6 @@
   "994273113779575_122142528548776189": "2026-12-08T23:10:16+00:00"
  },
  "slots": {
-  "2026-11-25 21:59": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "100633729330404": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1153642997364221_1148858874293440",
-       "error": null,
-       "last_attempt": "2026-11-25T22:04:46+04:00",
-       "mode": "immediate",
-       "photo_id": "1153642977364223",
-       "post_id": "100633729330404_1153642997364221",
-       "status": "done"
-      },
-      "104114086037068": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1053386771116368_1703333161408545",
-       "error": null,
-       "last_attempt": "2026-11-25T22:06:04+04:00",
-       "mode": "immediate",
-       "photo_id": "1053386747783037",
-       "post_id": "104114086037068_1053386771116368",
-       "status": "done"
-      },
-      "1060733217128705": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122146029704777362_1164211136084092",
-       "error": null,
-       "last_attempt": "2026-11-25T22:00:52+04:00",
-       "mode": "immediate",
-       "photo_id": "122146029680777362",
-       "post_id": "1060733217128705_122146029704777362",
-       "status": "done"
-      },
-      "106713875762456": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1040613489056923_2646281595853120",
-       "error": null,
-       "last_attempt": "2026-11-25T22:05:26+04:00",
-       "mode": "immediate",
-       "photo_id": "1040613469056925",
-       "post_id": "106713875762456_1040613489056923",
-       "status": "done"
-      },
-      "1220745651126185": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129071359439195_1465472375530720",
-       "error": null,
-       "last_attempt": "2026-11-25T22:06:45+04:00",
-       "mode": "immediate",
-       "photo_id": "122129071335439195",
-       "post_id": "1220745651126185_122129071359439195",
-       "status": "done"
-      },
-      "233545296514172": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122338383416241259_1796910584939629",
-       "error": null,
-       "last_attempt": "2026-11-25T22:00:19+04:00",
-       "mode": "immediate",
-       "photo_id": "122338383392241259",
-       "post_id": "233545296514172_122338383416241259",
-       "status": "done"
-      },
-      "530022363528890": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122176563206720509_1461568006144646",
-       "error": null,
-       "last_attempt": "2026-11-25T22:00:24+04:00",
-       "mode": "immediate",
-       "photo_id": "122176563182720509",
-       "post_id": "530022363528890_122176563206720509",
-       "status": "done"
-      },
-      "625664190627160": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122185574192820020_2037932210198615",
-       "error": null,
-       "last_attempt": "2026-11-25T22:01:26+04:00",
-       "mode": "immediate",
-       "photo_id": "122185574168820020",
-       "post_id": "625664190627160_122185574192820020",
-       "status": "done"
-      },
-      "648976361631351": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122195958230829482_4418076585172544",
-       "error": null,
-       "last_attempt": "2026-11-25T22:02:05+04:00",
-       "mode": "immediate",
-       "photo_id": "122195958206829482",
-       "post_id": "648976361631351_122195958230829482",
-       "status": "done"
-      },
-      "673710079162922": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122245805768895613_1872259480456366",
-       "error": null,
-       "last_attempt": "2026-11-25T22:02:43+04:00",
-       "mode": "immediate",
-       "photo_id": "122245805744895613",
-       "post_id": "673710079162922_122245805768895613",
-       "status": "done"
-      },
-      "714226118434052": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122207181458902657_29477773691915709",
-       "error": null,
-       "last_attempt": "2026-11-25T22:03:23+04:00",
-       "mode": "immediate",
-       "photo_id": "122207181434902657",
-       "post_id": "714226118434052_122207181458902657",
-       "status": "done"
-      },
-      "892503027289970": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122144230587219808_1826432751597075",
-       "error": null,
-       "last_attempt": "2026-11-25T22:04:05+04:00",
-       "mode": "immediate",
-       "photo_id": "122144230557219808",
-       "post_id": "892503027289970_122144230587219808",
-       "status": "done"
-      },
-      "994273113779575": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140649486776189_1426880666101962",
-       "error": null,
-       "last_attempt": "2026-11-25T22:00:35+04:00",
-       "mode": "immediate",
-       "photo_id": "122140649462776189",
-       "post_id": "994273113779575_122140649486776189",
-       "status": "done"
-      }
-     },
-     "title": "I brought flowers to the adoptive mother who never loved us, but what I heard her laugh about in the kitchen shattered everything I believed about my life",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 1193,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-25T21:59:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/903562376_122324374058191932_7412710289218550851_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ehHVj2dNjvcQ7kNvwGhhx9d&_nc_oc=Adr46DV5i9Zdnd2byhBTZg2mhIstEV7DUMd5jBXJS63Igy2LXxyX1sDBD2bPvt4NN2s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sRTCdGy3QXO3uyfvLBKp9A&_nc_tpa=Q5bMBQIw85GsiLLXwynlC0IuaSVakY_C7KkIiwbLY0DrY9ooHI8WMm-IA7W5RN3jgjXbHyFZlrbaNqvb8A&oh=00_AQTxqBqaiPtVvKsIgdG5WjqELFKk-_v3Fi84vTxokHpoTA&oe=6B0CDDFB",
-    "link": "https://www.facebook.com/story.php?story_fbid=122324924684191932&id=61555757972329",
-    "origin": "manual",
-    "page_id": "61555757972329",
-    "text": "Mon frère et moi avons été adoptés durant notre enfance. Vingt ans plus tard, j’ai surpris ma mère adoptive en train de dire quelque chose qui a révélé un secret qu’elle nous avait caché toute notre vie.\n\nPARTIE 1\n\nMa mère adoptive nous a toujours traités, mon frère et moi, comme un fardeau. Pourtant, je me suis rendu chez elle, des fleurs d’anniversaire à la main. En l’entendant rire dans la cuisine et dire qu’elle nous avait dupés pendant vingt ans, j’ai compris, à cet instant précis, que je n’étais plus la même personne que celle qui avait franchi le seuil de la porte quelques instants plus tôt.\n\nLe trajet vers la maison de Gwendolyn m’a semblé plus long que dans mes souvenirs ; sur le siège passager, un bouquet de lys blancs faisait office de silencieuses excuses. J’ai resserré mes mains sur le volant, tentant d’imaginer son visage s’adoucir à l’ouverture de la porte, bien que deux décennies de souvenirs me soufflassent que cela n’arriverait probablement pas.\n\nMalgré tout, j’ai continué à conduire.\n\nGrant avait ri lorsque je lui avais fait part de mon intention, ce matin-là.\n\n« Tu vas vraiment là-bas ? Le jour de son anniversaire ? »\n\n« C’est la femme qui nous a adoptés, Grant. Ça doit bien vouloir dire quelque chose. »\n\nJe n’ai pas cherché à débattre. Mon frère n’avait pas tort.\n\nNous avions trois ans lorsque Gwendolyn et Raymond nous ont adoptés. Ils nous ont raconté que notre mère biologique nous avait abandonnés et n’était jamais revenue nous chercher. Pendant des années, ces mots sont restés ancrés en moi, tels un éclat de pierre glacée.\n\nRaymond, lui, a toujours cherché à nous rendre la vie plus douce. Il s’asseyait au premier rang lors de chaque spectacle scolaire, applaudissant plus fort que quiconque. Il a rempli notre chambre de camions miniatures et, un Noël, nous a offert des vélos identiques.\n\n« Vous êtes tout mon univers, les garçons », nous disait-il. « Ne l’oubliez jamais. »\n\nMais Gwendolyn, elle, était tout le contraire.\n\n« Vous devriez être reconnaissants qu’on vous ait recueillis ! » lançait-elle sèchement, dès que l’un de nous laissait traîner un plat dans l’évier. « N’oubliez pas que, sans nous, vous seriez en train de moisir dans un orphelinat ! »\n\nGrant a appris à garder le silence. J’ai appris à présenter mes excuses.\n\nPuis, alors que nous avions dix ans, Raymond est décédé.\n\nAprès cela, la maison a semblé perdre le peu de couleur qui lui restait. Fini les gâteaux d’anniversaire. Fini les nouveaux jouets à Noël. Au premier rang, lors des événements scolaires, les sièges restaient vides.\n\nLorsque Grant et moi avons terminé le lycée, j’ai demandé à Gwendolyn si elle viendrait.\n\n« Vous êtes des adultes maintenant, Wesley. Vous n’êtes plus sous ma responsabilité », a-t-elle répondu.\n\n« Ce n’est qu’un après-midi, Gwendolyn. »\n\nNous avons donc continué sans elle. Nous avons fait nos valises, entamé nos études supérieures et bâti nos carrières, en partant de zéro. Grant est devenu ingénieur. Je me suis orienté vers le design. Gwendolyn nous appelait peut-être deux fois par an, généralement juste pour nous rappeler tout ce qu’elle prétendait avoir sacrifié pour nous.\n\nEt pourtant, hier, je me garais dans son allée, un bouquet de lys et un paquet cadeau à la main, pour son soixantième anniversaire.\n\n« Peut-être que les gens changent vraiment, après tout », me suis-je dit en coupant le moteur.\n\nJ’ai gravi les marches du perron. La porte d’entrée n’était pas fermée à clé. Je suis entré discrètement, en retirant mes chaussures, exactement comme Gwendolyn nous avait appris à le faire quand nous étions petits.\n\nJ’ai levé le bouquet, prêt à l’interpeller pour lui faire une surprise, sans me douter que les soixante secondes qui allaient suivre allaient anéantir tout ce que je croyais savoir sur ma propre vie.\n\nC’est alors que j’ai entendu des voix provenant de la cuisine. L’une appartenait à Gwendolyn. L’autre, je l’ai reconnue immédiatement.\n\nC’était grand-mère Opal, la mère de Gwendolyn.\n\n« Ils ne se doutent toujours de rien, maman. Vingt ans, et ils ont TOUJOURS cru tout ce que je leur racontais. »\n\n(Je sais que vous êtes curieux de connaître la suite ; faites preuve d’un peu de patience et poursuivez votre lecture dans les commentaires ci-dessous. Merci de votre compréhension. N’hésitez pas à laisser un commentaire positif et à nous mettre un « J’aime » pour découvrir toute l’histoire.)",
-    "wp_media_id": 1192,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261125-2159-en2.jpg"
-   },
-   "source_key": "post:61555757972329_122324924684191932",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-26 00:00": {
    "langs": {
     "AR": {
