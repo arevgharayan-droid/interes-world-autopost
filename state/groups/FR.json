@@ -51425,8 +51425,11 @@
        "status": "scheduled"
       },
       "1212899855244235": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-09T12:07:06+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796831580,
+       "status": "sending"
       },
       "1214112938461360": {
        "attempts": 0,
