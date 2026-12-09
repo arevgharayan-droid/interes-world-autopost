@@ -39180,13 +39180,14 @@
       "1212646305268160": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122132434479420532_995847776561856",
        "error": null,
        "last_attempt": "2026-12-09T03:11:15+04:00",
        "mode": "schedule",
        "photo_id": "122132434449420532",
        "post_id": "1212646305268160_122132434479420532",
        "publish_ts": 1796821440,
-       "status": "published"
+       "status": "done"
       },
       "1229344506930563": {
        "attempts": 1,
@@ -39292,6 +39293,7 @@
      ],
      "wp_error": null,
      "wp_id": 2474,
+     "wp_live": true,
      "wp_status": "future"
     },
     "PT": {
