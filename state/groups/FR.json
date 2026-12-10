@@ -51880,7 +51880,7 @@
        "photo_id": "992509967275520",
        "post_id": "108179625709617_992509993942184",
        "publish_ts": 1796846460,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1091526457386175": {
        "attempts": 0,
@@ -51958,7 +51958,7 @@
        "photo_id": "122126600667405002",
        "post_id": "1180769448457946_122126600697405002",
        "publish_ts": 1796847360,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1183000514902787": {
        "attempts": 1,
@@ -52052,7 +52052,7 @@
        "photo_id": "122148180729387067",
        "post_id": "1236104599583009_122148180759387067",
        "publish_ts": 1796847060,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1261706237023863": {
        "attempts": 1,
@@ -52074,7 +52074,7 @@
        "photo_id": "122142230691466852",
        "post_id": "1263459716855777_122142230721466852",
        "publish_ts": 1796846580,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1274568742402473": {
        "attempts": 0,
@@ -52136,7 +52136,7 @@
        "photo_id": "122142347241470472",
        "post_id": "1334176279776969_122142347271470472",
        "publish_ts": 1796847300,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1343822765471049": {
        "attempts": 1,
@@ -52158,7 +52158,7 @@
        "photo_id": "122141734323471071",
        "post_id": "1373965575792725_122141734359471071",
        "publish_ts": 1796847480,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Una niña empapada entró descalza al hospital con su hermano bebé y me pidió que fuera su madre; al ver las tres puntadas negras en sus guantes amarillos, supe quién la enviaba",
@@ -52231,13 +52231,14 @@
       },
       "1103884436136482": {
        "attempts": 1,
-       "error": null,
+       "comment_attempts": 1,
+       "error": "комментарий (Facebook ограничил частоту — пауза 480 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-09T03:30:40+04:00",
        "mode": "schedule",
        "photo_id": "122106288470536887",
        "post_id": "1103884436136482_122106288500536887",
        "publish_ts": 1796847540,
-       "status": "published"
+       "status": "failed_final"
       },
       "1145306638657445": {
        "attempts": 1,
@@ -52441,7 +52442,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-0000-fr.jpg"
    },
    "source_key": "post:61585117295331_122158633959170576",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",

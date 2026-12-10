@@ -39126,13 +39126,14 @@
      "pages": {
       "1012250151981057": {
        "attempts": 1,
-       "error": null,
+       "comment_attempts": 1,
+       "error": "комментарий (Facebook ограничил частоту — пауза 480 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-09T03:27:53+04:00",
        "mode": "schedule",
        "photo_id": "122135800329302250",
        "post_id": "1012250151981057_122135800359302250",
        "publish_ts": 1796846580,
-       "status": "published"
+       "status": "failed_final"
       },
       "1030877436782212": {
        "attempts": 1,
@@ -39154,7 +39155,7 @@
        "photo_id": "122112702182456562",
        "post_id": "1064982806700854_122112702212456562",
        "publish_ts": 1796847660,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1068567606345452": {
        "attempts": 1,
@@ -39224,7 +39225,7 @@
        "photo_id": "122132708163300251",
        "post_id": "1093003583899107_122132708193300251",
        "publish_ts": 1796847420,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1099258949937246": {
        "attempts": 1,
@@ -39234,7 +39235,7 @@
        "photo_id": "122115877418601707",
        "post_id": "1099258949937246_122115877448601707",
        "publish_ts": 1796847480,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1114015015119414": {
        "attempts": 1,
@@ -39256,7 +39257,7 @@
        "photo_id": "122105738570533031",
        "post_id": "1128937866962526_122105738600533031",
        "publish_ts": 1796847660,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1140835409106424": {
        "attempts": 1,
@@ -39278,7 +39279,7 @@
        "photo_id": "122142053175311525",
        "post_id": "1142735408923607_122142053205311525",
        "publish_ts": 1796847900,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1149681171551323": {
        "attempts": 1,
@@ -39324,7 +39325,7 @@
        "photo_id": "122141253099400586",
        "post_id": "1160223747182678_122141253129400586",
        "publish_ts": 1796847060,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1160240797163045": {
        "attempts": 1,
@@ -39406,7 +39407,7 @@
        "photo_id": "122132966475429703",
        "post_id": "1266426573217032_122132966505429703",
        "publish_ts": 1796846580,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1304525059401414": {
        "attempts": 1,
@@ -39428,7 +39429,7 @@
        "photo_id": "122114279816437662",
        "post_id": "997772916762884_122114279846437662",
        "publish_ts": 1796848020,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Ha trovato il profumo di un'altra sulla camicia del marito: la mattina dopo ha portato le sue valigie davanti all'amante, nella hall dell'ufficio",
@@ -39455,7 +39456,7 @@
        "photo_id": "122128387665304793",
        "post_id": "1079800528556354_122128387695304793",
        "publish_ts": 1796847120,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1083785318156771": {
        "attempts": 1,
@@ -39489,7 +39490,7 @@
        "photo_id": "122143631985313481",
        "post_id": "1107966229066828_122143632021313481",
        "publish_ts": 1796847840,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Nie krzyczałam i nie błagałam. Spakowałam walizki męża i zawiozłam je kochance prosto do biura",
@@ -39534,7 +39535,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-0000-it.jpg"
    },
    "source_key": "post:100045261260562_1741188944066464",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",

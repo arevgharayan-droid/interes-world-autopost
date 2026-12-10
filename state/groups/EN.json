@@ -22812,13 +22812,14 @@
       },
       "621364207735841": {
        "attempts": 1,
-       "error": null,
+       "comment_attempts": 1,
+       "error": "комментарий (Facebook ограничил частоту — пауза 480 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-09T03:18:26+04:00",
        "mode": "schedule",
        "photo_id": "122218376804909607",
        "post_id": "621364207735841_122218376864909607",
        "publish_ts": 1796846880,
-       "status": "published"
+       "status": "failed_final"
       },
       "708817825659143": {
        "attempts": 1,
@@ -22929,7 +22930,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-0000-en.jpg"
    },
    "source_key": "post:100064502274900_1630436729116387",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
