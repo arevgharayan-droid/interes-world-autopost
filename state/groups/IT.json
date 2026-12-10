@@ -39178,6 +39178,10 @@
        "publish_ts": 1796901186,
        "status": "published"
       },
+      "1266426573217032": {
+       "attempts": 0,
+       "status": "new"
+      },
       "997772916762884": {
        "attempts": 0,
        "status": "new"
@@ -39187,6 +39191,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2587,
+     "wp_live": true,
      "wp_status": "future"
     },
     "NL": {
@@ -39197,7 +39202,16 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1079800528556354": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1107966229066828": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Myślałam, że mąż ożenił się ze mną dla pieniędzy, ale gdy schudłam 80 kilo, podał mi papiery rozwodowe i wyjawił prawdę, która mnie zamurowała",
      "warnings": [
       "длина текста FB 461 слов (исходник 546, цель ±10%)"
