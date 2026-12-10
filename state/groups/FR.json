@@ -52172,7 +52172,18 @@
      "title": "أهداني زوجي كوب قهوة بـ14 دولارًا في عيد الميلاد، وبعد يومين جاءت صاحبة السوار الماسي إلى طاولتي",
      "warnings": [
       "длина текста FB 696 слов (исходник 891, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1780,
+     "wp_media_id": 1777,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-0030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -52192,7 +52203,18 @@
      "generated": true,
      "pages": {},
      "title": "Mi esposo me regaló una taza de 14 dólares en Navidad, pero yo había envuelto la pulsera de 6.200 que compró para su amante",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1778,
+     "wp_media_id": 1777,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-0030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -52202,7 +52224,10 @@
      "title": "Mon mari m'a offert une tasse à 14 $ pour Noël, après m'avoir fait emballer sans le savoir le bracelet à 6 200 $ destiné à sa maîtresse",
      "warnings": [
       "длина статьи 972 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2626,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -52226,7 +52251,18 @@
      "generated": true,
      "pages": {},
      "title": "Soțul mi-a dăruit o cană de 14 dolari, iar amanta lui a venit să returneze la tejgheaua mea brățara de 6.200 de dolari pe care o împachetasem chiar eu",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1779,
+     "wp_media_id": 1777,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-0030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -52241,6 +52277,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933132274_122158795629170576_1730546595039964862_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=K-pJzlHKkSwQ7kNvwEEQv7y&_nc_oc=Adog6sIYqfAuGtJ7Z88ICpFaAAM0X8mpVC6fzGkT0Q4sOgIiFCXRO1Uhh0h9dx1Zq_k&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6h-KK0c4EJ9jrWM_iU0Tag&_nc_tpa=Q5bMBQLe5GztBnsZ0J4R68CQWhMSokEnxihhFpqwtvKqX40bdHmDNbDiwl6GM-OUgVU1QBRkGvWEwNPuOg&oh=00_AQXB5CD_2VRsu6RT2yP0T-xJwA1aRuL4f4PhG4aMAnLPmQ&oe=6B20BFC4",
@@ -52252,7 +52289,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261211-0030-fr.jpg"
    },
    "source_key": "post:61585117295331_122158795653170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -53961,7 +53998,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-11 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586759032853_122141835273225301": {
    "fingerprint": "c5d2f7be97c376b3095e",
