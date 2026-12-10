@@ -52609,6 +52609,13 @@
        "publish_ts": 1796902145,
        "status": "published"
       },
+      "1214112938461360": {
+       "attempts": 1,
+       "last_attempt": "2026-12-10T15:29:39+04:00",
+       "mode": "immediate",
+       "publish_ts": 1796902179,
+       "status": "sending"
+      },
       "1221370521061169": {
        "attempts": 1,
        "error": null,
