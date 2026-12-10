@@ -723,6 +723,8 @@ def cmd_ops(cfg, args, req=None) -> int:
         return cmd_fb_probe(cfg, a.get("tokens_file", ""), a.get("page", ""))
     if cmd == "tokens-status":
         return cmd_tokens_status(cfg, check=a.get("check", True))
+    if cmd == "pages-followers":
+        return cmd_pages_followers(cfg)
     if cmd == "retry-sources":
         # ссылки, которые не прочитались (например, не было страницы-«читателя»), снова в очередь
         out = ["## Повторить непрочитанные ссылки", ""]
@@ -1432,6 +1434,48 @@ def cmd_tokens_status(cfg, check=True) -> int:
         out += rows
     out += ["", "Итого: " + " · ".join(f"{k}: {v}" for k, v in total.items())]
     summary("\n".join(out) + "\n", "previews/tokens-status.md", cfg)
+    return 0
+
+
+def cmd_pages_followers(cfg) -> int:
+    """Список страниц по убыванию подписчиков (followers_count; fan_count — отметки «Нравится»).
+    Только чтение; результат — previews/pages-followers.md и .csv."""
+    import csv
+    import io
+    from .tokens import token_origins
+    tokens = load_tokens(cfg)
+    origins = token_origins(cfg)
+    graph = Graph(cfg.graph_version)
+    rows = []
+    for lang in cfg.languages:
+        for p in cfg.pages_for(lang):
+            if p.disabled:
+                continue
+            g = p.group or p.lang
+            o = origins.get(p.page_id)
+            who = _owner_name(cfg, o) if o else "нет доступа"
+            fol = fan = None
+            err = ""
+            if p.page_id in tokens:
+                try:
+                    d = graph.get(p.page_id, tokens[p.page_id], fields="name,followers_count,fan_count")
+                    fol, fan = d.get("followers_count"), d.get("fan_count")
+                except FacebookError as e:
+                    err = e.short()
+            rows.append(dict(name=p.name, page_id=p.page_id, group=cfg.group_label(g), lang=lang, owner=who,
+                             followers=fol, fans=fan, error=err))
+    rows.sort(key=lambda r: -(r["followers"] or -1))
+    out = ["## Страницы по числу подписчиков", ""]
+    for i, r in enumerate(rows, 1):
+        f = f"{r['followers']:,}".replace(",", " ") if r["followers"] is not None else "?"
+        out.append(f"{i}. {r['name']} — {f} [{r['group']}, {r['lang']}, {r['owner']}]"
+                   + (f" ({r['error']})" if r["error"] else ""))
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=list(rows[0].keys()) if rows else ["name"])
+    w.writeheader()
+    w.writerows(rows)
+    cfg.path("previews/pages-followers.csv").write_text(buf.getvalue(), encoding="utf-8")
+    summary("\n".join(out) + "\n", "previews/pages-followers.md", cfg)
     return 0
 
 
