@@ -61,6 +61,7 @@
   "41785a8156191c35fc95": "2026-11-28T17:29:21+00:00",
   "432f6b22da43cb22e845": "2026-12-05T11:57:48+00:00",
   "43903f8082cff887d62e": "2026-12-08T23:06:48+00:00",
+  "44507686ade48e28f888": "2026-12-10T18:53:24+00:00",
   "445103598471e521a6c1": "2026-11-28T13:39:17+00:00",
   "44e29e4b5a7a86444b4c": "2026-12-06T23:23:20+00:00",
   "45c68f0334511e5fef33": "2026-11-30T00:18:15+00:00",
@@ -124,6 +125,7 @@
   "7e44583f8de642c29216": "2026-12-02T09:09:08+00:00",
   "7f3c0da24bd7e5d62d05": "2026-11-26T22:31:17+00:00",
   "8031f49e0942c3f3133c": "2026-12-08T23:18:56+00:00",
+  "8046cabdd638fb775408": "2026-12-10T18:53:24+00:00",
   "80ea6f65bfc12c42d80e": "2026-12-08T23:12:50+00:00",
   "8199be934dcf1e9321fd": "2026-12-03T20:41:24+00:00",
   "83e2e572016ee8c98bac": "2026-12-03T00:04:09+00:00",
@@ -140,6 +142,7 @@
   "8fbb8c1bdfebeecf66b9": "2026-12-07T17:37:44+00:00",
   "932d9dbde5ce7db9f77c": "2026-12-06T23:17:02+00:00",
   "9432330fe896944dcbc1": "2026-12-06T22:53:49+00:00",
+  "953eacf2e5d1e3338d9c": "2026-12-10T18:53:24+00:00",
   "9581c6c58439db768b03": "2026-12-07T13:17:54+00:00",
   "982f25e943c52dfff96b": "2026-11-29T23:49:27+00:00",
   "99b8b86c012d2d3f62dd": "2026-11-29T23:49:27+00:00",
@@ -28587,7 +28590,94 @@
   },
   "2026-12-11 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann wollte, dass seine Geliebte an unseren Sonntagsessen teilnimmt – als er sah, was ich gekocht hatte, schrie er: „Das ist doch nicht dein Ernst!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2619,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man wilde dat zijn vriendin bij ons zondagsdiner aanschoof, dus ik zei ja, maar toen ze zagen wat ik had klaargezet, schoot hij overeind",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2618,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido levou a amante para o nosso jantar de domingo, mas ficou furioso quando viu o que eu servi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1776,
+     "wp_media_id": 1775,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-0030-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939674093_1742534683931890_7895734985816698489_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oauIkT8ggI0Q7kNvwGwmn68&_nc_oc=AdoPV071oLDkKPFqBit_5n5ywO3fip7ByPj1FPxjMTk4CBOKGkp5aQOWqWyMODL7i-A&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MJkhLU1Z2xmiG0h1pHDQIg&_nc_tpa=Q5bMBQKOT-lN_5Nj8qW60Q2kUosfgvJRKpVUB0VGkjqTfy6gBygx8h3_iqXAUWtdPvjO3gluCEaiOnRexA&oh=00_AQUtBfiwMjKoBSKEElFOu-98Ha8ETo0enMZI1zkBMo8aOw&oe=6B20B391",
@@ -28599,7 +28689,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261211-0030-nl.jpg"
    },
    "source_key": "post:100045261260562_1742534760598549",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -29768,7 +29858,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-11 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
