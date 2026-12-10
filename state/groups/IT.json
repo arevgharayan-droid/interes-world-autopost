@@ -38621,7 +38621,9 @@
      "pages": {
       "1012250151981057": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1030877436782212": {
        "attempts": 1,
@@ -38637,7 +38639,9 @@
       },
       "1064982806700854": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1068567606345452": {
        "attempts": 1,
@@ -38701,11 +38705,15 @@
       },
       "1093003583899107": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1099258949937246": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1114015015119414": {
        "attempts": 1,
@@ -38721,7 +38729,9 @@
       },
       "1128937866962526": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1140835409106424": {
        "attempts": 1,
@@ -38865,7 +38875,9 @@
       },
       "1266426573217032": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1304525059401414": {
        "attempts": 1,
@@ -38884,8 +38896,10 @@
        "error": "публикация (Facebook ограничил частоту — пауза 60 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-10T22:52:05+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "failed",
        "publish_ts": 1796928725,
-       "status": "failed"
+       "status": "skipped"
       }
      },
      "title": "Mi ha portato i documenti del divorzio mentre partorivo tre gemelli, ma non sapeva cosa stavo per fare",
@@ -38906,7 +38920,9 @@
      "pages": {
       "1079800528556354": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1083785318156771": {
        "attempts": 1,
@@ -38934,7 +38950,9 @@
       },
       "1107966229066828": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Mąż podsunął mi papiery rozwodowe w trakcie porodu trojaczków. Kazał podpisać przed znieczuleniem, bo czekała na niego kochanka",

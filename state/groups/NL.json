@@ -28512,11 +28512,15 @@
       },
       "1089186904280406": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1102464712951594": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1129908326870761": {
        "attempts": 1,
@@ -28544,7 +28548,9 @@
       },
       "1208422892355505": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1268633826332790": {
        "attempts": 1,
@@ -28572,7 +28578,9 @@
       },
       "1343243972194882": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Eine halbe Stunde nach der Scheidung kaufte er mit seiner Geliebten ein Luxusauto – doch ein einziger Anruf bei der Bank ließ seine Feier platzen",
@@ -28668,8 +28676,10 @@
        "error": "публикация (Facebook ограничил частоту — пауза 60 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-10T22:52:12+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "failed",
        "publish_ts": 1796928732,
-       "status": "failed"
+       "status": "skipped"
       },
       "633031599904551": {
        "attempts": 1,
@@ -28736,7 +28746,9 @@
       },
       "1338630212673029": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 10.12 23:50",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1384241228111675": {
        "attempts": 1,
