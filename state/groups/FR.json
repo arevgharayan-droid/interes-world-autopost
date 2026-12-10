@@ -114,6 +114,7 @@
   "68940a483378bb93e2bd": "2026-11-28T11:41:58+00:00",
   "69b999e28d1c9c722f1a": "2026-12-08T22:50:09+00:00",
   "69fab165d8ade85116cc": "2026-12-06T22:54:06+00:00",
+  "6cda1beb53906380073a": "2026-12-10T18:55:42+00:00",
   "6de00f387405e984eb7e": "2026-11-29T17:55:59+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
   "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
@@ -189,6 +190,7 @@
   "abb4bddc4a0e2911768c": "2026-11-29T17:23:28+00:00",
   "ac55d9e505fa94fd4244": "2026-11-28T17:30:05+00:00",
   "acaa92090d8e280bf4ca": "2026-12-03T19:25:10+00:00",
+  "ae6716b3ad794b5bd769": "2026-12-10T18:55:42+00:00",
   "aefa554ee4592e7ccbc0": "2026-12-08T23:26:25+00:00",
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "afef4c2c9cd0780a2521": "2026-11-28T17:30:05+00:00",
@@ -223,6 +225,7 @@
   "d29098e89f4fac848002": "2026-12-03T00:56:16+00:00",
   "d45b14874bd6a0d83fad": "2026-12-03T00:04:56+00:00",
   "d569f66d8f4a5a2cc4e8": "2026-12-03T00:56:16+00:00",
+  "d5db3b595210d176cfb4": "2026-12-10T18:55:42+00:00",
   "d60f5285dddcce8577af": "2026-12-05T13:19:42+00:00",
   "d64d1882afc191cbed00": "2026-12-06T23:03:55+00:00",
   "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
@@ -238,6 +241,7 @@
   "ddf15b9fed337fce91a8": "2026-11-29T17:55:59+00:00",
   "dee46f9cd1261bec8461": "2026-12-02T23:36:54+00:00",
   "def2335f4cca931c7b05": "2026-11-28T19:39:09+00:00",
+  "deffb4419716e73b167b": "2026-12-10T18:55:42+00:00",
   "df284d7e479ddc4b245a": "2026-11-30T00:51:23+00:00",
   "df8ea9185be343bcd566": "2026-12-03T21:28:29+00:00",
   "e09d7a59d0a928f41a19": "2026-11-30T19:28:59+00:00",
@@ -52159,7 +52163,84 @@
   },
   "2026-12-11 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أهداني زوجي كوب قهوة بـ14 دولارًا في عيد الميلاد، وبعد يومين جاءت صاحبة السوار الماسي إلى طاولتي",
+     "warnings": [
+      "длина текста FB 696 слов (исходник 891, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo me regaló una taza de 14 dólares en Navidad, pero yo había envuelto la pulsera de 6.200 que compró para su amante",
+     "warnings": []
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari m'a offert une tasse à 14 $ pour Noël, après m'avoir fait emballer sans le savoir le bracelet à 6 200 $ destiné à sa maîtresse",
+     "warnings": [
+      "длина статьи 972 слов"
+     ]
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul mi-a dăruit o cană de 14 dolari, iar amanta lui a venit să returneze la tejgheaua mea brățara de 6.200 de dolari pe care o împachetasem chiar eu",
+     "warnings": []
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-11T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933132274_122158795629170576_1730546595039964862_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=K-pJzlHKkSwQ7kNvwEEQv7y&_nc_oc=Adog6sIYqfAuGtJ7Z88ICpFaAAM0X8mpVC6fzGkT0Q4sOgIiFCXRO1Uhh0h9dx1Zq_k&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6h-KK0c4EJ9jrWM_iU0Tag&_nc_tpa=Q5bMBQLe5GztBnsZ0J4R68CQWhMSokEnxihhFpqwtvKqX40bdHmDNbDiwl6GM-OUgVU1QBRkGvWEwNPuOg&oh=00_AQXB5CD_2VRsu6RT2yP0T-xJwA1aRuL4f4PhG4aMAnLPmQ&oe=6B20BFC4",
