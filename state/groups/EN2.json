@@ -57,6 +57,7 @@
   "b3997619e6294844abcd": "2026-12-05T23:12:49+00:00",
   "b3b7d1c41a06265707f7": "2026-12-08T22:49:59+00:00",
   "b5e63493c6cb9b0d2d04": "2026-12-06T23:09:41+00:00",
+  "b8ef0a2285d3a165e58b": "2026-12-10T18:52:57+00:00",
   "bc0d742a9b86d072899e": "2026-12-05T11:57:04+00:00",
   "bd9d46f202acbdf15b39": "2026-12-07T17:37:10+00:00",
   "bdc03c39679fa92ebdd8": "2026-12-05T16:00:15+00:00",
@@ -21921,7 +21922,74 @@
   },
   "2026-12-11 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Hid My Son From His Father for Five Years, Then One Phone Call Changed Everything",
+     "warnings": [
+      "длина статьи 995 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2616,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/923466194_1586887933462218_1323723905530658309_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kyekhL9ULrQQ7kNvwEuwxZo&_nc_oc=AdrSLnr4HL9oo0xqqXGzIyAWSkUF1Bg6eWJy6UijltX6Wet-867X8tloA5q1y5je8kk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8flkU2RkMV0uuhbWptO65Q&_nc_tpa=Q5bMBQK_3npfMI-_fkVS79JyXwHa9B5z-_P-_OCdBgm1__Bzkims-208s2wFr-nMO66UAMnQ6Tp-roV6Ug&oh=00_AQUCI_yqRJhIVSm0_8lmGYejfdZgReeoH4n-eHypnBgr5w&oe=6B20B041",
@@ -21933,7 +22001,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261211-0030-en2.jpg"
    },
    "source_key": "post:100064230806326_1586888153462196",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22784,7 +22852,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-11 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1587036160114062": {
    "fingerprint": "940c9c3c7696f7f23f45",
