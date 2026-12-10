@@ -1184,6 +1184,7 @@
   "122125220595498184": "2026-12-10T11:12:48+00:00",
   "122125255977498229": "2026-11-28T11:54:29+00:00",
   "122125276041498229": "2026-11-28T13:50:38+00:00",
+  "122125307751498184": "2026-12-10T18:52:38+00:00",
   "122125314933498229": "2026-11-28T17:41:12+00:00",
   "122125332339498229": "2026-11-28T19:51:49+00:00",
   "122125366623498229": "2026-11-29T00:16:27+00:00",
@@ -2748,6 +2749,7 @@
   "1326260617244165_122124835779498184": "2026-12-09T20:35:57+00:00",
   "1326260617244165_122125123755498184": "2026-12-10T08:36:51+00:00",
   "1326260617244165_122125220619498184": "2026-12-10T11:12:48+00:00",
+  "1326260617244165_122125307775498184": "2026-12-10T18:52:38+00:00",
   "1338630212673029_122121195585471857": "2026-11-26T20:10:50+00:00",
   "1338630212673029_122121211815471857": "2026-11-27T08:47:26+00:00",
   "1338630212673029_122121213183471857": "2026-11-27T11:47:08+00:00",
@@ -28420,7 +28422,24 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1089186904280406": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1102464712951594": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1208422892355505": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1343243972194882": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Eine halbe Stunde nach der Scheidung kaufte er mit seiner Geliebten ein Luxusauto – doch ein einziger Anruf bei der Bank ließ seine Feier platzen",
      "warnings": [],
      "wp_error": null,
@@ -28481,6 +28500,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2608,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "PL": {
@@ -28491,7 +28511,22 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1326260617244165": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-10T22:52:35+04:00",
+       "mode": "immediate",
+       "photo_id": "122125307751498184",
+       "post_id": "1326260617244165_122125307775498184",
+       "publish_ts": 1796928755,
+       "status": "published"
+      },
+      "1338630212673029": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Minutos Depois do Divórcio, Ele Levou a Amante para Comprar um Carro de Luxo — Mas Um Único Telefonema ao Banco Transformou a Comemoração em Desastre",
      "warnings": [],
      "wp_error": null,

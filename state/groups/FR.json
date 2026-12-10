@@ -31,6 +31,7 @@
   "147579ec35934753f6ac": "2026-12-05T11:37:52+00:00",
   "14dda820285a59534161": "2026-11-28T11:41:58+00:00",
   "1639d24b02fadac9299a": "2026-12-01T17:39:07+00:00",
+  "171a3d8beeeeef00de7e": "2026-12-10T18:52:32+00:00",
   "180308c80f36c53f1963": "2026-12-07T17:37:43+00:00",
   "187a0ddda4cdbb0b2f1d": "2026-12-07T15:39:49+00:00",
   "18f07bf054b300b18d3a": "2026-12-08T23:18:14+00:00",
@@ -208,6 +209,7 @@
   "c4abcf1ac399d93f4ac6": "2026-12-08T23:26:25+00:00",
   "c610b57c1bbf4bf387c2": "2026-11-30T19:28:59+00:00",
   "c6ddd8810031e6a83125": "2026-11-26T22:03:13+00:00",
+  "c715da19e576f7a8c439": "2026-12-10T18:52:32+00:00",
   "c7e53660f5e956e045c4": "2026-12-02T09:08:51+00:00",
   "c8a0f236e297b8ca2855": "2026-11-29T17:23:28+00:00",
   "c9b8f24ba28266d05772": "2026-12-03T00:30:23+00:00",
@@ -275,7 +277,8 @@
   "f86eae272b54f4e0774e": "2026-11-26T22:03:13+00:00",
   "fa30ae48ea3a0c99640b": "2026-11-26T19:37:01+00:00",
   "fa3a89f98b5ae5904f16": "2026-11-30T23:44:52+00:00",
-  "fc90d6fb8952a4bb981d": "2026-11-29T23:49:50+00:00"
+  "fc90d6fb8952a4bb981d": "2026-11-29T23:49:50+00:00",
+  "fdad90d0efead89c8f98": "2026-12-10T18:52:32+00:00"
  },
  "outputs": {
   "1017413568132885_122126783559301832": "2026-11-26T20:07:01+00:00",
@@ -51830,7 +51833,251 @@
   },
   "2026-12-10 22:49": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قال لي زوجي إنه لا مكان لنا على مائدة العيد، وحين سمعت طفلاً ينادونه «بابا» حزمتُ حقيبتي وسافرت مع ابنتي",
+     "warnings": [
+      "длина текста FB 559 слов (исходник 783, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1774,
+     "wp_media_id": 1772,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-2249-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "gen_attempts": 1,
+     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+     "pages": {
+      "104192002184660": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1065418833325273": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "108179625709617": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1091526457386175": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1140011449205671": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "116178644305635": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1164564340084301": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1167098496495843": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1167814833089350": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1169531609587518": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1180769448457946": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1183000514902787": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1189173560952218": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1212899855244235": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1214112938461360": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1221370521061169": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1233750359822280": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1234716479729330": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1236104599583009": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1261706237023863": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1263459716855777": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1274568742402473": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1277107925482426": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1285042228018768": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1298438873352338": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1331724433353003": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1334176279776969": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1343822765471049": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      },
+      "1373965575792725": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на NL, а нужен ES",
+       "status": "failed_final"
+      }
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le soir de Noël, un petit garçon a appelé mon mari « Papa » au téléphone, et j'ai quitté Denver avec ma fille sans me retourner",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2613,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu mi-a spus că nu mai e loc la masă de Crăciun pentru noi, apoi am auzit un copil strigându-i „Tati",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1773,
+     "wp_media_id": 1772,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-2249-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T22:49:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/921467575_1631811568978903_8970326089351320869_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IFurALE4BFIQ7kNvwH9YoXW&_nc_oc=Adrr-j9GnHvmkfqDdf03AVKy4zIOhO9nMRzw4THVg24BK0VDvlxnxUu-213mZShsuXA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=m3BBjFr9i6uuz-dEp1aiOA&_nc_tpa=Q5bMBQL7mKyxuD48pLYUaQtYvEkTgAfugY3Mj89MKdtwkce7f39Fk-YuxGzyfeDpPjz4KsmPBMUS-mC3ng&oh=00_AQUhxebMdb1gWzfWM4SU5rHYId-jr-oG_Yy9B47FH-ocFw&oe=6B20B331",
@@ -51842,7 +52089,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-2249-fr.jpg"
    },
    "source_key": "post:100064502274900_1631811622312231",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -52916,7 +53163,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-10 22:49",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066526927953_1230477055846514": {
    "fingerprint": "3ffb836f972ddd299f2a",
