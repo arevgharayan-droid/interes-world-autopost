@@ -8,6 +8,7 @@
   "05e018afb4e3fae3bf06": "2026-11-27T18:38:12+00:00",
   "06eef58abdaeadf34b0b": "2026-12-08T22:50:09+00:00",
   "07dc569bd62e8b544be2": "2026-12-06T22:59:47+00:00",
+  "08f90ad9da881fa5cdbf": "2026-12-10T18:50:44+00:00",
   "095bfa4e8d5da967a993": "2026-11-29T11:15:23+00:00",
   "0c1f11fa1cc9321bcf4d": "2026-12-02T13:46:05+00:00",
   "0e261bc25d64c9c57ac0": "2026-12-03T20:56:45+00:00",
@@ -190,6 +191,8 @@
   "e8d7e9461145de9a9d0d": "2026-11-29T17:55:56+00:00",
   "eb1c6e3a859c1066c58c": "2026-12-02T23:37:11+00:00",
   "eb84a29744ee9be81e2b": "2026-12-08T23:01:16+00:00",
+  "eb9d23a97102cc446dfb": "2026-12-10T18:50:44+00:00",
+  "eccc89f7400d705cbd09": "2026-12-10T18:50:44+00:00",
   "ed78542845995b27b5da": "2026-12-02T13:20:03+00:00",
   "ee1dd140472c39113624": "2026-11-30T00:04:18+00:00",
   "f0665ab457be2f305029": "2026-12-06T23:17:02+00:00",
@@ -28400,7 +28403,88 @@
   },
   "2026-12-10 22:49": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eine halbe Stunde nach der Scheidung kaufte er mit seiner Geliebten ein Luxusauto – doch ein einziger Anruf bei der Bank ließ seine Feier platzen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2610,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minuten na de scheiding kocht hij een luxeauto voor zijn minnares, maar één telefoontje naar de bank veranderde zijn feestje in een regelrechte ramp",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2608,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minutos Depois do Divórcio, Ele Levou a Amante para Comprar um Carro de Luxo — Mas Um Único Telefonema ao Banco Transformou a Comemoração em Desastre",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-10T22:49:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935783617_1698767618293319_1958901918555411095_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LL_CRW4fZoAQ7kNvwGsW9GS&_nc_oc=Adp31X7H5cw10Vcdc2J_LR5Z0Hn6njHrLVFes5k12G-T-FTd7av9zMRcbkXaxsKpPew&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=XDJeHTuktEOc4r-wBamD6Q&_nc_tpa=Q5bMBQI-gY5FCnE7LHIolzAbIhyPPAz_0IKnxxs2qyE6mM0s0aFGDDBPxAa8M1mVw-ME1HDUArqI-TYeaw&oh=00_AQWJQTkE_7gKKjOIKlwTPXypx54WjLoOWMkNcgZueVtksw&oe=6B20BF6E",
