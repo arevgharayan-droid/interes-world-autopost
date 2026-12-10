@@ -35815,13 +35815,15 @@
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150555931384851_1852512152682006",
        "error": null,
        "last_attempt": "2026-12-10T14:11:04+04:00",
        "mode": "immediate",
        "photo_id": "122150555907384851",
        "post_id": "1205654249300186_122150555931384851",
        "publish_ts": 1796897464,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Altı Yıl Sonra Habersiz Eve Döndüm: Karım Muffin Satıyor, Kızım Boş Şişe Topluyordu",
@@ -35850,7 +35852,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-1401-ru.jpg"
    },
    "source_key": "post:61576792898556_122133501068893096",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
