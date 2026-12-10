@@ -11,6 +11,7 @@
   "17f1f86f2580760a2a5c": "2026-12-07T15:39:00+00:00",
   "1b6aa828f3834bc88ed4": "2026-12-06T23:03:13+00:00",
   "1d1fd74d13c32d6f6573": "2026-12-03T20:39:59+00:00",
+  "20573360ddbb27fd02c4": "2026-12-10T18:53:44+00:00",
   "22e183bbd8487f0b8786": "2026-12-08T22:54:41+00:00",
   "245df4e1f2b054d10e57": "2026-12-02T23:44:00+00:00",
   "266c488a15d5dec0ade2": "2026-12-07T12:51:04+00:00",
@@ -22463,7 +22464,72 @@
   },
   "2026-12-11 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minutes Before Proposing With a $1 Million Ring, He Met Four Little Boys Who Looked Just Like Him",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2621,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/926872951_1587150533435958_7189878358926663596_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Q-U_qGT_ijoQ7kNvwFba5S0&_nc_oc=AdqYgFB4nuEeCW1mmQxVmZ_406uYnLjNt8c5FYmGcAOIFJCqAqpIWb8OqfXX0klpsog&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=FSFVXH9CeoMuu7nfaZ-qNA&_nc_tpa=Q5bMBQJxhncUYeSEs5xAKugtJIZ9fmjp1OmEM4xc1ovy2p16lUzGkl_gdHtTEsXukp-ArYl5nB5gxX-ZUg&oh=00_AQV--ZTPwQONMisGrXukTO7-_ln3fpxgMqxApleqkmdM9w&oe=6B20E301",
@@ -22475,7 +22541,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261211-0030-en.jpg"
    },
    "source_key": "post:100064230806326_1587207413430270",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23325,7 +23391,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-11 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1587265160091162": {
    "fingerprint": "93d232215e63565219f3",
