@@ -66,6 +66,7 @@
   "dd68dd935e7e7f931890": "2026-12-03T20:10:15+00:00",
   "e0613d88b2e3509039ba": "2026-11-29T00:05:19+00:00",
   "e167bce7e6eef38a7cae": "2026-12-06T22:58:15+00:00",
+  "e76dcf5e86238c1dda34": "2026-12-10T18:50:35+00:00",
   "f19561d988e741d8a474": "2026-12-06T23:17:20+00:00",
   "f3ba727cbf71fe486d6b": "2026-12-02T13:44:53+00:00",
   "f7408cf8665a82541a95": "2026-11-27T21:19:01+00:00",
@@ -22267,7 +22268,72 @@
   },
   "2026-12-10 22:49": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Wife Told My 68-Year-Old Father to Leave Our Thanksgiving Table, So I Packed Up the Entire Dinner and Opened a Blue Folder That Silenced Her Whole Family",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2607,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T22:49:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/923948372_1587153806768964_2342900650736292963_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F3ztJLkMSZcQ7kNvwEMBBLu&_nc_oc=AdqZ9zgotVhbxBX-DBz0eySxF7H4nZKf8NxCoHPquoMPye-3eERVboMQYTVVJAtw-T8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=iGZ0NhAbopxwq_0Tug274w&_nc_tpa=Q5bMBQIlRsEhOVXBfHvxGnlh-faygMsjjdzRbAYJGdXru5_fbpjZ_rAeTVEOcUuJ2CTlaBiIB2pceSHx4A&oh=00_AQW31xJ7tkx-BzW2vN8w0aPXZm7UpWIlb7CtVsOQdp4eNA&oe=6B20D6CA",
@@ -22279,7 +22345,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-2249-en.jpg"
    },
    "source_key": "post:100064230806326_1587265160091162",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23140,7 +23206,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-10 22:49",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1601632268663500": {
    "fingerprint": "e9fe174303ae5ce56ad7",
