@@ -52049,6 +52049,10 @@
        "publish_ts": 1796928807,
        "status": "published"
       },
+      "1103884436136482": {
+       "attempts": 0,
+       "status": "new"
+      },
       "1250374694822508": {
        "attempts": 1,
        "error": null,
@@ -52058,6 +52062,13 @@
        "post_id": "1250374694822508_122127330747415639",
        "publish_ts": 1796928778,
        "status": "published"
+      },
+      "1273732202484347": {
+       "attempts": 1,
+       "last_attempt": "2026-12-10T22:54:27+04:00",
+       "mode": "immediate",
+       "publish_ts": 1796928867,
+       "status": "sending"
       }
      },
      "title": "Le soir de Noël, un petit garçon a appelé mon mari « Papa » au téléphone, et j'ai quitté Denver avec ma fille sans me retourner",
