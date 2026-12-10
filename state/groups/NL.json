@@ -28939,6 +28939,8 @@
      "pages": {},
      "title": "Fui ao túmulo da minha esposa e encontrei duas meninas encharcadas chorando ao lado da lápide — uma sussurrou: \"Mamãe, tire a gente daqui",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1751,
      "wp_media_id": 1750,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-1500-nl.jpg",
      "wp_site": {
@@ -28946,7 +28948,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -28965,6 +28968,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-10T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/933195558_1476090801318454_1891151818194332754_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=83x3MUdkro0Q7kNvwEDaIWb&_nc_oc=AdoKt94iAlvSF_sIdY9Ymic4yXfGjL2mXm9BStkGlPkmpwTY9b3zRw-_mHEjlT4T7QU&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=D758EAhorX2wNkgeRz9LzA&_nc_tpa=Q5bMBQLsDxqlVOww0QrQB7PUoukGjma0Khom-IfpJzgGeBLiljDMKOLCsQdGlSWEkRHOwZSSxNZFIidOdw&oh=00_AQWDVyy557RgUNn3XWHFDYNtC4K6cL8FZX_SA6GylkTBaw&oe=6B206318",
@@ -28976,7 +28980,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-1500-nl.jpg"
    },
    "source_key": "post:100067526447776_1477787151148819",
-   "status": "preparing",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -30561,7 +30565,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-10 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1463262675987813": {
    "fingerprint": "bb02176043329ab66fc7",

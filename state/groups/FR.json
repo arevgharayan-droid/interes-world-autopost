@@ -78,6 +78,7 @@
   "4060a0b469322b35010c": "2026-11-29T23:49:50+00:00",
   "4122f70f34a8f303c7cf": "2026-11-30T00:39:39+00:00",
   "42ec3b7381eb3b4821a7": "2026-12-07T19:39:59+00:00",
+  "46455b5aebf8fcd344d9": "2026-12-10T10:56:32+00:00",
   "471d8a80c825a499a947": "2026-11-26T22:03:13+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
   "492a76ce7ab327ad41d4": "2026-12-08T22:59:24+00:00",
@@ -99,11 +100,13 @@
   "580f877154497d8aa368": "2026-12-05T13:19:42+00:00",
   "582068ea5d5b6b1d2d85": "2026-11-30T23:44:52+00:00",
   "5933d66512e770ab6a8d": "2026-11-26T13:38:36+00:00",
+  "5a1441423cbd8ba426ef": "2026-12-10T10:56:32+00:00",
   "5a5aba6eeb2ae9b04442": "2026-12-01T17:39:07+00:00",
   "5b7880815d48e8dd1d46": "2026-12-08T22:50:09+00:00",
   "5bc11f25af91800821dd": "2026-11-28T13:39:03+00:00",
   "5ec67165b09b8d638953": "2026-12-05T13:19:42+00:00",
   "5ef1f516b3dad974e555": "2026-12-01T00:03:45+00:00",
+  "5fb7939684cb38ff77d2": "2026-12-10T10:56:32+00:00",
   "6057fcd515b3e13d3584": "2026-12-02T23:36:54+00:00",
   "605894aa1ddc43e3ef74": "2026-12-06T22:54:06+00:00",
   "608abebd9a71f3c4224c": "2026-12-05T16:13:27+00:00",
@@ -201,6 +204,7 @@
   "b4ab33bdde980ba4e56b": "2026-12-02T13:19:43+00:00",
   "b6303843dd2d66678877": "2026-11-30T00:51:23+00:00",
   "b8baf172e8febf1df7db": "2026-12-07T13:47:10+00:00",
+  "b8d7d56314c7f89ee19b": "2026-12-10T10:56:32+00:00",
   "ba6fa35bde1b8e45c689": "2026-12-06T14:35:35+00:00",
   "bc72e0d70e14d1abbab2": "2026-12-03T20:01:41+00:00",
   "c0006e36c8e2a0adc284": "2026-12-03T20:59:11+00:00",
@@ -52388,7 +52392,93 @@
    }
   },
   "2026-12-10 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعت متجر العائلة بـ1.4 مليون دولار وأخبرت أبنائي الثلاثة أنني أفلست، وما حدث على عشاء الميلاد غيّر عائلتنا إلى الأبد",
+     "warnings": [
+      "длина текста FB 311 слов (исходник 391, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vendí el negocio por 1,4 millones y les dije a mis tres hijos que estaba en la ruina: la cena de Navidad lo cambió todo",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "J'ai vendu notre pressing 1,4 million de dollars, puis j'ai dit à mes trois enfants que j'étais ruinée : le dîner de Noël a tout changé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2592,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi-am mințit cei trei copii că sunt falită și că îmi pierd casa, ca să aflu cine mă va primi cu adevărat. Ce s-a întâmplat la cina de Crăciun ne-a schimbat familia pentru totdeauna",
+     "warnings": [
+      "длина статьи 992 слов"
+     ]
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-10T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/923948335_1477330577861143_4753826195170456713_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7LGp2YJeIH0Q7kNvwFcXkut&_nc_oc=Ado-WjbtdWShsBHkT4V3RE6Zr2iPXaEEZHC_bIO4hDX-XFmXS4ugV8J3280eODrvr6g&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=TnKXpw5KVYy63aNl3bkPkA&_nc_tpa=Q5bMBQI8xT9ypC_DnY3lGo4tIJTlNKXI-B9XXgp41SHbQdHlKJy0wMV79ZFi7Hq3BxLiPL5M-n6YgN3pYQ&oh=00_AQU5keqz0GpD5KlC3FB94fnV8pBtlJGezjpJlAbZNNYXug&oe=6B206604",
