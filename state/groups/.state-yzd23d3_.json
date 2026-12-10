@@ -45419,4 +45419,432 @@
        "status": "done"
       },
       "1177965172074691": {
-       "attempts"
+       "attempts": 0,
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
+      },
+      "1202025962997153": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122124531555409328_1606914754458223",
+       "error": null,
+       "last_attempt": "2026-12-07T21:49:00+04:00",
+       "mode": "schedule",
+       "photo_id": "122124531525409328",
+       "post_id": "1202025962997153_122124531555409328",
+       "publish_ts": 1796749800,
+       "status": "done"
+      },
+      "1209115882290937": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133735849402388_5733938516830327",
+       "error": null,
+       "last_attempt": "2026-12-07T21:51:40+04:00",
+       "mode": "schedule",
+       "photo_id": "122133735819402388",
+       "post_id": "1209115882290937_122133735849402388",
+       "publish_ts": 1796749440,
+       "status": "done"
+      },
+      "1250374694822508": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126957169415639_1674039304260599",
+       "error": null,
+       "last_attempt": "2026-12-07T21:38:23+04:00",
+       "mode": "schedule",
+       "photo_id": "122126957139415639",
+       "post_id": "1250374694822508_122126957169415639",
+       "publish_ts": 1796750460,
+       "status": "done"
+      },
+      "1260826840455724": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133437859441679_1524008756256346",
+       "error": null,
+       "last_attempt": "2026-12-07T21:50:40+04:00",
+       "mode": "schedule",
+       "photo_id": "122133437829441679",
+       "post_id": "1260826840455724_122133437859441679",
+       "publish_ts": 1796750820,
+       "status": "done"
+      },
+      "1273732202484347": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122119778559408219_1928554485181957",
+       "error": null,
+       "last_attempt": "2026-12-07T21:41:10+04:00",
+       "mode": "schedule",
+       "photo_id": "122119778523408219",
+       "post_id": "1273732202484347_122119778559408219",
+       "publish_ts": 1796749920,
+       "status": "done"
+      },
+      "1280413955154689": {
+       "attempts": 0,
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
+      },
+      "1294138050440994": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130928065441481_1167284409527259",
+       "error": null,
+       "last_attempt": "2026-12-07T21:52:25+04:00",
+       "mode": "schedule",
+       "photo_id": "122130928035441481",
+       "post_id": "1294138050440994_122130928065441481",
+       "publish_ts": 1796750700,
+       "status": "done"
+      },
+      "1333347143189157": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140888635395535_1162762413383035",
+       "error": null,
+       "last_attempt": "2026-12-07T21:52:53+04:00",
+       "mode": "schedule",
+       "photo_id": "122140888605395535",
+       "post_id": "1333347143189157_122140888635395535",
+       "publish_ts": 1796750880,
+       "status": "done"
+      }
+     },
+     "title": "Un an après notre divorce, mon ex m'a traitée d'inutile à l'hôpital… jusqu'à l'arrivée d'un homme avec une enveloppe scellée",
+     "warnings": [
+      "длина статьи 954 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2358,
+     "wp_live": true,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "1017413568132885": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127800499301832_2525344567989990",
+       "error": null,
+       "last_attempt": "2026-12-07T21:58:35+04:00",
+       "mode": "schedule",
+       "photo_id": "122127800469301832",
+       "post_id": "1017413568132885_122127800499301832",
+       "publish_ts": 1796749200,
+       "status": "done"
+      },
+      "1150924154761110": {
+       "attempts": 0,
+       "note": "пропущена по просьбе 07.12 23:54",
+       "prev_status": "new",
+       "status": "skipped"
+      }
+     },
+     "title": "Mi-a spus în față că sunt o femeie inutilă, dar n-avea habar ce plic aducea doctorul care tocmai ieșea din lift",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1592,
+     "wp_live": true,
+     "wp_media_id": 1589,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
+   "slot_iso": "2026-12-08T21:00:00+04:00",
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939605029_1739243280927697_4022338132421854901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=W2wZG9db2NgQ7kNvwH11RnF&_nc_oc=AdpqerVhKLww4zASatLDQ-ydmShOH1y0F7HoyLqqg4oiWsRYlAYZ4b0AzYkb7NfhHeU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=N2o1AsKw6i-riHSbVIoPwA&_nc_tpa=Q5bMBQItNojvXSY09badBZz9Pjj0FvO5sungTGWVCR6sPBmSMJhPcXWCb115bHgcQiwcMTeHUNn-cHejog&oh=00_AQWACdvrWMf2HVk93p39OV9WqepDjijrlvUOl3-q-KkD0g&oe=6B1CADED",
+    "link": "https://www.facebook.com/story.php?story_fbid=1739373580914667&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "One year after our divorce, i encountered my ex-husband at the hospital. He sneered: Divorcing you was the smartest choice i ever made. A worthless woman who can't have children is no use to anyone. Thank goodness your best friend gave me a one-year-old son. I smiled and answered: \"Really?\" 2 minutes later, a man appeared... My former best friend froze and dropped the baby bottle in her hand.\n\nA year after my marriage ended, my ex-husband confronted me beneath the harsh fluorescent lights of St. Catherine’s Hospital, declaring that my inability to have children had ruined our relationship.\n\nHe had no idea that the man approaching us possessed evidence capable of destroying everything he'd built upon that accusation.\n\nEthan stood against the wall of the maternity wing, his expensive watch catching the light. His smile was cruel.\n\nBeside him was Madison, the woman who had once been my closest friend.\n\nShe cradled a sleepy one-year-old boy while wearing the pearl earrings she'd admired in my jewelry box before helping destroy my marriage.\n\n“Leaving you was the best decision I ever made,” Ethan said loudly enough for passing nurses to hear. “A useless woman can’t have children. I’m lucky Madison gave me a son.”\n\nMadison lowered her gaze, pretending to feel uncomfortable.\n\nBut the satisfied expression around her mouth betrayed her.\n\nOne year earlier, they'd presented me with divorce papers just three days after my final unsuccessful fertility treatment.\n\nEthan had told everyone that I'd become resentful, emotionally unstable, and obsessive.\n\nMadison supported his story, claiming I'd driven him away.\n\nTogether, they took our home, our social circle, and even the charitable foundation I'd established from the ground up.\n\nFor months afterward, I'd wake with my hands resting against my empty stomach, wondering whether their cruel accusations had been true.\n\nI stopped responding to phone calls.\n\nEventually, I rented a small apartment above a bakery.\n\nNight after night, I studied medical documents I barely understood, desperately searching for an explanation for the future I believed had been stolen from me.\n\nEthan and Madison assumed I'd vanished because their betrayal had completely defeated me.\n\nInstead, I simply smiled.\n\n“Really?”\n\nEthan laughed mockingly.\n\n“Still pretending you know something?”\n\nExactly two minutes later, Dr. Adrian Vale emerged from the elevator.\n\nHe wore a dark suit and carried a sealed hospital envelope.\n\nMadison noticed him before anyone else.\n\nThe baby bottle slipped from her fingers and crashed onto the floor.\n\nMilk spread across the gleaming tiles.\n\nEthan turned toward her with a frown.\n\n“What’s wrong with you?”\n\nMadison's face lost all color.\n\n“Why is he here?”\n\nAdrian approached and stopped beside me, gently placing a hand against my back.\n\n“Because Claire asked me to come.”\n\nEthan's arrogant smile began to disappear.\n\nHe recognized Adrian's name.\n\nAlmost everyone in the city knew who he was.\n\nAdrian directed the reproductive medicine center at St. Catherine’s Hospital.\n\nHe was also the specialist who'd reexamined our old fertility records after I discovered that several important pages were missing from the documents included in my divorce case.\n\nAdrian faced Ethan before briefly looking at the little boy in Madison's arms.\n\n“I have the final laboratory report,” he said.\n\nEthan's expression grew tense.\n\n“What report?”\n\nI watched Madison tighten her hold around the child.\n\nAdrian spoke calmly.\n\n“The report proving,” Adrian said calmly, “that Claire was never infertile.”\n\nThe entire corridor seemed to fall silent.\n\nI met Ethan's eyes without looking away.\n\nAnd for the first time in years, I felt none of the familiar heartbreak.\n\nOnly the quiet certainty that the truth had arrived at exactly the right moment.\n\n**To be continued in C0mments 👇**",
+    "wp_media_id": 2355,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261208-2100-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1739373580914667",
+   "status": "done",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
+  },
+  "2026-12-08 23:30": {
+   "adhoc": true,
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "1085853177948572": {
+       "attempts": 0,
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
+      },
+      "1145996375255489": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135296329310364_3857771011055349",
+       "error": null,
+       "last_attempt": "2026-12-07T23:53:49+04:00",
+       "mode": "schedule",
+       "photo_id": "122135296299310364",
+       "post_id": "1145996375255489_122135296329310364",
+       "publish_ts": 1796758680,
+       "status": "done"
+      }
+     },
+     "title": "قال زوجي إن أعمال البيت سهلة جداً، فتركتُ له كل شيء وخرجتُ، وفي المساء اتصلت حماتي: «عليكِ أن تري هذا",
+     "warnings": [
+      "длина текста FB 353 слов (исходник 451, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1603,
+     "wp_live": true,
+     "wp_media_id": 1600,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261208-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "104192002184660": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "1147698991196472_1930866934566406",
+       "error": null,
+       "last_attempt": "2026-12-07T23:50:18+04:00",
+       "mode": "schedule",
+       "photo_id": "1147698964529808",
+       "post_id": "104192002184660_1147698991196472",
+       "publish_ts": 1796758560,
+       "status": "done"
+      },
+      "1065418833325273": {
+       "attempts": 0,
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
+      },
+      "108179625709617": {
+       "attempts": 0,
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
+      },
+      "1091526457386175": {
+       "attempts": 0,
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
+      },
+      "1140011449205671": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128934445414883_1434016165162971",
+       "error": null,
+       "last_attempt": "2026-12-07T23:44:03+04:00",
+       "mode": "schedule",
+       "photo_id": "122128934415414883",
+       "post_id": "1140011449205671_122128934445414883",
+       "publish_ts": 1796758380,
+       "status": "done"
+      },
+      "116178644305635": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "1141396251867608_1474210097551397",
+       "error": null,
+       "last_attempt": "2026-12-07T23:51:06+04:00",
+       "mode": "schedule",
+       "photo_id": "1141396205200946",
+       "post_id": "116178644305635_1141396251867608",
+       "publish_ts": 1796759760,
+       "status": "done"
+      },
+      "1164564340084301": {
+       "attempts": 0,
+       "note": "пропущена по просьбе 09.12 02:48",
+       "prev_status": "new",
+       "status": "skipped"
+      },
+      "1167098496495843": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135007345414326_1018070374705864",
+       "error": null,
+       "last_attempt": "2026-12-07T23:50:24+04:00",
+       "mode": "schedule",
+       "photo_id": "122135007309414326",
+       "post_id": "1167098496495843_122135007345414326",
+       "publish_ts": 1796759400,
+       "status": "done"
+      },
+      "1167814833089350": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133893295421806_4143439609294978",
+       "error": null,
+       "last_attempt": "2026-12-07T23:44:09+04:00",
+       "mode": "schedule",
+       "photo_id": "122133893265421806",
+       "post_id": "1167814833089350_122133893295421806",
+       "publish_ts": 1796758980,
+       "status": "done"
+      },
+      "1169531609587518": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130623127422845_1145618738080075",
+       "error": null,
+       "last_attempt": "2026-12-07T23:43:31+04:00",
+       "mode": "schedule",
+       "photo_id": "122130623091422845",
+       "post_id": "1169531609587518_122130623127422845",
+       "publish_ts": 1796759820,
+       "status": "done"
+      },
+      "1180769448457946": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-08T23:38:33+04:00",
+       "mode": "immediate",
+       "note": "комментарий не добавляется по просьбе 09.12 02:48",
+       "photo_id": "122126547471405002",
+       "post_id": "1180769448457946_122126547495405002",
+       "prev_status": "published",
+       "publish_ts": 1796758713,
+       "status": "skipped"
+      },
+      "1183000514902787": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130637809415711_1177764724610166",
+       "error": null,
+       "last_attempt": "2026-12-07T23:51:42+04:00",
+       "mode": "schedule",
+       "photo_id": "122130637779415711",
+       "post_id": "1183000514902787_122130637809415711",
+       "publish_ts": 1796758740,
+       "status": "done"
+      },
+      "1189173560952218": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123426391411249_1040089328414545",
+       "error": null,
+       "last_attempt": "2026-12-07T23:51:17+04:00",
+       "mode": "schedule",
+       "photo_id": "122123426361411249",
+       "post_id": "1189173560952218_122123426391411249",
+       "publish_ts": 1796759160,
+       "status": "done"
+      },
+      "1212899855244235": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122156506401386419_1544715044225255",
+       "error": null,
+       "last_attempt": "2026-12-07T23:52:09+04:00",
+       "mode": "schedule",
+       "photo_id": "122156506371386419",
+       "post_id": "1212899855244235_122156506401386419",
+       "publish_ts": 1796759520,
+       "status": "done"
+      },
+      "1214112938461360": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135941989479426_1144795504998419",
+       "error": null,
+       "last_attempt": "2026-12-07T23:52:16+04:00",
+       "mode": "schedule",
+       "photo_id": "122135941959479426",
+       "post_id": "1214112938461360_122135941989479426",
+       "publish_ts": 1796758200,
+       "status": "done"
+      },
+      "1221370521061169": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128592427416241_1944538770250418",
+       "error": null,
+       "last_attempt": "2026-12-07T23:49:54+04:00",
+       "mode": "schedule",
+       "photo_id": "122128592397416241",
+       "post_id": "1221370521061169_122128592427416241",
+       "publish_ts": 1796758920,
+       "status": "done"
+      },
+      "1233750359822280": {
+       "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122154099129421347_1548999034002339",
+       "error": null,
+       "last_attempt": "2026-12-07T23:52:38+04:00",
+       "mode"
