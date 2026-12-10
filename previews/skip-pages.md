@@ -1,8 +1,9 @@
 ## Пропустить страницы в выпуске
 
-- FR+ES+RO+AR 2026-12-08 23:30: пропущено 8 (لحظات الحياة, Secretos del Destino, Lágrimas de la Vida, Vidas al Descubierto, La Verdad Sale a la Luz, Récits du Quotidien, Cœurs en Images, Povești care Ating Inima)
-- IT+PL+CS 2026-12-08 23:30: пропущено 3 (Jenom tohle, La Verità Quotidiana, Storie del Cuore)
-- EN-1 2026-12-08 23:30: пропущено 1 (Best Stories)
-- EN-2 2026-12-08 23:30: пропущено 1 (Sweet paws #3)
-- NL+DE+PT 2026-12-08 23:30: пропущено 3 (Schweizer Herzgeschichten, Leven in Beeld, Segredos que a Vida Guarda)
-- RU+TR 2026-12-08 23:30: пропущено 18 (Там, де говорить серце, Из глубины сердца, Эхо души, Жизненные истории, Сердце помнит, Життя без прикрас, Следы судьбы, Между строк жизни, Жизнь без масок, Истории сердца, Правда жизни, Тайны Судьбы, То, что трогает душу, Судьбы и слёзы, Из глубины души, Hayatın Saklı Yüzü, Kalpte Kalan Hikayeler, Herkesin Hikayesi)
+- FR+ES+RO+AR 2026-12-10 12:00: пропущено 7 (Aquí y allá y en todas partes, Mi tarde en paz, Mundo maravilloso, Yo estoy feliz., Siempre serás dulce conmigo., Cielo despejado, Vie en Stories)
+- IT+PL+CS 2026-12-10 12:00: пропущено 11 (Vite Spezzate, Racconti Quotidiani | Monaco, Emozioni Italiane, Éclats de vie, Momenti di Vita, Quand Tout Bascule, Vite in Primo Piano, Sguardi sul Mondo, Storie Vere | Lion, Życie, które porusza, Historie, które zostają w sercu)
+- EN-1 2026-12-10 12:00: пропущено 1 (Beautiful Babies)
+- EN-2 2026-12-10 12:00: пропущено 1 (When Love Turned Cold)
+- NL+DE+PT 2026-12-10 12:00: пропущено 7 (Herzgeschichten Deutschland, Momente aus der Schweiz, Geschichten des Lebens, Augenblicke des Herzens, Stemmen van Vandaag, Het is interessant, Histórias que Ninguém Esquece)
+- RU+TR 2026-12-10 12:00: пропущено 0
+- RU+TR 2026-12-10 14:01: пропущено 0
