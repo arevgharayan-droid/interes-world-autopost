@@ -28894,7 +28894,7 @@
        "photo_id": "122132980521321366",
        "post_id": "1089186904280406_122132980551321366",
        "publish_ts": 1796847600,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1102464712951594": {
        "attempts": 1,
@@ -28904,7 +28904,7 @@
        "photo_id": "122129932347309032",
        "post_id": "1102464712951594_122129932377309032",
        "publish_ts": 1796847360,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1129908326870761": {
        "attempts": 1,
@@ -28938,7 +28938,7 @@
        "photo_id": "122135607957418602",
        "post_id": "1208422892355505_122135607987418602",
        "publish_ts": 1796848200,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1268633826332790": {
        "attempts": 1,
@@ -28972,7 +28972,7 @@
        "photo_id": "122136400911427348",
        "post_id": "1343243972194882_122136400941427348",
        "publish_ts": 1796846400,
-       "status": "scheduled"
+       "status": "failed_final"
       }
      },
      "title": "Ich bin jünger, ich habe das Recht auf Spaß mit anderen Frauen!\" – Was ich meinem 15 Jahre jüngeren Mann antwortete, ließ ihn am nächsten Morgen toben",
@@ -29066,13 +29066,13 @@
       "1247269808471997": {
        "attempts": 1,
        "comment_attempts": 1,
-       "error": null,
+       "error": "комментарий (Facebook ограничил частоту — пауза 480 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-09T03:20:13+04:00",
        "mode": "schedule",
        "photo_id": "122133475269430469",
        "post_id": "1247269808471997_122133475305430469",
        "publish_ts": 1796846640,
-       "status": "published"
+       "status": "failed_final"
       },
       "633031599904551": {
        "attempts": 1,
@@ -29082,7 +29082,7 @@
        "photo_id": "122226624554930012",
        "post_id": "633031599904551_122226624584930012",
        "publish_ts": 1796847960,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "715935674934966": {
        "attempts": 1,
@@ -29145,7 +29145,7 @@
        "photo_id": "122124858081471857",
        "post_id": "1338630212673029_122124858111471857",
        "publish_ts": 1796847780,
-       "status": "scheduled"
+       "status": "failed_final"
       },
       "1384241228111675": {
        "attempts": 1,
@@ -29216,7 +29216,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-0000-nl.jpg"
    },
    "source_key": "post:100045261260562_1741428184042540",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
