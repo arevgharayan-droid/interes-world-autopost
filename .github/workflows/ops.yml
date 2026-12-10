@@ -38,6 +38,7 @@ jobs:
           FB_USER_TOKEN_6: ${{ secrets.FB_USER_TOKEN_6 }}
           FB_USER_TOKEN_7: ${{ secrets.FB_USER_TOKEN_7 }}
           FB_USER_TOKEN_8: ${{ secrets.FB_USER_TOKEN_8 }}
+          FB_USER_TOKEN_9: ${{ secrets.FB_USER_TOKEN_9 }}
           WP_USER: ${{ secrets.WP_USER }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           WP_API_KEY: ${{ secrets.WP_API_KEY }}

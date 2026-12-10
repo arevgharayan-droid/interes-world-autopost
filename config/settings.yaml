@@ -49,6 +49,8 @@ fb_pacing_by_user:
   autopost8: 20
   # 07.12.2026: autopost9 — для 34 страниц autopost4/5 (оба получают FB 368 даже с ~30 страницами)
   autopost9: 20
+  # 11.12.2026: autopost10 — для 27 страниц autopost2 (почти каждый выпуск на паузе FB 368)
+  autopost10: 20
 slow_owner_minutes: 35
 
 site:
@@ -153,9 +155,9 @@ facebook:
   # положен в _5); каждому новому — по 28 страниц от autopost2/3/5.
   # Если страница назначена нескольким, её берёт первый по этому списку: autopost5 забирает свои страницы,
   # не снимая их с прежнего пользователя.
-  user_priority: [autopost9, autopost6, autopost7, autopost8, autopost4, autopost5, autopost2, autopost3]
-  # чей токен в каком секрете: FB_USER_TOKEN, _2, _3, _4, _5, _6, _7, _8
-  user_labels: [autopost2, autopost3, autopost4, autopost5, autopost8, autopost6, autopost7, autopost9]
+  user_priority: [autopost10, autopost9, autopost6, autopost7, autopost8, autopost4, autopost5, autopost2, autopost3]
+  # чей токен в каком секрете: FB_USER_TOKEN, _2, _3, _4, _5, _6, _7, _8, _9
+  user_labels: [autopost2, autopost3, autopost4, autopost5, autopost8, autopost6, autopost7, autopost9, autopost10]
   # Старый системный пользователь autopost отключён 16.11.2026: все страницы — у autopost2/3/4.
   # Чтобы снова брать у него страницы, которых нет у новых, раскомментируйте:
   # extra_token_files: [state/page_tokens_autopost1.enc]
