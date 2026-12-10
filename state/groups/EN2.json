@@ -14,6 +14,7 @@
   "160e340ae37223ae7d50": "2026-11-30T00:07:07+00:00",
   "16fbffe7079ed92908f1": "2026-12-09T23:41:48+00:00",
   "22cea0d00e6d34035c86": "2026-11-27T18:37:54+00:00",
+  "268a5dc286b4eca04ab9": "2026-12-10T10:56:09+00:00",
   "2930daa0d5991c770886": "2026-11-26T13:38:03+00:00",
   "2f21b8ca8ef0a1b46a2c": "2026-12-03T00:05:19+00:00",
   "336af66c4980f00371ba": "2026-12-03T19:24:45+00:00",
@@ -22038,7 +22039,72 @@
    }
   },
   "2026-12-10 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Father Stormed Into My Law Firm and Threatened to Have My Landlord Shut Me Down Unless I Made Him Managing Partner. I Told Him to Make the Call.",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2586,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/931417502_1587035973447414_8085867315593128939_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ti-kItyTwLYQ7kNvwEC_tNO&_nc_oc=AdqXQ8fwi-Z03TfGSD0aX5vAFwJnL0NNWJ3LcFGcdEz2GWbXP93hUaKR7kXlFrQ2XFY&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=iiuEl673KEKFVsNIAyfJQA&_nc_tpa=Q5bMBQLar_6PFJQ9n2KQkpY0Nx_kjm6RjRydB2-orgcrv1xkZQutAd_MLUKYG7WJz5wHdYxyiweEP-xc2g&oh=00_AQVUua0MZ9835UM31ImpyFQnyk0QYFv33q5pJSm7TsLySw&oe=6B207207",
@@ -22050,7 +22116,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261210-1500-en2.jpg"
    },
    "source_key": "post:100064230806326_1587036160114062",
-   "status": "preparing",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22891,7 +22957,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-10 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1617429663750427": {
    "fingerprint": "ef26b25e58698ce9c3d0",
