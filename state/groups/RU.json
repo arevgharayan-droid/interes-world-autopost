@@ -68,6 +68,7 @@
   "6930e2842da0d20b09ee": "2026-11-27T18:38:41+00:00",
   "70848b778b95700cfa76": "2026-11-26T16:25:43+00:00",
   "72d67f1cc607780323cf": "2026-12-03T20:40:38+00:00",
+  "73890dffcbd1a1d34cbd": "2026-12-10T10:03:58+00:00",
   "73a86afc82973dc66989": "2026-12-06T23:04:15+00:00",
   "73f636ed859748dbb935": "2026-11-30T17:33:15+00:00",
   "77b0caa22c914e064e6a": "2026-12-08T23:02:45+00:00",
@@ -87,6 +88,7 @@
   "96a186a8c3e24bca49c3": "2026-11-28T13:39:19+00:00",
   "978dfc8ab0f3b82fa2fd": "2026-12-05T23:13:01+00:00",
   "97a9126c6418b42a7b26": "2026-12-07T17:37:40+00:00",
+  "9e2d4277ad14f2daba6f": "2026-12-10T10:03:58+00:00",
   "a0787c1201ff955673e3": "2026-11-29T17:23:54+00:00",
   "a10a163b5d2102889326": "2026-12-06T23:14:27+00:00",
   "a65d89e157c26beb657d": "2026-11-26T22:37:54+00:00",
@@ -35314,7 +35316,83 @@
   },
   "2026-12-10 14:01": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я вернулся без предупреждения и увидел жену с корзиной маффинов, а дочь с мешком бутылок, хотя каждый месяц отправлял им полторы тысячи долларов",
+     "warnings": [
+      "длина текста FB 739 слов (исходник 981, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1747,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Altı Yıl Sonra Habersiz Eve Döndüm: Karım Muffin Satıyor, Kızım Boş Şişe Topluyordu",
+     "warnings": [
+      "длина текста FB 692 слов (исходник 981, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1748,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T14:01:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932087737_122133500978893096_8438929139287380176_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pAdTzLV5kSMQ7kNvwGwVJw-&_nc_oc=AdrSvyoNY3Y89YMlk61_TSRtTwlFC2LGz8NVKcnAHM672iEAuPcAoYM5-0IfqRq2ZdY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jHCpE6YtE44BzTgTTzgDIA&_nc_tpa=Q5bMBQJK8Ypv9Ba-ZhuOIcQMkLw6b0Yb7lTiyNSBpLUW0H_m9y55amTP9zncfHZsjuGY3gH0jcyU2PcY0Q&oh=00_AQWFgO75HWt66QFOYjO2Ecbtu3cWKbvRpWd5GulXbZ5M7Q&oe=6B203479",
@@ -35326,7 +35404,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-1401-ru.jpg"
    },
    "source_key": "post:61576792898556_122133501068893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36840,7 +36918,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-10 14:01",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61576792898556_122133501068893096#2026-12-07 17:00": {
    "fingerprint": "2cd296586bf21186e384",
