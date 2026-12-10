@@ -32,6 +32,7 @@
   "2f0907f6213e3a532119": "2026-12-07T15:40:02+00:00",
   "2fc0cf92bb26a3f3b3a1": "2026-12-05T13:38:15+00:00",
   "3620d3bcd043d8dfe42b": "2026-12-02T09:08:55+00:00",
+  "37c7302c1c7fc2b1254f": "2026-12-10T10:56:37+00:00",
   "38d22bd5d73deef50dab": "2026-11-26T13:38:57+00:00",
   "3acaaa63d46aa39fe2ab": "2026-11-28T19:39:17+00:00",
   "3ae0fcb2428bb6aef2ca": "2026-11-29T00:05:28+00:00",
@@ -55,6 +56,7 @@
   "4e9601af837f58910b9e": "2026-12-03T00:16:04+00:00",
   "4fd4b82e6f9863c0c1db": "2026-12-05T13:24:01+00:00",
   "5366c44dda82799d6cb7": "2026-11-30T23:44:53+00:00",
+  "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58f13c49dd7cd243c4e3": "2026-12-03T20:21:25+00:00",
   "5c0e9e622260f159ab6c": "2026-11-28T17:29:28+00:00",
   "5daafb56cdd441fffff7": "2026-11-28T11:41:42+00:00",
@@ -35428,7 +35430,79 @@
    }
   },
   "2026-12-10 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Накануне пересадки я услышала, как муж обещает моей сестре развод, а наутро отказалась отдавать ему почку и спросила врача про мальчика с его фамилией",
+     "warnings": [
+      "длина текста FB 966 слов (исходник 1349, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1752,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Böbreğimi Kocama Vermeye Bir Gün Kala Hastane Odasında Kardeşimi Onun Yatağında Gördüm ve Her Şeyi Değiştirdim",
+     "warnings": [
+      "длина текста FB 875 слов (исходник 1349, цель ±10%)"
+     ]
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-10T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939739983_1631148845711842_33189578654803282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZInKEQbNvRMQ7kNvwGLprxv&_nc_oc=AdoUx5tef0dFkOzBza6kPIArQjKIY41NbiBFtKOIE12252xhj3jtWZxNCLMFcq2dQiY&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=z7Y8EPC9Qe9T8ai91_I1Hw&_nc_tpa=Q5bMBQJNJALnlZ0v1I63A5CCZsM7Xknf4uvNa-1y6VXiGHs3kQXlRujylwVZjyp22aXXHuWjbe7FfrEY8g&oh=00_AQXUVSxmHiUnP_yYd_j4ExQOJfY1evuS5H0Ds-yoxtSDSg&oe=6B2042B9",
