@@ -34907,23 +34907,27 @@
       },
       "1180583925128715": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125935099305562_1484761793626634",
        "error": null,
        "last_attempt": "2026-12-09T12:04:29+04:00",
        "mode": "schedule",
        "photo_id": "122125935069305562",
        "post_id": "1180583925128715_122125935099305562",
        "publish_ts": 1796831640,
-       "status": "published"
+       "status": "done"
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150331861384851_2720245868428930",
        "error": null,
        "last_attempt": "2026-12-09T12:06:05+04:00",
        "mode": "schedule",
        "photo_id": "122150331831384851",
        "post_id": "1205654249300186_122150331861384851",
        "publish_ts": 1796831460,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Şükran Günü'nde Sahibi Olduğum Evin Kapısından Beni Geri Çevirdiler, Yirmi Dakika Sonra Kapıları Çalan Kişi Her Şeyi Değiştirdi",
@@ -34952,7 +34956,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261209-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1741014134083945",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
