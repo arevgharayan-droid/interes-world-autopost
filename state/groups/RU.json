@@ -25,6 +25,7 @@
   "288b316972a75fdc79f6": "2026-12-07T12:49:45+00:00",
   "29dc86d47c4a12258f52": "2026-11-27T18:38:41+00:00",
   "2a578ee6b2b68f3e1e70": "2026-12-07T12:49:45+00:00",
+  "2b6c4c1c48add620bc8c": "2026-12-10T18:50:55+00:00",
   "2baed9498b8edde8dcc5": "2026-12-06T22:53:55+00:00",
   "2c9ccbfd86e3d81d0124": "2026-12-03T00:16:04+00:00",
   "2d579748cf6d06dfa790": "2026-11-26T22:22:32+00:00",
@@ -77,6 +78,7 @@
   "8188f89d6313d7a3b41c": "2026-12-03T00:43:43+00:00",
   "833add060cd1bd5d6721": "2026-11-26T22:03:22+00:00",
   "8378adb1145c6ce30b6a": "2026-12-03T21:25:11+00:00",
+  "887ec0ecb0c97fd3c978": "2026-12-10T18:50:55+00:00",
   "9012499680709a6c9f99": "2026-12-06T16:38:54+00:00",
   "904177d5b1b5486c5322": "2026-12-05T11:37:04+00:00",
   "90b6ad5eb7d74478e322": "2026-12-08T23:00:16+00:00",
@@ -34999,7 +35001,81 @@
   },
   "2026-12-10 22:49": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через 15 минут после развода я заблокировала карты бывшего мужа прямо в клинике, где он оказался с беременной любовницей — а он ещё смеялся",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1767,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Boşanmamızdan 15 Dakika Sonra Eski Kocamı Hamile Sevgilisiyle Kliniğde Yakaladım, Kartlarını İptal Ettirdim: Gülüşü Bir Anda Yüzünde Dondu",
+     "warnings": [
+      "длина текста FB 608 слов (исходник 780, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1768,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T22:49:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/925921307_1587146573436354_8212098832699674147_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lECChN8U5-MQ7kNvwF90zoA&_nc_oc=AdrTil8O8NSmpxmo5dEUXmVXcJwFL1PLoLEhBfJWPyRDUU0ZifaYUnMHBWLowbRqqfQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=F4Xrwfkv8RBaj9hmqirTeQ&_nc_tpa=Q5bMBQJfK62ZYC7TWJq23J0zIiTLNTMzMpI1jv0um_7Fm4hadEz9OIUaMzlMyeninwZmWzrbvufif77yNQ&oh=00_AQX9fpecILwWh7q1OORPjNztLLPEguC6X26EQZNKW6HhnQ&oe=6B20CB41",
@@ -35011,7 +35087,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-2249-ru.jpg"
    },
    "source_key": "post:100064230806326_1587147100102968",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36091,7 +36167,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-10 22:49",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064456312444_1605697694922092": {
    "fingerprint": "7aa9a9d1f00ac27915f6",
