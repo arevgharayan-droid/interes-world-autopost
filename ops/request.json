@@ -1,1 +1,1 @@
-{"id":"now-1012-2250","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-11 00:00"}},{"cmd":"start-now","args":{}},{"cmd":"start-now","args":{"at":"2026-12-11 00:30"}}]}}
+{"id":"retry-es-1012-2249","cmd":"retry-lang","args":{"groups":["FR"],"slots":["2026-12-10 22:49"],"langs":["ES"]}}
