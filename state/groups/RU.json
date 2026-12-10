@@ -35496,13 +35496,17 @@
      "title": "Böbreğimi Kocama Vermeye Bir Gün Kala Hastane Odasında Kardeşimi Onun Yatağında Gördüm ve Her Şeyi Değiştirdim",
      "warnings": [
       "длина текста FB 875 слов (исходник 1349, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1753,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-10T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939739983_1631148845711842_33189578654803282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZInKEQbNvRMQ7kNvwGLprxv&_nc_oc=AdoUx5tef0dFkOzBza6kPIArQjKIY41NbiBFtKOIE12252xhj3jtWZxNCLMFcq2dQiY&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=z7Y8EPC9Qe9T8ai91_I1Hw&_nc_tpa=Q5bMBQJNJALnlZ0v1I63A5CCZsM7Xknf4uvNa-1y6VXiGHs3kQXlRujylwVZjyp22aXXHuWjbe7FfrEY8g&oh=00_AQXUVSxmHiUnP_yYd_j4ExQOJfY1evuS5H0Ds-yoxtSDSg&oe=6B2042B9",
@@ -35514,7 +35518,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-1500-ru.jpg"
    },
    "source_key": "post:100064502274900_1631396592353734",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36621,7 +36625,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-10 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066526927953_1230477055846514": {
    "fingerprint": "3ffb836f972ddd299f2a",
