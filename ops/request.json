@@ -1,1 +1,1 @@
-{"id":"followers-1012","cmd":"pages-followers","args":{}}
+{"id":"now-1012-2250","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-11 00:00"}},{"cmd":"start-now","args":{}},{"cmd":"start-now","args":{"at":"2026-12-11 00:30"}}]}}
