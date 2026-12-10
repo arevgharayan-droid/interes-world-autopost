@@ -35538,23 +35538,27 @@
       },
       "1180583925128715": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126107341305562_2377622036424859",
        "error": null,
        "last_attempt": "2026-12-10T23:11:42+04:00",
        "mode": "immediate",
        "photo_id": "122126107317305562",
        "post_id": "1180583925128715_122126107341305562",
        "publish_ts": 1796929902,
-       "status": "published"
+       "status": "done"
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150638533384851_1317483537226117",
        "error": null,
        "last_attempt": "2026-12-10T23:13:23+04:00",
        "mode": "immediate",
        "photo_id": "122150638509384851",
        "post_id": "1205654249300186_122150638533384851",
        "publish_ts": 1796930003,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Boşanmamızdan 15 Dakika Sonra Eski Kocamı Hamile Sevgilisiyle Kliniğde Yakaladım, Kartlarını İptal Ettirdim: Gülüşü Bir Anda Yüzünde Dondu",
@@ -35583,7 +35587,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261210-2249-ru.jpg"
    },
    "source_key": "post:100064230806326_1587147100102968",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
