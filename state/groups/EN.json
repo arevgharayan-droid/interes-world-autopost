@@ -74,7 +74,6 @@
   "f9dedee464d84e132f50": "2026-12-05T12:06:44+00:00"
  },
  "outputs": {
-  "1016419758218222_122148621801204972": "2026-11-26T10:36:37+00:00",
   "1016419758218222_122148647397204972": "2026-11-26T13:39:53+00:00",
   "1016419758218222_122148662583204972": "2026-11-26T17:36:03+00:00",
   "1016419758218222_122148678927204972": "2026-11-26T20:00:30+00:00",
@@ -144,7 +143,6 @@
   "1016419758218222_122150223735204972": "2026-12-09T17:41:13+00:00",
   "1016419758218222_122150224089204972": "2026-12-09T20:35:55+00:00",
   "1016419758218222_122150354385204972": "2026-12-10T08:36:17+00:00",
-  "108881571809093_1172038122169807": "2026-11-26T10:36:51+00:00",
   "108881571809093_1172230472150572": "2026-11-26T13:43:21+00:00",
   "108881571809093_1172381198802166": "2026-11-26T17:36:23+00:00",
   "108881571809093_1172535385453414": "2026-11-26T20:00:37+00:00",
@@ -227,7 +225,6 @@
   "1164623923167502": "2026-11-28T13:43:50+00:00",
   "1164830193146875": "2026-11-28T17:35:38+00:00",
   "1164930083136886": "2026-11-28T19:44:05+00:00",
-  "1164984823367955_122131237533376826": "2026-11-26T10:37:21+00:00",
   "1164984823367955_122131259739376826": "2026-11-26T13:44:31+00:00",
   "1164984823367955_122131277187376826": "2026-11-26T17:36:52+00:00",
   "1164984823367955_122131299177376826": "2026-11-26T20:01:06+00:00",
@@ -255,7 +252,6 @@
   "1164984823367955_122131865877376826": "2026-12-01T00:08:27+00:00",
   "1165115829784978": "2026-11-29T00:10:16+00:00",
   "1165656213064273": "2026-11-29T11:19:01+00:00",
-  "1165836896614851_122147090895384677": "2026-11-26T10:37:56+00:00",
   "1165836896614851_122147135403384677": "2026-11-26T13:38:32+00:00",
   "1165836896614851_122147165955384677": "2026-11-26T17:37:26+00:00",
   "1165836896614851_122147206785384677": "2026-11-26T20:01:39+00:00",
@@ -2464,293 +2460,6 @@
   "975714512286925_122152797291209153": "2026-12-10T08:42:17+00:00"
  },
  "slots": {
-  "2026-11-26 14:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1016419758218222": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122148621801204972_1139636575137456",
-       "error": null,
-       "last_attempt": "2026-11-26T13:52:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122148621699204972",
-       "post_id": "1016419758218222_122148621801204972",
-       "status": "done"
-      },
-      "108881571809093": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1172038122169807_2175681759725870",
-       "error": null,
-       "last_attempt": "2026-11-26T13:56:08+04:00",
-       "mode": "schedule",
-       "photo_id": "1172038085503144",
-       "post_id": "108881571809093_1172038122169807",
-       "status": "done"
-      },
-      "1164984823367955": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131237533376826_1684661759931502",
-       "error": null,
-       "last_attempt": "2026-11-26T13:57:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122131237503376826",
-       "post_id": "1164984823367955_122131237533376826",
-       "status": "done"
-      },
-      "1165836896614851": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122147090895384677_2405014443580563",
-       "error": null,
-       "last_attempt": "2026-11-26T13:51:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122147090865384677",
-       "post_id": "1165836896614851_122147090895384677",
-       "status": "done"
-      },
-      "1167352663135230": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122149457799384760_29298579896468059",
-       "error": null,
-       "last_attempt": "2026-11-26T13:50:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122149457769384760",
-       "post_id": "1167352663135230_122149457799384760",
-       "status": "done"
-      },
-      "117220714573166": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1162234386739789_1823059738944644",
-       "error": null,
-       "last_attempt": "2026-11-26T13:54:59+04:00",
-       "mode": "schedule",
-       "photo_id": "1162234343406460",
-       "post_id": "117220714573166_1162234386739789",
-       "status": "done"
-      },
-      "1210639158790064": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122154577887346409_1672423434434206",
-       "error": null,
-       "last_attempt": "2026-11-26T13:59:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122154577857346409",
-       "post_id": "1210639158790064_122154577887346409",
-       "status": "done"
-      },
-      "1235940142932696": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120210631408404_2029316081071181",
-       "error": null,
-       "last_attempt": "2026-11-26T13:50:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122120210595408404",
-       "post_id": "1235940142932696_122120210631408404",
-       "status": "done"
-      },
-      "162144310308183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122263197374093350_1674090664387361",
-       "error": null,
-       "last_attempt": "2026-11-26T13:55:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122263197344093350",
-       "post_id": "162144310308183_122263197374093350",
-       "status": "done"
-      },
-      "220697507802568": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122345109248237583_1715302216980284",
-       "error": null,
-       "last_attempt": "2026-11-26T13:54:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122345109218237583",
-       "post_id": "220697507802568_122345109248237583",
-       "status": "done"
-      },
-      "236129656261330": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122231205992294596_1117655404226668",
-       "error": null,
-       "last_attempt": "2026-11-26T13:53:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122231205962294596",
-       "post_id": "236129656261330_122231205992294596",
-       "status": "done"
-      },
-      "237939756073256": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122358260678234096_2252850141965206",
-       "error": null,
-       "last_attempt": "2026-11-26T13:56:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122358260648234096",
-       "post_id": "237939756073256_122358260678234096",
-       "status": "done"
-      },
-      "353293117873308": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122162451266416253_1151299647653137",
-       "error": null,
-       "last_attempt": "2026-11-26T13:58:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122162451236416253",
-       "post_id": "353293117873308_122162451266416253",
-       "status": "done"
-      },
-      "621364207735841": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122215514330909607_1169128542308515",
-       "error": null,
-       "last_attempt": "2026-11-26T13:57:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122215514300909607",
-       "post_id": "621364207735841_122215514330909607",
-       "status": "done"
-      },
-      "708817825659143": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122149783107010869_2333190687538377",
-       "error": null,
-       "last_attempt": "2026-11-26T13:58:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122149783077010869",
-       "post_id": "708817825659143_122149783107010869",
-       "status": "done"
-      },
-      "914823471720372": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122149722099209718_1852608949097987",
-       "error": null,
-       "last_attempt": "2026-11-26T13:51:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122149722069209718",
-       "post_id": "914823471720372_122149722099209718",
-       "status": "done"
-      },
-      "921611111039858": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122145717831200344_1497196178977828",
-       "error": null,
-       "last_attempt": "2026-11-26T13:52:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122145717801200344",
-       "post_id": "921611111039858_122145717831200344",
-       "status": "done"
-      },
-      "975714512286925": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122151259143209153_1889944362180721",
-       "error": null,
-       "last_attempt": "2026-11-26T13:53:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122151259113209153",
-       "post_id": "975714512286925_122151259143209153",
-       "status": "done"
-      }
-     },
-     "title": "My Brother Took My Seven-Year-Old Daughter on His Jet Ski Without Asking, Then Came Back Alone, Laughing, Holding Her Life Jacket",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 1240,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-26T14:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932057659_1570128255138186_6195447789339526084_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gSri-F3PuO4Q7kNvwFuPYho&_nc_oc=AdrYJW4ASWFNCMeWN9pemdQPogh_VqoDL0TCcBpcU6PkqvJW9JO6y3eGafbpW9jj5-8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=x8G4s7zUqyeb2fahOjjHLQ&_nc_tpa=Q5bMBQJd5sStJdNFTMFDlR4oZB3pznW3kAmYi0A29wEgRs62eGuORnhI9McLYjySz0zNIPax5s0XT0lysw&oh=00_AQQri0vxQEx3SHo0Q2CGx-NLMIyQ625z4W8WMyAZcUyIIw&oe=6B0DBA5A",
-    "link": "https://www.facebook.com/story.php?story_fbid=1570267891790889&id=100064230806326",
-    "origin": "manual",
-    "page_id": "100064230806326",
-    "text": "My Brother Took My Seven-Year-Old Daughter on His Jet Ski Without Permission—Then Returned Alone, Laughing and Holding Her Life Jacket. What Happened Next Changed Our Family Forever...\n\n“WHERE IS MY DAUGHTER, RHETT?”\n\nMy brother stepped off his jet ski, laughing as though he'd just enjoyed another summer adventure.\n\nIn his hand was a small orange life jacket.\n\nMy seven-year-old daughter's life jacket.\n\nBut Winnie was nowhere to be seen.\n\n“She didn't want to wear it,” Rhett said casually. “She said it was for babies.”\n\nMy heart nearly stopped.\n\n“I SAW HER FALL INTO THE LAKE!”\n\nHe shrugged.\n\n“Relax, Gwen. She knows how to swim.”\n\nBut my daughter had fallen into deep water nearly three hundred yards from shore.\n\nAnd my brother had returned without her.\n\nWhen I reached for my phone to call 911, my father grabbed my arm.\n\n“DON'T CALL THE POLICE! YOUR BROTHER COULD GO TO JAIL!”\n\nI stared at him in disbelief.\n\nMy daughter was missing.\n\nAnd my parents seemed more concerned about protecting Rhett.\n\nMy name is Gwen Delgado. I'm thirty-eight, and that Fourth of July became the most frightening day of my life.\n\nEvery summer, our family gathered at my parents' vacation property on Missouri's Lake of the Ozarks.\n\nThere were usually barbecues, fireworks, music, and children playing near the water.\n\nBut that afternoon, everything changed.\n\nMy younger brother, Rhett, had been drinking since lunchtime.\n\nHe'd previously faced legal consequences for driving under the influence.\n\nYet our parents constantly defended his irresponsible decisions.\n\nMom insisted he was going through a difficult time.\n\nDad claimed everyone deserved another chance.\n\nBut I never allowed Rhett to supervise my daughter near the water.\n\nWinnie was only seven.\n\nShe enjoyed swimming, but deep water frightened her.\n\nThat's why I always made sure she wore her bright orange life jacket near the lake.\n\nThat afternoon, she was sitting beside the dock in her favorite pink swimsuit.\n\nI stepped inside to get sunscreen.\n\nI was gone less than four minutes.\n\nWhen I returned, her chair was empty.\n\nSo was Rhett's jet ski.\n\n“Mom, where's Winnie?”\n\nMy mother barely looked up.\n\n“Rhett took her for a ride.”\n\nMy stomach dropped.\n\n“He's been drinking all afternoon!”\n\nDad waved dismissively.\n\n“He knows how to handle a jet ski.”\n\nI ran toward the dock.\n\nFar across the water, I spotted Rhett speeding over the waves.\n\nWinnie was sitting behind him, holding tightly around his waist.\n\nThen the jet ski struck a large wave.\n\nIts front lifted sharply.\n\nAnd I watched my daughter lose her grip and fall into the lake.\n\n“WINNIE!”\n\nShe disappeared beneath the surface.\n\nI waited for Rhett to turn around.\n\nInstead, he circled away and returned toward shore.\n\nMinutes later, he stepped off the jet ski holding Winnie's life jacket.\n\n“WHERE IS SHE?”\n\nHe shrugged.\n\n“She didn't want to wear it.”\n\n“YOU TOOK HER INTO DEEP WATER WITHOUT IT?”\n\n“She promised she'd hold on.”\n\n“She's seven years old!”\n\nHe rolled his eyes.\n\n“Stop worrying. She's probably swimming back.”\n\nI looked toward the distant water.\n\nMy little girl was missing.\n\nAnd nobody seemed to understand how serious the situation was.\n\nI pulled out my phone.\n\nDad immediately grabbed my arm.\n\n“Gwen, don't involve the police! Rhett already has two DUI convictions!”\n\nI stared at him.\n\n“Your granddaughter is still out there!”\n\nMom hurried over.\n\n“Please don't make things worse for your brother.”\n\nSomething inside me changed.\n\nThey were thinking about Rhett's reputation.\n\nI was thinking about whether my daughter was still above water.\n\nI pulled my arm free and handed my phone to my sixteen-year-old nephew, Sam.\n\n“Call 911. Tell them a seven-year-old girl is missing in the lake. Give them our exact location!”\n\nSam immediately dialed.\n\nMeanwhile, I kicked off my sandals and ran toward the water.\n\nBefore becoming a mother, I'd been a competitive swimmer and had spent six summers teaching lifeguard courses.\n\nI understood the risks.\n\nBut I couldn't remain on the dock while Winnie was missing.\n\nI entered the water and began swimming toward the area where she'd fallen.\n\nThe distance felt endless.\n\nWaves struck my face.\n\nMy arms grew tired.\n\nBut I kept calling her name.\n\n“WINNIE! SWEETHEART, MOMMY'S COMING!”\n\nNearby boat owners began responding to the emergency.\n\nSomeone shouted that rescuers were on their way.\n\nI kept searching.\n\nWhen I reached the area where I'd last seen her, there was nothing but open water.\n\n“WINNIE!”\n\nNo answer.\n\nThen something small and pink floated past my arm.\n\nI grabbed it.\n\nMy heart sank.\n\nIt was Winnie's strawberry-shaped hair tie.\n\nI'd fastened it into her curls that very morning.\n\nFor one terrifying moment, I thought I might never see her again.\n\nThen I remembered a swimming lesson we'd practiced together.\n\nIf you ever fall into deep water, find something that floats and hold on tightly until help arrives.\n\nI forced myself to concentrate.\n\nI began searching in the direction the waves were moving.\n\n“WINNIE! PLEASE ANSWER ME!”\n\nThen I heard a faint voice.\n\n“...Mommy?”\n\nI turned immediately.\n\n“WINNIE?”\n\nBeyond a cluster of waves, something yellow was floating on the surface.\n\nAt first, I thought it was debris.\n\nThen I noticed a small arm wrapped around it.\n\nMy heart raced.\n\n“WINNIE! HOLD ON!”\n\nI swam toward her as quickly as I could.\n\nThere she was.\n\nMy beautiful little girl.\n\nHer face was pale.\n\nHer wet hair clung to her cheeks.\n\nAnd she was desperately holding onto a floating yellow object.\n\nShe looked exhausted and frightened.\n\nBut she was keeping herself above water.\n\n“Mommy!” she cried.\n\nI reached her and wrapped my arm around her.\n\n“I've got you, sweetheart. You're not alone.”\n\nShe began sobbing against my shoulder.\n\nI held her securely as we waited for the approaching rescue boat.\n\nThen I looked at the yellow object she'd been holding.\n\nTears filled my eyes.\n\nShe'd remembered what I'd taught her.\n\nShe'd found something that floated.\n\nAnd she'd held on.\n\n“You did exactly what Mommy told you, baby,” I whispered.\n\nWinnie trembled in my arms.\n\nThen she said something that made me freeze.\n\n“Mommy… Uncle Rhett saw me fall.”\n\nI looked at her.\n\n“What?”\n\nTears rolled down her cheeks.\n\n“I called for him. I asked him to come back.”\n\nMy chest tightened.\n\nShe continued quietly.\n\n“But he just looked at me and drove away.”\n\nI held her closer.\n\nIn the distance, I could hear the rescue boat approaching.\n\nI thought about Rhett returning to the dock with her empty life jacket.\n\nAbout my parents trying to stop the emergency call.\n\nAnd about my daughter's small voice calling for help in the middle of the lake.\n\nI knew that getting Winnie safely to shore was only the beginning.\n\nBecause once the authorities learned what had happened, my family would have some difficult questions to answer.\n\nMy parents believed the greatest danger was Rhett facing legal consequences.\n\nBut I'd nearly lost the most precious person in my world.\n\nAnd when Winnie whispered one more detail about what happened before she fell, I realized there was something else my brother hadn't told us.\n\nTHE FULL STORY CONTINUES IN THE FIRST COMMENT. 👇❤️",
-    "wp_media_id": 1236,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/11/interes-20261126-1430-en.jpg"
-   },
-   "source_key": "post:100064230806326_1570267891790889",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-26 15:00": {
    "langs": {},
    "slot_iso": "2026-11-26T15:00:00+04:00",
