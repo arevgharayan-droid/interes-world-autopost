@@ -52982,11 +52982,11 @@
        "status": "done"
       },
       "1333347143189157": {
-       "attempts": 1,
+       "attempts": 2,
        "error": "публикация: FB None/None: сеть: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-       "last_attempt": "2026-12-10T15:22:04+04:00",
+       "last_attempt": "2026-12-10T15:39:36+04:00",
        "mode": "immediate",
-       "publish_ts": 1796901724,
+       "publish_ts": 1796902776,
        "status": "sending"
       }
      },
