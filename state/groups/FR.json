@@ -52669,6 +52669,14 @@
        "post_id": "1294138050440994_122131402845441481",
        "publish_ts": 1796901643,
        "status": "published"
+      },
+      "1333347143189157": {
+       "attempts": 1,
+       "error": "публикация: FB None/None: сеть: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+       "last_attempt": "2026-12-10T15:22:04+04:00",
+       "mode": "immediate",
+       "publish_ts": 1796901724,
+       "status": "sending"
       }
      },
      "title": "J'ai vendu notre pressing 1,4 million de dollars, puis j'ai dit à mes trois enfants que j'étais ruinée : le dîner de Noël a tout changé",
