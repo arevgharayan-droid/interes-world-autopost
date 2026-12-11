@@ -53070,8 +53070,11 @@
        "status": "scheduled"
       },
       "1103884436136482": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-11T11:38:19+04:00",
+       "mode": "schedule",
+       "publish_ts": 1796976480,
+       "status": "sending"
       },
       "1145306638657445": {
        "attempts": 1,
