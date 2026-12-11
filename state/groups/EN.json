@@ -40,6 +40,7 @@
   "66aed6998c56db7df46e": "2026-12-01T00:03:15+00:00",
   "6767849a2a58dbba27c2": "2026-12-06T14:35:13+00:00",
   "6afdf3281a4468e47bd3": "2026-12-08T23:09:25+00:00",
+  "6c1f3ce443b0920cdecd": "2026-12-11T01:28:38+00:00",
   "6c8d8397993f6a773f64": "2026-12-05T11:56:45+00:00",
   "6cdc2642b6f344f55709": "2026-12-05T11:37:12+00:00",
   "6fbf7ee75243c74a7e94": "2026-11-26T22:02:48+00:00",
@@ -22589,7 +22590,72 @@
    }
   },
   "2026-12-11 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Spent the Day Buying Gifts for His Mistress, Then Came Home to an Empty House and One Page That Ruined Him",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2641,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933878778_1743651327153559_701265879077073846_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OHQh_MSrFGkQ7kNvwGamBeJ&_nc_oc=Adp8x5Ah8t15xVk8DiEkC2JzAldViBUIpG7C3DRJl0qh_pxDtae37ZfbcVaT3SQBzRs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SwVpEV90aPasp88X5nqoAw&_nc_tpa=Q5bMBQID5TMi2DcBMtQXGplnq0RVx8KTDZTpGfeYGnQIoBoh_Lh4Dm-kG-9bUVDwMCnyP6bheVSOStj18w&oh=00_AQWDlrnsEz_mTPK2i2ghAu_otKXaPLroxpBjiNgUul0jQQ&oe=6B2113F9",
@@ -22601,7 +22667,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261211-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1743651357153556",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23268,7 +23334,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-11 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
