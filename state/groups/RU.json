@@ -49,6 +49,7 @@
   "4b503ae1dcdf51944db8": "2026-12-05T16:05:42+00:00",
   "4bab6abd276e12498279": "2026-12-03T20:21:25+00:00",
   "4bd3043f8258f375a670": "2026-11-29T11:15:08+00:00",
+  "4d2ead2863a7a69500ae": "2026-12-11T01:28:54+00:00",
   "4e537f2617bb612924e8": "2026-12-06T22:59:18+00:00",
   "4e9601af837f58910b9e": "2026-12-03T00:16:04+00:00",
   "4fd4b82e6f9863c0c1db": "2026-12-05T13:24:01+00:00",
@@ -136,6 +137,7 @@
   "ebeb8c31b4885e3b6c36": "2026-12-06T23:09:45+00:00",
   "ee98f479296b5d940871": "2026-12-05T13:38:15+00:00",
   "f4fc42d5903ec1aaf16d": "2026-12-03T00:31:42+00:00",
+  "f6544e7718c07bc6e1d2": "2026-12-11T01:28:54+00:00",
   "f9a41304668fd24ea416": "2026-11-28T17:29:28+00:00",
   "fa92b93aa379472a4605": "2026-11-30T00:07:00+00:00",
   "fb32f06db2ef23695b9f": "2026-12-03T20:01:41+00:00",
@@ -35662,7 +35664,83 @@
    }
   },
   "2026-12-11 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Перед операцией на мозге я позвонила мужу и услышала в трубке женский смех. Когда я очнулась, то сказала врачу: «Кто этот незнакомец?",
+     "warnings": [
+      "длина текста FB 678 слов (исходник 901, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1791,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ameliyattan Hemen Önce Kocamı Aradım, Arka Planda Bir Kadın Kahkaha Atıyordu: Uyandığımda Yaptığım Şey Herkesi Dilsiz Bıraktı",
+     "warnings": [
+      "длина текста FB 603 слов (исходник 901, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1792,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939740421_1743299780522047_3336522818887732791_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QKWUy1Estz8Q7kNvwHdGfJC&_nc_oc=AdpRRj_gV08MTE7UDi1Dc1bzAP5m0kMs7sM3Bwrsi-l987-gz-T4cCvWryQZZkwg27Y&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mOV5jrfekPZoGtoHF41ilg&_nc_tpa=Q5bMBQJ6SaqhbVtXyUCKx-UWbmH-h8aJbv6-tt5OzMwLXPl6W91cCRKrnsRyq3ou-eKQRkWDVZNFW-8LsQ&oh=00_AQXFoTpaxzj_jut6xyb75x67LLfyh1qnFFufloVJPYBe9w&oe=6B210ADB",
@@ -35674,7 +35752,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1743300833855275",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -36518,7 +36596,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-11 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
