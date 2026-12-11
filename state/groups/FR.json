@@ -5,6 +5,7 @@
   "00c30d4a2f4c938cfadb": "2026-12-02T23:36:54+00:00",
   "015b680c8a95b3b44cf4": "2026-12-08T22:59:24+00:00",
   "01912b690a0e8ddf7dc4": "2026-12-03T21:16:15+00:00",
+  "01b037e9b4bcdeaaa5d1": "2026-12-11T01:29:01+00:00",
   "01b66b5eb0d625a00b9f": "2026-12-03T21:43:38+00:00",
   "029790a26ae4f740d430": "2026-12-07T12:46:56+00:00",
   "02cd325c4d9b70480ba6": "2026-11-27T21:19:29+00:00",
@@ -27,6 +28,7 @@
   "0eb0bf7b3a5fcae7d7cc": "2026-11-30T00:17:13+00:00",
   "0fca07b8b039b565bd71": "2026-12-06T23:24:41+00:00",
   "11d28e1e296ff7131720": "2026-12-03T00:56:16+00:00",
+  "12a18e6dcd6ec5b56ccf": "2026-12-11T01:29:01+00:00",
   "136f47ccad638f9d0a51": "2026-12-01T12:47:15+00:00",
   "147579ec35934753f6ac": "2026-12-05T11:37:52+00:00",
   "14dda820285a59534161": "2026-11-28T11:41:58+00:00",
@@ -115,6 +117,7 @@
   "69b999e28d1c9c722f1a": "2026-12-08T22:50:09+00:00",
   "69fab165d8ade85116cc": "2026-12-06T22:54:06+00:00",
   "6cda1beb53906380073a": "2026-12-10T18:55:42+00:00",
+  "6d057f19a78ecf46a39c": "2026-12-11T01:29:01+00:00",
   "6de00f387405e984eb7e": "2026-11-29T17:55:59+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
   "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
@@ -273,6 +276,7 @@
   "f3bb02179a1bdf9ded98": "2026-12-05T13:48:12+00:00",
   "f3c6b57a2a6ad7ed99e7": "2026-12-09T23:42:10+00:00",
   "f4c36302c13bf0ab489f": "2026-12-07T13:47:10+00:00",
+  "f5db612ecc2c07e48268": "2026-12-11T01:29:01+00:00",
   "f6613f8e3803ad2a9c50": "2026-12-06T23:31:29+00:00",
   "f6c7a5113b435cedfbf7": "2026-12-05T11:39:04+00:00",
   "f6fa46e1da76fa7443ab": "2026-12-06T23:15:24+00:00",
@@ -52736,7 +52740,122 @@
    }
   },
   "2026-12-11 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قال لي زوجي على العشاء: «من الغد ستخدمين أمي وأختي وتنامين في المطبخ»، فابتسمتُ وسكبتُ له كأسًا آخر… ولم يكن يعلم ما اكتشفته قبل تسعة أيام",
+     "warnings": [
+      "длина текста FB 537 слов (исходник 703, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1796,
+     "wp_media_id": 1793,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido me ordenó cuidar de su madre y su hermana y dormir en la cocina, pero nueve días antes yo había descubierto su secreto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1794,
+     "wp_media_id": 1793,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari a exigé que je dorme dans la cuisine pour servir sa famille, mais il ignorait ce que j'avais découvert neuf jours plus tôt",
+     "warnings": [
+      "длина текста FB 822 слов (исходник 703, цель ±10%)",
+      "длина статьи 963 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2647,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul mi-a ordonat să dorm în bucătărie și să îngrijesc toată viața mama și sora lui, dar nu știa ce aflasem cu nouă zile înainte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1795,
+     "wp_media_id": 1793,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261211-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938611010_1743683037150388_601732248883031687_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cNZro0PQGH0Q7kNvwEqxNZa&_nc_oc=AdrPEgRgSBQ7QrfHl6S_iz0l6KKInK3auyQAhsnIZ3R43ZYOhiHfDstsIE-R8sJXpXE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=P93cLhpMfZfioVZC7rEWmg&_nc_tpa=Q5bMBQIL3_gNPTo7plbchs3_hhHZz_nRmWghzce3-JM-5oCVaNZQAMa9aYd5DXAvC4hCzuWfPbANW12h0g&oh=00_AQVppRAOPXYNSjL6WRbikPNnoq0R93FeXmQripbU5fUnlA&oe=6B21384F",
@@ -52748,7 +52867,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261211-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1743683053817053",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -53474,7 +53593,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-11 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
