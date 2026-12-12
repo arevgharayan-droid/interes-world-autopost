@@ -53,6 +53,7 @@
   "58f13c49dd7cd243c4e3": "2026-12-03T20:21:25+00:00",
   "5c0e9e622260f159ab6c": "2026-11-28T17:29:28+00:00",
   "62bc913af7261066624b": "2026-12-01T12:46:59+00:00",
+  "6357b641c264e6595c55": "2026-12-12T14:36:55+00:00",
   "6362ced8792a9d34f52d": "2026-11-28T19:39:17+00:00",
   "6496520d4e88736785ed": "2026-11-29T00:05:28+00:00",
   "65fcd54f5ffcb6363afd": "2026-12-07T12:46:54+00:00",
@@ -121,6 +122,7 @@
   "e8dda545b29ab7b23036": "2026-12-06T14:35:51+00:00",
   "e93004ed1a3c6e6570cd": "2026-12-01T00:03:41+00:00",
   "ebeb8c31b4885e3b6c36": "2026-12-06T23:09:45+00:00",
+  "edf238f4fa867e77360f": "2026-12-12T14:36:55+00:00",
   "ee98f479296b5d940871": "2026-12-05T13:38:15+00:00",
   "f4fc42d5903ec1aaf16d": "2026-12-03T00:31:42+00:00",
   "f6544e7718c07bc6e1d2": "2026-12-11T01:28:54+00:00",
@@ -32828,7 +32830,84 @@
   },
   "2026-12-12 17:31": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Тебя не приглашали»: в 77 лет я оделась на ужин к сыну, а к утру отменила 174 платежа",
+     "warnings": [
+      "длина текста FB 755 слов (исходник 922, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1806,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Oğlu \"Davetli Değilsin\" Yazdı, 77 Yaşındaki Anne Ertesi Sabah 174 Ödemeyi Tek Tek Durdurdu",
+     "warnings": [
+      "длина текста FB 661 слов (исходник 922, цель ±10%)",
+      "длина статьи 581 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1807,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T17:31:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932201174_1745095090342516_7089479040693063945_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C_TMqGLr3W4Q7kNvwEacq4F&_nc_oc=AdpidYX2CUN_gKWmpuVOWmNE02vMRVWhp47FEMi36DcEPmLuSKCtQSGpXjbUlXNKUQ8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7eCUDFEAsH_0g4bHBk0L0g&_nc_tpa=Q5bMBQIBHRZXxgjE0q3WgQsS2ZgqXlWRKfBXzowXL3fnl9Cgsse98q5t9J1t2rkDuNYb1oJTpz4gXIucCw&oh=00_AQV1hThsgDcZJ7QkTPZTD6yOU77Jie4_TmMPKqoeS25JbQ&oe=6B23071B",
@@ -32840,7 +32919,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261212-1731-ru.jpg"
    },
    "source_key": "post:100045261260562_1745095687009123",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33699,7 +33778,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-12 17:31",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
