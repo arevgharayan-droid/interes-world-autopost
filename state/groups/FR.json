@@ -68,6 +68,7 @@
   "3f476b1d86f05de081aa": "2026-12-01T17:39:07+00:00",
   "4060a0b469322b35010c": "2026-11-29T23:49:50+00:00",
   "4122f70f34a8f303c7cf": "2026-11-30T00:39:39+00:00",
+  "420710633a7640951945": "2026-12-12T14:37:13+00:00",
   "42ec3b7381eb3b4821a7": "2026-12-07T19:39:59+00:00",
   "46455b5aebf8fcd344d9": "2026-12-10T10:56:32+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
@@ -116,8 +117,10 @@
   "77df11589cb5ec69763c": "2026-12-03T00:30:23+00:00",
   "787788d1927fb5555867": "2026-11-30T19:28:59+00:00",
   "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
+  "79ffebe850e6ae169951": "2026-12-12T14:37:13+00:00",
   "7a0d15e191369c7bb03c": "2026-12-03T20:59:11+00:00",
   "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
+  "7c509e49f053826f96c7": "2026-12-12T14:37:13+00:00",
   "7d16069efb2b6f730caf": "2026-11-29T11:15:04+00:00",
   "7dabd638486cc2dce0af": "2026-12-06T14:35:35+00:00",
   "7dc1dab6a629648e4dee": "2026-12-03T19:25:10+00:00",
@@ -141,6 +144,7 @@
   "90f1e9d4ff12620de960": "2026-12-06T23:14:42+00:00",
   "9107b7951885071ca851": "2026-11-30T00:17:13+00:00",
   "91f2cbe2c1f9f71f14c3": "2026-12-08T23:18:14+00:00",
+  "923bc8804a77527c4d12": "2026-12-12T14:37:13+00:00",
   "93991687ea18f0830ce9": "2026-12-03T21:16:15+00:00",
   "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
   "961e591ad2831b79f775": "2026-12-05T14:01:21+00:00",
@@ -48914,7 +48918,121 @@
   },
   "2026-12-12 17:31": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "وقفت عروسٌ ساعتين تنتظر عريسها، ثم همست أمها: «لن يأتي»، وحين بدأ الضيوف بالرحيل اقتحم حبيبها السابق القاعة وفي يده مظروف يكشف السرّ",
+     "warnings": [
+      "длина текста FB 905 слов (исходник 1141, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1811,
+     "wp_media_id": 1808,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261212-1731-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Esperé dos horas en mi boda hasta que mi madre susurró: \"El novio no vendrá\". Entonces mi ex irrumpió en el salón diciendo: \"Perdona la espera",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1809,
+     "wp_media_id": 1808,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261212-1731-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fiancé n'est jamais venu à notre mariage : après deux heures d'attente, mon ex a fait irruption dans la salle avec une enveloppe qui a tout fait basculer",
+     "warnings": [
+      "длина текста FB 1353 слов (исходник 1141, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2668,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am așteptat două ore la propria nuntă, până când mama mi-a șoptit că mirele nu mai vine, iar apoi fostul meu a intrat în sala de bal cu un plic în mână",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1810,
+     "wp_media_id": 1808,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261212-1731-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T17:31:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932529815_1744895290362496_8085533029459621592_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-V4qYUzifQ8Q7kNvwEp48xx&_nc_oc=AdqiLXtc7LmrCz4weQdxnTp6ltMgXVvzTcZBb8TVItrS8u9sgx2zqxM1REUZBB8UwIY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=11PNKGkh3mjpZ0kgtjK-Pg&_nc_tpa=Q5bMBQLzmaPxJGFDj3lgjR7KmQj0xazamvpxuCqnQXUqiHhJphwV6ZOTJb7JQni5GNRg_fIs-Vj0a-7VRw&oh=00_AQWi1a9UiRqjQkENtoOg_V5JmHL2Lpshr9gygIipZOZ6oQ&oe=6B230B87",
@@ -48926,7 +49044,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261212-1731-fr.jpg"
    },
    "source_key": "post:100045261260562_1744895320362493",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -49667,7 +49785,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-12 17:31",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
