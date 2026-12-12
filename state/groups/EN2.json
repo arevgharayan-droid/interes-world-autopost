@@ -49,6 +49,7 @@
   "a72790fd485139f688cb": "2026-12-02T23:45:40+00:00",
   "a945700c8661a2c3c2af": "2026-11-29T23:49:10+00:00",
   "ad845e99964cbfc46ca6": "2026-12-08T22:57:32+00:00",
+  "b2df0849a54ee981fdad": "2026-12-12T14:36:39+00:00",
   "b3997619e6294844abcd": "2026-12-05T23:12:49+00:00",
   "b3b7d1c41a06265707f7": "2026-12-08T22:49:59+00:00",
   "b5e63493c6cb9b0d2d04": "2026-12-06T23:09:41+00:00",
@@ -20353,7 +20354,74 @@
   },
   "2026-12-12 17:31": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Was on a Secret Vacation With His Secretary While His Mother Died. Then Came the Call Someone Rejected",
+     "warnings": [
+      "длина текста FB 804 слов (исходник 1121, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2662,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T17:31:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932508202_1744780303707328_7986142785038264346_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mCLXhROtqicQ7kNvwF6ZR1i&_nc_oc=AdpvDu9pkgrbgsYLlMJG1iwgG6Ds94MIVvyPDYMYVr0KEdlQfcQITcr8ffUBQeSlGY8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=t7kLpqrCVL5UyrTUscv3BQ&_nc_tpa=Q5bMBQLLxNUwXgzd3DFX6pA1rwZi7f1z6GBubnc-OoDqwy3NQf-fR_5tdvuFan79WweNg9Y3qBm3Vk9wfA&oh=00_AQWcVprDqGCzyvIa25PBfzLnwFN9NcASsVpgVSIw9wlDzg&oe=6B233902",
@@ -20365,7 +20433,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261212-1731-en2.jpg"
    },
    "source_key": "post:100045261260562_1744780353707323",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21064,7 +21132,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-12 17:31",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
