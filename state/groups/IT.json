@@ -34663,11 +34663,11 @@
       },
       "1093003583899107": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1099258949937246": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1114015015119414": {
        "attempts": 1,
@@ -34687,7 +34687,7 @@
        "last_attempt": "2026-12-12T20:38:33+04:00",
        "mode": "immediate",
        "publish_ts": 1797093513,
-       "status": "failed"
+       "status": "failed_final"
       },
       "1140835409106424": {
        "attempts": 1,

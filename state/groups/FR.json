@@ -47890,7 +47890,7 @@
        "last_attempt": "2026-12-12T20:38:28+04:00",
        "mode": "immediate",
        "publish_ts": 1797093508,
-       "status": "failed"
+       "status": "failed_final"
       },
       "1183000514902787": {
        "attempts": 1,
@@ -47978,7 +47978,7 @@
       },
       "1236104599583009": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1261706237023863": {
        "attempts": 1,
@@ -48058,7 +48058,7 @@
       },
       "1334176279776969": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1343822765471049": {
        "attempts": 1,
