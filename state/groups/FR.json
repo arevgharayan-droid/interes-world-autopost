@@ -48981,6 +48981,18 @@
        "publish_ts": 1797086467,
        "status": "published"
       },
+      "1180769448457946": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1236104599583009": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1263459716855777": {
+       "attempts": 0,
+       "status": "new"
+      },
       "1285042228018768": {
        "attempts": 1,
        "error": null,
@@ -48990,6 +49002,17 @@
        "post_id": "1285042228018768_122132538453425687",
        "publish_ts": 1797086443,
        "status": "published"
+      },
+      "1331724433353003": {
+       "attempts": 1,
+       "last_attempt": "2026-12-12T18:41:41+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797086501,
+       "status": "sending"
+      },
+      "1334176279776969": {
+       "attempts": 0,
+       "status": "new"
       }
      },
      "title": "Esperé dos horas en mi boda hasta que mi madre susurró: \"El novio no vendrá\". Entonces mi ex irrumpió en el salón diciendo: \"Perdona la espera",
