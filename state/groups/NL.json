@@ -1084,6 +1084,7 @@
   "122125608411498229": "2026-11-30T00:16:33+00:00",
   "122125610397498229": "2026-11-30T00:29:39+00:00",
   "122125611717498229": "2026-11-30T00:39:48+00:00",
+  "122125691769498184": "2026-12-12T14:41:23+00:00",
   "122125804923498229": "2026-11-30T17:45:30+00:00",
   "122125825959498229": "2026-11-30T19:41:10+00:00",
   "122125827225505599": "2026-12-03T19:37:14+00:00",
@@ -2509,6 +2510,7 @@
   "1326260617244165_122125307775498184": "2026-12-10T18:52:38+00:00",
   "1326260617244165_122125308285498184": "2026-12-10T20:36:00+00:00",
   "1326260617244165_122125366041498184": "2026-12-11T08:36:10+00:00",
+  "1326260617244165_122125691793498184": "2026-12-12T14:41:23+00:00",
   "1338630212673029_122121748845471857": "2026-11-28T14:37:34+00:00",
   "1338630212673029_122121785679471857": "2026-11-28T17:40:05+00:00",
   "1338630212673029_122121808707471857": "2026-11-28T19:50:42+00:00",
@@ -26290,17 +26292,19 @@
        "status": "published"
       },
       "1343243972194882": {
-       "attempts": 1,
+       "attempts": 0,
+       "error": "публикация (Facebook ограничил частоту — пауза 60 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-12T18:40:31+04:00",
        "mode": "immediate",
        "publish_ts": 1797086431,
-       "status": "sending"
+       "status": "failed"
       }
      },
      "title": "Eine Stunde vor der Hochzeit hörte sie, was ihr Verlobter wirklich über sie und ihr ungeborenes Baby dachte – und traf eine Entscheidung",
      "warnings": [],
      "wp_error": null,
      "wp_id": 2667,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "EN": {
@@ -26359,6 +26363,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2666,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "PL": {
@@ -26369,11 +26374,27 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1326260617244165": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T18:41:20+04:00",
+       "mode": "immediate",
+       "photo_id": "122125691769498184",
+       "post_id": "1326260617244165_122125691793498184",
+       "publish_ts": 1797086480,
+       "status": "published"
+      },
+      "1338630212673029": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Uma hora antes do casamento, ouvi meu noivo dizer que nunca me amou, e decidi que todos iriam ouvir a verdade",
      "warnings": [],
      "wp_error": null,
      "wp_id": 1805,
+     "wp_live": true,
      "wp_media_id": 1804,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261212-1731-nl.jpg",
      "wp_site": {
@@ -26413,7 +26434,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261212-1731-nl.jpg"
    },
    "source_key": "post:100045261260562_1745107493674609",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
