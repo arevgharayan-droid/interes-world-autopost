@@ -32754,13 +32754,15 @@
       },
       "1128028420386002": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125420964688821_1011768958670297",
        "error": null,
        "last_attempt": "2026-12-12T18:47:29+04:00",
        "mode": "immediate",
        "photo_id": "122125420940688821",
        "post_id": "1128028420386002_122125420964688821",
        "publish_ts": 1797086849,
-       "status": "published"
+       "status": "done"
       },
       "1146158698570676": {
        "attempts": 1,
@@ -32776,13 +32778,15 @@
       },
       "1167733113080371": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132830023307779_1050203948112709",
        "error": null,
        "last_attempt": "2026-12-12T18:46:16+04:00",
        "mode": "immediate",
        "photo_id": "122132829999307779",
        "post_id": "1167733113080371_122132830023307779",
        "publish_ts": 1797086776,
-       "status": "published"
+       "status": "done"
       },
       "988042774402200": {
        "attempts": 1,
@@ -32813,13 +32817,15 @@
      "pages": {
       "1083701291497481": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127245637304633_1197800295908098",
        "error": null,
        "last_attempt": "2026-12-12T18:52:28+04:00",
        "mode": "immediate",
        "photo_id": "122127245613304633",
        "post_id": "1083701291497481_122127245637304633",
        "publish_ts": 1797087148,
-       "status": "published"
+       "status": "done"
       },
       "1129620776897151": {
        "attempts": 1,
@@ -32835,43 +32841,51 @@
       },
       "1157031800834413": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145667947400989_2039631183374908",
        "error": null,
        "last_attempt": "2026-12-12T18:53:03+04:00",
        "mode": "immediate",
        "photo_id": "122145667923400989",
        "post_id": "1157031800834413_122145667947400989",
        "publish_ts": 1797087183,
-       "status": "published"
+       "status": "done"
       },
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130082215307134_27679917198372833",
        "error": null,
        "last_attempt": "2026-12-12T18:52:05+04:00",
        "mode": "immediate",
        "photo_id": "122130082191307134",
        "post_id": "1164575726728296_122130082215307134",
        "publish_ts": 1797087125,
-       "status": "published"
+       "status": "done"
       },
       "1180583925128715": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126272641305562_1156258737011329",
        "error": null,
        "last_attempt": "2026-12-12T18:52:52+04:00",
        "mode": "immediate",
        "photo_id": "122126272617305562",
        "post_id": "1180583925128715_122126272641305562",
        "publish_ts": 1797087172,
-       "status": "published"
+       "status": "done"
       },
       "1205654249300186": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150986809384851_4888878271343366",
        "error": null,
        "last_attempt": "2026-12-12T18:53:36+04:00",
        "mode": "immediate",
        "photo_id": "122150986785384851",
        "post_id": "1205654249300186_122150986809384851",
        "publish_ts": 1797087216,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Oğlu \"Davetli Değilsin\" Yazdı, 77 Yaşındaki Anne Ertesi Sabah 174 Ödemeyi Tek Tek Durdurdu",
@@ -32901,7 +32915,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261212-1731-ru.jpg"
    },
    "source_key": "post:100045261260562_1745095687009123",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
