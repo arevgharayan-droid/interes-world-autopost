@@ -20387,13 +20387,15 @@
      "pages": {
       "1016419758218222": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150673441204972_1540087884599071",
        "error": null,
        "last_attempt": "2026-12-12T18:37:02+04:00",
        "mode": "immediate",
        "photo_id": "122150673417204972",
        "post_id": "1016419758218222_122150673441204972",
        "publish_ts": 1797086222,
-       "status": "published"
+       "status": "done"
       },
       "108881571809093": {
        "attempts": 1,
@@ -20407,6 +20409,7 @@
       },
       "1165836896614851": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-12T18:36:45+04:00",
        "mode": "immediate",
