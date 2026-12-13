@@ -60,6 +60,7 @@
   "c5c53aaaffdee026faa7": "2026-12-13T23:16:00+00:00",
   "c81c5a96c0ddf1efe79c": "2026-12-10T18:50:31+00:00",
   "cbeff48cc7f73d2a9bb0": "2026-11-30T19:28:14+00:00",
+  "ce4c0e088ebdca26611f": "2026-12-13T23:26:58+00:00",
   "d793a9e0efb1563a339b": "2026-12-13T10:11:42+00:00",
   "e22d0f98eeee91f2d49c": "2026-12-07T12:46:30+00:00",
   "e23f50de07167f989fc7": "2026-12-06T23:05:23+00:00",
@@ -20395,7 +20396,72 @@
    }
   },
   "2026-12-15 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The Principal Called Me In Over My 8-Year-Old's \"Unauthorized Operation,\" and What Was in His Backpack Left Me Speechless",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2777,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939740680_1742591383926220_704868138065219092_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KbvoihV2m_EQ7kNvwECxxwV&_nc_oc=Adp8bRzwNdc38pY0_RqLUVYJlVuD6QFWJW5ni6edpJQ6Gia_Ee46gJ7UnzzOV0rbVFI&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YIa5_qF0XjpN97GYsHj-jw&_nc_tpa=Q5bMBQIqFWPMHs6P49Fqw8cadkMYs75rhUrYknOWrKIDWSNwy7j-VYFoBGcnOfIPYxKYfuJbJc18rEBo_w&oh=00_AQVBZyc2yq8mwN-VAB6EdtLT3nK8ezSICfx6WpP71Xvj_w&oe=6B2513CA",
@@ -20407,7 +20473,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-0000-en2.jpg"
    },
    "source_key": "post:100045261260562_1742593217259370",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21104,7 +21170,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1743776007141091": {
    "fingerprint": "0c95688f30e0a48079dc",
