@@ -25046,11 +25046,15 @@
       },
       "1089186904280406": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 14:45",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1102464712951594": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 14:45",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1129908326870761": {
        "attempts": 1,
@@ -25078,7 +25082,9 @@
       },
       "1208422892355505": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 14:45",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1268633826332790": {
        "attempts": 1,
@@ -25106,7 +25112,9 @@
       },
       "1343243972194882": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 14:45",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Eine Woche nach dem Tod meiner Zwillinge fand ich zwei Neugeborene vor meiner Tür – 18 Jahre später sagten sie: „Mama, du musst etwas über unsere Geburt wissen",
@@ -25199,15 +25207,19 @@
       },
       "1247269808471997": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 14:45",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "633031599904551": {
        "attempts": 0,
        "error": "публикация (Facebook ограничил частоту — пауза 480 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-13T14:11:59+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 13.12 14:45",
+       "prev_status": "failed",
        "publish_ts": 1797156719,
-       "status": "failed"
+       "status": "skipped"
       },
       "715935674934966": {
        "attempts": 1,
@@ -25264,7 +25276,9 @@
       },
       "1338630212673029": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 14:45",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1384241228111675": {
        "attempts": 1,
