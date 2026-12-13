@@ -57,6 +57,7 @@
   "c26d84e49eb3a1df0ced": "2026-12-06T16:38:47+00:00",
   "c81c5a96c0ddf1efe79c": "2026-12-10T18:50:31+00:00",
   "cbeff48cc7f73d2a9bb0": "2026-11-30T19:28:14+00:00",
+  "d793a9e0efb1563a339b": "2026-12-13T10:11:42+00:00",
   "e22d0f98eeee91f2d49c": "2026-12-07T12:46:30+00:00",
   "e23f50de07167f989fc7": "2026-12-06T23:05:23+00:00",
   "e835f619857b92e97889": "2026-12-06T22:53:51+00:00",
@@ -19488,7 +19489,72 @@
   },
   "2026-12-13 14:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Grandpa Put Down His Fork When He Learned I Paid Rent While My Sister Lived Free, Then Demanded the Whole Family Tell the Truth",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2675,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T14:10:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932201541_1746257713559587_5882831525955162648_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YGr07ZyCdeAQ7kNvwGZkofI&_nc_oc=AdpRwHAvTvi6YTloF2DZ0ov0fKKYNUl-qKiXFKlSOB9wRwSsRWZr8-J4VpjE4onUxEM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=1k82j2esd2rNgYABmDsePQ&_nc_tpa=Q5bMBQLHV7HNfUzHEvQc5Tr9raeoJIpjGTIMnMGHfvHKmzVHNRcVdKFsOSd3PHgKY5Ha547Efvl6Lp0x5g&oh=00_AQWVeJkYVVRNoJQ4dGGQsbYfVZNIQqakzKrsQshu9jjAvg&oe=6B243C87",
@@ -19500,7 +19566,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261213-1410-en2.jpg"
    },
    "source_key": "post:100045261260562_1746257936892898",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20207,7 +20273,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 14:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
