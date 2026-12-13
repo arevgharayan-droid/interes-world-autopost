@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:14:26+04:00",
  "output_fps": {
+  "024d3790fd1fe6a4cb29": "2026-12-13T23:17:14+00:00",
   "0556befee7b3a3c91bb7": "2026-12-06T23:18:53+00:00",
   "05644b60b8cca7a1c9cb": "2026-12-02T23:36:51+00:00",
   "0b0f9cdce6eed730a7b3": "2026-12-02T13:45:09+00:00",
@@ -58,6 +59,7 @@
   "73f636ed859748dbb935": "2026-11-30T17:33:15+00:00",
   "77b0caa22c914e064e6a": "2026-12-08T23:02:45+00:00",
   "77f500ffa7602715ef3b": "2026-12-02T23:56:50+00:00",
+  "7cc0bd844d74192988ca": "2026-12-13T23:17:14+00:00",
   "7cf040179641b0a5ba08": "2026-12-02T23:56:50+00:00",
   "7e5f843731fe17ed8775": "2026-12-06T23:09:45+00:00",
   "7e977dbcfa971fe9ccbc": "2026-12-06T22:53:55+00:00",
@@ -31410,7 +31412,83 @@
   },
   "2026-12-14 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж сам взялся сделать УЗИ, чтобы мы вместе узнали пол малыша, но, взглянув на экран, вдруг сказал: «Забудь про пол. Нам нужно кое-что обсудить",
+     "warnings": [
+      "длина текста FB 278 слов (исходник 335, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1854,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam Bebeğimizin Cinsiyetini Öğrenmek İçin Ultrasonu Kendisi Yaptı, Ama Monitöre Baktıktan Sonra \"Cinsiyeti Boş Ver, Konuşmamız Gereken Başka Bir Şey Var\" Dedi",
+     "warnings": [
+      "длина текста FB 246 слов (исходник 335, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1855,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932457827_1744424537076238_7157024894910343061_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=x1TGyXYcGwYQ7kNvwGfzfDl&_nc_oc=Adql6G4PyTEATcRrYQ-f_UwmGmPtjDysWF1P_8jDbL62YTHebIM0lmlC-SPXA0oU868&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=KTVbcnfzREbpP3Y1G3Epkg&_nc_tpa=Q5bMBQK9yaJeN7kCChyD93JMsAFlFiPD0OJKpbXdRxDh7Kad3bDXd1dPaiZzXbTN3VEcz0pc7XTrD2Q5LQ&oh=00_AQXE-COksMM6LhccaTV3Wp1IiY-xtmueLzb_JwabjsdPEQ&oe=6B24E896",
@@ -31422,7 +31500,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1744424680409557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32286,7 +32364,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745095687009123": {
    "fingerprint": "d2369cebb51ce854b2f7",
