@@ -34,6 +34,7 @@
   "18f07bf054b300b18d3a": "2026-12-08T23:18:14+00:00",
   "19dbd07cd1b178052eb8": "2026-12-03T20:59:11+00:00",
   "1aafdbd4a3c8717f481d": "2026-12-03T00:46:02+00:00",
+  "1ac5e1aed60b2188d35e": "2026-12-13T23:17:48+00:00",
   "1b0f62fba79a8b8ae7a0": "2026-12-02T13:45:03+00:00",
   "1edaeed3aefe236f34d6": "2026-11-30T17:33:21+00:00",
   "20aa77c94902f72f0979": "2026-12-06T23:15:24+00:00",
@@ -57,6 +58,7 @@
   "394cca8df8e6aa31c387": "2026-12-08T23:30:15+00:00",
   "3a0bc5ba5c7d26edeb39": "2026-11-30T00:51:23+00:00",
   "3a5d14f3765e3b6ff6f7": "2026-11-30T00:51:23+00:00",
+  "3ce74e4487060a446b15": "2026-12-13T23:17:48+00:00",
   "3dc54c19fe6647d4138f": "2026-12-06T16:38:52+00:00",
   "3e7996204fff567bfad5": "2026-12-03T00:30:23+00:00",
   "3e7ee6dd326a3cce9f21": "2026-12-09T23:42:10+00:00",
@@ -97,6 +99,7 @@
   "608abebd9a71f3c4224c": "2026-12-05T16:13:27+00:00",
   "6387429c75b928f7f5d2": "2026-12-03T21:43:38+00:00",
   "65d207caf645388af5bf": "2026-12-03T20:01:41+00:00",
+  "66e6954705e60ca42625": "2026-12-13T23:17:48+00:00",
   "69b999e28d1c9c722f1a": "2026-12-08T22:50:09+00:00",
   "69fab165d8ade85116cc": "2026-12-06T22:54:06+00:00",
   "6cda1beb53906380073a": "2026-12-10T18:55:42+00:00",
@@ -175,6 +178,7 @@
   "b44c83a3ad2c8aa1e365": "2026-12-03T20:30:10+00:00",
   "b45374b87b8a8e5240a6": "2026-12-06T14:35:35+00:00",
   "b4ab33bdde980ba4e56b": "2026-12-02T13:19:43+00:00",
+  "b5ce009dcca02a1f7713": "2026-12-13T23:17:48+00:00",
   "b6303843dd2d66678877": "2026-11-30T00:51:23+00:00",
   "b8baf172e8febf1df7db": "2026-12-07T13:47:10+00:00",
   "b8d7d56314c7f89ee19b": "2026-12-10T10:56:32+00:00",
@@ -47564,7 +47568,91 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تنكّرتُ في هيئة مشترٍ ثري بعدما اكتشفتُ أن عائلتي تبيع منزل جدتي من وراء ظهري، وجهّزتُ لهم مفاجأة لن ينسوها أبدًا",
+     "warnings": [
+      "длина текста FB 370 слов (исходник 486, цель ±10%)"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi familia vendía la casa que mi abuela me dejó sin avisarme, así que me hice pasar por una compradora rica y les preparé una sorpresa que jamás olvidarán",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma famille vendait en secret la maison que ma grand-mère m'avait léguée, alors je me suis fait passer pour une riche acheteuse",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2741,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Familia mea voia să vândă casa lăsată mie de bunica, fără să știu. M-am deghizat în cumpărătoare bogată și le-am pregătit o surpriză de neuitat",
+     "warnings": []
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/934328574_1747103306808361_8767597015508456888_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ruwo7nCcz6QQ7kNvwFZgNlN&_nc_oc=AdqXt0jdi6XbXmMtSgTJuPN54B7lzwEcuEvdIyqZzKrSbPM9Agkyb7wcc8RYbGGZ31c&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9yiMHg5V1pj0KZriNl1PBA&_nc_tpa=Q5bMBQJy9BFkdZjRdccGlCpYVsj4rGX7pHdX8ktVOMZgSRvWYzXs-vROuh1tITg0hDN7t2h2adYjqcpP2w&oh=00_AQU308bGqYmh7ykkjX3V0PXFdrxzTobnEc4vNJkPbOXNQA&oe=6B251612",

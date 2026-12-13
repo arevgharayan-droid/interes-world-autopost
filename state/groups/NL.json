@@ -2019,6 +2019,7 @@
   "122206413260922316": "2026-12-13T20:37:07+00:00",
   "122206425416922316": "2026-12-13T23:14:31+00:00",
   "122206425740922316": "2026-12-13T23:16:07+00:00",
+  "122206425956922316": "2026-12-13T23:17:41+00:00",
   "122225265188930012": "2026-11-29T23:49:54+00:00",
   "122225266538930012": "2026-11-30T00:04:57+00:00",
   "122225267912930012": "2026-11-30T00:18:50+00:00",
@@ -2664,7 +2665,8 @@
   "715935674934966_122206401236922316": "2026-12-13T18:35:04+00:00",
   "715935674934966_122206413290922316": "2026-12-13T20:37:07+00:00",
   "715935674934966_122206425446922316": "2026-12-13T23:14:31+00:00",
-  "715935674934966_122206425770922316": "2026-12-13T23:16:07+00:00"
+  "715935674934966_122206425770922316": "2026-12-13T23:16:07+00:00",
+  "715935674934966_122206425986922316": "2026-12-13T23:17:41+00:00"
  },
  "slots": {
   "2026-11-30 12:00": {
@@ -25229,7 +25231,24 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1089186904280406": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1102464712951594": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1208422892355505": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1343243972194882": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Ein 12-Jähriger baute eine Rampe für den querschnittsgelähmten Nachbarsjungen – am nächsten Morgen zertrümmerte eine Nachbarin sie, doch am Tag darauf fuhren drei schwarze SUVs vor",
      "warnings": [],
      "wp_error": null,
@@ -25256,7 +25275,26 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1247269808471997": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "633031599904551": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "715935674934966": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-14T03:17:38+04:00",
+       "mode": "schedule",
+       "photo_id": "122206425956922316",
+       "post_id": "715935674934966_122206425986922316",
+       "publish_ts": 1797254040,
+       "status": "scheduled"
+      }
+     },
      "title": "Een jongen van twaalf bouwde een helling voor zijn rolstoelbuurjongen, maar een buurvrouw sloeg hem kapot, tot er de volgende ochtend zwarte SUV's voor haar deur stonden",
      "warnings": [],
      "wp_error": null,
@@ -25271,7 +25309,19 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1326260617244165": {
+       "attempts": 1,
+       "last_attempt": "2026-12-14T03:17:49+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797254760,
+       "status": "sending"
+      },
+      "1338630212673029": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Meu filho de 12 anos construiu uma rampa para o menino cadeirante da casa ao lado, mas uma vizinha a destruiu a golpes de barra de ferro, e na manhã seguinte três SUVs pretos pararam à porta dela",
      "warnings": [],
      "wp_error": null,
