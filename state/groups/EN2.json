@@ -10,6 +10,7 @@
   "14e5781af3f8fffa702d": "2026-12-03T00:15:31+00:00",
   "160e340ae37223ae7d50": "2026-11-30T00:07:07+00:00",
   "16fbffe7079ed92908f1": "2026-12-09T23:41:48+00:00",
+  "1d7f801d2c452b665528": "2026-12-13T23:13:53+00:00",
   "268a5dc286b4eca04ab9": "2026-12-10T10:56:09+00:00",
   "27a2c77e69a5a7e351bf": "2026-12-11T01:28:33+00:00",
   "2f21b8ca8ef0a1b46a2c": "2026-12-03T00:05:19+00:00",
@@ -19554,7 +19555,72 @@
    "status": "missed"
   },
   "2026-12-14 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Left Me at Seven Months Pregnant After My Cancer Diagnosis, Then He Appeared at the Hospital and Told Me to Ask My Mother Why",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2710,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/935937516_1741353967383295_687791347787853510_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4ls7dR5viaYQ7kNvwF3zm8T&_nc_oc=Adp7Yc5Pz-K75OHhbDLde004DhQAjT4M5pVM8k8TDgWD8Eagz-KbaWyEV-V14bdys0E&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Jgbw5ZYwR3Eam4RYr_3apg&_nc_tpa=Q5bMBQJoHpxbOPd3-k--qRzsBFE-BV0QurCzpp3w-NvshfbvAto_gGWitCsy1rVET9LqENDhb2las4VTVA&oh=00_AQVnP9I4SFnt77s2cu3m1q7id1W6eqLoZOBujF8t3fvwjQ&oe=6B250903",
@@ -19566,7 +19632,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1200-en2.jpg"
    },
    "source_key": "post:100045261260562_1741354014049957",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20259,7 +20325,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741354014049957#2026-12-14 00:00": {
    "fingerprint": "9b5091e1e2bf3af33c85",
