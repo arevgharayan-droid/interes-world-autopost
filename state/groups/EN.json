@@ -56,6 +56,7 @@
   "b40bc288087c53e0b5bd": "2026-12-02T23:53:59+00:00",
   "c188e16fcdb0e3ce3111": "2026-12-07T17:37:18+00:00",
   "c2787cf4c2316afdae3d": "2026-12-10T10:56:08+00:00",
+  "ca37c30fad71e744012f": "2026-12-13T23:15:27+00:00",
   "d54ee97ac07474f0f452": "2026-12-13T10:11:37+00:00",
   "dd68dd935e7e7f931890": "2026-12-03T20:10:15+00:00",
   "e167bce7e6eef38a7cae": "2026-12-06T22:58:15+00:00",
@@ -19576,7 +19577,72 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Dumped His Sick Kids on My Doorstep and Said \"You're the Mom, Do Your Job\" — By Morning He Was Pounding on My Door",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2720,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/933409132_1747203746798317_804648890164851322_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4HneFoFPo-AQ7kNvwHcYMPe&_nc_oc=AdpdX6Iz5wXJjwRR5RYldbjPCwCmXvhPHG8WUAhuY1SN5LBzwIfSrlKfmfc0cb5hJJc&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=e1YdNQR7VB4wDpWHo1Sdog&_nc_tpa=Q5bMBQJoCWot4AcYJsimSu4LUdGxmKp283aSIUn4-3hkvbVx7ZQv1CNED0hBKLT2KE16nT7R8L0pbv11yg&oh=00_AQVuf_E8D9fZ1h03U7yRwEr1pDk8_CjqbodFxMfRX9aCTQ&oe=6B24E3EE",
@@ -19588,7 +19654,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-en.jpg"
    },
    "source_key": "post:100045261260562_1747203793464979",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20314,7 +20380,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
