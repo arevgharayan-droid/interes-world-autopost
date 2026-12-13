@@ -19,6 +19,7 @@
   "163fbc186b4e98acdfac": "2026-12-07T12:55:04+00:00",
   "1a947a24721897f55b91": "2026-11-30T00:08:03+00:00",
   "1ae8b9808b9bb0a775bd": "2026-12-08T23:13:59+00:00",
+  "1bc2423445828cba8630": "2026-12-13T18:33:29+00:00",
   "1c4eece3d28687af80e5": "2026-12-06T23:09:56+00:00",
   "1d44b588ca3125b8ca56": "2026-12-03T21:15:01+00:00",
   "1e036d2df431e287da36": "2026-12-10T10:56:26+00:00",
@@ -152,6 +153,8 @@
   "d54c0857f1d13918a6e8": "2026-12-08T22:49:59+00:00",
   "d5cb02f570da2ebefd6c": "2026-11-29T23:49:19+00:00",
   "d8378ad3f419e0de1065": "2026-12-06T23:25:53+00:00",
+  "d8ec485411221b669a59": "2026-12-13T18:33:29+00:00",
+  "dc67c254b2849cdbf0df": "2026-12-13T18:33:29+00:00",
   "dcab840f2851431f9807": "2026-12-03T00:32:08+00:00",
   "de25d560a7c9f8f422ef": "2026-12-06T23:30:58+00:00",
   "dfa1a6e40342fca97757": "2026-12-06T23:09:56+00:00",
@@ -33230,7 +33233,84 @@
   },
   "2026-12-13 22:32": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Políbil mě na čelo a odletěl „do Francie“. Pár hodin později jsem ho uviděla na porodním oddělení s miminkem v náručí",
+     "warnings": [
+      "длина текста FB 397 слов (исходник 500, цель ±10%)"
+     ]
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi baciò la fronte dicendo «Sono in Francia per lavoro», ma ore dopo lo vidi in ospedale con una neonata in braccio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2690,
+     "wp_status": "publish"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mąż pocałował mnie w czoło i powiedział, że jedzie do Francji. Kilka godzin później zobaczyłam go na porodówce w moim szpitalu",
+     "warnings": [
+      "длина текста FB 424 слов (исходник 500, цель ±10%)",
+      "длина статьи 599 слов"
+     ]
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-13T22:32:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939739287_1743962157122476_8183274238828523927_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YDAqgbrtnB4Q7kNvwFsSDRH&_nc_oc=Adq2MkEDUaiTvCdX6cijx2xLoUuTwEWQdqpa60ocXHm4Ah63DulVMwqUiLb697p8Tak&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cFkO1adNhlUZcb4PzvdfiQ&_nc_tpa=Q5bMBQLx1IK6-9-0cau3EsG5d1DmFBAGQEZqPowjJS_EJop86zBhGnKu46DlkfzIrvJZN9CtLCCi70cKSw&oh=00_AQUpTJU9_mXRf6c7nVXTJdsh561oQoMcLc47T5oY22zp-w&oe=6B24AE6E",

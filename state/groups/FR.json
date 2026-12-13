@@ -46503,6 +46503,8 @@
      "pages": {},
      "title": "تطوّع زوجي لإجراء فحص السونار لنعرف جنس طفلنا معًا، لكنه نظر إليّ بعد أن تأمل الشاشة وقال: \"انسي الجنس، هناك أمر آخر يجب أن نتحدث عنه!",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1827,
      "wp_media_id": 1822,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-2232-fr.jpg",
      "wp_site": {
@@ -46510,7 +46512,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -46602,6 +46605,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-13T22:32:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932457827_1744424537076238_7157024894910343061_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=x1TGyXYcGwYQ7kNvwHKDa_s&_nc_oc=AdrCXVbPGeqWDuzl3MR1f84VJt0MpM8NGo_OAv8LCuxH5Q7ZBkzU3CSqQYhXg_ao02k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Hb-qr2fcimctc6UF6Kdezw&_nc_tpa=Q5bMBQIABssCR46QnO2QiQyog64IZGNhoIkqYI6gZyEUTX6oho0znQ9oQMp_zVjwePnA5yWm4uvdqA_xqA&oh=00_AQWaJZZG6geT53Abx1d9cktAb8Z6f4u-Hh2XSV5v2Vma5Q&oe=6B24B056",
@@ -46613,7 +46617,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261213-2232-fr.jpg"
    },
    "source_key": "post:100045261260562_1744424680409557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47355,7 +47359,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 22:32",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1744895320362493": {
    "fingerprint": "277e030c1f502d37de1a",
