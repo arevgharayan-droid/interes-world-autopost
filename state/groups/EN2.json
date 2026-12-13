@@ -17,6 +17,7 @@
   "336af66c4980f00371ba": "2026-12-03T19:24:45+00:00",
   "3b0566e4e526763e7059": "2026-12-02T23:36:35+00:00",
   "40af6def1e2dc99f4910": "2026-12-13T23:18:06+00:00",
+  "40c518e43ca8ca4aab33": "2026-12-13T23:23:55+00:00",
   "453687b4ae476a1ccf83": "2026-12-06T23:13:39+00:00",
   "48716f78e20c4e3beea0": "2026-12-13T23:20:32+00:00",
   "4e7256c42b1e98b4c758": "2026-12-03T20:01:11+00:00",
@@ -20229,7 +20230,74 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Daughter Begged Me to Hide in the House While Her Stepfather Thought I Was at Work, and What I Heard Changed Everything",
+     "warnings": [
+      "длина статьи 952 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2773,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939705894_1744285503756808_8915664064787197957_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zAzxakbqut8Q7kNvwE2ARaj&_nc_oc=AdrdwppJ4kq1wVxST0ohMqk8RT8XhODC_qdMk1fuVnzBWdZARK_XpDe7gSMEiOBGN1k&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=o2jY5Pyfph3AWQ-_onr_DA&_nc_tpa=Q5bMBQKk8avJRq1xhMdjdywMXAaYDW4BVIYSddfCcrqGAhTm12ldOyiPzBXc4nNQBrBMszHkXqd5lrvabQ&oh=00_AQU3Vem8af2gvUN5uTSW-wtMEQOVazbVbnqv6aHLM4S6Og&oe=6B24F141",
@@ -20241,7 +20309,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-2100-en2.jpg"
    },
    "source_key": "post:100045261260562_1744285793756779",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20950,7 +21018,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1744780353707323": {
    "fingerprint": "5b3acce73a28ad985d82",
