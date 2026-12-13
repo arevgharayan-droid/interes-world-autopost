@@ -24557,11 +24557,15 @@
       },
       "1089186904280406": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1102464712951594": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1129908326870761": {
        "attempts": 1,
@@ -24589,7 +24593,9 @@
       },
       "1208422892355505": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1268633826332790": {
        "attempts": 1,
@@ -24617,7 +24623,9 @@
       },
       "1343243972194882": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Er baute eine Rampe, damit der Junge von nebenan endlich mitspielen konnte – doch eine Nachbarin zerschlug sie, und am nächsten Morgen fuhren drei schwarze SUVs vor",
@@ -24710,11 +24718,15 @@
       },
       "1247269808471997": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "633031599904551": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "715935674934966": {
        "attempts": 1,
@@ -24771,7 +24783,9 @@
       },
       "1338630212673029": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1384241228111675": {
        "attempts": 1,
@@ -24861,15 +24875,35 @@
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-14 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-14 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-14 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-14 21:00": {
    "langs": {},
@@ -25982,13 +26016,13 @@
    "slot": "2026-12-08 17:00",
    "status": "used"
   },
-  "post:100045261260562_1740004254184933": {
+  "post:100045261260562_1740004254184933#2026-12-14 00:00": {
    "fingerprint": "b71969bdbf4e397c35d4",
    "link": "https://www.facebook.com/story.php?story_fbid=1740004254184933&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 00:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1740612630790762": {
    "fingerprint": "2d79f4c71c72055a25d9",
@@ -26038,13 +26072,13 @@
    "slot": "2026-12-11 00:30",
    "status": "used"
   },
-  "post:100045261260562_1743421083843250": {
+  "post:100045261260562_1743421083843250#2026-12-11 12:00": {
    "fingerprint": "aaa39d779c1deaa27dec",
    "link": "https://www.facebook.com/story.php?story_fbid=1743421083843250&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-11 12:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1744036900448335": {
    "fingerprint": "3ced3d1e470096513ae4",
@@ -26062,13 +26096,13 @@
    "slot": "2026-12-12 17:31",
    "status": "used"
   },
-  "post:100045261260562_1745981473587211": {
+  "post:100045261260562_1745981473587211#2026-12-13 14:10": {
    "fingerprint": "9d88707e3cdce599c596",
    "link": "https://www.facebook.com/story.php?story_fbid=1745981473587211&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 14:10",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",

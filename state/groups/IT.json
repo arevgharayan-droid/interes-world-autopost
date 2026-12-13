@@ -33054,15 +33054,35 @@
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-14 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-14 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-14 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-14 21:00": {
    "langs": {},
@@ -33717,13 +33737,13 @@
    "slot": "2026-12-08 21:00",
    "status": "used"
   },
-  "post:100045261260562_1739418950910130": {
+  "post:100045261260562_1739418950910130#2026-12-08 12:00": {
    "fingerprint": "31b687dab685280175a2",
    "link": "https://www.facebook.com/story.php?story_fbid=1739418950910130&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 12:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1739807794204579": {
    "fingerprint": "d03b60e44a28e0913d58",
@@ -33765,13 +33785,13 @@
    "slot": "2026-12-09 14:30",
    "status": "used"
   },
-  "post:100045261260562_1741475870704438": {
+  "post:100045261260562_1741475870704438#2026-12-09 17:00": {
    "fingerprint": "2dbd9b54b75244db4521",
    "link": "https://www.facebook.com/story.php?story_fbid=1741475870704438&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-09 17:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1742022437316448": {
    "fingerprint": "c7a8050a90e79c281b19",
@@ -33821,13 +33841,13 @@
    "slot": "2026-12-12 17:31",
    "status": "used"
   },
-  "post:100045261260562_1745911663594192": {
+  "post:100045261260562_1745911663594192#2026-12-13 14:10": {
    "fingerprint": "b4939409f6d64400daa8",
    "link": "https://www.facebook.com/story.php?story_fbid=1745911663594192&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 14:10",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",

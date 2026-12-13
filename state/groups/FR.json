@@ -46714,7 +46714,9 @@
       },
       "108179625709617": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1091526457386175": {
        "attempts": 1,
@@ -46802,7 +46804,9 @@
       },
       "1180769448457946": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1183000514902787": {
        "attempts": 1,
@@ -46890,7 +46894,9 @@
       },
       "1236104599583009": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1261706237023863": {
        "attempts": 1,
@@ -46906,7 +46912,9 @@
       },
       "1263459716855777": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1274568742402473": {
        "attempts": 1,
@@ -46970,7 +46978,9 @@
       },
       "1334176279776969": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1343822765471049": {
        "attempts": 1,
@@ -46986,7 +46996,9 @@
       },
       "1373965575792725": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Mi marido no sabía que nuestro timbre Ring también grababa sonido, y lo que le dijo a mi hijo me hizo llorar",
@@ -47294,15 +47306,35 @@
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-14 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-14 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-14 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-14 21:00": {
    "langs": {},
@@ -48011,13 +48043,13 @@
    "slot": "2026-12-08 23:30",
    "status": "used"
   },
-  "post:100045261260562_1740230204162338": {
+  "post:100045261260562_1740230204162338#2026-12-14 00:00": {
    "fingerprint": "8acc48897452642ab7c5",
    "link": "https://www.facebook.com/story.php?story_fbid=1740230204162338&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 00:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1743683053817053": {
    "fingerprint": "4d3359861cef977cd1cc",

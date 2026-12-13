@@ -19443,15 +19443,35 @@
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-14 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-14 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-14 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-14 21:00": {
    "langs": {},
@@ -20093,13 +20113,13 @@
    "slot": "2026-12-08 12:00",
    "status": "used"
   },
-  "post:100045261260562_1741382110713814": {
+  "post:100045261260562_1741382110713814#2026-12-14 00:00": {
    "fingerprint": "486881d7b3040bf68acd",
    "link": "https://www.facebook.com/story.php?story_fbid=1741382110713814&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 00:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1743075633877795": {
    "fingerprint": "f8355502c7d0e5b994c7",

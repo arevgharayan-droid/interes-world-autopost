@@ -19354,7 +19354,9 @@
       },
       "1216797458177204": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 14.12 03:11",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1220745651126185": {
        "attempts": 1,
@@ -19556,15 +19558,35 @@
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "status": "no_source"
   },
+  "2026-12-14 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-14 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-14 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-14T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-14 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-14T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-14 21:00": {
    "langs": {},
@@ -20215,13 +20237,13 @@
    "slot": "2026-12-10 00:00",
    "status": "used"
   },
-  "post:100045261260562_1741354014049957": {
+  "post:100045261260562_1741354014049957#2026-12-14 00:00": {
    "fingerprint": "9b5091e1e2bf3af33c85",
    "link": "https://www.facebook.com/story.php?story_fbid=1741354014049957&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 00:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100045261260562_1741520524033306": {
    "fingerprint": "5ee3c71a03a1270c3dde",
