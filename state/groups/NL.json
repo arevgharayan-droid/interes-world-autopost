@@ -7,6 +7,7 @@
   "03515f7dddf24b61df41": "2026-11-30T17:33:05+00:00",
   "04be18cd7977d963caa7": "2026-12-12T14:36:50+00:00",
   "06eef58abdaeadf34b0b": "2026-12-08T22:50:09+00:00",
+  "074470273d0cd4d46953": "2026-12-13T23:15:49+00:00",
   "07dc569bd62e8b544be2": "2026-12-06T22:59:47+00:00",
   "08f90ad9da881fa5cdbf": "2026-12-10T18:50:44+00:00",
   "0c1f11fa1cc9321bcf4d": "2026-12-02T13:46:05+00:00",
@@ -117,6 +118,8 @@
   "844ba021adf26b7f04ba": "2026-12-03T00:17:05+00:00",
   "8484ad081f3763b3e51e": "2026-12-06T23:23:20+00:00",
   "84f4c06e43e665df270c": "2026-12-07T15:39:44+00:00",
+  "85733ba050e8ec60a1b6": "2026-12-13T23:15:49+00:00",
+  "85f7f12b81cc8813df12": "2026-12-13T23:15:49+00:00",
   "8a17ec50d13ebbea81c5": "2026-12-05T23:13:09+00:00",
   "8ad4edc1b52392eb44e8": "2026-12-07T12:47:02+00:00",
   "8e1a632606399aa39a06": "2026-11-29T23:49:27+00:00",
@@ -25038,7 +25041,81 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eine Woche nachdem ich meine Zwillinge verloren hatte, fand ich zwei Neugeborene vor meiner Tür – 18 Jahre später sagten sie: „Mama, du musst etwas über unsere Geburt wissen",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een week nadat ik mijn eigen tweeling verloor, lagen er twee pasgeboren baby's op mijn veranda. Achttien jaar later zeiden ze: \"Mam, je moet iets weten over onze geboorte.",
+     "warnings": [
+      "длина статьи 1000 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2725,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Encontrei dois recém-nascidos na minha porta uma semana depois de perder meus gêmeos — 18 anos depois, eles me disseram: \"Mãe, precisamos te contar algo sobre o nosso nascimento",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932619939_1745981413587217_6214170102725108901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=53PfeoMyeK8Q7kNvwGo5EVm&_nc_oc=AdpLdQLH-vrwKgUYogXpWjtgC4VU12Olc2ZostbjOm9IoKIQOlsEv-W3EVtkR2HjONo&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=4BTiRgPlw8iEt5fPKbcvpA&_nc_tpa=Q5bMBQJo5OwboVvUUc2jBE2r_sgU89RriUlgvOmehSO8ZT30qL-v2IzLI4bbXFs4ARS5nYy1-jDBK1hXvQ&oh=00_AQXhyMN6w-L5K2mS7_hVnqOQ309GYzjF6hxXY-j9lbCy9Q&oe=6B251401",
