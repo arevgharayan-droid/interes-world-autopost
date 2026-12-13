@@ -30,6 +30,7 @@
   "21a0e68a125186072c40": "2026-12-03T20:01:32+00:00",
   "21faab1f2fb40ad63e3f": "2026-12-05T23:13:09+00:00",
   "23618b42fcbc399dc8ac": "2026-12-06T23:17:02+00:00",
+  "244f5b12f2566b7cd64c": "2026-12-13T23:21:49+00:00",
   "24bbaad3e38f6c55541a": "2026-12-12T14:36:50+00:00",
   "261d0f3d13113f0d8298": "2026-12-03T21:06:45+00:00",
   "270c3481cad4dbd885a1": "2026-12-08T22:50:09+00:00",
@@ -139,6 +140,7 @@
   "99b8b86c012d2d3f62dd": "2026-11-29T23:49:27+00:00",
   "9a62137867f984adfb61": "2026-12-02T13:46:05+00:00",
   "9fd10ec2cbaf93e42e65": "2026-12-10T10:56:28+00:00",
+  "9fe7756cf9a48d79f871": "2026-12-13T23:21:49+00:00",
   "9ffd03fe0eb02240e9ef": "2026-11-30T23:44:55+00:00",
   "a3a0b1f9a48c4814e30f": "2026-12-03T20:01:32+00:00",
   "a7fe046514f63dfddca1": "2026-12-08T23:18:56+00:00",
@@ -175,6 +177,7 @@
   "da309d02a1873471aa4f": "2026-12-09T23:42:12+00:00",
   "daa7e72fe2b5d688fbd8": "2026-12-13T23:20:11+00:00",
   "db0a01a7446bdfc26551": "2026-12-10T10:56:28+00:00",
+  "dc451a03605a62d8e019": "2026-12-13T23:21:49+00:00",
   "e0470a1b5fe465332d57": "2026-12-06T23:05:20+00:00",
   "e04c55abdd3c0a8f0b6a": "2026-12-13T10:11:43+00:00",
   "e1d5d6ea22cb823b4768": "2026-12-13T20:36:48+00:00",
@@ -25718,7 +25721,94 @@
    }
   },
   "2026-12-15 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich dachte, mein Mann hätte mich nur wegen meines Geldes geheiratet – doch als ich 80 Kilo abgenommen hatte, legte er mir Scheidungspapiere vor",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2769,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik dacht dat mijn man alleen om mijn geld met me trouwde, maar toen ik 80 kilo was afgevallen, legde hij scheidingspapieren op tafel",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2768,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Achei que meu marido só se casou comigo pelo meu dinheiro, mas quando perdi peso e ele me entregou os papéis do divórcio, a verdade me deixou sem chão",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1877,
+     "wp_media_id": 1876,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-0000-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/928224527_1742083850643640_561139163694242196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5q0_wCxfvdQQ7kNvwHZI1V1&_nc_oc=AdrBegCl-xMm3VwpSZOSqOA1TGIvyYLmz08GpTd8YSKAtTOYrbrYHz5n3EUR23MmoP0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mXv4uB5iPOxk_Wwlz2hQ6g&_nc_tpa=Q5bMBQJxS7aW9b3RrhNwD_JQmW3P-RfHTx-2n8w1ufz25CyRKj2P2z0gnPirFmNBXGfYwIrcwR2mCIBeEQ&oh=00_AQXdTCweH6vQuS8xPK_Lc7OUJ9JT3pfP0lbkUA8nCXCEZg&oe=6B24E1E6",
@@ -25730,7 +25820,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-0000-nl.jpg"
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26903,7 +26993,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742534760598549": {
    "fingerprint": "bdc2b240ea3aaaa79e77",
