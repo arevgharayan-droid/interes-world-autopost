@@ -1368,6 +1368,7 @@
   "1167814833089350_122134378533421806": "2026-12-11T08:38:38+00:00",
   "1167814833089350_122134601013421806": "2026-12-12T14:42:44+00:00",
   "1167814833089350_122134728699421806": "2026-12-13T10:16:32+00:00",
+  "1167814833089350_122134793829421806": "2026-12-13T18:37:11+00:00",
   "1169531609587518_122129403237422845": "2026-11-29T20:22:50+00:00",
   "1169531609587518_122129446431422845": "2026-11-30T08:49:03+00:00",
   "1169531609587518_122129447733422845": "2026-11-30T10:46:17+00:00",
@@ -3643,6 +3644,7 @@
   "122134757115420861": "2026-12-01T17:56:08+00:00",
   "122134777779479426": "2026-12-02T13:35:56+00:00",
   "122134781895479426": "2026-12-02T13:56:02+00:00",
+  "122134793805421806": "2026-12-13T18:37:11+00:00",
   "122134796475414326": "2026-12-06T14:43:38+00:00",
   "122134811919414326": "2026-12-06T16:46:58+00:00",
   "122134814535419127": "2026-12-06T23:56:41+00:00",
@@ -46546,6 +46548,10 @@
      "gen_error": null,
      "generated": true,
      "pages": {
+      "108179625709617": {
+       "attempts": 0,
+       "status": "new"
+      },
       "1140011449205671": {
        "attempts": 1,
        "error": null,
@@ -46554,6 +46560,16 @@
        "photo_id": "122130054339414883",
        "post_id": "1140011449205671_122130054363414883",
        "publish_ts": 1797187005,
+       "status": "published"
+      },
+      "1167814833089350": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-13T22:37:08+04:00",
+       "mode": "immediate",
+       "photo_id": "122134793805421806",
+       "post_id": "1167814833089350_122134793829421806",
+       "publish_ts": 1797187028,
        "status": "published"
       },
       "1169531609587518": {
@@ -46601,12 +46617,17 @@
       "1334176279776969": {
        "attempts": 0,
        "status": "new"
+      },
+      "1373965575792725": {
+       "attempts": 0,
+       "status": "new"
       }
      },
      "title": "Mi esposo médico quiso hacerme la ecografía para descubrir juntos el sexo de nuestro bebé, pero de pronto me miró y dijo: «Olvida el sexo, hay algo más de lo que tenemos que hablar",
      "warnings": [],
      "wp_error": null,
      "wp_id": 1823,
+     "wp_live": true,
      "wp_media_id": 1822,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-2232-fr.jpg",
      "wp_site": {
@@ -46657,6 +46678,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2688,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "IT": {
@@ -46719,7 +46741,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261213-2232-fr.jpg"
    },
    "source_key": "post:100045261260562_1744424680409557",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
