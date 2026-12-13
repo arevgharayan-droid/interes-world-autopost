@@ -25,6 +25,7 @@
   "433031867ac35522eb75": "2026-12-09T23:41:59+00:00",
   "4390c419f240501c4bc9": "2026-12-05T11:36:24+00:00",
   "45d0bcb637fb381be04a": "2026-12-03T20:29:51+00:00",
+  "47a191bb5ef7287142fd": "2026-12-13T23:19:07+00:00",
   "513f46b239d690288ca1": "2026-12-06T16:38:38+00:00",
   "51407521b233ac33eba5": "2026-12-07T13:06:16+00:00",
   "559675d48c80ceea11a7": "2026-12-03T00:03:50+00:00",
@@ -19862,7 +19863,72 @@
   },
   "2026-12-14 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Waited Two Hours at My Wedding Before Mom Whispered \"The Groom Isn't Coming\" — Then the Man I Once Loved Walked In With an Envelope",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2753,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932529815_1744895290362496_8085533029459621592_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-V4qYUzifQ8Q7kNvwGb8JcJ&_nc_oc=Adplo0ZEPG1D4EgtoSd0QlSO-bMX_Gl0660wPRf8GFtfZ5C40IPZXa_WdaXyph2cpnc&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=IBNprWYIdtN1o6Ph7vj4EA&_nc_tpa=Q5bMBQIX5-NtNZS0emb3FAuT73BiCS61ejlJEVRd7Q2j_rUsrKJ9_v5kwewboZiIjRgJC6DqrAMNWery8Q&oh=00_AQWyowxdLCDw85G7VSvEf_yyVEwO5A17Jcc5Nv4HDHkVmg&oe=6B2505C7",
@@ -19874,7 +19940,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1930-en.jpg"
    },
    "source_key": "post:100045261260562_1744895320362493",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20578,7 +20644,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746015286917163": {
    "fingerprint": "046bce25559f97715bc0",
