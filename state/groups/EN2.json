@@ -20397,7 +20397,23 @@
   "2026-12-15 00:00": {
    "langs": {},
    "slot_iso": "2026-12-15T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939740680_1742591383926220_704868138065219092_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KbvoihV2m_EQ7kNvwECxxwV&_nc_oc=Adp8bRzwNdc38pY0_RqLUVYJlVuD6QFWJW5ni6edpJQ6Gia_Ee46gJ7UnzzOV0rbVFI&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YIa5_qF0XjpN97GYsHj-jw&_nc_tpa=Q5bMBQIqFWPMHs6P49Fqw8cadkMYs75rhUrYknOWrKIDWSNwy7j-VYFoBGcnOfIPYxKYfuJbJc18rEBo_w&oh=00_AQVBZyc2yq8mwN-VAB6EdtLT3nK8ezSICfx6WpP71Xvj_w&oe=6B2513CA",
+    "link": "https://www.facebook.com/story.php?story_fbid=1742593217259370&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"The principal urgently summoned me to school, claiming my 8-year-old son was conducting an \"\"unauthorized operation\"\" from his backpack. I entered the office prepared to punish him, but what the principal revealed left me completely unprepared.\n\n\"\"Mrs. Parker, we have a situation involving Noah.\"\"\n\nI almost dropped my coffee.\n\n\"\"Is he hurt?\"\"\n\n\"\"No, but we need you to come in.\"\"\n\n\"\"What happened?\"\"\n\n\"\"Your son has been running an unauthorized operation at school.\"\"\n\nI blinked in disbelief.\n\n\"\"An operation? He's eight! He still asks me to cut the crusts off his sandwiches!\"\"\n\n\"\"I'd prefer to explain in person.\"\"\n\nI collected my keys.\n\nNoah was a well-behaved child, though his ideas occasionally went too far.\n\nThe previous month, he'd attempted to charge his grandfather five dollars for using our bathroom.\n\nNaturally, I had questions.\n\nWhen I reached the school, Noah was seated outside Principal Harris's office.\n\n\"\"Mom! Before you get mad—\"\"\n\n\"\"Oh, that's a wonderful way to start.\"\"\n\n\"\"It wasn't my fault!\"\"\n\n\"\"Neither was the bathroom business, apparently.\"\"\n\nHe averted his gaze.\n\nPrincipal Harris welcomed us into her office.\n\n\"\"Mrs. Parker, we've noticed some unusual activity during recess.\"\"\n\nI faced Noah.\n\n\"\"Please tell me you haven't started another business.\"\"\n\n\"\"It's not a business!\"\"\n\n\"\"Wonderful. We're making progress.\"\"\n\nThe principal clasped her hands.\n\n\"\"Several children have been meeting with Noah behind the playground.\"\"\n\n\"\"Doing what?\"\"\n\n\"\"That's what concerns us. When a teacher approached them, they immediately scattered.\"\"\n\nI looked directly at my son.\n\n\"\"Noah, are you organizing a secret club?\"\"\n\n\"\"No!\"\"\n\n\"\"Are you selling something?\"\"\n\n\"\"No, Mom!\"\"\n\n\"\"Then why does everyone keep running away?\"\"\n\nHe muttered something under his breath.\n\n\"\"What was that?\"\"\n\n\"\"They weren't supposed to get caught.\"\"\n\nI buried my face in my hands.\n\n\"\"Sweetheart, that's not helping your case.\"\"\n\nPrincipal Harris went on.\n\n\"\"Today, we decided to check his backpack.\"\"\"",
+    "wp_media_id": 2775,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-0000-en2.jpg"
+   },
+   "source_key": "post:100045261260562_1742593217259370",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-10-29T16:38:32+00:00",
@@ -20419,6 +20435,7 @@
   },
   "link:061e065202b05e1b080b": {},
   "link:07459bd7674bb9f73573": {},
+  "link:087f5c33c97db5556fbe": {},
   "link:0c6e44af471470315907": {
    "link": "https://www.facebook.com/share/p/1Hb3e5zKnV/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122118934838345126&id=61560353781750"
@@ -21080,6 +21097,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-09 17:00",
    "status": "used"
+  },
+  "post:100045261260562_1742593217259370": {
+   "fingerprint": "7a74e8139febd0dd1a7c",
+   "link": "https://www.facebook.com/story.php?story_fbid=1742593217259370&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-15 00:00",
+   "status": "reserved"
   },
   "post:100045261260562_1743776007141091": {
    "fingerprint": "0c95688f30e0a48079dc",

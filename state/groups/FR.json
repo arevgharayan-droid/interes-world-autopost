@@ -113,6 +113,7 @@
   "756a0f6679eb9adfe24d": "2026-12-03T20:59:11+00:00",
   "77df11589cb5ec69763c": "2026-12-03T00:30:23+00:00",
   "787788d1927fb5555867": "2026-11-30T19:28:59+00:00",
+  "78bf68b96be3aa8642ec": "2026-12-13T23:26:33+00:00",
   "79ca2825ec85c29fd580": "2026-11-30T00:39:39+00:00",
   "79ffebe850e6ae169951": "2026-12-12T14:37:13+00:00",
   "7a0d15e191369c7bb03c": "2026-12-03T20:59:11+00:00",
@@ -136,6 +137,7 @@
   "8be9cea934785896498f": "2026-12-05T17:48:25+00:00",
   "8c4b6a1bed1dfa600530": "2026-12-03T00:04:56+00:00",
   "8e28b6b0f8ba41344d75": "2026-12-03T00:04:56+00:00",
+  "8feca694ea43de8fcf97": "2026-12-13T23:26:33+00:00",
   "9071b79d3980b033a2ba": "2026-12-06T23:24:41+00:00",
   "90ed21570fc5a6bd0701": "2026-11-30T19:28:59+00:00",
   "90f1e9d4ff12620de960": "2026-12-06T23:14:42+00:00",
@@ -176,6 +178,7 @@
   "aefa554ee4592e7ccbc0": "2026-12-08T23:26:25+00:00",
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
+  "b193e297365f525b6662": "2026-12-13T23:26:33+00:00",
   "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
   "b3bd6bf0230ea38ff33f": "2026-12-07T12:57:06+00:00",
   "b44c83a3ad2c8aa1e365": "2026-12-03T20:30:10+00:00",
@@ -186,6 +189,7 @@
   "b8baf172e8febf1df7db": "2026-12-07T13:47:10+00:00",
   "b8d7d56314c7f89ee19b": "2026-12-10T10:56:32+00:00",
   "ba6fa35bde1b8e45c689": "2026-12-06T14:35:35+00:00",
+  "baec64732c3bdf9aa7f3": "2026-12-13T23:26:33+00:00",
   "bc72e0d70e14d1abbab2": "2026-12-03T20:01:41+00:00",
   "c0006e36c8e2a0adc284": "2026-12-03T20:59:11+00:00",
   "c43889c65fd71113808c": "2026-12-06T23:31:29+00:00",
@@ -48096,7 +48100,124 @@
   },
   "2026-12-14 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أنقذت رجلاً عالقاً في عاصفة ثلجية، فأغلق والدها الباب في وجهها وقضت الليل في سيارتها بدرجة -24 مئوية",
+     "warnings": [
+      "длина текста FB 886 слов (исходник 1045, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1881,
+     "wp_media_id": 1878,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Salvó a un desconocido en plena tormenta y su padre la dejó dormir en el coche a 24 grados bajo cero, hasta que llegó un equipo de televisión",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1879,
+     "wp_media_id": 1878,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a sauvé un inconnu dans la tempête, puis a dormi dans sa voiture à -24 °C : la visite d'une équipe de télévision a tout fait basculer",
+     "warnings": [
+      "длина текста FB 1256 слов (исходник 1045, цель ±10%)",
+      "длина статьи 1175 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2776,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am dormit în mașină la -24 °C după ce tata a pus lanțul pe ușă, iar dimineața o echipă de televiziune era pe peluza noastră",
+     "warnings": [
+      "длина статьи 956 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1880,
+     "wp_media_id": 1878,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/933398506_1745097463675612_1144344931017180142_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ISq9Xn_DE1MQ7kNvwExrmC5&_nc_oc=Adoo9Vvp8Wd2h-H6TtSZFwt3_PIv9QRkBIjXBj-pSmtndZIcuTv04g8E6JFPCjSZJU0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Pmqwiy2MwV4C2H-7pT3RwQ&_nc_tpa=Q5bMBQKy9Ay9Y-oOw1pu_VwhLTbGHFsjTmXXrsEz7ocDS_yxhSW7XMz1r81_Bh0tDZ_bzfolBY5DR0SqbQ&oh=00_AQXYb-RjzB0Ixxg5vY-AVUQ2cWCwC7gcBsDtv4_C0G6WiQ&oe=6B2501A9",
@@ -48108,7 +48229,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1930-fr.jpg"
    },
    "source_key": "post:100045261260562_1745097887008903",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48871,7 +48992,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746015286917163": {
    "fingerprint": "046bce25559f97715bc0",
