@@ -25056,7 +25056,10 @@
      "generated": true,
      "pages": {},
      "title": "Eine Woche nachdem ich meine Zwillinge verloren hatte, fand ich zwei Neugeborene vor meiner Tür – 18 Jahre später sagten sie: „Mama, du musst etwas über unsere Geburt wissen",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2726,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -25097,7 +25100,18 @@
      "generated": true,
      "pages": {},
      "title": "Encontrei dois recém-nascidos na minha porta uma semana depois de perder meus gêmeos — 18 anos depois, eles me disseram: \"Mãe, precisamos te contar algo sobre o nosso nascimento",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1850,
+     "wp_media_id": 1849,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -25116,6 +25130,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932619939_1745981413587217_6214170102725108901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=53PfeoMyeK8Q7kNvwGo5EVm&_nc_oc=AdpLdQLH-vrwKgUYogXpWjtgC4VU12Olc2ZostbjOm9IoKIQOlsEv-W3EVtkR2HjONo&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=4BTiRgPlw8iEt5fPKbcvpA&_nc_tpa=Q5bMBQJo5OwboVvUUc2jBE2r_sgU89RriUlgvOmehSO8ZT30qL-v2IzLI4bbXFs4ARS5nYy1-jDBK1hXvQ&oh=00_AQXhyMN6w-L5K2mS7_hVnqOQ309GYzjF6hxXY-j9lbCy9Q&oe=6B251401",
@@ -25127,7 +25142,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-nl.jpg"
    },
    "source_key": "post:100045261260562_1745981473587211",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26364,7 +26379,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745981473587211#2026-12-13 14:10": {
    "fingerprint": "9d88707e3cdce599c596",
