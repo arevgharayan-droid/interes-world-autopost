@@ -1350,6 +1350,7 @@
   "1152171097987054_122135403405401125": "2026-12-12T14:41:16+00:00",
   "1152171097987054_122135509353401125": "2026-12-13T10:13:41+00:00",
   "1152171097987054_122135565363401125": "2026-12-13T18:36:15+00:00",
+  "1152171097987054_122135584827401125": "2026-12-13T23:14:43+00:00",
   "1159996950522974_122123982381318395": "2026-11-30T08:45:25+00:00",
   "1159996950522974_122123983107318395": "2026-11-30T10:42:37+00:00",
   "1159996950522974_122123984247318395": "2026-11-30T13:13:36+00:00",
@@ -3259,6 +3260,7 @@
   "122135567901302250": "2026-12-07T13:47:43+00:00",
   "122135574759308548": "2026-11-30T19:34:39+00:00",
   "122135580117302250": "2026-12-07T15:42:11+00:00",
+  "122135584779401125": "2026-12-13T23:14:43+00:00",
   "122135589057302250": "2026-12-07T17:41:01+00:00",
   "122135593287308548": "2026-11-30T23:52:56+00:00",
   "122135594967308548": "2026-12-01T00:09:31+00:00",
@@ -33091,7 +33093,38 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1012250151981057": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1093003583899107": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1099258949937246": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1152171097987054": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-14T03:14:40+04:00",
+       "mode": "schedule",
+       "photo_id": "122135584779401125",
+       "post_id": "1152171097987054_122135584827401125",
+       "publish_ts": 1797235620,
+       "status": "scheduled"
+      },
+      "1160223747182678": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1266426573217032": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Mi sono svegliata senza capelli la mattina delle nozze di mio figlio, con un biglietto della futura nuora: ma quando mi sono alzata per il brindisi, a essere umiliata non ero più io",
      "warnings": [],
      "wp_error": null,
@@ -33106,7 +33139,16 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1079800528556354": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1107966229066828": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "W dniu ślubu syna obudziłam się łysa, a przy łóżku leżała kartka od przyszłej synowej – nie wiedziała, że za kilka godzin jej plan runie",
      "warnings": [
       "длина текста FB 912 слов (исходник 1175, цель ±10%)",
@@ -33149,7 +33191,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1739418950910130",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
