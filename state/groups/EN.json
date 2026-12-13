@@ -7,6 +7,7 @@
   "118afb92a3b856cfaeb2": "2026-12-13T18:33:23+00:00",
   "11c4950bb0dd19535fc6": "2026-11-30T17:32:54+00:00",
   "17f1f86f2580760a2a5c": "2026-12-07T15:39:00+00:00",
+  "1a3594a48a83439207d9": "2026-12-13T23:21:15+00:00",
   "1b6aa828f3834bc88ed4": "2026-12-06T23:03:13+00:00",
   "1d1fd74d13c32d6f6573": "2026-12-03T20:39:59+00:00",
   "20573360ddbb27fd02c4": "2026-12-10T18:53:44+00:00",
@@ -19998,7 +19999,72 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Brother Drained My Bank Account and Threw Me Out While My Parents Laughed, But They Never Knew Whose Money It Really Was",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2765,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939722213_1743518943833464_4843927704150178390_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0peUSSkGiE4Q7kNvwF-dow5&_nc_oc=Adqyte4X3fguv5MSxIoi6FiX5pXKJgpV4dUWqagLIaQ_PSHh8vfhZx4wT9DUL4QmDSY&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=QhecobBScxFBuQk8xzN32Q&_nc_tpa=Q5bMBQJ_S7qg8w1Jh26Zn2d7bgkkHWXectwsRQIgL463dIDOs8lR7X5sllew7IrS9OHr2UZ6Q-KOlpG5rg&oh=00_AQXR5JxE_fFfI-ru9sxnAGRTRSERA3d6urEYOf3kwzD_Cw&oe=6B24E7B2",
@@ -20010,7 +20076,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1743519057166786",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20686,7 +20752,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1743651357153556": {
    "fingerprint": "1bf5291b0e3a51999aaf",
