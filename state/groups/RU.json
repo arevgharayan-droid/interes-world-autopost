@@ -49,6 +49,7 @@
   "6357b641c264e6595c55": "2026-12-12T14:36:55+00:00",
   "65fcd54f5ffcb6363afd": "2026-12-07T12:46:54+00:00",
   "66ad587f875b0100156a": "2026-12-13T18:33:26+00:00",
+  "6a9e465acf86e7e019f1": "2026-12-13T23:13:57+00:00",
   "72d67f1cc607780323cf": "2026-12-03T20:40:38+00:00",
   "73890dffcbd1a1d34cbd": "2026-12-10T10:03:58+00:00",
   "73a86afc82973dc66989": "2026-12-06T23:04:15+00:00",
@@ -119,6 +120,7 @@
   "f6544e7718c07bc6e1d2": "2026-12-11T01:28:54+00:00",
   "fa92b93aa379472a4605": "2026-11-30T00:07:00+00:00",
   "fb32f06db2ef23695b9f": "2026-12-03T20:01:41+00:00",
+  "fb4f290895415d885ada": "2026-12-13T23:13:57+00:00",
   "fbb0a8c872a207664c1c": "2026-12-07T15:40:02+00:00",
   "fbf35e45f717f66de3f1": "2026-11-30T00:07:00+00:00",
   "ff9d389259d36f9d2461": "2026-12-02T13:19:38+00:00"
@@ -31056,7 +31058,84 @@
    "status": "missed"
   },
   "2026-12-14 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Мой сын умер через два дня после рождения, но спустя 18 лет я отдала почку подростку, который выглядел точно так, как я всегда представляла его",
+     "warnings": [
+      "длина текста FB 334 слов (исходник 419, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1837,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "18 Yıl Önce Oğlumu Kaybettiğimi Sanıyordum, Sonra Böbreğimi Bağışladığım Genç Çocuğun Yüzü Hayalimdeki Oğluma Benziyordu",
+     "warnings": [
+      "длина текста FB 277 слов (исходник 419, цель ±10%)",
+      "длина статьи 578 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1838,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932592973_1738970987621593_7815333831362337242_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_hfoNBPH3twQ7kNvwGe-QuI&_nc_oc=AdocfODY9tJhBMz_Kp1vjA8iNF1ns8tUuh7JVLp26BRmKEdel0H7Jknlj4qzhyTSON0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=y_FNBxdMU3x_-pZtbLIOtw&_nc_tpa=Q5bMBQKsQnh8DXOPncjvoRDFCIdLku8TycaiXYVNJAdcKC8FegyZ4v4bzWLTRANhUOyIW8wh-f9k6ra96w&oh=00_AQVMaDqhaKqjKbpnv9lfowVdYdnLrW8CkNkzLDhoCjy21Q&oe=6B24E9A4",
@@ -31068,7 +31147,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1738971054288253",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31888,7 +31967,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1738971054288253#2026-12-08 21:00": {
    "fingerprint": "49bc9020880f1842d088",
