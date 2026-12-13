@@ -47577,7 +47577,18 @@
      "title": "تنكّرتُ في هيئة مشترٍ ثري بعدما اكتشفتُ أن عائلتي تبيع منزل جدتي من وراء ظهري، وجهّزتُ لهم مفاجأة لن ينسوها أبدًا",
      "warnings": [
       "длина текста FB 370 слов (исходник 486, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 1862,
+     "wp_media_id": 1859,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -47644,12 +47655,17 @@
      "pages": {},
      "title": "Familia mea voia să vândă casa lăsată mie de bunica, fără să știu. M-am deghizat în cumpărătoare bogată și le-am pregătit o surpriză de neuitat",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1861,
+     "wp_media_id": 1859,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1430-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RU": {
      "pages": {},
@@ -47664,6 +47680,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/934328574_1747103306808361_8767597015508456888_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ruwo7nCcz6QQ7kNvwFZgNlN&_nc_oc=AdqXt0jdi6XbXmMtSgTJuPN54B7lzwEcuEvdIyqZzKrSbPM9Agkyb7wcc8RYbGGZ31c&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9yiMHg5V1pj0KZriNl1PBA&_nc_tpa=Q5bMBQJy9BFkdZjRdccGlCpYVsj4rGX7pHdX8ktVOMZgSRvWYzXs-vROuh1tITg0hDN7t2h2adYjqcpP2w&oh=00_AQU308bGqYmh7ykkjX3V0PXFdrxzTobnEc4vNJkPbOXNQA&oe=6B251612",
@@ -47675,7 +47692,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-fr.jpg"
    },
    "source_key": "post:100045261260562_1747103350141690",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48468,7 +48485,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
