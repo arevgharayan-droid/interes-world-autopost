@@ -7,6 +7,7 @@
   "01912b690a0e8ddf7dc4": "2026-12-03T21:16:15+00:00",
   "01b037e9b4bcdeaaa5d1": "2026-12-11T01:29:01+00:00",
   "01b66b5eb0d625a00b9f": "2026-12-03T21:43:38+00:00",
+  "02060db47f560ff18308": "2026-12-13T10:11:59+00:00",
   "029790a26ae4f740d430": "2026-12-07T12:46:56+00:00",
   "059e56ea3c57981471d2": "2026-11-29T23:49:50+00:00",
   "05a93d756771579fdcba": "2026-12-06T23:14:42+00:00",
@@ -168,6 +169,7 @@
   "ae6716b3ad794b5bd769": "2026-12-10T18:55:42+00:00",
   "aefa554ee4592e7ccbc0": "2026-12-08T23:26:25+00:00",
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
+  "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
   "b3bd6bf0230ea38ff33f": "2026-12-07T12:57:06+00:00",
   "b44c83a3ad2c8aa1e365": "2026-12-03T20:30:10+00:00",
   "b45374b87b8a8e5240a6": "2026-12-06T14:35:35+00:00",
@@ -218,6 +220,7 @@
   "e1747b9e697681322650": "2026-12-05T14:09:05+00:00",
   "e208604bf8b78057b531": "2026-12-03T00:04:56+00:00",
   "e24404273c232c13b78f": "2026-12-08T23:08:43+00:00",
+  "e394c654024deac35986": "2026-12-13T10:11:59+00:00",
   "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
   "e567cd66f61757d19ef9": "2026-12-03T20:30:10+00:00",
   "e775ac694139793d7552": "2026-12-02T13:19:43+00:00",
@@ -236,6 +239,7 @@
   "f1dde317f9bc2872bb93": "2026-12-06T14:35:35+00:00",
   "f3bb02179a1bdf9ded98": "2026-12-05T13:48:12+00:00",
   "f3c6b57a2a6ad7ed99e7": "2026-12-09T23:42:10+00:00",
+  "f431dfb7a8a17a1dc4de": "2026-12-13T10:11:59+00:00",
   "f4c36302c13bf0ab489f": "2026-12-07T13:47:10+00:00",
   "f5db612ecc2c07e48268": "2026-12-11T01:29:01+00:00",
   "f6613f8e3803ad2a9c50": "2026-12-06T23:31:29+00:00",
@@ -47022,7 +47026,121 @@
   },
   "2026-12-13 14:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قضى عطلة نهاية الأسبوع مع عشيقته، وعندما اتصلت به أمه قالت: زوجتك أخذت ابنك وطلبت الطلاق، ثم اكتشف أن شركته تحت التحقيق",
+     "warnings": [
+      "длина текста FB 866 слов (исходник 1183, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1820,
+     "wp_media_id": 1817,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-1410-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pasé un fin de semana de lujo con mi amante, hasta que mi madre llamó: \"Tu esposa se llevó a tu hijo y pidió el divorcio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1818,
+     "wp_media_id": 1817,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-1410-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il croyait savourer un week-end en secret avec sa maîtresse, jusqu'à l'appel de sa mère : sa femme était partie avec leur fils, et son bureau de PDG était déjà sous enquête",
+     "warnings": [
+      "длина текста FB 1378 слов (исходник 1183, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2681,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi-am petrecut weekendul cu amanta, până când mama m-a sunat: „Soția ta a plecat cu fiul tău și a cerut divorțul!” Acasă, biroul meu de CEO era deja sub investigație",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1819,
+     "wp_media_id": 1817,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-1410-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T14:10:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933500639_1746015260250499_1658717676268067323_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Vsj2w2-1CPYQ7kNvwF1TvtV&_nc_oc=AdpvDdE2cSi932l5iyS3no8TqMiCZjd_srYUKBr9IC06264DHSvUgKJd5OcKk9ybPR8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=FZtSRuQDCnTg6S_n_6h5XA&_nc_tpa=Q5bMBQL3bqPul_V5OoqNq9PoIE1oHTh8yJWvERn5G3i42zSNnW5q6AkAxvs1Bdne-pHrUNu8Achvj--Rbw&oh=00_AQVqWdbDQyA3f96RjBxTis-9f98pSzYE7ypelfO3OJZeYA&oe=6B245635",
@@ -47034,7 +47152,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261213-1410-fr.jpg"
    },
    "source_key": "post:100045261260562_1746015286917163",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47783,7 +47901,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 14:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
