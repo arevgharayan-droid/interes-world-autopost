@@ -46552,6 +46552,18 @@
        "publish_ts": 1797186947,
        "status": "published"
       },
+      "1180769448457946": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1236104599583009": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1263459716855777": {
+       "attempts": 0,
+       "status": "new"
+      },
       "1285042228018768": {
        "attempts": 1,
        "error": null,
@@ -46561,6 +46573,17 @@
        "post_id": "1285042228018768_122132712087425687",
        "publish_ts": 1797186919,
        "status": "published"
+      },
+      "1331724433353003": {
+       "attempts": 1,
+       "last_attempt": "2026-12-13T22:36:18+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797186978,
+       "status": "sending"
+      },
+      "1334176279776969": {
+       "attempts": 0,
+       "status": "new"
       }
      },
      "title": "Mi esposo médico quiso hacerme la ecografía para descubrir juntos el sexo de nuestro bebé, pero de pronto me miró y dijo: «Olvida el sexo, hay algo más de lo que tenemos que hablar",
