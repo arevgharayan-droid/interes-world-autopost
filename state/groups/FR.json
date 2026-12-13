@@ -46750,6 +46750,13 @@
        "attempts": 0,
        "status": "new"
       },
+      "1189173560952218": {
+       "attempts": 1,
+       "last_attempt": "2026-12-14T00:44:56+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797194696,
+       "status": "sending"
+      },
       "1221370521061169": {
        "attempts": 1,
        "error": null,
