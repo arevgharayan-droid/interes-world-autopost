@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:14:35+04:00",
  "output_fps": {
+  "0985fc01c27cbfe61811": "2026-12-13T23:17:33+00:00",
   "0cb461f2639312dd9b6d": "2026-12-02T09:08:37+00:00",
   "118afb92a3b856cfaeb2": "2026-12-13T18:33:23+00:00",
   "11c4950bb0dd19535fc6": "2026-11-30T17:32:54+00:00",
@@ -19719,7 +19720,72 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Spent the Weekend With His Mistress Until His Mother Called at Midnight: Your Wife Took Your Son and Filed for Divorce",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2738,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/933500639_1746015260250499_1658717676268067323_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Vsj2w2-1CPYQ7kNvwEijWBw&_nc_oc=AdosjRnpJB8hlnrdnj76SV4L2exj5cKpUA-6cC9Hwmu-RPVm37CeeG-vbXnH3zucF8c&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=aVngPOcmgmS0Njb4vxu8qA&_nc_tpa=Q5bMBQJzt7y67rXL7Yc8f0i27RXx78rDblPwfLCrwxUi77ZkgRBKdJQYNr2_tkq_53a2p-2EYnu5TO6BYw&oh=00_AQVuTt3l0dXk11matKWsXox6MPI8KW8jw9ZoKqVZ2AOf5g&oe=6B24FEF5",
@@ -19731,7 +19797,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1700-en.jpg"
    },
    "source_key": "post:100045261260562_1746015286917163",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20446,7 +20512,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1747203793464979": {
    "fingerprint": "2dcf9572c59e1984ffe3",
