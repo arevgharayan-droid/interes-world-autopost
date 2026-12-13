@@ -3,6 +3,7 @@
  "fb_block_until": "2026-11-14T14:14:35+04:00",
  "output_fps": {
   "0cb461f2639312dd9b6d": "2026-12-02T09:08:37+00:00",
+  "118afb92a3b856cfaeb2": "2026-12-13T18:33:23+00:00",
   "11c4950bb0dd19535fc6": "2026-11-30T17:32:54+00:00",
   "17f1f86f2580760a2a5c": "2026-12-07T15:39:00+00:00",
   "1b6aa828f3834bc88ed4": "2026-12-06T23:03:13+00:00",
@@ -19361,7 +19362,72 @@
   },
   "2026-12-13 22:32": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Stuck in an Elevator Minutes Before Our Wedding, My Groom Made a Confession That Ended Everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2689,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T22:32:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935030591_1743714997147192_2308659590464903273_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gRK_0jmFqusQ7kNvwF0R-7y&_nc_oc=AdptfVO39VGExnG9FcE2UyiDd7HW_rPD1MzHWvZ0pWmbsPuReyclVW2wFtSenNKI_NY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=8Z7f7_cRpTzlgWinn-F0JQ&_nc_tpa=Q5bMBQJFvWhMA2n1Hwq3a6GfmrORnw7TIUmv7tEC8Uzs0R11IQ7lGbgcpUZBEuf6IS08T5esjdzmMpCN9w&oh=00_AQUH7wu8jBBCMPxsQJa67_ZOdhDKpdIRCSZdFLwEYPPNtQ&oe=6B24BEB1",
@@ -19373,7 +19439,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261213-2232-en.jpg"
    },
    "source_key": "post:100045261260562_1743715050480520",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20056,7 +20122,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 22:32",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1744820557036636": {
    "fingerprint": "bc5606333aca6c69f40b",

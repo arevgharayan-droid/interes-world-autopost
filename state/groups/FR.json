@@ -70,6 +70,7 @@
   "498c91d04df318e271a0": "2026-12-02T13:19:43+00:00",
   "4a616d150326b553381f": "2026-12-07T12:57:06+00:00",
   "4b176edf0c65c6a1b813": "2026-12-05T13:19:42+00:00",
+  "4ce120b785b39c384796": "2026-12-13T18:33:22+00:00",
   "4d25afe0746827b0d405": "2026-12-01T00:03:45+00:00",
   "4d8d17aadaf7707f859e": "2026-12-02T13:19:43+00:00",
   "4e39393600b67581eac0": "2026-12-07T15:39:49+00:00",
@@ -156,6 +157,7 @@
   "a7972e5987bcdda16658": "2026-12-08T22:50:09+00:00",
   "a86e3899e1ed3c8707a3": "2026-12-05T11:37:52+00:00",
   "a912d5194f0b7c4c4777": "2026-11-30T00:39:39+00:00",
+  "a9854a6c7eb5200865da": "2026-12-13T18:33:22+00:00",
   "a9ba43eea3e98dd3fdc4": "2026-11-29T17:55:59+00:00",
   "a9d33d13a11a869dbc04": "2026-12-08T23:30:15+00:00",
   "aaaac351b377485f3951": "2026-12-03T21:43:38+00:00",
@@ -166,6 +168,7 @@
   "aefa554ee4592e7ccbc0": "2026-12-08T23:26:25+00:00",
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
+  "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
   "b3bd6bf0230ea38ff33f": "2026-12-07T12:57:06+00:00",
   "b44c83a3ad2c8aa1e365": "2026-12-03T20:30:10+00:00",
   "b45374b87b8a8e5240a6": "2026-12-06T14:35:35+00:00",
@@ -197,6 +200,7 @@
   "d64d1882afc191cbed00": "2026-12-06T23:03:55+00:00",
   "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
   "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
+  "dbbf8d434817d684cdb4": "2026-12-13T18:33:22+00:00",
   "dbc66c5f974127754dcd": "2026-12-05T16:13:27+00:00",
   "dbf4604f9b7245eaba7a": "2026-12-05T13:48:12+00:00",
   "dc10101e122d4edef5c4": "2026-12-03T21:16:15+00:00",
@@ -46491,7 +46495,89 @@
   },
   "2026-12-13 22:32": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تطوّع زوجي لإجراء فحص السونار لنعرف جنس طفلنا معًا، لكنه نظر إليّ بعد أن تأمل الشاشة وقال: \"انسي الجنس، هناك أمر آخر يجب أن نتحدث عنه!",
+     "warnings": []
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo médico quiso hacerme la ecografía para descubrir juntos el sexo de nuestro bebé, pero de pronto me miró y dijo: «Olvida el sexo, hay algo más de lo que tenemos que hablar",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari a voulu faire mon échographie pour découvrir le sexe de notre bébé, mais soudain il a dit : « Oublie le sexe, il y a autre chose dont nous devons parler !",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2688,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu m-a programat la ecografie ca să aflăm sexul bebelușului, dar după ce s-a uitat pe monitor mi-a spus: „Las-o baltă cu sexul. Avem altceva de discutat!",
+     "warnings": []
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-13T22:32:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932457827_1744424537076238_7157024894910343061_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=x1TGyXYcGwYQ7kNvwHKDa_s&_nc_oc=AdrCXVbPGeqWDuzl3MR1f84VJt0MpM8NGo_OAv8LCuxH5Q7ZBkzU3CSqQYhXg_ao02k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Hb-qr2fcimctc6UF6Kdezw&_nc_tpa=Q5bMBQIABssCR46QnO2QiQyog64IZGNhoIkqYI6gZyEUTX6oho0znQ9oQMp_zVjwePnA5yWm4uvdqA_xqA&oh=00_AQWaJZZG6geT53Abx1d9cktAb8Z6f4u-Hh2XSV5v2Vma5Q&oe=6B24B056",
