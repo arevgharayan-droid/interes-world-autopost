@@ -13,6 +13,7 @@
   "05a93d756771579fdcba": "2026-12-06T23:14:42+00:00",
   "0882b06b8d18ce1c8f2a": "2026-12-06T22:54:06+00:00",
   "08b1e048a46388189b92": "2026-12-01T00:03:45+00:00",
+  "0a011d332f516dcd7fe5": "2026-12-13T20:36:57+00:00",
   "0a31e0623f7cccb8f35b": "2026-12-03T20:30:10+00:00",
   "0a7fdbc98f4a7e2b6cd0": "2026-12-06T23:31:29+00:00",
   "0c05416af780e4c9055c": "2026-12-08T22:59:24+00:00",
@@ -121,6 +122,7 @@
   "82c329236f068df35df5": "2026-12-06T23:31:29+00:00",
   "83cea6ce8e2f4d197c38": "2026-12-07T15:39:49+00:00",
   "83ef6a327354bbf8a760": "2026-12-08T23:08:43+00:00",
+  "8430c414bcadec8666fd": "2026-12-13T20:36:57+00:00",
   "867da6bbf64bc0d581d2": "2026-12-08T23:26:25+00:00",
   "87be620603b9a7c24e89": "2026-12-06T23:24:41+00:00",
   "897cb435d89a338bf6f4": "2026-12-07T12:57:06+00:00",
@@ -162,6 +164,7 @@
   "ab65afaeb349f8afd505": "2026-12-06T23:24:41+00:00",
   "acaa92090d8e280bf4ca": "2026-12-03T19:25:10+00:00",
   "ae6716b3ad794b5bd769": "2026-12-10T18:55:42+00:00",
+  "aec4790dc8e6ebd353bf": "2026-12-13T20:36:57+00:00",
   "aefa554ee4592e7ccbc0": "2026-12-08T23:26:25+00:00",
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
@@ -183,6 +186,7 @@
   "c715da19e576f7a8c439": "2026-12-10T18:52:32+00:00",
   "c7e53660f5e956e045c4": "2026-12-02T09:08:51+00:00",
   "c9b8f24ba28266d05772": "2026-12-03T00:30:23+00:00",
+  "cb73e5c0ca917ea471b2": "2026-12-13T20:36:57+00:00",
   "cc2631f7231325413fe7": "2026-12-09T23:42:10+00:00",
   "ce0695a9360af29e4512": "2026-12-05T13:48:12+00:00",
   "ce12fbbaf04fb7f75391": "2026-12-03T19:25:10+00:00",
@@ -46567,7 +46571,121 @@
    }
   },
   "2026-12-14 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "ظن زوجي الجديد أن جرس الباب لا يسجّل الصوت، وحين سمعت ما قاله لابني ذو الاثني عشر عامًا انهمرت دموعي",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1835,
+     "wp_media_id": 1832,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido no sabía que nuestro timbre Ring también grababa sonido, y lo que le dijo a mi hijo me hizo llorar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1833,
+     "wp_media_id": 1832,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon nouveau mari ignorait que notre sonnette Ring enregistrait aussi le son, mais en entendant ce qu'il a dit à mon fils, je n'ai pas pu retenir mes larmes",
+     "warnings": [
+      "длина статьи 1030 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2703,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu nu știa că soneria Ring înregistrează și sunetul, iar când am auzit ce i-a spus fiului meu, nu mi-am mai putut opri lacrimile",
+     "warnings": [
+      "длина статьи 992 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1834,
+     "wp_media_id": 1832,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937399981_1740230137495678_3830453133563751635_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_CBaAdsE5h8Q7kNvwGaowpT&_nc_oc=AdpFGknw3hY9O9HYnu7dw_NjjFG-olbI3gnIQFqqay1pFBgXmPLuiKaEK1Gp2NsHtUY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SnGPNIg2hYQ_VFJKR649eA&_nc_tpa=Q5bMBQKz0sAfi8QBlNHYrYUwbw6W4ZWGPCHwB88_nbiHhGhMCFaV5oviSWEAXT16X0Fr1kS_3H71g6-9SA&oh=00_AQXMzE-_iHH4UdDObCnNkAgwAc_k-OLakwbnOl6Q9EXpRA&oe=6B24D20B",
@@ -46579,7 +46697,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-0000-fr.jpg"
    },
    "source_key": "post:100045261260562_1740230204162338",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47321,7 +47439,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1743683053817053": {
    "fingerprint": "4d3359861cef977cd1cc",
