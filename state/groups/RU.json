@@ -22,6 +22,7 @@
   "2a578ee6b2b68f3e1e70": "2026-12-07T12:49:45+00:00",
   "2b6c4c1c48add620bc8c": "2026-12-10T18:50:55+00:00",
   "2baed9498b8edde8dcc5": "2026-12-06T22:53:55+00:00",
+  "2c446924db1fc2762edf": "2026-12-13T23:16:06+00:00",
   "2c9ccbfd86e3d81d0124": "2026-12-03T00:16:04+00:00",
   "2e586f520011fc708e87": "2026-12-08T22:50:02+00:00",
   "2f0907f6213e3a532119": "2026-12-07T15:40:02+00:00",
@@ -93,6 +94,7 @@
   "bbb2cb12c671e8fefb34": "2026-12-06T23:18:53+00:00",
   "bbf67289a2e76abef885": "2026-12-05T12:09:29+00:00",
   "bd0b722c290af8eba8da": "2026-12-08T23:00:16+00:00",
+  "c045324f6ad0b3c6ec2c": "2026-12-13T23:16:06+00:00",
   "c10f08fdb2817e0d1dc5": "2026-12-03T21:01:10+00:00",
   "c5023d43fc888fbe6bfd": "2026-12-01T17:39:22+00:00",
   "c6af51fe563af38a4119": "2026-12-05T12:09:29+00:00",
@@ -31290,7 +31292,84 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через два часа после свадьбы бывший муж ворвался в мою палату с невестой в подвенечном платье — и положил на одеяло бумаги",
+     "warnings": [
+      "длина текста FB 829 слов (исходник 1070, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1851,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Düğününden iki saat sonra gelinliğiyle hastane odama girdi, ama yeni doğum yapmış eski karısına imzalatmak istediği kâğıt her şeyi değiştirdi",
+     "warnings": [
+      "длина текста FB 742 слов (исходник 1070, цель ±10%)",
+      "длина статьи 516 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1852,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932840862_1745816350270390_3151537799177825424_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kMVNxEY05qQQ7kNvwEibDkt&_nc_oc=AdoNQjEvU8kOcw9bUQGZbvB2y5x6d8iCQu_XcauSjahOz5EGGARYxr-Qtu75zHEVXYI&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VyZAAT07RLY6QBz-0U8ZJw&_nc_tpa=Q5bMBQK-92sa3zY-f1A5zMVrQHH0tzJ9H35c7azBq8n-6us4xVmTT7sEWZeGgoRSEoYy8g0uQLZF62zRKQ&oh=00_AQVMX4jfkqcwkEHOUYweBsmA2gsNf4qwWRffyalSiBZecg&oe=6B250CF2",
@@ -31302,7 +31381,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1700-ru.jpg"
    },
    "source_key": "post:100045261260562_1745844636934228",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32185,7 +32264,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746250430226982": {
    "fingerprint": "6c9e75ef9857d85a2cc9",
