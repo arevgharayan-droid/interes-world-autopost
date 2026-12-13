@@ -18,6 +18,7 @@
   "3b0566e4e526763e7059": "2026-12-02T23:36:35+00:00",
   "40af6def1e2dc99f4910": "2026-12-13T23:18:06+00:00",
   "453687b4ae476a1ccf83": "2026-12-06T23:13:39+00:00",
+  "48716f78e20c4e3beea0": "2026-12-13T23:20:32+00:00",
   "4e7256c42b1e98b4c758": "2026-12-03T20:01:11+00:00",
   "4f6821fb3fd986a7eb96": "2026-12-05T11:46:40+00:00",
   "57d00c88e5fd3ffd35b0": "2026-12-07T12:49:10+00:00",
@@ -20065,7 +20066,72 @@
   },
   "2026-12-14 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "An Hour Before My Wedding, I Overheard My Fiancé Say He Never Loved Me, and I Made a Choice He Never Saw Coming",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2762,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/936689705_1745107093674649_2283732467496669572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WQueivbS-mQQ7kNvwH9xQQP&_nc_oc=AdpC9uAkqz9PpDzQ3u5LMjUKjMYjB1u5gtNONM3Pae0i42F-Rzdz-Z2ONdKDIhW8mQ4&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=e5t3unz07zi3StzugaVUXA&_nc_tpa=Q5bMBQIrnKCR2DvawC4KbF0VBTAnq2yjiSgNEYvs2u1T3BaFLIqsbdKmVdkLPrzJskP3eu9mCZZFLRadhg&oh=00_AQVz_UX13838t2Y3XTmVDvhDtJmf_qFCB2qqNbZe2lXWmw&oe=6B24FF8C",
@@ -20077,7 +20143,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1930-en2.jpg"
    },
    "source_key": "post:100045261260562_1745107493674609",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20798,7 +20864,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746128513572507": {
    "fingerprint": "31370655e2d52ff60661",

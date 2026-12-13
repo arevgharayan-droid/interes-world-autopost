@@ -33845,7 +33845,31 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1012250151981057": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1093003583899107": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1099258949937246": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-14T03:20:32+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797278580,
+       "status": "sending"
+      },
+      "1160223747182678": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Ho trovato i miei tre nipotini in pigiama davanti al supermercato, a notte fonda: ciò che mi hanno detto sulla loro mamma mi ha gelato il sangue",
      "warnings": [],
      "wp_error": null,
