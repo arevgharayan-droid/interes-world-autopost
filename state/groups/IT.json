@@ -1366,6 +1366,7 @@
   "1152171097987054_122135585145401125": "2026-12-13T23:15:50+00:00",
   "1152171097987054_122135585457401125": "2026-12-13T23:16:59+00:00",
   "1152171097987054_122135585661401125": "2026-12-13T23:18:04+00:00",
+  "1152171097987054_122135585871401125": "2026-12-13T23:19:10+00:00",
   "1159996950522974_122123982381318395": "2026-11-30T08:45:25+00:00",
   "1159996950522974_122123983107318395": "2026-11-30T10:42:37+00:00",
   "1159996950522974_122123984247318395": "2026-11-30T13:13:36+00:00",
@@ -3279,6 +3280,7 @@
   "122135585109401125": "2026-12-13T23:15:50+00:00",
   "122135585427401125": "2026-12-13T23:16:59+00:00",
   "122135585619401125": "2026-12-13T23:18:04+00:00",
+  "122135585841401125": "2026-12-13T23:19:10+00:00",
   "122135589057302250": "2026-12-07T17:41:01+00:00",
   "122135593287308548": "2026-11-30T23:52:56+00:00",
   "122135594967308548": "2026-12-01T00:09:31+00:00",
@@ -33698,7 +33700,38 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1012250151981057": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1093003583899107": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1099258949937246": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1152171097987054": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-14T03:19:08+04:00",
+       "mode": "schedule",
+       "photo_id": "122135585841401125",
+       "post_id": "1152171097987054_122135585871401125",
+       "publish_ts": 1797269340,
+       "status": "scheduled"
+      },
+      "1160223747182678": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1266426573217032": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Una settimana dopo la morte di mio marito, ho visto la sua fede al dito di uno sconosciuto identico a lui",
      "warnings": [],
      "wp_error": null,
@@ -33713,7 +33746,16 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1079800528556354": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1107966229066828": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Tydzień po pogrzebie męża zobaczyłam na palcu obcego mężczyzny jego obrączkę. Wyglądał dokładnie jak on",
      "warnings": [
       "длина текста FB 258 слов (исходник 308, цель ±10%)"
@@ -33755,7 +33797,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-2100-it.jpg"
    },
    "source_key": "post:100045261260562_1744735377045154",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
