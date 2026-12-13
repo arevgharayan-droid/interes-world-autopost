@@ -24568,11 +24568,15 @@
       },
       "1089186904280406": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 23:04",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1102464712951594": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 23:04",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1129908326870761": {
        "attempts": 1,
@@ -24600,7 +24604,9 @@
       },
       "1208422892355505": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 23:04",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1268633826332790": {
        "attempts": 1,
@@ -24628,7 +24634,9 @@
       },
       "1343243972194882": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 23:04",
+       "prev_status": "new",
+       "status": "skipped"
       }
      },
      "title": "Ich schenkte meinem Vater zum 60. einen brandneuen Truck – er nannte mich vor allen „idiotische Tochter“, die sich Liebe kaufen will",
@@ -24724,8 +24732,10 @@
        "error": "публикация (Facebook ограничил частоту — пауза 60 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-13T22:35:35+04:00",
        "mode": "immediate",
+       "note": "пропущена по просьбе 13.12 23:04",
+       "prev_status": "failed",
        "publish_ts": 1797186935,
-       "status": "failed"
+       "status": "skipped"
       },
       "633031599904551": {
        "attempts": 1,
@@ -24792,7 +24802,9 @@
       },
       "1338630212673029": {
        "attempts": 0,
-       "status": "new"
+       "note": "пропущена по просьбе 13.12 23:04",
+       "prev_status": "new",
+       "status": "skipped"
       },
       "1384241228111675": {
        "attempts": 1,
