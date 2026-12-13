@@ -33915,6 +33915,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2680,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "DE": {
@@ -33960,13 +33961,15 @@
       },
       "1068567606345452": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133967893306132_2328677931011091",
        "error": null,
        "last_attempt": "2026-12-13T14:19:20+04:00",
        "mode": "immediate",
        "photo_id": "122133967869306132",
        "post_id": "1068567606345452_122133967893306132",
        "publish_ts": 1797157160,
-       "status": "published"
+       "status": "done"
       },
       "1078100405390763": {
        "attempts": 1,
@@ -34224,6 +34227,7 @@
      ],
      "wp_error": null,
      "wp_id": 2679,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "PT": {
