@@ -47598,12 +47598,17 @@
      "pages": {},
      "title": "Mi familia vendía la casa que mi abuela me dejó sin avisarme, así que me hice pasar por una compradora rica y les preparé una sorpresa que jamás olvidarán",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1860,
+     "wp_media_id": 1859,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1430-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -47638,7 +47643,13 @@
      "generated": true,
      "pages": {},
      "title": "Familia mea voia să vândă casa lăsată mie de bunica, fără să știu. M-am deghizat în cumpărătoare bogată și le-am pregătit o surpriză de neuitat",
-     "warnings": []
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "RU": {
      "pages": {},
