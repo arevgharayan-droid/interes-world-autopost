@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:14:35+04:00",
  "output_fps": {
+  "0910b49ee68ed15a0b60": "2026-12-13T23:23:38+00:00",
   "0985fc01c27cbfe61811": "2026-12-13T23:17:33+00:00",
   "0cb461f2639312dd9b6d": "2026-12-02T09:08:37+00:00",
   "118afb92a3b856cfaeb2": "2026-12-13T18:33:23+00:00",
@@ -20134,7 +20135,72 @@
    }
   },
   "2026-12-15 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Came Home Smiling on His Birthday After a Night With His Ex, Then Found the House Empty and a Velvet Box on the Kitchen Island",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2772,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939740168_1742661247252567_2545905128229193100_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IpfpGV_0Wd4Q7kNvwHKpEvz&_nc_oc=AdocpD17plANMgEBYngpjRJejl_szZprD3hUspaW0t4yZjSgAti4u67JtvPMmHGK9Zg&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4GY0uAGVdQgfPq6nY0JXhw&_nc_tpa=Q5bMBQJNhUAO6TUZ5_BYv64Ulcqb8RiZafsyz67Lc8x89clhNmbRAToC4JF0pFFKGCd2qwZRNVKWe0cKTw&oh=00_AQW_q8h1u5PbqqU7ara8eYlmu3KsJRW9ZJzE1oofhPig-g&oe=6B251740",
@@ -20146,7 +20212,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-0000-en.jpg"
    },
    "source_key": "post:100045261260562_1742671827251509",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20810,7 +20876,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1743075633877795": {
    "fingerprint": "f8355502c7d0e5b994c7",
