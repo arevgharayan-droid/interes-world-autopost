@@ -27,6 +27,7 @@
   "2f0907f6213e3a532119": "2026-12-07T15:40:02+00:00",
   "2fc0cf92bb26a3f3b3a1": "2026-12-05T13:38:15+00:00",
   "34da67b818ef3ab5267c": "2026-12-13T10:11:54+00:00",
+  "3549da1d1bf5ca14eef3": "2026-12-13T23:14:52+00:00",
   "3620d3bcd043d8dfe42b": "2026-12-02T09:08:55+00:00",
   "37c7302c1c7fc2b1254f": "2026-12-10T10:56:37+00:00",
   "3cbdcde02d55a176086a": "2026-12-08T22:57:32+00:00",
@@ -86,6 +87,7 @@
   "b6225e1c5b6eac025a4f": "2026-11-30T17:33:15+00:00",
   "b6b4022b1b006b2d4903": "2026-12-05T23:13:01+00:00",
   "b9c7de44574a89103ba8": "2026-12-09T05:38:51+00:00",
+  "b9de9ea978a0aa62729b": "2026-12-13T23:14:52+00:00",
   "b9eb620345cd0ee6e662": "2026-12-03T20:40:38+00:00",
   "bae0e99eaf3f8fdb13ee": "2026-12-05T16:05:42+00:00",
   "bbb2cb12c671e8fefb34": "2026-12-06T23:18:53+00:00",
@@ -31170,7 +31172,84 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Дедушка отложил вилку и спросил, платит ли внук родителям за жильё, пока сестра с детьми живёт бесплатно",
+     "warnings": [
+      "длина текста FB 431 слов (исходник 517, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1846,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Büyükbaba Şükran Günü sofrasında çatalını bıraktı: Kızkardeşim bedava otururken benim ailemə kira ödediğimi öğrenince herkes sustu",
+     "warnings": [
+      "длина текста FB 400 слов (исходник 517, цель ±10%)",
+      "длина статьи 568 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1847,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932201541_1746257713559587_5882831525955162648_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YQytnho3ymMQ7kNvwHsS9Gs&_nc_oc=Adrd5Tb04X_SrmaO-4-JTpSsnyS6srLTd77vPU5oDHrR52e-ImWoKpgfPhXrDmSJbQI&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=wzjPIr0xYbefQeBdnqrIWA&_nc_tpa=Q5bMBQKitI0biOmf8GUQAlRbPaOJ00Cyk2uKzqflcljwG1KIVXXePLSh6n7bwzOaex6JUilhcK0ApxX6zQ&oh=00_AQUS12iZbunhMBHX3Ulc3Obn3XXAqaQabSz0wgr3DGLnpg&oe=6B24E547",
@@ -31182,7 +31261,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1430-ru.jpg"
    },
    "source_key": "post:100045261260562_1746257936892898",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32084,7 +32163,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
