@@ -137,6 +137,7 @@
   "91f2cbe2c1f9f71f14c3": "2026-12-08T23:18:14+00:00",
   "923bc8804a77527c4d12": "2026-12-12T14:37:13+00:00",
   "93991687ea18f0830ce9": "2026-12-03T21:16:15+00:00",
+  "939f8b5147995e652e6f": "2026-12-13T23:14:16+00:00",
   "95833fbbb94985fde1ea": "2026-12-02T09:08:51+00:00",
   "961e591ad2831b79f775": "2026-12-05T14:01:21+00:00",
   "9628aab6bff04876a998": "2026-12-07T13:47:10+00:00",
@@ -151,6 +152,7 @@
   "a09c1085341a544d31dc": "2026-12-03T00:30:23+00:00",
   "a4a4baf53ed1083be5a2": "2026-11-30T00:17:13+00:00",
   "a4feb8e0e4e961583eb8": "2026-11-30T23:44:52+00:00",
+  "a57e8fac17fc48542b31": "2026-12-13T23:14:16+00:00",
   "a6059f77f1d98cc28411": "2026-12-01T12:47:15+00:00",
   "a6feb26d0485b2cd520c": "2026-12-05T14:09:05+00:00",
   "a765d24ab8654ed52e7f": "2026-12-03T21:43:38+00:00",
@@ -199,12 +201,14 @@
   "d5db3b595210d176cfb4": "2026-12-10T18:55:42+00:00",
   "d60f5285dddcce8577af": "2026-12-05T13:19:42+00:00",
   "d64d1882afc191cbed00": "2026-12-06T23:03:55+00:00",
+  "da03d336c5cf8f72746d": "2026-12-13T23:14:16+00:00",
   "da7af4f373364bcf10aa": "2026-11-30T23:44:52+00:00",
   "daed3eed771940f7644c": "2026-11-30T17:33:21+00:00",
   "dbbf8d434817d684cdb4": "2026-12-13T18:33:22+00:00",
   "dbc66c5f974127754dcd": "2026-12-05T16:13:27+00:00",
   "dbf4604f9b7245eaba7a": "2026-12-05T13:48:12+00:00",
   "dc10101e122d4edef5c4": "2026-12-03T21:16:15+00:00",
+  "dd1c238c16d6eb019394": "2026-12-13T23:14:16+00:00",
   "dd391e2d26f927fd6736": "2026-12-01T12:47:15+00:00",
   "dd5fe0cadcf56fdd349a": "2026-12-03T21:28:29+00:00",
   "dee46f9cd1261bec8461": "2026-12-02T23:36:54+00:00",
@@ -47302,7 +47306,117 @@
    "status": "missed"
   },
   "2026-12-14 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "لم يعلم زوجي الجديد أن جرس الباب يسجّل الصوت أيضًا، وحين سمعت ما قاله لابني لم أستطع حبس دموعي",
+     "warnings": [],
+     "wp_media_id": 1842,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo no sabía que nuestro timbre Ring también grababa sonido, y lo que le dijo a mi hijo me hizo llorar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1843,
+     "wp_media_id": 1842,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari ignorait que notre sonnette Ring enregistrait aussi le son, et quand j'ai entendu ce qu'il a dit à mon fils, je n'ai pas pu retenir mes larmes",
+     "warnings": [
+      "длина статьи 983 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2713,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Soțul meu nu știa că soneria noastră înregistrează și sunetul. Ce i-a spus fiului meu m-a făcut să plâng în hohote",
+     "warnings": [
+      "длина статьи 969 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1844,
+     "wp_media_id": 1842,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937399981_1740230137495678_3830453133563751635_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_CBaAdsE5h8Q7kNvwGyvhYR&_nc_oc=AdrBSj6Wf4Q4dhOSxJseXUuBHDStPt8lZeDb911VjPYAe5JMRiwqfQBf-EtHhBIeL6U&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dOghnl78yozaciHB0KV6tw&_nc_tpa=Q5bMBQLYrHsAzlZBByT6btcUmfHStsA0OYpAy_sKUEeh6TnQtLbg0J7HAYVzBtpa4jIqJooYsijGHmOfUw&oh=00_AQUjB-O44a4mo-0CIJYKaRnnb9ZC6qbo3nTCCeSLxMVd7A&oe=6B250A4B",
