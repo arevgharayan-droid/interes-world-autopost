@@ -25016,11 +25016,12 @@
      "generated": true,
      "pages": {
       "633031599904551": {
-       "attempts": 1,
+       "attempts": 0,
+       "error": "публикация (Facebook ограничил частоту — пауза 480 мин): FB 368/1390008: Мы ограничиваем частоту, с которой можно размещать публикации, оставлять комментарии и выполнять другие действия, чтобы защитить наше сообщество от спама. Повторите попытку позже. Подробнее",
        "last_attempt": "2026-12-13T14:11:59+04:00",
        "mode": "immediate",
        "publish_ts": 1797156719,
-       "status": "sending"
+       "status": "failed"
       }
      },
      "title": "Een week nadat ik mijn eigen tweeling verloor, lagen er twee pasgeboren baby's op mijn stoep. Achttien jaar later zeiden ze: \"Mam, er is iets over onze geboorte dat je moet weten",
