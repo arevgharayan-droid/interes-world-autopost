@@ -46608,6 +46608,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 1827,
+     "wp_live": true,
      "wp_media_id": 1822,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-2232-fr.jpg",
      "wp_site": {
@@ -46697,13 +46698,15 @@
       },
       "1164564340084301": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136041979419127_4148495491953930",
        "error": null,
        "last_attempt": "2026-12-13T22:47:09+04:00",
        "mode": "immediate",
        "photo_id": "122136041955419127",
        "post_id": "1164564340084301_122136041979419127",
        "publish_ts": 1797187629,
-       "status": "published"
+       "status": "done"
       },
       "1167098496495843": {
        "attempts": 1,
@@ -47134,6 +47137,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 1825,
+     "wp_live": true,
      "wp_media_id": 1822,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-2232-fr.jpg",
      "wp_site": {
