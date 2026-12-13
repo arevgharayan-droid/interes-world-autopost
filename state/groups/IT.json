@@ -33808,7 +33808,23 @@
   "2026-12-15 00:00": {
    "langs": {},
    "slot_iso": "2026-12-15T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939604650_1743229963862362_8162003605798680654_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tyTn9qW01HQQ7kNvwHUINrW&_nc_oc=AdqDYaRwJCwQKCg4sFg_jnT-AzLJVQ7I9AiLDix3104TDvYURNmo7mhmR4vvFN7aPjM&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=JrOi2_m7gfnyyy5AP4gvFw&_nc_tpa=Q5bMBQIOFbjRwVtD9BARvZKobaFAY8-MMDj2hoS_t7DSWrL5DrV6SH0i2HjxmSbOWLRLQdi27wtKq9-4CA&oh=00_AQVoZa4hs6L-EZB1N5lDYmB4V3EQVzfdcXVcCsCAoVvkfA&oe=6B24F91A",
+    "link": "https://www.facebook.com/story.php?story_fbid=1743230170529008&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I discovered my three nephews, who were supposedly living in another city, wandering alone at a nearby supermarket in their pajamas—what they told me about their mother made my face go pale.\n\nMy sister, Rachel, has three sons. Mason is eight, Tyler is six, and little Ben is five.\n\nHaving no children of my own, those boys mean everything to me. Their drawings cover my refrigerator, and three small toothbrushes sit in my bathroom for our weekend sleepovers.\n\nThat's why Rachel's phone call three weeks earlier broke my heart.\n\n\"We're moving,\" she announced. \"Kevin got a great job, and we've decided to start fresh somewhere else.\"\n\nKevin had been her boyfriend for eight months. I'd met him only a few times, but the boys appeared to like him.\n\n\"When are you leaving?\" I asked.\n\n\"Tomorrow.\"\n\n\"Tomorrow?! Rachel, at least let me come over and say goodbye to the boys!\"\n\n\"Oh, don't make this harder than it already is. I'll send you our new address once we're settled. You can come for the housewarming!\"\n\nI spent that evening crying.\n\nFor the next two weeks, I repeatedly requested photos of their new home. Rachel claimed they were still unpacking. Whenever I suggested FaceTiming the boys, they were either sleeping or somewhere with Kevin.\n\nI missed them desperately.\n\nThen, last Saturday, I visited my neighborhood supermarket.\n\nApproaching the entrance, I spotted three familiar little figures beside the sliding doors.\n\nI froze.\n\nMason, Tyler, and Ben.\n\nThey were all dressed in pajamas and slippers. Ben wore his green dinosaur bathrobe—the birthday present I'd bought him.\n\nIt was nine at night, and the temperature was barely thirty degrees.\n\nEach carried shopping bags that seemed much too heavy for them.\n\n\"Boys?!\"\n\nBen's expression brightened.\n\n\"Auntie!\"\n\nHe abandoned his bag and rushed into my embrace. Tyler hugged me too, while Mason remained motionless, visibly frightened.\n\n\"What are you doing here? When did you get back? Where's your mom?\"\n\nThe boys glanced anxiously at one another.\n\n\"We never left,\" Mason whispered.\n\n\"What do you mean? Where have you three been living?\"\n\nMy nephew gestured toward the opposite side of the parking lot.\n\n\"Over there. But Mommy made us promise never to tell you.\"\n\n\"Why on earth would she do that?\"\n\nHis voice grew quieter.\n\n\"Because there's something about Mommy you're not supposed to know.\"\n\n\"What is it, sweetheart?\"",
+    "wp_media_id": 2754,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-0000-it.jpg"
+   },
+   "source_key": "post:100045261260562_1743230170529008",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-10-29T16:36:25+00:00",
@@ -34053,6 +34069,7 @@
   "link:d75253eb3899a4236d56": {},
   "link:d9a9033c714e90e85d42": {},
   "link:dec5dfb721b97083a33a": {},
+  "link:df24c15947e294fb5157": {},
   "link:e1e553246d4062f8438a": {},
   "link:e20958b9f0b04b65f140": {},
   "link:e222eb9d1d1df56b5b58": {},
@@ -34549,6 +34566,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-11 00:30",
    "status": "used"
+  },
+  "post:100045261260562_1743230170529008": {
+   "fingerprint": "53655f42769afbc4dd98",
+   "link": "https://www.facebook.com/story.php?story_fbid=1743230170529008&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-15 00:00",
+   "status": "reserved"
   },
   "post:100045261260562_1743619967156695": {
    "fingerprint": "c5f6a5309575469bb6ff",
