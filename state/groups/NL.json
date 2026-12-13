@@ -1014,6 +1014,7 @@
   "122125930749498184": "2026-12-13T18:36:26+00:00",
   "122125951167498184": "2026-12-13T20:37:32+00:00",
   "122125968255498184": "2026-12-13T23:15:01+00:00",
+  "122125968705498184": "2026-12-13T23:16:30+00:00",
   "122126005443498229": "2026-12-01T12:54:12+00:00",
   "122126072937498229": "2026-12-01T17:47:22+00:00",
   "122126264313498229": "2026-12-02T09:17:55+00:00",
@@ -2343,6 +2344,7 @@
   "1326260617244165_122125930773498184": "2026-12-13T18:36:26+00:00",
   "1326260617244165_122125951197498184": "2026-12-13T20:37:32+00:00",
   "1326260617244165_122125968285498184": "2026-12-13T23:15:01+00:00",
+  "1326260617244165_122125968765498184": "2026-12-13T23:16:30+00:00",
   "1338630212673029_122122192395471857": "2026-11-30T08:47:23+00:00",
   "1338630212673029_122122194339471857": "2026-11-30T10:44:44+00:00",
   "1338630212673029_122122197927471857": "2026-11-30T13:15:48+00:00",
@@ -25056,7 +25058,24 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1089186904280406": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1102464712951594": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1208422892355505": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1343243972194882": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Eine Woche nachdem ich meine Zwillinge verloren hatte, fand ich zwei Neugeborene vor meiner Tür – 18 Jahre später sagten sie: „Mama, du musst etwas über unsere Geburt wissen",
      "warnings": [],
      "wp_error": null,
@@ -25084,6 +25103,10 @@
      "gen_error": null,
      "generated": true,
      "pages": {
+      "1247269808471997": {
+       "attempts": 0,
+       "status": "new"
+      },
       "633031599904551": {
        "attempts": 0,
        "status": "new"
@@ -25115,7 +25138,22 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1326260617244165": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-14T03:16:27+04:00",
+       "mode": "schedule",
+       "photo_id": "122125968705498184",
+       "post_id": "1326260617244165_122125968765498184",
+       "publish_ts": 1797245040,
+       "status": "scheduled"
+      },
+      "1338630212673029": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Encontrei dois recém-nascidos na minha porta uma semana depois de perder meus gêmeos — 18 anos depois, eles me disseram: \"Mãe, precisamos te contar algo sobre o nosso nascimento",
      "warnings": [],
      "wp_error": null,
@@ -25159,7 +25197,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-nl.jpg"
    },
    "source_key": "post:100045261260562_1745981473587211",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
