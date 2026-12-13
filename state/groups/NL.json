@@ -25060,6 +25060,13 @@
        "publish_ts": 1797156857,
        "status": "published"
       },
+      "1239848699214091": {
+       "attempts": 1,
+       "last_attempt": "2026-12-13T14:15:29+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797156929,
+       "status": "sending"
+      },
       "1247269808471997": {
        "attempts": 0,
        "status": "new"
