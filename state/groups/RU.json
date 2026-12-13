@@ -16,6 +16,7 @@
   "183f7d3173d6a49d1ef1": "2026-12-01T12:46:59+00:00",
   "1a477f759e02a2e480d1": "2026-12-02T13:45:09+00:00",
   "1d50594f602d05ec5c91": "2026-12-03T21:15:09+00:00",
+  "1e3039120500383faa70": "2026-12-13T23:19:19+00:00",
   "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
   "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
   "255a1744e3fffe004b2b": "2026-12-06T16:38:54+00:00",
@@ -99,6 +100,7 @@
   "bd0b722c290af8eba8da": "2026-12-08T23:00:16+00:00",
   "c045324f6ad0b3c6ec2c": "2026-12-13T23:16:06+00:00",
   "c10f08fdb2817e0d1dc5": "2026-12-03T21:01:10+00:00",
+  "c1f41dfc7c161d24429f": "2026-12-13T23:19:19+00:00",
   "c39ebc65c570c8f9f10c": "2026-12-13T23:18:11+00:00",
   "c5023d43fc888fbe6bfd": "2026-12-01T17:39:22+00:00",
   "c6af51fe563af38a4119": "2026-12-05T12:09:29+00:00",
@@ -31633,7 +31635,84 @@
    }
   },
   "2026-12-15 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж, который младше на 15 лет, заявил, что имеет право гулять с другими. Я не стала скандалить, а утром он уже кричал в трубку",
+     "warnings": [
+      "длина текста FB 466 слов (исходник 578, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1868,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam 15 yaş küçük olduğu için başka kadınlarla eğlenmeye hakkı olduğunu söyledi, ertesi sabah öfkeyle aradı",
+     "warnings": [
+      "длина текста FB 409 слов (исходник 578, цель ±10%)",
+      "длина статьи 598 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1869,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/934600995_1741428167375875_3276931572190338702_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3h4YF2ZgijYQ7kNvwGWkY6h&_nc_oc=AdrcFsBAvnyZEeG9gqsNCvvNaFiLc_FQ7foovp2wgaUpiNBlM0g1x9JX4HawUwZA1z8&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ADif8rWOB_on5QAwNtUhYg&_nc_tpa=Q5bMBQKrt7MY7tOaGs6-Son4Plx4VHvs1vRSoE7m6AY_a5BKn-S8FehN4WjswaHjgRCAjqHbP5oFyEYRTA&oh=00_AQXH8GqVqkFxEIuHmBH36ZdcY2VPcHBy99daaC4_eYrVhw&oe=6B24EB4B",
@@ -31645,7 +31724,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-0000-ru.jpg"
    },
    "source_key": "post:100045261260562_1741428184042540",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32485,7 +32564,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742907937227898": {
    "fingerprint": "e270dafb70c0be524a15",
