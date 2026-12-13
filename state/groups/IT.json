@@ -33246,7 +33246,10 @@
      "title": "Políbil mě na čelo a odletěl „do Francie“. Pár hodin později jsem ho uviděla na porodním oddělení s miminkem v náručí",
      "warnings": [
       "длина текста FB 397 слов (исходник 500, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2692,
+     "wp_status": "publish"
     },
     "DE": {
      "pages": {},
@@ -33288,7 +33291,10 @@
      "warnings": [
       "длина текста FB 424 слов (исходник 500, цель ±10%)",
       "длина статьи 599 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2691,
+     "wp_status": "publish"
     },
     "PT": {
      "pages": {},
@@ -33311,6 +33317,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-13T22:32:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939739287_1743962157122476_8183274238828523927_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YDAqgbrtnB4Q7kNvwFsSDRH&_nc_oc=Adq2MkEDUaiTvCdX6cijx2xLoUuTwEWQdqpa60ocXHm4Ah63DulVMwqUiLb697p8Tak&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cFkO1adNhlUZcb4PzvdfiQ&_nc_tpa=Q5bMBQLx1IK6-9-0cau3EsG5d1DmFBAGQEZqPowjJS_EJop86zBhGnKu46DlkfzIrvJZN9CtLCCi70cKSw&oh=00_AQUpTJU9_mXRf6c7nVXTJdsh561oQoMcLc47T5oY22zp-w&oe=6B24AE6E",
@@ -33322,7 +33329,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261213-2232-it.jpg"
    },
    "source_key": "post:100045261260562_1744123970439628",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -34091,7 +34098,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 22:32",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1744859427032749": {
    "fingerprint": "302616e6606399afdabd",
