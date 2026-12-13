@@ -48,6 +48,7 @@
   "5366c44dda82799d6cb7": "2026-11-30T23:44:53+00:00",
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58f13c49dd7cd243c4e3": "2026-12-03T20:21:25+00:00",
+  "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
   "62bc913af7261066624b": "2026-12-01T12:46:59+00:00",
   "6357b641c264e6595c55": "2026-12-12T14:36:55+00:00",
   "65fcd54f5ffcb6363afd": "2026-12-07T12:46:54+00:00",
@@ -98,6 +99,7 @@
   "bd0b722c290af8eba8da": "2026-12-08T23:00:16+00:00",
   "c045324f6ad0b3c6ec2c": "2026-12-13T23:16:06+00:00",
   "c10f08fdb2817e0d1dc5": "2026-12-03T21:01:10+00:00",
+  "c39ebc65c570c8f9f10c": "2026-12-13T23:18:11+00:00",
   "c5023d43fc888fbe6bfd": "2026-12-01T17:39:22+00:00",
   "c6af51fe563af38a4119": "2026-12-05T12:09:29+00:00",
   "c708fd4971ca6460d7ea": "2026-12-06T22:59:18+00:00",
@@ -31522,7 +31524,82 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Восьмилетняя дочь три недели жаловалась, что её кровать «слишком тесная». В два часа ночи камера показала, что скрывалось под матрасом",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1863,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sekiz yaşındaki kızım yatağının \"fazla sıkışık\" geldiğini söyleyip duruyordu: gece 2'de güvenlik kamerası nedenini ortaya çıkardı",
+     "warnings": [
+      "длина текста FB 276 слов (исходник 361, цель ±10%)",
+      "длина статьи 592 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1864,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939674060_1742876843897674_8667313978246574335_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Z4tc1y-URUcQ7kNvwHX0M8J&_nc_oc=AdqfQglb7C9IWoLTBD9Ro5eIy0-l8ZcCoZ8-QE1S9-oj0pOtOBWBKJMnO7WPx-TpuOo&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=dnUMmfKDRK3RsGuj0169Jw&_nc_tpa=Q5bMBQK_5O0vTU1tNF0NAQ0pFj7aa-n61WYuryeFvsSz1u154o_-j9lupSNhdkfMAdcEgk-BF9pixEAH8A&oh=00_AQW_aTc6d7I-FMdTkDZwxiKqD3zCcQlUtgpcrW1WJjhzIg&oe=6B2505CB",
@@ -31534,7 +31611,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1742907937227898",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32378,7 +32455,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1743300833855275": {
    "fingerprint": "0e751ac0bbcc0161cd52",
