@@ -25274,12 +25274,17 @@
      "pages": {},
      "title": "Meu filho de 12 anos construiu uma rampa para o menino cadeirante da casa ao lado, mas uma vizinha a destruiu a golpes de barra de ferro, e na manhã seguinte três SUVs pretos pararam à porta dela",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1857,
+     "wp_media_id": 1856,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1700-nl.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -25298,6 +25303,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-14T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mCXjY-FnWMYQ7kNvwGHPC5q&_nc_oc=AdoPLntNy8UXe9gePFg-zd8Z9vEvdOJkVuaLUN0wL36NgU7P8nttOodj2dt9fjsYv2Q&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=H_adRvgepJFC9dytocRPEQ&_nc_tpa=Q5bMBQLxFLXW11SWuBJttjjKT4B-J1yhq3L27FZKJWu081FmU6hNXCgyTn4ZvSyTS_pxzAe_QgiUOhHjww&oh=00_AQWh8SMt0iN6Rg_kU5zYSJTCM7DVeCYRzrzqr0LdWjTdMw&oe=6B250CBF",
@@ -25309,7 +25315,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1700-nl.jpg"
    },
    "source_key": "post:100045261260562_1740004254184933",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26446,7 +26452,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740004254184933#2026-12-14 00:00": {
    "fingerprint": "b71969bdbf4e397c35d4",
