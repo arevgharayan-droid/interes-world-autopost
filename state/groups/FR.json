@@ -47199,6 +47199,13 @@
        "attempts": 0,
        "status": "new"
       },
+      "1274568742402473": {
+       "attempts": 1,
+       "last_attempt": "2026-12-13T14:26:27+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797157587,
+       "status": "sending"
+      },
       "1285042228018768": {
        "attempts": 1,
        "error": null,
