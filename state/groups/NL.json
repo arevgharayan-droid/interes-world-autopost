@@ -24578,12 +24578,17 @@
      "pages": {},
      "title": "Dei uma caminhonete de presente ao meu pai nos 60 anos dele, e ele me brindou na frente de todos como \"a idiota que tenta comprar amor",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1829,
+     "wp_media_id": 1828,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261213-2232-nl.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "publish"
     },
     "RO": {
      "pages": {},
@@ -24602,6 +24607,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-13T22:32:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939604670_1743957280456297_5119909285102906022_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hGseLOQtZoAQ7kNvwHFfjaP&_nc_oc=AdpYoJc1J4Hydm0O-VFTZuDifOIs7Xlwl7xxChQG7pSHvWkcrts8exbn_dCPjDjIu0s&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Gn2PSQbs9MBt2G36xQARJQ&_nc_tpa=Q5bMBQJSndWO2mmdUxF7B4UGdwHVX937ohFrq7Xc1k5280DM-6aGoxnUv-oCUWVcRNpF39Z9KcqE8KoF8g&oh=00_AQUqFa-N2TxPXjlUm3qXkUM1Sew5oBgp0b3-GRAVW8Gwuw&oe=6B24BA21",
@@ -24613,7 +24619,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261213-2232-nl.jpg"
    },
    "source_key": "post:100045261260562_1744036900448335",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25807,7 +25813,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 22:32",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745107493674609": {
    "fingerprint": "e6d93d3f9ed3ac80e362",
