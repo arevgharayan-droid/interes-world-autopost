@@ -47794,23 +47794,27 @@
      "pages": {
       "104192002184660": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "1154771580489213_1930502277952575",
        "error": null,
        "last_attempt": "2026-12-14T15:20:51+04:00",
        "mode": "immediate",
        "photo_id": "1154771563822548",
        "post_id": "104192002184660_1154771580489213",
        "publish_ts": 1797247251,
-       "status": "published"
+       "status": "done"
       },
       "1065418833325273": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129870337306971_2436320950531053",
        "error": null,
        "last_attempt": "2026-12-14T15:18:14+04:00",
        "mode": "immediate",
        "photo_id": "122129870313306971",
        "post_id": "1065418833325273_122129870337306971",
        "publish_ts": 1797247094,
-       "status": "published"
+       "status": "done"
       },
       "108179625709617": {
        "attempts": 0,
