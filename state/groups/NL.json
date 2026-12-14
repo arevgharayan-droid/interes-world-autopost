@@ -25236,8 +25236,11 @@
        "status": "scheduled"
       },
       "1343243972194882": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-14T19:40:24+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797267720,
+       "status": "sending"
       }
      },
      "title": "Ich dachte, mein Mann habe mich nur wegen meines Geldes geheiratet – doch als ich 80 Kilo abgenommen hatte, legte er mir Scheidungspapiere vor",
