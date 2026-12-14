@@ -455,7 +455,7 @@ class TestCommands(unittest.TestCase):
         self.assertEqual(len(graph.posts), 0, "закрытый тест не должен оставлять постов")
         self.assertEqual(len(wp.posts), 0, "черновик удалён")
         preview = sorted(cfg.path("previews").glob("test-*.md"))[-1].read_text(encoding="utf-8")
-        self.assertIn("Het is interessant", preview)
+        self.assertIn("Levensmomenten Nederland", preview)
         args = SimpleNamespace(test_id="", page="", confirm="no")
         self.assertEqual(cmd_public_test(cfg, args, services=(graph, wp, http), tokens=tokens), 1)
         args.confirm = "PUBLISH"
@@ -590,7 +590,8 @@ class GroupQueueTests(unittest.TestCase):
         groups = cfg.groups()
         # с 26.11.2026 Mix нет: UK-страницы (текст на русском) — в RU+TR, ES/RO/AR — в FR, PT — в NL
         self.assertEqual(groups, ["FR", "IT", "EN", "EN2", "NL", "RU"])
-        self.assertEqual(cfg.group_label("FR"), "FR+ES+RO+AR")
+        # с 14.12.2026 обе RO-страницы отключены — в подписи группы RO больше нет
+        self.assertEqual(cfg.group_label("FR"), "FR+ES+AR")
         self.assertEqual(cfg.group_label("RU"), "RU+TR")
         self.assertEqual(cfg.group_label("NL"), "NL+DE+PT")
         self.assertEqual(cfg.group_label("IT"), "IT+PL+CS")
