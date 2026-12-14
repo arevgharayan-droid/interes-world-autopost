@@ -1,3 +1,18 @@
 ## Снять отложенные посты со страниц
 
-- ❌ Fates Behind Closed Doors 2026-12-01 15:30: FB 190/492: The user must be an administrator, editor, or moderator of the page in order to impersonate it. If the page business requires Two Factor Authentication, the user also needs to enable Two Factor Authentication.
+- Życie, które porusza 2026-12-14 19:30: статус new — не трогаю
+- ✅ Historie z Życia (IT+PL+CS, PL) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- ✅ Schweizer Herzgeschichten (NL+DE+PT, DE) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- Herzgeschichten Deutschland 2026-12-14 19:30: статус new — не трогаю
+- ✅ Geschichten des Alltags (NL+DE+PT, DE) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- Geschichten des Lebens 2026-12-14 19:30: статус new — не трогаю
+- ✅ Lebenswege (NL+DE+PT, DE) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- Het is interessant 2026-12-14 19:30: статус new — не трогаю
+- ✅ Mooie kinderen (NL+DE+PT, NL) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- ✅ Vidas em História (NL+DE+PT, PT) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- Histórias que Ninguém Esquece 2026-12-14 19:30: статус new — не трогаю
+- ✅ Hayatın Saklı Yüzü (RU+TR, TR) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- ✅ Hayatın Anları (RU+TR, TR) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- ✅ Yaşamdan Kareler (RU+TR, TR) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- ✅ Kalpte Kalan Hikayeler (RU+TR, TR) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска
+- ✅ Herkesin Hikayesi (RU+TR, TR) 2026-12-14 19:30: отложенный пост удалён, страница убрана из выпуска

@@ -25535,11 +25535,10 @@
     },
     "DE": {
      "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
+     "dropped_pages": {
       "1028186380387490": {
        "attempts": 1,
+       "dropped_at": "2026-12-14T14:27:42+04:00",
        "error": null,
        "last_attempt": "2026-12-14T03:53:37+04:00",
        "mode": "schedule",
@@ -25548,6 +25547,32 @@
        "publish_ts": 1797262440,
        "status": "scheduled"
       },
+      "1174913505713830": {
+       "attempts": 1,
+       "dropped_at": "2026-12-14T14:27:48+04:00",
+       "error": null,
+       "last_attempt": "2026-12-14T03:53:03+04:00",
+       "mode": "schedule",
+       "photo_id": "122138974665399122",
+       "post_id": "1174913505713830_122138974695399122",
+       "publish_ts": 1797262740,
+       "status": "scheduled"
+      },
+      "1268633826332790": {
+       "attempts": 1,
+       "dropped_at": "2026-12-14T14:27:53+04:00",
+       "error": null,
+       "last_attempt": "2026-12-14T03:52:15+04:00",
+       "mode": "schedule",
+       "photo_id": "122138741367436382",
+       "post_id": "1268633826332790_122138741403436382",
+       "publish_ts": 1797263880,
+       "status": "scheduled"
+      }
+     },
+     "gen_error": null,
+     "generated": true,
+     "pages": {
       "1028964020310052": {
        "attempts": 1,
        "error": null,
@@ -25576,29 +25601,9 @@
        "publish_ts": 1797262740,
        "status": "scheduled"
       },
-      "1174913505713830": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122138974665399122",
-       "post_id": "1174913505713830_122138974695399122",
-       "publish_ts": 1797262740,
-       "status": "scheduled"
-      },
       "1208422892355505": {
        "attempts": 0,
        "status": "new"
-      },
-      "1268633826332790": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122138741367436382",
-       "post_id": "1268633826332790_122138741403436382",
-       "publish_ts": 1797263880,
-       "status": "scheduled"
       },
       "1284638831394976": {
        "attempts": 1,
@@ -25639,6 +25644,19 @@
     },
     "NL": {
      "backend": "subscription",
+     "dropped_pages": {
+      "715935674934966": {
+       "attempts": 1,
+       "dropped_at": "2026-12-14T14:27:59+04:00",
+       "error": null,
+       "last_attempt": "2026-12-14T03:18:51+04:00",
+       "mode": "schedule",
+       "photo_id": "122206426202922316",
+       "post_id": "715935674934966_122206426232922316",
+       "publish_ts": 1797262320,
+       "status": "scheduled"
+      }
+     },
      "gen_error": null,
      "generated": true,
      "pages": {
@@ -25699,16 +25717,6 @@
       "633031599904551": {
        "attempts": 0,
        "status": "new"
-      },
-      "715935674934966": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:18:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122206426202922316",
-       "post_id": "715935674934966_122206426232922316",
-       "publish_ts": 1797262320,
-       "status": "scheduled"
       }
      },
      "title": "Mijn man van 63 liet stiekem zijn lippen vullen, maar hij koos precies de schoonheidskliniek van mijn vriendin",
@@ -25723,11 +25731,10 @@
     },
     "PT": {
      "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
+     "dropped_pages": {
       "1138572272664180": {
        "attempts": 1,
+       "dropped_at": "2026-12-14T14:28:03+04:00",
        "error": null,
        "last_attempt": "2026-12-14T03:55:37+04:00",
        "mode": "schedule",
@@ -25735,7 +25742,11 @@
        "post_id": "1138572272664180_122131813425306316",
        "publish_ts": 1797263760,
        "status": "scheduled"
-      },
+      }
+     },
+     "gen_error": null,
+     "generated": true,
+     "pages": {
       "1326260617244165": {
        "attempts": 1,
        "error": null,
@@ -25823,835 +25834,40 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1028186380387490": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:02:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122123372097321332",
-       "post_id": "1028186380387490_122123372127321332",
-       "publish_ts": 1797268920,
-       "status": "scheduled"
-      },
-      "1028964020310052": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:00:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122135626155310273",
-       "post_id": "1028964020310052_122135626191310273",
-       "publish_ts": 1797268380,
-       "status": "scheduled"
-      },
-      "1089186904280406": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1102464712951594": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1129908326870761": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:59:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122128490745316035",
-       "post_id": "1129908326870761_122128490775316035",
-       "publish_ts": 1797267780,
-       "status": "scheduled"
-      },
-      "1174913505713830": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:01:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122138975553399122",
-       "post_id": "1174913505713830_122138975583399122",
-       "publish_ts": 1797268440,
-       "status": "scheduled"
-      },
-      "1208422892355505": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1268633826332790": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:59:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122138742201436382",
-       "post_id": "1268633826332790_122138742231436382",
-       "publish_ts": 1797267900,
-       "status": "scheduled"
-      },
-      "1284638831394976": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:03:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122129529393430459",
-       "post_id": "1284638831394976_122129529423430459",
-       "publish_ts": 1797267600,
-       "status": "scheduled"
-      },
-      "1343243972194882": {
-       "attempts": 0,
-       "status": "new"
-      }
-     },
-     "title": "Er sperrte all ihre Karten, während sie Babynahrung kaufte – doch ein Anruf bei dem Banker ihres verstorbenen Vaters veränderte alles",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2760,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1144269682096701": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:57:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122127515541304553",
-       "post_id": "1144269682096701_122127515571304553",
-       "publish_ts": 1797268980,
-       "status": "scheduled"
-      },
-      "1180417388497186": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:59:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122134941027424769",
-       "post_id": "1180417388497186_122134941057424769",
-       "publish_ts": 1797268440,
-       "status": "scheduled"
-      },
-      "1205543595981082": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:58:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122134845537430924",
-       "post_id": "1205543595981082_122134845573430924",
-       "publish_ts": 1797269040,
-       "status": "scheduled"
-      },
-      "1210451145474950": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:56:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122138110515306170",
-       "post_id": "1210451145474950_122138110545306170",
-       "publish_ts": 1797268980,
-       "status": "scheduled"
-      },
-      "1239848699214091": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:57:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122130943791439695",
-       "post_id": "1239848699214091_122130943821439695",
-       "publish_ts": 1797268740,
-       "status": "scheduled"
-      },
-      "1247269808471997": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "633031599904551": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "715935674934966": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:20:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122206426634922316",
-       "post_id": "715935674934966_122206426664922316",
-       "publish_ts": 1797267900,
-       "status": "scheduled"
-      }
-     },
-     "title": "Mijn man blokkeerde al mijn passen terwijl ik bij Walmart flesvoeding voor onze baby kocht, maar één telefoontje naar de bankier van mijn vader veranderde alles",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2759,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1138572272664180": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:04:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122131814343306316",
-       "post_id": "1138572272664180_122131814373306316",
-       "publish_ts": 1797268680,
-       "status": "scheduled"
-      },
-      "1326260617244165": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:21:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122125970043498184",
-       "post_id": "1326260617244165_122125970073498184",
-       "publish_ts": 1797267600,
-       "status": "scheduled"
-      },
-      "1338630212673029": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1384241228111675": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:04:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122129536287498229",
-       "post_id": "1384241228111675_122129536323498229",
-       "publish_ts": 1797267840,
-       "status": "scheduled"
-      },
-      "1448441201677530": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:04:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122128556529505599",
-       "post_id": "1448441201677530_122128556559505599",
-       "publish_ts": 1797268800,
-       "status": "scheduled"
-      }
-     },
-     "title": "Meu marido bloqueou todos os meus cartões enquanto eu comprava fórmula para nossa bebê no Walmart, e uma ligação ao banqueiro do meu pai mudou tudo",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 1871,
-     "wp_media_id": 1870,
-     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-2100-nl.jpg",
-     "wp_site": {
-      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-      "key_secret": "WP_API_KEY",
-      "url": "https://peakproductions.co",
-      "wp_auth": "make_connector"
-     },
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T10:33:52.719900+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T21:00:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937258138_1744859397032752_1750418358428770378_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=BFk-k2zuDs0Q7kNvwGP6wNv&_nc_oc=Adqju31O1HkYlPfVI2s-SmChd2TDmJCm9sLUAIzZvETZyeMovtaTAkxf3i6gvGc-5ac&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Yf04TyKKgQgGsKafqCxurQ&_nc_tpa=Q5bMBQJCXEO7KHL8ejKWHyAuwCAWc04cehjMBAcc841EDI2fj6J17EVzZlkbS9l7EfET6W3-lxUFAocYyA&oh=00_AQXRqBPg7zkBhs982oP2cnUBblICqMZFFdmmnmn_fFIDxQ&oe=6B25152F",
-    "link": "https://www.facebook.com/story.php?story_fbid=1744859427032749&id=100045261260562",
-    "origin": "manual",
-    "page_id": "100045261260562",
-    "text": "\"My husband blocked every card I had while I was at Walmart buying formula and diapers for our eight-month-old daughter. When I called him for help, he laughed, convinced that humiliating me in front of strangers would finally teach me a lesson. What he didn't realize was that a single call to my late father's banker would expose something much more dangerous than his cruel behavior.\n\nI'm Emily, and the day Daniel underestimated me marked the beginning of his downfall.\n\n\"\"I'm sorry, ma'am, but your card has been declined again.\"\"\n\nThe cashier spoke sympathetically.\n\nSomehow, that made everything worse.\n\nLily sat in the shopping cart, reaching toward the colorful packages on the conveyor belt. At eight months old, she couldn't understand why her mother was unable to buy her formula.\n\nThe bill came to $114.62.\n\nIt covered a ninety-dollar container of hypoallergenic formula, two packages of baby food, and diapers.\n\nA man behind me sighed. Another customer complained quietly about the line.\n\n\"\"Could you try it one more time?\"\" I whispered.\n\nThe cashier ran my card again.\n\nDECLINED.\n\nOnce more.\n\nI'd been married to Daniel Carter for six years. We owned a five-bedroom house. He drove an expensive SUV and managed Carter Construction.\n\nBut I couldn't afford our daughter's food.\n\nI phoned him.\n\nHe picked up after four rings.\n\n\"\"What?\"\"\n\n\"\"Daniel, my card isn't working.\"\"\n\nHe laughed.\n\n\"\"I know.\"\"\n\nMy stomach clenched.\n\n\"\"What do you mean, you know?\"\"\n\n\"\"I froze the cards, Emily.\"\"\n\nI glanced at Lily.\n\n\"\"Daniel, I'm at Walmart.\"\"\n\n\"\"Congratulations.\"\"\n\n\"\"I'm buying diapers and formula for Lily.\"\"\n\n\"\"Then maybe you should have thought about that before spending money like it grows on trees.\"\"\n\n\"\"She needs this formula because the regular kind makes her sick.\"\"\n\n\"\"Not my problem.\"\"\n\nFor a second, I struggled to believe what he'd just said.\n\n\"\"You're telling me to leave without food for our daughter?\"\"\n\n\"\"I'm telling you that your days of treating me like an ATM are over.\"\"\n\nSuddenly, his mother's voice came through the phone.\n\n\"\"Give me that phone, Daniel.\"\"\n\nMargaret Carter didn't bother asking about Lily.\n\n\"\"Emily, you ought to be ashamed of yourself.\"\"\n\nShe described me as an \"\"expensive, useless leech\"\" and claimed I contributed nothing while her son worked.\n\n\"\"Raising his daughter isn't doing nothing,\"\" I said.\n\nDaniel laughed quietly in the background.\n\nMargaret then issued her warning.\n\n\"\"Let's see how much authority you have when Daniel finally cuts the cord.\"\"\n\nThe line went dead.\n\nI remained standing there, phone pressed against my ear, staring at Lily's innocent, trusting expression.\n\nThat was what almost shattered me.\n\nNot Margaret's cruel remarks.\n\nNot Daniel's amusement.\n\nMy little girl's face.\n\n\"\"I'm sorry,\"\" I told the cashier. \"\"I'm going to have to leave these.\"\"\n\nShe offered to set the items aside.\n\nI thanked her, picked Lily up from the cart, and headed outside.\n\nAfter securing her in the car seat, I sat motionless behind the steering wheel.\n\nDaniel hadn't merely denied me assistance.\n\nHe'd intentionally prevented me from purchasing our baby's essentials.\n\nI searched my contacts for a number I hadn't dialed in almost eleven months.\n\nRobert Hayes.\n\nVance & Hayes Private Banking.\n\nMy father's personal banker.\n\nHe picked up almost instantly.\n\n\"\"Emily? Is everything all right?\"\"\n\n\"\"No. It isn't.\"\"\n\nAfter hearing that Daniel had blocked my cards, he asked what I'd been trying to purchase.\n\n\"\"Diapers and formula.\"\"\n\nThere was a lengthy pause.\n\nThen he responded, \"\"Oh, Emily.\"\"\n\nThrough the rearview mirror, I watched my daughter sleeping.\n\n\"\"Robert, I need you to do something.\"\"\n\n\"\"Of course.\"\"\n\n\"\"It's happening. The thing my father was worried about.\"\"\n\nRobert fell completely silent.\n\nWhen he eventually answered, his tone was different.\n\n\"\"Are you certain?\"\"\n\n…FULL STORY IN THE COMMENT 👇👇👇\"",
-    "wp_media_id": 2755,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-2100-nl.jpg"
-   },
-   "source_key": "post:100045261260562_1744859427032749",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-12-15 00:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1028186380387490": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:08:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122123372463321332",
-       "post_id": "1028186380387490_122123372493321332",
-       "publish_ts": 1797279180,
-       "status": "scheduled"
-      },
-      "1028964020310052": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:07:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122135626953310273",
-       "post_id": "1028964020310052_122135626983310273",
-       "publish_ts": 1797279960,
-       "status": "scheduled"
-      },
-      "1089186904280406": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1102464712951594": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1129908326870761": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:07:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122128491237316035",
-       "post_id": "1129908326870761_122128491267316035",
-       "publish_ts": 1797278700,
-       "status": "scheduled"
-      },
-      "1174913505713830": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:08:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122138976825399122",
-       "post_id": "1174913505713830_122138976855399122",
-       "publish_ts": 1797278640,
-       "status": "scheduled"
-      },
-      "1208422892355505": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1268633826332790": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:06:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122138743353436382",
-       "post_id": "1268633826332790_122138743383436382",
-       "publish_ts": 1797279720,
-       "status": "scheduled"
-      },
-      "1284638831394976": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:09:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122129530131430459",
-       "post_id": "1284638831394976_122129530161430459",
-       "publish_ts": 1797280080,
-       "status": "scheduled"
-      },
-      "1343243972194882": {
-       "attempts": 0,
-       "status": "new"
-      }
-     },
-     "title": "Ich dachte, mein Mann hätte mich nur wegen meines Geldes geheiratet – doch als ich 80 Kilo abgenommen hatte, legte er mir Scheidungspapiere vor",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2769,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1144269682096701": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:05:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122127516003304553",
-       "post_id": "1144269682096701_122127516033304553",
-       "publish_ts": 1797280140,
-       "status": "scheduled"
-      },
-      "1180417388497186": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:06:41+04:00",
-       "mode": "schedule",
-       "photo_id": "122134941939424769",
-       "post_id": "1180417388497186_122134941969424769",
-       "publish_ts": 1797279000,
-       "status": "scheduled"
-      },
-      "1205543595981082": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:06:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122134846323430924",
-       "post_id": "1205543595981082_122134846353430924",
-       "publish_ts": 1797280080,
-       "status": "scheduled"
-      },
-      "1210451145474950": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:05:28+04:00",
-       "mode": "schedule",
-       "photo_id": "122138111229306170",
-       "post_id": "1210451145474950_122138111259306170",
-       "publish_ts": 1797278760,
-       "status": "scheduled"
-      },
-      "1239848699214091": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:06:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122130944997439695",
-       "post_id": "1239848699214091_122130945027439695",
-       "publish_ts": 1797278880,
-       "status": "scheduled"
-      },
-      "1247269808471997": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "633031599904551": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "715935674934966": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:22:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122206426910922316",
-       "post_id": "715935674934966_122206426940922316",
-       "publish_ts": 1797278460,
-       "status": "scheduled"
-      }
-     },
-     "title": "Ik dacht dat mijn man alleen om mijn geld met me trouwde, maar toen ik 80 kilo was afgevallen, legde hij scheidingspapieren op tafel",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2768,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1138572272664180": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:10:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122131814961306316",
-       "post_id": "1138572272664180_122131814991306316",
-       "publish_ts": 1797278820,
-       "status": "scheduled"
-      },
-      "1326260617244165": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:22:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122125970379498184",
-       "post_id": "1326260617244165_122125970409498184",
-       "publish_ts": 1797279900,
-       "status": "scheduled"
-      },
-      "1338630212673029": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1384241228111675": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:10:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122129537007498229",
-       "post_id": "1384241228111675_122129537037498229",
-       "publish_ts": 1797278400,
-       "status": "scheduled"
-      },
-      "1448441201677530": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:09:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122128557237505599",
-       "post_id": "1448441201677530_122128557267505599",
-       "publish_ts": 1797278700,
-       "status": "scheduled"
-      }
-     },
-     "title": "Achei que meu marido só se casou comigo pelo meu dinheiro, mas quando perdi peso e ele me entregou os papéis do divórcio, a verdade me deixou sem chão",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 1877,
-     "wp_media_id": 1876,
-     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-0000-nl.jpg",
-     "wp_site": {
-      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-      "key_secret": "WP_API_KEY",
-      "url": "https://peakproductions.co",
-      "wp_auth": "make_connector"
-     },
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-15T00:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/928224527_1742083850643640_561139163694242196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5q0_wCxfvdQQ7kNvwHZI1V1&_nc_oc=AdrBegCl-xMm3VwpSZOSqOA1TGIvyYLmz08GpTd8YSKAtTOYrbrYHz5n3EUR23MmoP0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mXv4uB5iPOxk_Wwlz2hQ6g&_nc_tpa=Q5bMBQJxS7aW9b3RrhNwD_JQmW3P-RfHTx-2n8w1ufz25CyRKj2P2z0gnPirFmNBXGfYwIrcwR2mCIBeEQ&oh=00_AQXdTCweH6vQuS8xPK_Lc7OUJ9JT3pfP0lbkUA8nCXCEZg&oe=6B24E1E6",
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/928224527_1742083850643640_561139163694242196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=o0phk16lxkQQ7kNvwGh4I0R&_nc_oc=Ado6DWYR5-mDwbpqIdLWMreOZVElYaHJUkNvLL5IXFzQ5uQNKPUgeSv0kcnkm00BTws&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9Cq4kiyRBNZDhOM0q2yBLw&_nc_tpa=Q5bMBQI8yDcn1O7IMkwkanBc8yYGjigQZ2IUluU3ERpZiJTLABHZkCYOvlr7pPzf1RFECqmZ2B-QNKFmFQ&oh=00_AQW5YyhUjgod3wVs_FUsETQ6P5111B24VeJ1wnhaIcrUhA&oe=6B258AA6",
     "link": "https://www.facebook.com/story.php?story_fbid=1742083970643628&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "I believed my husband had married me for my wealth because I weighed 330 pounds — but when he gave me divorce papers after I lost weight, the truth behind his decision left me stunned.\n\nAt 35, I was an incredibly insecure woman.\n\nI weighed 330 pounds.\n\nI'd battled weight problems since childhood, and every attempt to lose weight had ended in failure.\n\nSo when Andrew, a charming barista at my favorite coffee shop, began showing interest in me, I assumed he was attracted to my money.\n\nI came from a wealthy family. My parents owned several businesses, and I'd never experienced financial hardship.\n\nAndrew struggled to pay his bills while caring for his sick mother.\n\nOur backgrounds couldn't have been more different.\n\nYet he treated me with kindness and affection, and eventually, we began dating.\n\nMy family and friends insisted he was only interested in my wealth.\n\nOne friend told me,\n\n\"Come on, he's obviously pretending to like you. He just wants you to fix all his money problems.\"\n\nMy mother often asked,\n\n\"Are you sure you want to be with someone who only cares about what's in your wallet?\"\n\nEveryone had convinced me that someone as handsome as Andrew would never have noticed me without my money.\n\nI believed them. But I'd fallen deeply in love and feared losing him. I never directly questioned his intentions. He would either lie or admit a painful truth.\n\nSo when Andrew proposed, I immediately accepted.\n\nDespite everyone's objections, I married him.\n\nAfter our wedding, I decided to transform my life.\n\nI wanted to feel attractive, confident, and healthy. Mostly for myself, though admittedly, for Andrew as well.\n\nI hired a personal trainer, adjusted my diet, and began exercising consistently.\n\nIt was tremendously challenging.\n\nSome days, I nearly quit, but Andrew continually encouraged me.\n\nWithin three years, I'd shed almost 180 pounds.\n\nI hardly recognized my reflection.\n\nFor the first time, I felt comfortable with my appearance. Looking in the mirror finally made me happy.\n\nBut weeks later, my world collapsed.\n\nI returned from shopping to find Andrew seated at the kitchen table.\n\nA folder lay before him, and he looked drained.\n\n\"We need to talk.\"\n\nI opened it.\n\nInside were divorce papers.\n\nI laughed instinctively, convinced it was some cruel joke.\n\nMy heart sank.\n\n\"What is this? You're leaving me?\"\n\nHe nodded.\n\nUnable to believe it, I suddenly exclaimed,\n\n\"I knew it! I knew all along you were only with me for my money. You never loved me, did you?\"\n\nAndrew met my gaze, his eyes bloodshot.\n\n\"I didn't marry you for your money. I've always loved you, Em.\"\n\nMy tears finally spilled.\n\n\"Then what is it?!\"\n\nHe buried his face in his hands.\n\n\"I can't keep living with this. It's been eating me alive for years.\"\n\n\"What are you even talking about?\" I asked.\n\nHe stared at me for several moments.\n\n\"Didn't your brother tell you what happened right before our wedding?\"\n\nI went completely still.\n\n\"My brother? What does he have to do with this?\"\n\nThe color drained from Andrew's face.\n\n\"Oh my God, you really don't know. Then there's something I need to tell you about your family.\"",
-    "wp_media_id": 2766,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-0000-nl.jpg"
+    "text": "I believed my husband had married me for my wealth because I weighed 330 pounds — but when he gave me divorce papers after I lost weight, the truth behind his decision left me stunned.\n\nAt 35, I was an incredibly insecure woman.\n\nI weighed 330 pounds.\n\nI'd battled weight problems since childhood, and every attempt to lose weight had ended in failure.\n\nSo when Andrew, a charming barista at my favorite coffee shop, began showing interest in me, I assumed he was attracted to my money.\n\nI came from a wealthy family. My parents owned several businesses, and I'd never experienced financial hardship.\n\nAndrew struggled to pay his bills while caring for his sick mother.\n\nOur backgrounds couldn't have been more different.\n\nYet he treated me with kindness and affection, and eventually, we began dating.\n\nMy family and friends insisted he was only interested in my wealth.\n\nOne friend told me,\n\n\"Come on, he's obviously pretending to like you. He just wants you to fix all his money problems.\"\n\nMy mother often asked,\n\n\"Are you sure you want to be with someone who only cares about what's in your wallet?\"\n\nEveryone had convinced me that someone as handsome as Andrew would never have noticed me without my money.\n\nI believed them. But I'd fallen deeply in love and feared losing him. I never directly questioned his intentions. He would either lie or admit a painful truth.\n\nSo when Andrew proposed, I immediately accepted.\n\nDespite everyone's objections, I married him.\n\nAfter our wedding, I decided to transform my life.\n\nI wanted to feel attractive, confident, and healthy. Mostly for myself, though admittedly, for Andrew as well.\n\nI hired a personal trainer, adjusted my diet, and began exercising consistently.\n\nIt was tremendously challenging.\n\nSome days, I nearly quit, but Andrew continually encouraged me.\n\nWithin three years, I'd shed almost 180 pounds.\n\nI hardly recognized my reflection.\n\nFor the first time, I felt comfortable with my appearance. Looking in the mirror finally made me happy.\n\nBut weeks later, my world collapsed.\n\nI returned from shopping to find Andrew seated at the kitchen table.\n\nA folder lay before him, and he looked drained.\n\n\"We need to talk.\"\n\nI opened it.\n\nInside were divorce papers.\n\nI laughed instinctively, convinced it was some cruel joke.\n\nMy heart sank.\n\n\"What is this? You're leaving me?\"\n\nHe nodded.\n\nUnable to believe it, I suddenly exclaimed,\n\n\"I knew it! I knew all along you were only with me for my money. You never loved me, did you?\"\n\nAndrew met my gaze, his eyes bloodshot.\n\n\"I didn't marry you for your money. I've always loved you, Em.\"\n\nMy tears finally spilled.\n\n\"Then what is it?!\"\n\nHe buried his face in his hands.\n\n\"I can't keep living with this. It's been eating me alive for years.\"\n\n\"What are you even talking about?\" I asked.\n\nHe stared at me for several moments.\n\n\"Didn't your brother tell you what happened right before our wedding?\"\n\nI went completely still.\n\n\"My brother? What does he have to do with this?\"\n\nThe color drained from Andrew's face.\n\n\"Oh my God, you really don't know. Then there's something I need to tell you about your family.\""
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
+   "status": "preparing"
   },
-  "2026-12-15 12:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1028964020310052": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:14:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122135666373310273",
-       "post_id": "1028964020310052_122135666403310273",
-       "publish_ts": 1797322260,
-       "status": "scheduled"
-      },
-      "1102464712951594": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1129908326870761": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:13:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122128524567316035",
-       "post_id": "1129908326870761_122128524597316035",
-       "publish_ts": 1797322620,
-       "status": "scheduled"
-      },
-      "1284638831394976": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:15:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122129578419430459",
-       "post_id": "1284638831394976_122129578449430459",
-       "publish_ts": 1797322740,
-       "status": "scheduled"
-      },
-      "1343243972194882": {
-       "attempts": 0,
-       "status": "new"
-      }
-     },
-     "title": "Mein Sohn baute eine Rampe für den Jungen im Rollstuhl, doch eine Nachbarin zertrümmerte sie – am nächsten Morgen fuhren drei schwarze SUVs vor",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2809,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1144269682096701": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:10:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122127543843304553",
-       "post_id": "1144269682096701_122127543873304553",
-       "publish_ts": 1797322920,
-       "status": "scheduled"
-      },
-      "1180417388497186": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:13:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122134992435424769",
-       "post_id": "1180417388497186_122134992465424769",
-       "publish_ts": 1797323100,
-       "status": "scheduled"
-      },
-      "1205543595981082": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:11:37+04:00",
-       "mode": "schedule",
-       "photo_id": "122134904685430924",
-       "post_id": "1205543595981082_122134904715430924",
-       "publish_ts": 1797323040,
-       "status": "scheduled"
-      },
-      "1210451145474950": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:09:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122138151291306170",
-       "post_id": "1210451145474950_122138151321306170",
-       "publish_ts": 1797322320,
-       "status": "scheduled"
-      },
-      "1239848699214091": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:10:35+04:00",
-       "mode": "schedule",
-       "photo_id": "122130994965439695",
-       "post_id": "1239848699214091_122130994995439695",
-       "publish_ts": 1797321720,
-       "status": "scheduled"
-      },
-      "1247269808471997": {
-       "attempts": 0,
-       "status": "new"
-      }
-     },
-     "title": "Een jongen van 12 bouwde een oprit voor zijn rolstoelbuurjongetje, maar een buurvrouw sloeg hem kort en klein: de volgende ochtend begonnen haar handen te trillen",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2808,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1326260617244165": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T13:54:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122126040585498184",
-       "post_id": "1326260617244165_122126040621498184",
-       "publish_ts": 1797322080,
-       "status": "scheduled"
-      },
-      "1384241228111675": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:15:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122129611989498229",
-       "post_id": "1384241228111675_122129612025498229",
-       "publish_ts": 1797322680,
-       "status": "scheduled"
-      },
-      "1448441201677530": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T14:15:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122128638603505599",
-       "post_id": "1448441201677530_122128638645505599",
-       "publish_ts": 1797322440,
-       "status": "scheduled"
-      }
-     },
-     "title": "Meu filho de 12 anos construiu uma rampa para o vizinho cadeirante brincar, mas uma mulher a destruiu a pauladas. Na manhã seguinte, três SUVs pretos pararam à porta dela",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 1908,
-     "wp_media_id": 1907,
-     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-1200-nl.jpg",
-     "wp_site": {
-      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-      "key_secret": "WP_API_KEY",
-      "url": "https://peakproductions.co",
-      "wp_auth": "make_connector"
-     },
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+  "2026-12-15 00:00": {
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T10:33:52.719900+00:00",
+    "old_link": null
    },
-   "prepared": true,
-   "slot_iso": "2026-12-15T12:00:00+04:00",
+   "slot_iso": "2026-12-15T00:00:00+04:00",
    "source": {
-    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mCXjY-FnWMYQ7kNvwH4z0bu&_nc_oc=AdqVVoLMrDZultG7rNnt-ZGN63QF23VcZVbE3nJsnmvYpy7vEUU1gDqnD3_IfZFcOGo&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bibkGFVVgpq8oHo_yxbg7A&_nc_tpa=Q5bMBQLlv3kmq3rkuFQJprV1RU3UYVRgkRINPgL02PXQOJxMIkXhBpIMkW9VMDJi8pM05jEwfjzbspdTmg&oh=00_AQUEkzBFzLyFWl2Coyw5bJgkCUaS724j5OstToiB9WQGNg&oe=6B257D3F",
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mCXjY-FnWMYQ7kNvwEsJby-&_nc_oc=AdpJnI7UsYV-Q_U82HaaGMGbNJdagUoJihvLdPjFF0q26hs_8gB9_qtXPkg7naTaOQY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=J27_Rer_JejeV0rY4Ixkzg&_nc_tpa=Q5bMBQKYroNATtqOn0zTmLqDYbDf-Kc5eoS59wXv2-ku3FttPJnjs_zbHV1FGgdf7wk6BcnZKje6YDRwXg&oh=00_AQVZvj-BubpbMx-ITFrbbwN5lqnezyaNgg1ce-G7QGUTvw&oe=6B25B57F",
     "link": "https://www.facebook.com/story.php?story_fbid=1740004254184933&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "My son built a wheelchair ramp so the little boy next door could finally play outside with other children — but an entitled neighbor smashed it to pieces, claiming it \"\"ruined the view.\"\" She had no idea what was waiting for her the following morning.\n\nMy son Ethan is twelve years old.\n\nHe's always been the type of child who refuses to look away when something isn't right.\n\nOur next-door neighbor, Caleb, is nine.\n\nHe uses a wheelchair.\n\nEvery day, he sat on his front porch, watching the neighborhood children run around and play.\n\nBut he could never join them.\n\nOne afternoon, Ethan turned to me.\n\n\"\"Mom... why doesn't Caleb ever come down?\"\"\n\nWe decided to visit Caleb's house.\n\nThat's when we noticed the problem.\n\nFour steep steps separated the porch from the sidewalk.\n\nThere was no wheelchair ramp.\n\nAnd Caleb had no way to get down on his own.\n\nHis mother explained that she'd been trying to save enough money to install one for more than a year.\n\nUnfortunately, their insurance refused to pay for it.\n\nThat evening, Ethan sat down with a pencil and began drawing plans.\n\nHis father, who had passed away just three months earlier, had taught him how to build things.\n\nThe following morning, Ethan took every dollar he'd saved for a new bicycle and spent it on building supplies.\n\nFor the next three days, he devoted himself to the project.\n\nHe worked after school, continuing until the sun went down.\n\nMeasuring wood.\n\nCutting boards.\n\nSanding rough edges.\n\nFinally, the ramp was ready.\n\nTogether, we carried it next door and secured it in place.\n\nIt wasn't flawless.\n\nBut it was sturdy enough to do what Caleb needed.\n\nFor the first time, Caleb could roll from his porch onto the sidewalk.\n\nI'll never forget his expression.\n\nHis entire face lit up with happiness.\n\nThe other neighborhood children gathered around him.\n\nHe laughed with them.\n\nAnd finally, he got to play.\n\nBut the next morning, I woke to the sound of furious shouting.\n\nI hurried outside.\n\nThen stopped in shock.\n\nA woman who lived farther down our street was standing near Caleb's porch, visibly enraged.\n\n\"\"This is an eyesore!\"\" she snapped.\n\nBefore anyone had time to intervene, she picked up a metal bar.\n\nThen she swung it directly at the ramp.\n\nWood splintered under the impact.\n\nCaleb screamed.\n\nEthan stood motionless, unable to believe what he was witnessing.\n\nThe woman continued striking the structure until it gave way completely.\n\nOnly then did she toss the metal bar aside.\n\n\"\"Fix your mess,\"\" she said coldly.\n\nAnd just like that, Caleb was trapped on his porch again.\n\nSitting there.\n\nWatching the other children.\n\nUnable to join them.\n\nI believed nothing could be more heartbreaking than that moment.\n\nBut the following morning brought something none of us expected.\n\nA long black SUV slowly stopped outside the woman's house.\n\nTwo more identical vehicles arrived immediately behind it.\n\nSeveral men wearing formal suits stepped out.\n\nThey were quiet.\n\nTheir expressions were serious.\n\nThey weren't residents of our neighborhood.\n\nAnd they weren't police officers.\n\nOne of the men approached the woman's front door and knocked.\n\nShe opened it with a pleasant smile, behaving as though nothing unusual had happened.\n\nThe man said something I couldn't hear from where I stood.\n\nBut I watched her expression transform.\n\nHer smile vanished.\n\nHer shoulders sagged.\n\nAnd the moment she discovered WHO little Caleb was related to—\n\nher hands began shaking uncontrollably. ⬇️",
-    "wp_media_id": 2799,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-1200-nl.jpg"
+    "text": "My son built a wheelchair ramp so the little boy next door could finally play outside with other children — but an entitled neighbor smashed it to pieces, claiming it \"\"ruined the view.\"\" She had no idea what was waiting for her the following morning.\n\nMy son Ethan is twelve years old.\n\nHe's always been the type of child who refuses to look away when something isn't right.\n\nOur next-door neighbor, Caleb, is nine.\n\nHe uses a wheelchair.\n\nEvery day, he sat on his front porch, watching the neighborhood children run around and play.\n\nBut he could never join them.\n\nOne afternoon, Ethan turned to me.\n\n\"\"Mom... why doesn't Caleb ever come down?\"\"\n\nWe decided to visit Caleb's house.\n\nThat's when we noticed the problem.\n\nFour steep steps separated the porch from the sidewalk.\n\nThere was no wheelchair ramp.\n\nAnd Caleb had no way to get down on his own.\n\nHis mother explained that she'd been trying to save enough money to install one for more than a year.\n\nUnfortunately, their insurance refused to pay for it.\n\nThat evening, Ethan sat down with a pencil and began drawing plans.\n\nHis father, who had passed away just three months earlier, had taught him how to build things.\n\nThe following morning, Ethan took every dollar he'd saved for a new bicycle and spent it on building supplies.\n\nFor the next three days, he devoted himself to the project.\n\nHe worked after school, continuing until the sun went down.\n\nMeasuring wood.\n\nCutting boards.\n\nSanding rough edges.\n\nFinally, the ramp was ready.\n\nTogether, we carried it next door and secured it in place.\n\nIt wasn't flawless.\n\nBut it was sturdy enough to do what Caleb needed.\n\nFor the first time, Caleb could roll from his porch onto the sidewalk.\n\nI'll never forget his expression.\n\nHis entire face lit up with happiness.\n\nThe other neighborhood children gathered around him.\n\nHe laughed with them.\n\nAnd finally, he got to play.\n\nBut the next morning, I woke to the sound of furious shouting.\n\nI hurried outside.\n\nThen stopped in shock.\n\nA woman who lived farther down our street was standing near Caleb's porch, visibly enraged.\n\n\"\"This is an eyesore!\"\" she snapped.\n\nBefore anyone had time to intervene, she picked up a metal bar.\n\nThen she swung it directly at the ramp.\n\nWood splintered under the impact.\n\nCaleb screamed.\n\nEthan stood motionless, unable to believe what he was witnessing.\n\nThe woman continued striking the structure until it gave way completely.\n\nOnly then did she toss the metal bar aside.\n\n\"\"Fix your mess,\"\" she said coldly.\n\nAnd just like that, Caleb was trapped on his porch again.\n\nSitting there.\n\nWatching the other children.\n\nUnable to join them.\n\nI believed nothing could be more heartbreaking than that moment.\n\nBut the following morning brought something none of us expected.\n\nA long black SUV slowly stopped outside the woman's house.\n\nTwo more identical vehicles arrived immediately behind it.\n\nSeveral men wearing formal suits stepped out.\n\nThey were quiet.\n\nTheir expressions were serious.\n\nThey weren't residents of our neighborhood.\n\nAnd they weren't police officers.\n\nOne of the men approached the woman's front door and knocked.\n\nShe opened it with a pleasant smile, behaving as though nothing unusual had happened.\n\nThe man said something I couldn't hear from where I stood.\n\nBut I watched her expression transform.\n\nHer smile vanished.\n\nHer shoulders sagged.\n\nAnd the moment she discovered WHO little Caleb was related to—\n\nher hands began shaking uncontrollably. ⬇️"
    },
    "source_key": "post:100045261260562_1740004254184933",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
+   "status": "preparing"
   }
  },
  "source_cutoff": "2026-10-29T16:39:48+00:00",
@@ -27762,8 +26978,8 @@
    "link": "https://www.facebook.com/story.php?story_fbid=1740004254184933&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-15 12:00",
-   "status": "used"
+   "slot": "2026-12-15 00:00",
+   "status": "reserved"
   },
   "post:100045261260562_1740004254184933#2026-12-14 00:00": {
    "fingerprint": "b71969bdbf4e397c35d4",
@@ -27812,6 +27028,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-09 21:30",
    "status": "used"
+  },
+  "post:100045261260562_1742083970643628": {
+   "fingerprint": "66e583534db1bfd09367",
+   "link": "https://www.facebook.com/story.php?story_fbid=1742083970643628&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-14 21:00",
+   "status": "reserved"
   },
   "post:100045261260562_1742534760598549": {
    "fingerprint": "bdc2b240ea3aaaa79e77",
