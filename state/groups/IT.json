@@ -33094,7 +33094,10 @@
      "generated": true,
      "pages": {},
      "title": "Týden po Henryho pohřbu jsem v obchodě uviděla jeho snubní prsten na ruce muže, který mu byl k nerozeznání podobný",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2806,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -33120,7 +33123,10 @@
      "title": "Una settimana dopo la morte di mio marito, ho visto la sua fede al dito di un uomo identico a lui",
      "warnings": [
       "длина статьи 965 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2804,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -33134,7 +33140,10 @@
      "title": "Tydzień po śmierci męża zobaczyłam jego obrączkę na dłoni mężczyzny, który wyglądał identycznie jak on",
      "warnings": [
       "длина текста FB 257 слов (исходник 308, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2805,
+     "wp_status": "future"
     },
     "PT": {
      "pages": {},
@@ -33157,7 +33166,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
-   "prepared": false,
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -33173,7 +33182,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1700-it.jpg"
    },
    "source_key": "post:100045261260562_1744735377045154",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -34830,7 +34839,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1744859427032749": {
    "fingerprint": "302616e6606399afdabd",
