@@ -66,6 +66,7 @@
   "420710633a7640951945": "2026-12-12T14:37:13+00:00",
   "42ec3b7381eb3b4821a7": "2026-12-07T19:39:59+00:00",
   "46455b5aebf8fcd344d9": "2026-12-10T10:56:32+00:00",
+  "481ce3a2c2b22830b83e": "2026-12-14T10:01:32+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
   "492a76ce7ab327ad41d4": "2026-12-08T22:59:24+00:00",
   "498c91d04df318e271a0": "2026-12-02T13:19:43+00:00",
@@ -149,6 +150,7 @@
   "961e591ad2831b79f775": "2026-12-05T14:01:21+00:00",
   "9628aab6bff04876a998": "2026-12-07T13:47:10+00:00",
   "9696106a5e96dda0d801": "2026-12-05T14:01:21+00:00",
+  "98dd88b27817161de2fb": "2026-12-14T10:01:32+00:00",
   "9998febb250ba4cb3c61": "2026-12-06T22:54:06+00:00",
   "9a5adbb9b85b4baea1ca": "2026-12-05T14:01:21+00:00",
   "9aeb076f9df39bf96b86": "2026-12-03T00:46:02+00:00",
@@ -235,6 +237,7 @@
   "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
   "e567cd66f61757d19ef9": "2026-12-03T20:30:10+00:00",
   "e775ac694139793d7552": "2026-12-02T13:19:43+00:00",
+  "e7e09b2774573e32ecef": "2026-12-14T10:01:32+00:00",
   "e969a35ff432517c89e7": "2026-12-05T11:39:04+00:00",
   "e9a58b540b36a24612a5": "2026-12-05T14:09:05+00:00",
   "e9c3fea644f3b8cc933e": "2026-12-01T00:03:45+00:00",
@@ -48572,8 +48575,106 @@
   },
   "2026-12-14 19:30": {
    "adhoc": true,
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "ربّى ابني المصاب بمتلازمة داون كأنه ابنه لكنه رفض تبنّيه عشر سنوات، وفي عيد ميلاده السادس عشر عرفتُ السبب المؤلم",
+     "warnings": [
+      "длина текста FB 405 слов (исходник 480, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1916,
+     "wp_media_id": 1914,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo crió a mi hijo con síndrome de Down como suyo, pero se negó a adoptarlo durante 10 años: el día que Ethan cumplió 16, por fin supe por qué",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1915,
+     "wp_media_id": 1914,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari a élevé mon fils trisomique comme le sien, mais a refusé de l'adopter pendant 10 ans : le jour des 16 ans d'Ethan, j'ai enfin compris pourquoi",
+     "warnings": [
+      "длина статьи 960 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2827,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -48584,10 +48685,18 @@
     "link": "https://www.facebook.com/story.php?story_fbid=1743619967156695&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "\"My husband raised my son with Down syndrome as his own but refused to adopt him for 10 years—on my son's 16th birthday, I finally learned the heartbreaking reason why.\n\nMy son Ethan was six when I met David. His biological father had left shortly after Ethan was born, and for a long time, I was afraid no man would want to take on the responsibility of raising a child with special needs.\n\nThen David came along and proved me wrong.\n\nI remember coming home from work one evening to find the two of them sitting on the kitchen floor. David had taken the laces out of his own sneakers to teach Ethan how to tie his shoes. They'd been at it for almost an hour, and David was just as patient as when they'd started.\n\nEthan absolutely adored him. He started calling him Dad even before we got married.\n\nNaturally, I thought adoption would be the next step in our relationship. But the first time I brought it up, David said something that really confused me.\n\n\"\"Why can't we just leave things the way they are? Everything's going so well.\"\"\n\nAt first, I thought he needed more time, which was understandable. But even after years of marriage, his answer hadn't changed.\n\nOnce, when Ethan was out of the room, I finally asked him outright:\n\n\"\"David, are you embarrassed to have a son with Down syndrome?\"\"\n\nHe looked genuinely hurt.\n\n\"\"How could you even ask me that?\"\"\n\n\"\"Then help me understand! What is it about adopting him that scares you so much?\"\"\n\n\"\"Please, honey. Just drop it.\"\"\n\nI can't tell you how many nights I lay beside that man wondering whether he truly saw us as his forever family or simply wanted to keep a door open in case things got too difficult.\n\nAnd yet, this was the same man who kept every Father's Day card Ethan had ever made him in his bedside drawer.\n\nLast Saturday was Ethan's 16th birthday. We'd invited a few of his friends and relatives, and David had spent most of the morning decorating the living room.\n\nAfter blowing out his candles, Ethan surprised us by pulling a little homemade card out of his pocket.\n\n\"\"This is for you, Dad.\"\"\n\nDavid laughed. \"\"It's your birthday, buddy, not mine!\"\"\n\n\"\"I know. You've been my dad for ten years. That's worth celebrating, too!\"\"\n\nDavid opened the card, and I watched his smile slowly disappear. He tried to say something, but his chin began to tremble.\n\nThen Ethan asked him innocently:\n\n\"\"Dad, am I old enough to ask you to adopt me now?\"\"\n\nDavid covered his face with both hands and started sobbing.\n\n\"\"Buddy, there's something I should've told you and your mom a long time ago.\"\"\n\n…FULL STORY IN THE COMMENT 👇👇👇\""
+    "text": "\"My husband raised my son with Down syndrome as his own but refused to adopt him for 10 years—on my son's 16th birthday, I finally learned the heartbreaking reason why.\n\nMy son Ethan was six when I met David. His biological father had left shortly after Ethan was born, and for a long time, I was afraid no man would want to take on the responsibility of raising a child with special needs.\n\nThen David came along and proved me wrong.\n\nI remember coming home from work one evening to find the two of them sitting on the kitchen floor. David had taken the laces out of his own sneakers to teach Ethan how to tie his shoes. They'd been at it for almost an hour, and David was just as patient as when they'd started.\n\nEthan absolutely adored him. He started calling him Dad even before we got married.\n\nNaturally, I thought adoption would be the next step in our relationship. But the first time I brought it up, David said something that really confused me.\n\n\"\"Why can't we just leave things the way they are? Everything's going so well.\"\"\n\nAt first, I thought he needed more time, which was understandable. But even after years of marriage, his answer hadn't changed.\n\nOnce, when Ethan was out of the room, I finally asked him outright:\n\n\"\"David, are you embarrassed to have a son with Down syndrome?\"\"\n\nHe looked genuinely hurt.\n\n\"\"How could you even ask me that?\"\"\n\n\"\"Then help me understand! What is it about adopting him that scares you so much?\"\"\n\n\"\"Please, honey. Just drop it.\"\"\n\nI can't tell you how many nights I lay beside that man wondering whether he truly saw us as his forever family or simply wanted to keep a door open in case things got too difficult.\n\nAnd yet, this was the same man who kept every Father's Day card Ethan had ever made him in his bedside drawer.\n\nLast Saturday was Ethan's 16th birthday. We'd invited a few of his friends and relatives, and David had spent most of the morning decorating the living room.\n\nAfter blowing out his candles, Ethan surprised us by pulling a little homemade card out of his pocket.\n\n\"\"This is for you, Dad.\"\"\n\nDavid laughed. \"\"It's your birthday, buddy, not mine!\"\"\n\n\"\"I know. You've been my dad for ten years. That's worth celebrating, too!\"\"\n\nDavid opened the card, and I watched his smile slowly disappear. He tried to say something, but his chin began to tremble.\n\nThen Ethan asked him innocently:\n\n\"\"Dad, am I old enough to ask you to adopt me now?\"\"\n\nDavid covered his face with both hands and started sobbing.\n\n\"\"Buddy, there's something I should've told you and your mom a long time ago.\"\"\n\n…FULL STORY IN THE COMMENT 👇👇👇\"",
+    "wp_media_id": 2826,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1930-fr.jpg"
    },
    "source_key": "post:100045261260562_1743619967156695",
-   "status": "preparing"
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-14 21:00": {
    "langs": {
@@ -50465,7 +50574,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1743683053817053": {
    "fingerprint": "4d3359861cef977cd1cc",
