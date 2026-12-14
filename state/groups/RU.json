@@ -15,6 +15,7 @@
   "1550b9499f7f1d50140b": "2026-12-02T23:36:51+00:00",
   "183f7d3173d6a49d1ef1": "2026-12-01T12:46:59+00:00",
   "1a477f759e02a2e480d1": "2026-12-02T13:45:09+00:00",
+  "1ad29275984a50b06e5a": "2026-12-14T09:53:25+00:00",
   "1d50594f602d05ec5c91": "2026-12-03T21:15:09+00:00",
   "1e3039120500383faa70": "2026-12-13T23:19:19+00:00",
   "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
@@ -45,6 +46,7 @@
   "4e9601af837f58910b9e": "2026-12-03T00:16:04+00:00",
   "4fd4b82e6f9863c0c1db": "2026-12-05T13:24:01+00:00",
   "5366c44dda82799d6cb7": "2026-11-30T23:44:53+00:00",
+  "546051d2e91d45d3e52b": "2026-12-14T09:53:25+00:00",
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58f13c49dd7cd243c4e3": "2026-12-03T20:21:25+00:00",
   "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
@@ -31363,8 +31365,85 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж сам делал мне УЗИ, чтобы мы вместе узнали пол малыша, но вдруг замолчал и сказал: «Забудь про пол. Нам нужно кое-что обсудить",
+     "warnings": [
+      "длина текста FB 281 слов (исходник 335, цель ±10%)",
+      "длина статьи 592 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1902,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eşim Ultrasonu Kendisi Yapmak İsteyince Çok Sevindim, Ama Monitöre Bakıp \"Cinsiyeti Boş Ver, Konuşmamız Gereken Başka Bir Şey Var\" Dedi",
+     "warnings": [
+      "длина текста FB 250 слов (исходник 335, цель ±10%)",
+      "длина статьи 504 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1903,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -31380,7 +31459,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1700-ru.jpg"
    },
    "source_key": "post:100045261260562_1744424680409557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33416,7 +33495,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745095687009123": {
    "fingerprint": "d2369cebb51ce854b2f7",
