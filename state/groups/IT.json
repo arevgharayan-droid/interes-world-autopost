@@ -32925,300 +32925,22 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1106793902521611": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:38:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122118204903328231",
-       "post_id": "1106793902521611_122118204933328231",
-       "publish_ts": 1797244560,
-       "status": "scheduled"
-      },
-      "1220855754440320": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:39:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122149294761392187",
-       "post_id": "1220855754440320_122149294791392187",
-       "publish_ts": 1797245880,
-       "status": "scheduled"
-      },
-      "1240142009184080": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:39:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122134284429399398",
-       "post_id": "1240142009184080_122134284459399398",
-       "publish_ts": 1797245400,
-       "status": "scheduled"
-      }
-     },
-     "title": "Manžel mi o půlnoci volal, že tchánovi hrozí smrt, a chtěl všechny mé úspory. Pak jsem zaslechla, co si o mně celá rodina říká",
-     "warnings": [
-      "длина текста FB 884 слов (исходник 1060, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 2723,
-     "wp_status": "future"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1012250151981057": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1068567606345452": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:33:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122134023951306132",
-       "post_id": "1068567606345452_122134023981306132",
-       "publish_ts": 1797244260,
-       "status": "scheduled"
-      },
-      "1078100405390763": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:34:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122130590985305584",
-       "post_id": "1078100405390763_122130591015305584",
-       "publish_ts": 1797245940,
-       "status": "scheduled"
-      },
-      "1086658774532679": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:32:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122137844697308548",
-       "post_id": "1086658774532679_122137844727308548",
-       "publish_ts": 1797244680,
-       "status": "scheduled"
-      },
-      "1087342844462554": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:31:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122125024917296683",
-       "post_id": "1087342844462554_122125024947296683",
-       "publish_ts": 1797245460,
-       "status": "scheduled"
-      },
-      "1093003583899107": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1099258949937246": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1152171097987054": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:15:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122135585109401125",
-       "post_id": "1152171097987054_122135585145401125",
-       "publish_ts": 1797244680,
-       "status": "scheduled"
-      },
-      "1159996950522974": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:33:50+04:00",
-       "mode": "schedule",
-       "photo_id": "122125221603318395",
-       "post_id": "1159996950522974_122125221633318395",
-       "publish_ts": 1797244200,
-       "status": "scheduled"
-      },
-      "1160223747182678": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1160240797163045": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:30:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122132054853300955",
-       "post_id": "1160240797163045_122132054883300955",
-       "publish_ts": 1797244680,
-       "status": "scheduled"
-      },
-      "1174674892385169": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:34:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122128910799301482",
-       "post_id": "1174674892385169_122128910829301482",
-       "publish_ts": 1797245460,
-       "status": "scheduled"
-      },
-      "1191480207389219": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:29:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122129577357405175",
-       "post_id": "1191480207389219_122129577387405175",
-       "publish_ts": 1797244560,
-       "status": "scheduled"
-      },
-      "1229344506930563": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:35:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122133114825430122",
-       "post_id": "1229344506930563_122133114861430122",
-       "publish_ts": 1797244980,
-       "status": "scheduled"
-      },
-      "1266426573217032": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1304525059401414": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:35:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122127992229404210",
-       "post_id": "1304525059401414_122127992265404210",
-       "publish_ts": 1797244320,
-       "status": "scheduled"
-      }
-     },
-     "title": "Mio marito mi ha chiesto di trasferirgli i miei 42.500 dollari per salvare suo padre in fin di vita, ma quando sono andata in ospedale ho scoperto la verità",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2721,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1079800528556354": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1083785318156771": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:36:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122115561662359745",
-       "post_id": "1083785318156771_122115561692359745",
-       "publish_ts": 1797244200,
-       "status": "scheduled"
-      },
-      "1089456087587677": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:37:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122124907305302807",
-       "post_id": "1089456087587677_122124907335302807",
-       "publish_ts": 1797244800,
-       "status": "scheduled"
-      },
-      "1107966229066828": {
-       "attempts": 0,
-       "status": "new"
-      }
-     },
-     "title": "Mąż kazał mi przelać wszystkie oszczędności na operację teścia i zabronił przyjeżdżać do szpitala – to, co usłyszałam pod drzwiami sali, zmroziło mi krew",
-     "warnings": [
-      "длина текста FB 815 слов (исходник 1060, цель ±10%)",
-      "длина статьи 513 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 2722,
-     "wp_status": "future"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T09:21:23.210974+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/934748319_1741478140704211_261230634200395832_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ThAZTizYiTwQ7kNvwHq9AmS&_nc_oc=Adpyf_ShY2nECJejX5lS5tKK23Gv_KPzfI9oHGL0umeJn-Zp6krJhjWejk9UsKqHn1Q&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=K6wmJiVV9GTNNnz9pPGytA&_nc_tpa=Q5bMBQK8gUBWLfagtzbkkCqwdPxw2JTPy9e9F_ui7b-CNQs6o0yroqtjFkYg0O8YIxREz0xltoBhGAZymA&oh=00_AQWiuTqVZEWwt29yInShnwfToMGWecMHLvv2Ierm0iBgkw&oe=6B250D42",
-    "link": "https://www.facebook.com/story.php?story_fbid=1741475870704438&id=100045261260562",
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935259139_1745911616927530_483356801330284934_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mn8_EEPWJP0Q7kNvwEdVylj&_nc_oc=Adp72Smx5BBSor6yFp16PYf0lKgqziXQ0-0fir6-AmDSvT-YSeNlCjxNiTcm_51lCXk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=b70acvlro6i3B3r2rG6k6Q&_nc_tpa=Q5bMBQIJ4alPqSEsbkEUF5yfnWF85XmQer1UZukCpbGugg4gCtmKAyr9PI-iqpGRKvlsKuAX3kzyIzQSgQ&oh=00_AQV1G5a3Z2tR47aCj3Ko9o3VF7tElW1VfEXzyucH_Ax7IQ&oe=6B2599B4",
+    "link": "https://www.facebook.com/story.php?story_fbid=1745911663594192&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "\"My husband knew the exact amount in my savings account: $42,500. Yet I'd never told him that figure. One night, he called in a panic, claiming his father was dy!ng and needed urgent surgery. He insisted I transfer all my savings by the next morning and warned me not to visit the hospital. Suspicious, I went anyway. What I overheard outside his father's room revealed how he knew my balance—and what his family had secretly thought of me throughout our five-year marriage.\n\nPART 1\n\nMy phone rang shortly before eleven that night.\n\nIt was my husband, Jason, and his voice sounded frantic.\n\n\"\"Your father-in-law is dy!ng, Samantha. Tomorrow morning, withdraw your $42,500 in savings and transfer it to me. And please, do not come to the hospital.\"\"\n\nHe explained that his father, Walter, had suffered a brain hemorrhage and was in intensive care awaiting emergency surgery.\n\nI immediately shut my laptop.\n\n\"\"Which hospital are you at? I'm on my way.\"\"\n\nJason's response was unexpectedly sharp.\n\n\"\"You didn't hear me — do not come!\"\" he shot back, startling me with his harshness. \"\"My mother is desperate. The last thing we need is you here asking questions. Just take care of the money.\"\"\n\nThen his tone softened, becoming familiar and reassuring.\n\nIt was the voice he always used when he wanted something from me.\n\n\"\"Honey, trust me. We're family.\"\"\n\nHe hung up before I could respond.\n\nDuring our five years of marriage, I'd heard those same words countless times, usually when one of his relatives needed financial assistance.\n\nI'd covered medical expenses for his parents, paid off debts accumulated by his brother Derek, and contributed to renovations at their house.\n\nI was thirty-three and worked as a financial administrator.\n\nI also managed a small industrial materials import business in Houston that Jason and I had established together.\n\nI'd never refused to help his parents when they genuinely needed support.\n\nBut something about this phone call felt wrong.\n\nOnly a few weeks earlier, I'd placed $42,500 into a bank investment account registered solely in my name.\n\nI'd never disclosed the precise balance to Jason.\n\nSo how had he discovered it?\n\nAt eight the following morning, I arrived at a private hospital in Sugar Land, where Walter was supposedly undergoing surgery.\n\nI hadn't transferred a single dollar.\n\nBefore leaving the parking lot, I texted Jason to say I was arranging the withdrawal.\n\nHe replied almost immediately.\n\nAccording to him, his father had already come through surgery but remained in intensive care.\n\nHe instructed me to stay home and wait for further information.\n\nInstead, I went upstairs to the private patient rooms.\n\nI knew the hospital well because I'd accompanied Walter there the previous year when he had his gallbladder removed.\n\nAs I walked along the corridor, a familiar laugh caught my attention.\n\nIt belonged to Walter.\n\nI approached a room with its door slightly open.\n\nThen I looked inside.\n\nThe sight stopped me cold.\n\nWalter was sitting comfortably upright in bed, eating an apple.\n\nHis wife, Diane, sat beside him, peeling another piece of fruit.\n\nDerek was lounging in an armchair.\n\nAnd Jason stood near the window, looking at his phone.\n\nThere was no breathing equipment.\n\nNo medical staff attending to an emergency.\n\nNothing suggesting Walter had recently undergone major surgery.\n\nThen Derek spoke.\n\n\"\"What if Samantha wants to come see him?\"\" Derek asked, amused.\n\nWalter laughed.\n\n\"\"That woman does everything your brother tells her. We've been taking advantage of that for five years, and she still hasn't learned.\"\"\n\nI stood motionless outside the room.\n\nJason smiled.\n\n\"\"She's already withdrawing the money,\"\" Jason smiled. \"\"We just have to wait.\"\"\n\nDiane sounded uncomfortable.\n\n\"\"You shouldn't treat her like that,\"\" Diane murmured. \"\"The girl has always helped us.\"\"\n\nHer husband answered without hesitation.\n\n\"\"That's exactly why,\"\" my father-in-law responded. \"\"We take advantage while she's still foolish.\"\"\n\nMy knees nearly gave way.\n\nBut their conversation became even more disturbing.\n\nDerek brought up a property I'd owned before getting married.\n\n\"\"And what happened with the apartment she had before she married?\"\" Derek asked.\n\nJason responded casually.\n\n\"\"It's worth about $225,000,\"\" Jason answered. \"\"When we resolve this, I'll tell her we need to mortgage it to expand the company.\"\"\n\nWalter offered his son advice.\n\n\"\"First make sure she signs,\"\" his father warned. \"\"Then you can divorce her in peace.\"\"\n\nDerek burst into laughter.\n\n\"\"Brother, you should dedicate yourself to acting. I couldn't have endured five years pretending so much affection.\"\"\n\nI pressed a hand over my mouth to stop myself from crying aloud.\n\nJason was the man who slept beside me every night.\n\nHe'd stood before my parents and promised to protect and care for me.\n\nNow I was hearing him discuss a plan to strip me of my assets before ending our marriage.\n\nWalter finished eating his apple and tossed the core into the trash.\n\n\"\"Samantha was never a wife to show off. But as an ATM she turned out great for us.\"\"\n\nAll three men laughed.\n\nDiane said nothing.\n\nShe merely lowered her gaze and continued peeling the fruit.\n\nI quietly backed away before anyone noticed me.\n\nOnce inside the elevator, I leaned against the wall, struggling to steady my breathing.\n\nPart of me wanted to storm back into the room and demand answers.\n\nBut I knew confronting them would only give them time to conceal whatever else they'd been doing.\n\nSo I left the hospital without revealing that I'd been there.\n\nMy first call was to the bank.\n\nI requested that every additional card connected to my personal accounts be canceled.\n\nThen I opened the banking application for our company.\n\nIf Jason had been secretly planning our divorce, I needed to examine what he'd done with the business finances.\n\nI reviewed the transactions carefully.\n\nSeveral transfers from the previous eighteen months immediately raised concerns.\n\nOne recipient's name was painfully familiar.\n\nDerek.\n\nMy husband's brother.\n\nBut then I opened the details of a significantly larger payment.\n\nAnd what I found made me realize that the $42,500 Jason had demanded was only a fraction of what his family intended to take from me.\n\nRead more below 👇\n\"",
-    "wp_media_id": 2717,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-it.jpg"
+    "text": "\"On my wedding morning, I discovered my car packed with shaving foam—but when my 12-year-old son explained why he'd done it, I removed my engagement ring.\n\nMy husband, Michael, passed away five years ago. Ethan, our son, was seven.\n\nFor years, we only had each other. Friday dinners meant pancakes, and we'd drift off watching movies together on the couch.\n\nThen Brian entered my life. He was a barber who made me laugh in ways I'd almost forgotten.\n\nHe gave Ethan stylish haircuts, showed up at his baseball games, and even sought his approval before proposing.\n\n\"\"You've carried everything alone for too long,\"\" Brian told me. \"\"Let me carry some of it.\"\"\n\nWhen he proposed, I burst into tears.\n\nHowever, as our wedding drew closer, Ethan grew noticeably withdrawn.\n\nThe evening before the ceremony, he asked, \"\"Mom, are you absolutely sure you want to marry Brian?\"\"\n\n\"\"Of course, sweetheart. Why?\"\"\n\nHe simply shrugged.\n\nI figured he was missing his father.\n\nBrian was spending the night at a hotel in town because we'd agreed to stay apart before the wedding.\n\nOur house was forty minutes from town. My sister and bridesmaids were already there, and my hair appointment was scheduled early.\n\nAt seven that morning, I picked up my purse and headed outside.\n\nI froze on the porch.\n\nMy small Smart car was overflowing with shaving foam. Thick white masses spilled through the windows, while dozens of empty cans were scattered across the driveway.\n\nOn the foam-covered windshield, I spotted Ethan's familiar handwriting:\n\n\"\"Please, don't marry him.\"\"\n\nAnger surged through me. Rideshares weren't available in our area, everyone I could contact was already in town, and my salon appointment was in forty-five minutes.\n\nI marched into Ethan's room.\n\nHe sat on his bed, dressed in his gray wedding suit, his hands tightly clenched in his lap.\n\n\"\"Ethan! Do you realize what you've done?!\"\"\n\nHe nodded silently.\n\n\"\"Then why?!\"\"\n\n\"\"Because it was the only way to make you stop and listen to me.\"\"\n\n\"\"Listen to what?\"\"\n\nHis lower lip began trembling.\n\n\"\"Mom, I know how much you love Brian. But there's something about him you don't know.\"\"\n\nHe grabbed my hand and guided me into the storage room.\n\n\"\"Please don't be mad at me for showing you this.\"\"\n\nHe opened a large box containing Brian's barber equipment, shifted several items, and reached deep inside.\n\n\"\"Brian doesn't know I found this, Mom.\"\"\n\nAs soon as I saw what Ethan held in his hands, nausea washed over me.\n\nContinue to read in the comments 👇\""
    },
-   "source_key": "post:100045261260562_1741475870704438",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
+   "source_key": "post:100045261260562_1745911663594192",
+   "status": "preparing"
   },
   "2026-12-14 15:00": {
    "langs": {},
@@ -33228,295 +32950,22 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1106793902521611": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:47:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122118205209328231",
-       "post_id": "1106793902521611_122118205239328231",
-       "publish_ts": 1797254400,
-       "status": "scheduled"
-      },
-      "1220855754440320": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:48:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122149295835392187",
-       "post_id": "1220855754440320_122149295865392187",
-       "publish_ts": 1797254760,
-       "status": "scheduled"
-      },
-      "1240142009184080": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:50:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122134285221399398",
-       "post_id": "1240142009184080_122134285251399398",
-       "publish_ts": 1797254160,
-       "status": "scheduled"
-      }
-     },
-     "title": "V den svatby našla máma auto plné pěny na holení. Když jí dvanáctiletý syn vysvětlil proč, sundala snubní prsten",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2731,
-     "wp_status": "future"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1012250151981057": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1068567606345452": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:42:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122134024557306132",
-       "post_id": "1068567606345452_122134024587306132",
-       "publish_ts": 1797254880,
-       "status": "scheduled"
-      },
-      "1078100405390763": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:45:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122130592149305584",
-       "post_id": "1078100405390763_122130592179305584",
-       "publish_ts": 1797253380,
-       "status": "scheduled"
-      },
-      "1086658774532679": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:42:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122137845477308548",
-       "post_id": "1086658774532679_122137845507308548",
-       "publish_ts": 1797254280,
-       "status": "scheduled"
-      },
-      "1087342844462554": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:41:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122125025823296683",
-       "post_id": "1087342844462554_122125025853296683",
-       "publish_ts": 1797253920,
-       "status": "scheduled"
-      },
-      "1093003583899107": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1099258949937246": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1152171097987054": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:16:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122135585427401125",
-       "post_id": "1152171097987054_122135585457401125",
-       "publish_ts": 1797253200,
-       "status": "scheduled"
-      },
-      "1159996950522974": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:44:19+04:00",
-       "mode": "schedule",
-       "photo_id": "122125222155318395",
-       "post_id": "1159996950522974_122125222185318395",
-       "publish_ts": 1797253440,
-       "status": "scheduled"
-      },
-      "1160223747182678": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1160240797163045": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:40:30+04:00",
-       "mode": "schedule",
-       "photo_id": "122132055663300955",
-       "post_id": "1160240797163045_122132055693300955",
-       "publish_ts": 1797253920,
-       "status": "scheduled"
-      },
-      "1174674892385169": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:46:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122128911279301482",
-       "post_id": "1174674892385169_122128911309301482",
-       "publish_ts": 1797253380,
-       "status": "scheduled"
-      },
-      "1191480207389219": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:40:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122129578611405175",
-       "post_id": "1191480207389219_122129578641405175",
-       "publish_ts": 1797253800,
-       "status": "scheduled"
-      },
-      "1229344506930563": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:46:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122133115803430122",
-       "post_id": "1229344506930563_122133115833430122",
-       "publish_ts": 1797254220,
-       "status": "scheduled"
-      },
-      "1266426573217032": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1304525059401414": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:46:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122127993417404210",
-       "post_id": "1304525059401414_122127993447404210",
-       "publish_ts": 1797253800,
-       "status": "scheduled"
-      }
-     },
-     "title": "La mattina delle nozze ho trovato l'auto sepolta dalla schiuma da barba: quando mio figlio di 12 anni mi ha spiegato perché, mi sono tolta l'anello",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2729,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1079800528556354": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1083785318156771": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:47:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122115562088359745",
-       "post_id": "1083785318156771_122115562118359745",
-       "publish_ts": 1797253320,
-       "status": "scheduled"
-      },
-      "1089456087587677": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:47:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122124908259302807",
-       "post_id": "1089456087587677_122124908295302807",
-       "publish_ts": 1797253860,
-       "status": "scheduled"
-      },
-      "1107966229066828": {
-       "attempts": 0,
-       "status": "new"
-      }
-     },
-     "title": "Rano w dniu ślubu znalazłam auto pełne piany do golenia. Gdy 12-letni syn powiedział, dlaczego to zrobił, zdjęłam pierścionek",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2730,
-     "wp_status": "future"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T09:21:23.210974+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T17:00:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/935259139_1745911616927530_483356801330284934_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mn8_EEPWJP0Q7kNvwHvubw1&_nc_oc=AdrL3-fasCZkPApJo-ATesAw10pJ9ONMdfOBleG7jHsQyB77PqTTnuyoPzKwSdI4kWM&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=FdTInc_HzIt5ay_93uiWAA&_nc_tpa=Q5bMBQK9wtHj8i0Sk28Rxx41ulUk8N2weDafhqwx2MJvEQwpNKURDp3H5j2CI3K9cDOvbHAko4t_9Q0XHQ&oh=00_AQXbZm8J3Bo2tXiO8TFdXbJrMQlM4e65_l7C_Y8PXkv9PQ&oe=6B24F0F4",
-    "link": "https://www.facebook.com/story.php?story_fbid=1745911663594192&id=100045261260562",
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938831414_1744735327045159_2582014703740342827_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=j9-arpV6FVEQ7kNvwGpsyDs&_nc_oc=AdqbCo6lAgTzgLeFJQjv8oKQdR3sNXkpAYZmOjC5CkDVadF30FX5QvxWo62Hr7O_JaY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9BX50MWFQWsao7YS_ns0ag&_nc_tpa=Q5bMBQIngDxBx6IpGZXssU-KclrXNwzWxFOtgj-yiAsqaBymhU-kdZA3zbAaPaRP0Mg3Yz4TjFgrN5trtA&oh=00_AQWUht46k3K3XFjKYXDoMKULo75pca-lQSxz4-TxLnmsTQ&oe=6B257E06",
+    "link": "https://www.facebook.com/story.php?story_fbid=1744735377045154&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "\"On my wedding morning, I discovered my car packed with shaving foam—but when my 12-year-old son explained why he'd done it, I removed my engagement ring.\n\nMy husband, Michael, passed away five years ago. Ethan, our son, was seven.\n\nFor years, we only had each other. Friday dinners meant pancakes, and we'd drift off watching movies together on the couch.\n\nThen Brian entered my life. He was a barber who made me laugh in ways I'd almost forgotten.\n\nHe gave Ethan stylish haircuts, showed up at his baseball games, and even sought his approval before proposing.\n\n\"\"You've carried everything alone for too long,\"\" Brian told me. \"\"Let me carry some of it.\"\"\n\nWhen he proposed, I burst into tears.\n\nHowever, as our wedding drew closer, Ethan grew noticeably withdrawn.\n\nThe evening before the ceremony, he asked, \"\"Mom, are you absolutely sure you want to marry Brian?\"\"\n\n\"\"Of course, sweetheart. Why?\"\"\n\nHe simply shrugged.\n\nI figured he was missing his father.\n\nBrian was spending the night at a hotel in town because we'd agreed to stay apart before the wedding.\n\nOur house was forty minutes from town. My sister and bridesmaids were already there, and my hair appointment was scheduled early.\n\nAt seven that morning, I picked up my purse and headed outside.\n\nI froze on the porch.\n\nMy small Smart car was overflowing with shaving foam. Thick white masses spilled through the windows, while dozens of empty cans were scattered across the driveway.\n\nOn the foam-covered windshield, I spotted Ethan's familiar handwriting:\n\n\"\"Please, don't marry him.\"\"\n\nAnger surged through me. Rideshares weren't available in our area, everyone I could contact was already in town, and my salon appointment was in forty-five minutes.\n\nI marched into Ethan's room.\n\nHe sat on his bed, dressed in his gray wedding suit, his hands tightly clenched in his lap.\n\n\"\"Ethan! Do you realize what you've done?!\"\"\n\nHe nodded silently.\n\n\"\"Then why?!\"\"\n\n\"\"Because it was the only way to make you stop and listen to me.\"\"\n\n\"\"Listen to what?\"\"\n\nHis lower lip began trembling.\n\n\"\"Mom, I know how much you love Brian. But there's something about him you don't know.\"\"\n\nHe grabbed my hand and guided me into the storage room.\n\n\"\"Please don't be mad at me for showing you this.\"\"\n\nHe opened a large box containing Brian's barber equipment, shifted several items, and reached deep inside.\n\n\"\"Brian doesn't know I found this, Mom.\"\"\n\nAs soon as I saw what Ethan held in his hands, nausea washed over me.\n\nContinue to read in the comments 👇\"",
-    "wp_media_id": 2727,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1700-it.jpg"
+    "text": "\"My husband passed away unexpectedly — one week later, I noticed his wedding ring on the finger of a man who looked identical to him.\n\nFor twenty-three years, Henry had been more than my husband. He was my best friend and the person I could always rely on.\n\nWe lost two babies late in pregnancy. I blamed myself for months, but Henry never held me responsible.\n\nHe comforted me through my darkest nights, dried my tears, and never let me believe I'd failed as his wife.\n\nAlthough we never had children, we created a beautiful life together.\n\nOur wedding rings carried special significance. We'd had them specially designed. Henry's featured a small gold leaf and two tiny stars honoring the babies we'd lost.\n\nHe wore it daily.\n\nThen Henry unexpectedly suffered a fatal heart attack.\n\nI didn't even have a chance to say goodbye.\n\nDuring his funeral, I bent over the casket to hold his hand one final time.\n\nThat's when I realized his wedding ring was gone.\n\nI turned his hand over, searched beneath his shirt cuff, and began panicking.\n\n\"\"Where’s his wedding ring? Has anyone seen it?\"\"\n\nMy sister attempted to soothe me, but I moved away.\n\n\"\"He never took it off! Someone must have removed it!\"\"\n\nI questioned the funeral director, contacted the hospital, and even accused someone of stealing it.\n\nNo one knew its whereabouts.\n\nEventually, I convinced myself Henry might have misplaced it before his death.\n\nOne week after losing him, I finally gathered enough strength to visit the supermarket.\n\nHenry's favorite tea sat on the highest shelf. Instinctively, I reached for it.\n\n\"\"Excuse me, young man. Would you mind getting that box down for me?\"\"\n\nAs he reached toward the shelf, my gaze fell upon his wedding ring.\n\nContinue to read in the comments 👇\""
    },
-   "source_key": "post:100045261260562_1745911663594192",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
+   "source_key": "post:100045261260562_1744735377045154",
+   "status": "preparing"
   },
   "2026-12-14 18:00": {
    "langs": {},
@@ -35113,14 +34562,6 @@
    "slot": "2026-12-09 14:30",
    "status": "used"
   },
-  "post:100045261260562_1741475870704438": {
-   "fingerprint": "2dbd9b54b75244db4521",
-   "link": "https://www.facebook.com/story.php?story_fbid=1741475870704438&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-14 14:30",
-   "status": "used"
-  },
   "post:100045261260562_1741475870704438#2026-12-09 17:00": {
    "fingerprint": "2dbd9b54b75244db4521",
    "link": "https://www.facebook.com/story.php?story_fbid=1741475870704438&id=100045261260562",
@@ -35153,14 +34594,6 @@
    "slot": "2026-12-11 00:30",
    "status": "used"
   },
-  "post:100045261260562_1743230170529008": {
-   "fingerprint": "53655f42769afbc4dd98",
-   "link": "https://www.facebook.com/story.php?story_fbid=1743230170529008&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-15 00:00",
-   "status": "used"
-  },
   "post:100045261260562_1743619967156695": {
    "fingerprint": "c5f6a5309575469bb6ff",
    "link": "https://www.facebook.com/story.php?story_fbid=1743619967156695&id=100045261260562",
@@ -35182,8 +34615,8 @@
    "link": "https://www.facebook.com/story.php?story_fbid=1744735377045154&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-14 21:00",
-   "status": "used"
+   "slot": "2026-12-14 17:00",
+   "status": "reserved"
   },
   "post:100045261260562_1744859427032749": {
    "fingerprint": "302616e6606399afdabd",
@@ -35198,8 +34631,8 @@
    "link": "https://www.facebook.com/story.php?story_fbid=1745911663594192&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-14 17:00",
-   "status": "used"
+   "slot": "2026-12-14 14:30",
+   "status": "reserved"
   },
   "post:100045261260562_1745911663594192#2026-12-13 14:10": {
    "fingerprint": "b4939409f6d64400daa8",
@@ -35208,14 +34641,6 @@
    "page_id": "100045261260562",
    "slot": "2026-12-13 14:10",
    "status": "used_before"
-  },
-  "post:100045261260562_1746250430226982": {
-   "fingerprint": "6c9e75ef9857d85a2cc9",
-   "link": "https://www.facebook.com/story.php?story_fbid=1746250430226982&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-14 19:30",
-   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",

@@ -19648,257 +19648,22 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "100633729330404": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:17:19+04:00",
-       "mode": "schedule",
-       "photo_id": "1173562105372310",
-       "post_id": "100633729330404_1173562125372308",
-       "publish_ts": 1797245340,
-       "status": "scheduled"
-      },
-      "101588396361082": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:44:01+04:00",
-       "mode": "schedule",
-       "photo_id": "1547963731724921",
-       "post_id": "101588396361082_1547963768391584",
-       "publish_ts": 1797245100,
-       "status": "scheduled"
-      },
-      "104114086037068": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:42:17+04:00",
-       "mode": "schedule",
-       "photo_id": "1073261742462204",
-       "post_id": "104114086037068_1073261765795535",
-       "publish_ts": 1797244260,
-       "status": "scheduled"
-      },
-      "1060733217128705": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:39:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122148580484777362",
-       "post_id": "1060733217128705_122148580514777362",
-       "publish_ts": 1797245400,
-       "status": "scheduled"
-      },
-      "106713875762456": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:41:48+04:00",
-       "mode": "schedule",
-       "photo_id": "1060426603742278",
-       "post_id": "106713875762456_1060426627075609",
-       "publish_ts": 1797246000,
-       "status": "scheduled"
-      },
-      "1124356437436072": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:42:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122135741991371776",
-       "post_id": "1124356437436072_122135742021371776",
-       "publish_ts": 1797245940,
-       "status": "scheduled"
-      },
-      "1216797458177204": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1220745651126185": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:17:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122131763151439195",
-       "post_id": "1220745651126185_122131763181439195",
-       "publish_ts": 1797246000,
-       "status": "scheduled"
-      },
-      "1262322626965582": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:43:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122128572585443401",
-       "post_id": "1262322626965582_122128572615443401",
-       "publish_ts": 1797245700,
-       "status": "scheduled"
-      },
-      "233545296514172": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:37:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122341716416241259",
-       "post_id": "233545296514172_122341716446241259",
-       "publish_ts": 1797245340,
-       "status": "scheduled"
-      },
-      "530022363528890": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:38:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122177950652720509",
-       "post_id": "530022363528890_122177950682720509",
-       "publish_ts": 1797244320,
-       "status": "scheduled"
-      },
-      "625664190627160": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:16:50+04:00",
-       "mode": "schedule",
-       "photo_id": "122187510272820020",
-       "post_id": "625664190627160_122187510302820020",
-       "publish_ts": 1797245940,
-       "status": "scheduled"
-      },
-      "648976361631351": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:17:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122198274662829482",
-       "post_id": "648976361631351_122198274692829482",
-       "publish_ts": 1797245880,
-       "status": "scheduled"
-      },
-      "673710079162922": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:39:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122248304858895613",
-       "post_id": "673710079162922_122248304888895613",
-       "publish_ts": 1797245400,
-       "status": "scheduled"
-      },
-      "714226118434052": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:40:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122210015558902657",
-       "post_id": "714226118434052_122210015588902657",
-       "publish_ts": 1797244200,
-       "status": "scheduled"
-      },
-      "892503027289970": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:17:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122145868017219808",
-       "post_id": "892503027289970_122145868047219808",
-       "publish_ts": 1797244440,
-       "status": "scheduled"
-      },
-      "994273113779575": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:16:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122143210022776189",
-       "post_id": "994273113779575_122143210052776189",
-       "publish_ts": 1797245580,
-       "status": "scheduled"
-      }
-     },
-     "title": "Five Days Before Moving to Denmark, I Overheard My Husband and Brother in a Hospital Room and Learned We Were Never Legally Married",
-     "warnings": [
-      "длина текста FB 984 слов (исходник 1543, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 2728,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T09:21:23.210974+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/936121920_1747147320137293_630096491997511689_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0WDPsriheHUQ7kNvwER_7pY&_nc_oc=AdqhNHAGnRGCRlzWCviB3fGpGAZU5B9ZZjfFGSjzLaqxoUVyPjrcQs9PUCGr9Kat-vI&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=rbCeEGv5E8VX39NxPPoakA&_nc_tpa=Q5bMBQJdEXGziJeqzsBapdGoFJZv2loaFGXXPIRVgTckvQm5hAmL5OPhc9Y97HXQv7Cryjxmobs_TsMR4Q&oh=00_AQUO1N060DIObRelRB2gaKAB4G7pZ1VpZDgeDKmNoF75rA&oe=6B25071D",
-    "link": "https://www.facebook.com/story.php?story_fbid=1747147383470620&id=100045261260562",
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937226418_1746128456905846_6837894004085052001_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fp_-Hpce8NwQ7kNvwH6IkEC&_nc_oc=AdrcI7S-e6ZiXXuv_XrNXe0G6NSrEGuvLwzh_06mXdLxuVE-Xr9xMLXJVo76QCZpaWQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dEuSPMZ9uYdzZ0fJY-13Gw&_nc_tpa=Q5bMBQJ6z5SKeVeWE6a3VaS4lnbrKtIX0WnnlgGrZVem0UjtdnP_2fT5PlACnO5TUucwuaYH_7-ULfwl8w&oh=00_AQX93_jPRKxxxkWcZ5EedR3PGch3kAhNNxO2Oi9aWx3HAQ&oe=6B259929",
+    "link": "https://www.facebook.com/story.php?story_fbid=1746128513572507&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "\"Five days before my scheduled departure for Denmark, I learned that the man I called my husband had never legally married me. For seven years, I'd worn his ring, welcomed him into my home, and entrusted him with my future. Now my pregnant best friend lay in a hospital bed while he promised her a future that apparently depended on me being gone. My brother knew the entire story. Instead of confronting them, I signed an eighteen-month overseas transfer and discreetly packed two suitcases. They assumed they had months to figure out how to get rid of me. By the time they discovered what I'd done, I planned to be thousands of miles away.\n\nPART 1: An overheard hospital conversation revealed the marriage that had never truly existed.\n\nIt all began with cinnamon pastries.\n\nI'm Emily Hayes, though I'd called myself Emily Carter for seven years. At thirty-five, I lived in a lovely old Chicago house and thought I'd created a happy marriage with Ethan.\n\nOur relationship wasn't flawless. None were. Still, I believed we understood one another, valued each other's careers, and shared a peaceful partnership strong enough to survive life's challenges.\n\nI'd been mistaken about nearly everything except the house.\n\nThe property originally belonged to my parents. It was a beautiful three-story brick residence on a street lined with trees, featuring original wooden flooring, a narrow front staircase, and a backyard where Mom used to grow roses.\n\nMy parents died several years before my wedding. They left me the house because I'd lived close by, helped maintain it throughout their final years, and promised Mom I'd preserve it.\n\nMy older brother, Michael, hadn't been pleased with their choice. He thought we should have sold the property and split the money, despite receiving other assets from our parents' estate.\n\nEventually, the subject stopped coming up.\n\nOr so I assumed.\n\nAfter our wedding, Ethan moved in. He referred to the property as our home, helped select furnishings, and occasionally suggested transforming the upstairs rooms into a bigger office or nursery.\n\nListening to him envision our future made me happy.\n\nMy profession was challenging but fulfilling. As a senior project manager at an infrastructure technology company, I coordinated sophisticated software systems for utility providers. Although I occasionally traveled, most of my projects were located in Chicago.\n\nSix months before, my director had presented me with an eighteen-month position in Denmark.\n\nIt was an incredible career opportunity.\n\nOur company was expanding an important project in Aarhus, and I'd been chosen to coordinate its American and European teams. The offer included accommodation, relocation support, and the chance to pursue a permanent European role afterward.\n\nI desperately wanted to accept.\n\nEthan felt differently.\n\n\"\"Eighteen months is a long time,\"\" he told me one evening. \"\"What kind of marriage survives that much distance?\"\"\n\nI proposed regular visits or suggested he accompany me for part of the assignment. He rejected the idea, insisting his professional and personal obligations were in Chicago.\n\nUltimately, I turned it down.\n\nI explained to my director that my marriage had to take priority.\n\nAlthough disappointed, she understood.\n\nLooking back, I wonder whether Ethan secretly laughed at my sacrifice.\n\nMy closest friend, Vanessa, had been in my life for over twenty years. We'd met in middle school, briefly lived together after college, and supported each other through professional changes, relationships, and family tragedies.\n\nWhen her divorce was finalized that summer, she was heartbroken.\n\nHer marriage had collapsed following years of disagreements over finances, children, and conflicting expectations. She had nowhere she felt comfortable staying while searching for an apartment, so I offered her my spare bedroom.\n\n\"\"Stay until you get your feet under you,\"\" I told her.\n\nShe embraced me tearfully.\n\n\"\"I don't know what I'd do without you, Emily.\"\"\n\nI thought she was sincere.\n\nOver the following months, Vanessa settled into our daily household routine. She ate with us, watched movies with me, and occasionally helped buy groceries when I worked late.\n\nEthan was particularly attentive toward her.\n\nHe volunteered to take her to appointments, helped move her belongings, and sometimes kept her company at home while I attended meetings.\n\nI appreciated how kindly my husband treated my longtime friend.\n\nMichael began stopping by more often, too.\n\nHe'd known Vanessa since our teenage years and frequently described her as practically family. When his visits became increasingly frequent, I assumed he was supporting her through a difficult chapter.\n\nLooking back, there were warning signs I should have noticed.\n\nVanessa occasionally fell silent whenever Ethan entered the room. Ethan sometimes shut his laptop as I approached, while Michael started asking unusually specific questions about whether I'd reconsider working in Denmark.\n\nBut I trusted all three.\n\nI'd known Michael my whole life, Vanessa for over two decades, and Ethan for nearly ten years.\n\nI never imagined they could be concealing the same devastating secret.\n\nThen Vanessa ended up in the hospital.\n\nShe'd been suffering from intense abdominal pain, and her doctors wanted to investigate before discharging her. When I arrived, she appeared pale and drained.\n\nI took a seat beside her bed and asked if she wanted anything.\n\n\"\"Those cinnamon pastries near Lincoln Park,\"\" she whispered. \"\"I'd do anything for one.\"\"\n\nI chuckled.\n\n\"\"That's a strange hospital request.\"\"\n\n\"\"Please, Emily. I haven't wanted to eat anything all day.\"\"\n\nI promised to return shortly.\n\nThe bakery was on the opposite side of the city, and traffic was already congested. Halfway there, my car broke down, leaving me stranded along a busy road.\n\nBy the time roadside assistance arrived, my afternoon had become a frustrating series of delays. Eventually, I bought the pastries and headed back to the hospital, exhausted but happy to bring Vanessa something she wanted.\n\nAs I approached her room, I recognized Michael's voice.\n\n\"\"Just endure this a little longer. I'll convince Emily to step aside.\"\"\n\nI froze.\n\nThe door stood slightly ajar.\n\nBefore I could knock, someone else responded.\n\nEthan.\n\nI stepped closer.\n\nThrough the small opening, I spotted my husband kneeling beside Vanessa's hospital bed.\n\nHis hand rested tenderly on her stomach.\n\nVanessa was in tears.\n\n\"\"I'm pregnant,\"\" she whispered.\n\nFor a second, I wondered whether I'd heard correctly.\n\nThen Ethan gently wiped away her tears.\n\n\"\"You didn't steal anyone's husband.\"\"\n\nVanessa appeared puzzled.\n\n\"\"What are you talking about?\"\"\n\nEthan spoke more quietly.\n\n\"\"Legally, Emily was never my wife.\"\"\n\nThe color drained from my face.\n\nMichael remained silent.\n\nHis silence confirmed he'd known all along.\n\nEthan went on.\n\n\"\"The marriage certificate Michael and I gave her seven years ago was never filed.\"\"\n\nVanessa looked at him.\n\n\"\"You told me you were going to leave her.\"\"\n\n\"\"I am.\"\"\n\n\"\"Then why haven't you?\"\"\n\n\"\"Because it has to be handled carefully. Emily owns the house, and she can be difficult when she thinks someone's taking advantage of her.\"\"\n\nFinally, my brother spoke.\n\n\"\"I'll talk to her. She's always been the responsible one. She'll do what she thinks is best for everyone.\"\"\n\nI stood motionless in the corridor, clutching the bakery bag.\n\nSeven wedding anniversaries.\n\nSeven Christmas celebrations.\n\nSeven years of writing Emily Carter on greeting cards.\n\nApparently, everything had depended on documents my husband and brother had intentionally concealed.\n\nVanessa murmured something I couldn't make out.\n\nThen Ethan said, \"\"Once she understands that the marriage was never official, she'll stop making this harder than it needs to be.\"\"\n\nI walked away.\n\nI never stepped inside her room.\n\nI dropped the cinnamon pastries into a garbage bin near the elevator and headed outside.\n\nMy hands trembled so violently that I struggled to unlock my phone.\n\nBut rather than contacting Ethan, Vanessa, or Michael, I phoned my director.\n\n\"\"I'll take Denmark.\"\"\n\nShe hesitated.\n\n\"\"Emily? Are you serious?\"\"\n\n\"\"Completely.\"\"\n\n\"\"The first group leaves in five days.\"\"\n\n\"\"I'll be on the flight.\"\"\n\nShe wanted to know whether my circumstances at home had changed.\n\nI glanced back at the hospital entrance.\n\n\"\"Yes,\"\" I said. \"\"Everything.\"\"\n\nThe next morning, I went to the Cook County Clerk's office and requested a certified search of my marriage record.\n\nThe search returned four words that seemed to wipe away seven years.\n\nNo marriage record located.\n\nI sat outside the building, gripping the document.\n\nI understood that I needed legal guidance before drawing conclusions about the missing record. However, Ethan's confession had established one fact: whatever had happened to our marriage paperwork, he'd intentionally hidden it from me.\n\nI returned home and unlocked my bedroom safe.\n\nInside lay the marriage certificate Ethan and Michael had handed me following our wedding.\n\nNext to it was the deed to my parents' property.\n\nMy home.\n\nThe house they'd left exclusively to me.\n\nI took photographs of both documents and saved copies of the certified search results.\n\nThen I retrieved my passport.\n\nIt still carried the name Emily Hayes.\n\nFor the first time, that name reminded me that a part of my life had always remained my own.\n\nFive days remained before my departure.\n\nAnd I planned to make every single one count....\"",
-    "wp_media_id": 2724,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-en2.jpg"
+    "text": "\"At 59, I found the perfect man — six months later, a warning came from my ex-husband's plastic surgeon.\n\nAfter 28 years together, my husband, Alaric, abandoned me for a woman almost half his age.\n\nTwo years passed before I felt comfortable dating again.\n\nI met Gideon at a local charity auction.\n\nHe was attractive, considerate, and remarkably easy to talk to. He remembered exactly how I took my coffee, surprised me with flowers, and never made me feel too old for another chance at love.\n\nAfter six months of dating, he proposed.\n\nI accepted immediately.\n\nBut the next afternoon, an unfamiliar number appeared on my phone.\n\nIt was Dr. Mitchell, the plastic surgeon who had rebuilt Alaric's nose after a car accident years ago.\n\n\"\"Linda, I saw your engagement announcement on Facebook. Is there any chance you could come to my office today?\"\"\n\n\"\"Is something wrong?\"\"\n\n\"\"I'd rather discuss this in person. And please, come alone.\"\"\n\nAn hour later, I sat opposite him.\n\nHe seemed unusually uneasy.\n\n\"\"How much do you know about Gideon's past?\"\"\n\nI told him Gideon was a widower who had relocated from Arizona.\n\nDr. Mitchell took off his glasses.\n\n\"\"Has he ever mentioned undergoing facial surgery?\"\"\n\nI shook my head.\n\nHe rotated his computer screen toward me, but before I could see anything, his receptionist knocked.\n\n\"\"Doctor, there's a gentleman here demanding to see you.\"\"\n\nGideon abruptly appeared behind her.\n\nI sprang to my feet.\n\nHe brushed past her, freezing when he noticed the computer screen.\n\n\"\"Linda, please don't look at that.\"\"\n\nDr. Mitchell faced me.\n\n\"\"Thirty-seven plastic surgery procedures in less than two years. And changing his appearance wasn't even his primary goal.\"\"\n\nGideon seized my hand.\n\nRead full story in the comments below 👇\""
    },
-   "source_key": "post:100045261260562_1747147383470620",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
+   "source_key": "post:100045261260562_1746128513572507",
+   "status": "preparing"
   },
   "2026-12-14 15:00": {
    "langs": {},
@@ -19908,257 +19673,22 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "100633729330404": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:19:44+04:00",
-       "mode": "schedule",
-       "photo_id": "1173564398705414",
-       "post_id": "100633729330404_1173564422038745",
-       "publish_ts": 1797253560,
-       "status": "scheduled"
-      },
-      "101588396361082": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:47:49+04:00",
-       "mode": "schedule",
-       "photo_id": "1547968421724452",
-       "post_id": "101588396361082_1547968501724444",
-       "publish_ts": 1797254580,
-       "status": "scheduled"
-      },
-      "104114086037068": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:46:12+04:00",
-       "mode": "schedule",
-       "photo_id": "1073264172461961",
-       "post_id": "104114086037068_1073264205795291",
-       "publish_ts": 1797254940,
-       "status": "scheduled"
-      },
-      "1060733217128705": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:45:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122148581240777362",
-       "post_id": "1060733217128705_122148581270777362",
-       "publish_ts": 1797253500,
-       "status": "scheduled"
-      },
-      "106713875762456": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:46:03+04:00",
-       "mode": "schedule",
-       "photo_id": "1060428960408709",
-       "post_id": "106713875762456_1060428983742040",
-       "publish_ts": 1797253440,
-       "status": "scheduled"
-      },
-      "1124356437436072": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:46:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122135742411371776",
-       "post_id": "1124356437436072_122135742441371776",
-       "publish_ts": 1797253980,
-       "status": "scheduled"
-      },
-      "1216797458177204": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1220745651126185": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:20:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122131763541439195",
-       "post_id": "1220745651126185_122131763571439195",
-       "publish_ts": 1797254040,
-       "status": "scheduled"
-      },
-      "1262322626965582": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:46:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122128572939443401",
-       "post_id": "1262322626965582_122128572969443401",
-       "publish_ts": 1797253380,
-       "status": "scheduled"
-      },
-      "233545296514172": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:44:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122341717472241259",
-       "post_id": "233545296514172_122341717508241259",
-       "publish_ts": 1797254700,
-       "status": "scheduled"
-      },
-      "530022363528890": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:44:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122177951204720509",
-       "post_id": "530022363528890_122177951234720509",
-       "publish_ts": 1797254040,
-       "status": "scheduled"
-      },
-      "625664190627160": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:18:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122187510560820020",
-       "post_id": "625664190627160_122187510590820020",
-       "publish_ts": 1797253260,
-       "status": "scheduled"
-      },
-      "648976361631351": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:18:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122198274956829482",
-       "post_id": "648976361631351_122198274986829482",
-       "publish_ts": 1797253680,
-       "status": "scheduled"
-      },
-      "673710079162922": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:45:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122248305356895613",
-       "post_id": "673710079162922_122248305386895613",
-       "publish_ts": 1797254280,
-       "status": "scheduled"
-      },
-      "714226118434052": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:45:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122210016068902657",
-       "post_id": "714226118434052_122210016098902657",
-       "publish_ts": 1797253200,
-       "status": "scheduled"
-      },
-      "892503027289970": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:19:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122145869097219808",
-       "post_id": "892503027289970_122145869127219808",
-       "publish_ts": 1797253500,
-       "status": "scheduled"
-      },
-      "994273113779575": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:18:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122143210448776189",
-       "post_id": "994273113779575_122143210478776189",
-       "publish_ts": 1797253260,
-       "status": "scheduled"
-      }
-     },
-     "title": "At 59, I Said Yes to the Perfect Man, Then My Ex-Husband's Plastic Surgeon Begged Me to Come Alone",
-     "warnings": [
-      "длина статьи 959 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 2745,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T09:21:23.210974+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T17:00:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937226418_1746128456905846_6837894004085052001_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qdtIrVfghZMQ7kNvwHPe95N&_nc_oc=AdrR3iq3dYQoB1YhGZOKD3XlnIr6sYfIKyOF7LIIZ4BiMjedhfVe0QQF2StRE9UMTO8&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=XK4sPCFuyKnsNkevdl6VAA&_nc_tpa=Q5bMBQIT5vVwMvHDoTOg6aZIfVhZYoQCfodyNr7qN5xCCIRBHvoBW0sjFY2ORKN_0JeLwRM7D9xv4FKaPw&oh=00_AQWIGCmAopfj23c3861bY4digSYFGuF8PTJfWVCt-LIiAg&oe=6B24F069",
-    "link": "https://www.facebook.com/story.php?story_fbid=1746128513572507&id=100045261260562",
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936689705_1745107093674649_2283732467496669572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WQueivbS-mQQ7kNvwHdwn7q&_nc_oc=Adp-7Fs5l48aEwRCHZJu7qODBykWBDFzRXv27wKSreO_g7sjLOJd1gP6bYT5avwuEng&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=TK4ZKSIGrey0GlWOIf2mCg&_nc_tpa=Q5bMBQJu6Vj49yRstQc2gxOkSroyVDXW50Na205mtoWb0B7d16GYGopARBgUNcwNX8tyGO6jWnjirDv6BQ&oh=00_AQUArUkpnuVWduCF7h_1FGHNF0dOQUYBA3-qsk8fj81EJw&oe=6B25700C",
+    "link": "https://www.facebook.com/story.php?story_fbid=1745107493674609&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "\"At 59, I found the perfect man — six months later, a warning came from my ex-husband's plastic surgeon.\n\nAfter 28 years together, my husband, Alaric, abandoned me for a woman almost half his age.\n\nTwo years passed before I felt comfortable dating again.\n\nI met Gideon at a local charity auction.\n\nHe was attractive, considerate, and remarkably easy to talk to. He remembered exactly how I took my coffee, surprised me with flowers, and never made me feel too old for another chance at love.\n\nAfter six months of dating, he proposed.\n\nI accepted immediately.\n\nBut the next afternoon, an unfamiliar number appeared on my phone.\n\nIt was Dr. Mitchell, the plastic surgeon who had rebuilt Alaric's nose after a car accident years ago.\n\n\"\"Linda, I saw your engagement announcement on Facebook. Is there any chance you could come to my office today?\"\"\n\n\"\"Is something wrong?\"\"\n\n\"\"I'd rather discuss this in person. And please, come alone.\"\"\n\nAn hour later, I sat opposite him.\n\nHe seemed unusually uneasy.\n\n\"\"How much do you know about Gideon's past?\"\"\n\nI told him Gideon was a widower who had relocated from Arizona.\n\nDr. Mitchell took off his glasses.\n\n\"\"Has he ever mentioned undergoing facial surgery?\"\"\n\nI shook my head.\n\nHe rotated his computer screen toward me, but before I could see anything, his receptionist knocked.\n\n\"\"Doctor, there's a gentleman here demanding to see you.\"\"\n\nGideon abruptly appeared behind her.\n\nI sprang to my feet.\n\nHe brushed past her, freezing when he noticed the computer screen.\n\n\"\"Linda, please don't look at that.\"\"\n\nDr. Mitchell faced me.\n\n\"\"Thirty-seven plastic surgery procedures in less than two years. And changing his appearance wasn't even his primary goal.\"\"\n\nGideon seized my hand.\n\nRead full story in the comments below 👇\"",
-    "wp_media_id": 2739,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1700-en2.jpg"
+    "text": "One hour before my wedding, trembling in pain while carrying our unborn child, I overheard my fiancé whisper the words that destroyed everything: ‘I never loved her… this baby doesn’t change anything.’ My world suddenly went quiet. But as the music began and the guests smiled, I made my choice. If he wanted the perfect wedding, everyone was going to hear the truth.”\n\nAn hour before the ceremony, I stood barefoot in the bridal suite of St. Andrew’s Chapel, one hand against my lower back and the other on my swollen belly, breathing through waves of sharp pain. Seven months pregnant, every movement felt heavier, slower, and more delicate. My maid of honor, Emily, was downstairs checking the flowers, while Mom arranged the place cards in the reception hall. For the first time that morning, I was alone.\n\nI thought I recognized Ethan’s voice outside.\n\nInitially, I smiled. He wasn't supposed to see me before the ceremony, but he'd always mocked such traditions. Perhaps he was nervous, wanted a moment with me, or simply wanted to tell me how beautiful I looked. I approached the door, ready to tease him about breaking tradition.\n\nThen another voice reached my ears. A man's voice. Probably Connor, his best man.\n\nEthan chuckled softly and said, “After today, it won’t matter anymore.”\n\nHis tone sent a chill through me.\n\nConnor asked, “Are you really going to do it?”\n\nEthan sighed impatiently. “What other choice do I have? Her father already paid half the deposit for the apartment. And when the baby is born, she’ll be too busy to ask questions.”\n\nMy chest tightened. Breathing became difficult.\n\nConnor spoke more quietly, but I could still hear him. “And Vanessa?”\n\nSilence followed.\n\nThen Ethan uttered the words that tore my world apart.\n\n“I never loved Claire. This baby doesn’t change anything. Vanessa is the one I want. I’m just doing what benefits me the most right now.”\n\nMy legs nearly buckled.\n\nI pressed a hand over my mouth to silence myself, but tears were already rolling down my cheeks. My baby suddenly shifted, and another sharp pain pierced my body. Dizzy, nauseous, and humiliated, I leaned against the wall, wearing a white dress that now felt like a costume for someone else's fairy tale.\n\nThe man I adored.\\\nThe father of my unborn child.\\\nThe man expecting me at the altar.\n\nHe wasn't anxious. He wasn't excited.\n\nHe was calculating.\n\nAs wedding music drifted upstairs, I stared at myself in the mirror, brushed away my tears, and made the riskiest decision of my life.\n\nI would still walk down that aisle.\n\nTo be continued in the comments 👇"
    },
-   "source_key": "post:100045261260562_1746128513572507",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
+   "source_key": "post:100045261260562_1745107493674609",
+   "status": "preparing"
   },
   "2026-12-14 18:00": {
    "langs": {},
@@ -20168,255 +19698,22 @@
   },
   "2026-12-14 19:30": {
    "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "100633729330404": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:22:50+04:00",
-       "mode": "schedule",
-       "photo_id": "1173566362038551",
-       "post_id": "100633729330404_1173566398705214",
-       "publish_ts": 1797263640,
-       "status": "scheduled"
-      },
-      "101588396361082": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:54:23+04:00",
-       "mode": "schedule",
-       "photo_id": "1547977301723564",
-       "post_id": "101588396361082_1547977328390228",
-       "publish_ts": 1797263760,
-       "status": "scheduled"
-      },
-      "104114086037068": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:26+04:00",
-       "mode": "schedule",
-       "photo_id": "1073268632461515",
-       "post_id": "104114086037068_1073268652461513",
-       "publish_ts": 1797263040,
-       "status": "scheduled"
-      },
-      "1060733217128705": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:50:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122148581972777362",
-       "post_id": "1060733217128705_122148582002777362",
-       "publish_ts": 1797262920,
-       "status": "scheduled"
-      },
-      "106713875762456": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:09+04:00",
-       "mode": "schedule",
-       "photo_id": "1060433143741624",
-       "post_id": "106713875762456_1060433183741620",
-       "publish_ts": 1797262200,
-       "status": "scheduled"
-      },
-      "1124356437436072": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122135742999371776",
-       "post_id": "1124356437436072_122135743029371776",
-       "publish_ts": 1797263400,
-       "status": "scheduled"
-      },
-      "1216797458177204": {
-       "attempts": 0,
-       "status": "new"
-      },
-      "1220745651126185": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:23:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122131763859439195",
-       "post_id": "1220745651126185_122131763889439195",
-       "publish_ts": 1797262800,
-       "status": "scheduled"
-      },
-      "1262322626965582": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122128573785443401",
-       "post_id": "1262322626965582_122128573815443401",
-       "publish_ts": 1797262560,
-       "status": "scheduled"
-      },
-      "233545296514172": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:50:41+04:00",
-       "mode": "schedule",
-       "photo_id": "122341718666241259",
-       "post_id": "233545296514172_122341718696241259",
-       "publish_ts": 1797263100,
-       "status": "scheduled"
-      },
-      "530022363528890": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:50:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122177951936720509",
-       "post_id": "530022363528890_122177951966720509",
-       "publish_ts": 1797262920,
-       "status": "scheduled"
-      },
-      "625664190627160": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:21:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122187510776820020",
-       "post_id": "625664190627160_122187510806820020",
-       "publish_ts": 1797263580,
-       "status": "scheduled"
-      },
-      "648976361631351": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:21:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122198275310829482",
-       "post_id": "648976361631351_122198275340829482",
-       "publish_ts": 1797263100,
-       "status": "scheduled"
-      },
-      "673710079162922": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:51:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122248305770895613",
-       "post_id": "673710079162922_122248305800895613",
-       "publish_ts": 1797263760,
-       "status": "scheduled"
-      },
-      "714226118434052": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:51:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122210016428902657",
-       "post_id": "714226118434052_122210016458902657",
-       "publish_ts": 1797262200,
-       "status": "scheduled"
-      },
-      "892503027289970": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:22:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122145869571219808",
-       "post_id": "892503027289970_122145869601219808",
-       "publish_ts": 1797262920,
-       "status": "scheduled"
-      },
-      "994273113779575": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:21:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122143210874776189",
-       "post_id": "994273113779575_122143210916776189",
-       "publish_ts": 1797262800,
-       "status": "scheduled"
-      }
-     },
-     "title": "An Hour Before My Wedding, I Overheard My Fiancé Say He Never Loved Me, and I Made a Choice He Never Saw Coming",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2762,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T09:21:23.210974+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T19:30:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/936689705_1745107093674649_2283732467496669572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WQueivbS-mQQ7kNvwH9xQQP&_nc_oc=AdpC9uAkqz9PpDzQ3u5LMjUKjMYjB1u5gtNONM3Pae0i42F-Rzdz-Z2ONdKDIhW8mQ4&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=e5t3unz07zi3StzugaVUXA&_nc_tpa=Q5bMBQIrnKCR2DvawC4KbF0VBTAnq2yjiSgNEYvs2u1T3BaFLIqsbdKmVdkLPrzJskP3eu9mCZZFLRadhg&oh=00_AQVz_UX13838t2Y3XTmVDvhDtJmf_qFCB2qqNbZe2lXWmw&oe=6B24FF8C",
-    "link": "https://www.facebook.com/story.php?story_fbid=1745107493674609&id=100045261260562",
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939705894_1744285503756808_8915664064787197957_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NzsUBItcjE8Q7kNvwEaABY6&_nc_oc=Adqeu0PvE3PASHWgEnGMVCAT7HDT6GziWDSo6IbkwjQFueHrk8NoD28exKFTJtdhQIQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ZU7_sONW1A8R3vToRZweqg&_nc_tpa=Q5bMBQISyzIXPMKFAlbB06olFVi5fmYEqt68NaoAAx0KJfKBdFUA0t7NVp7bmdaT7oNHWxCV6Znc_7lPxA&oh=00_AQU_0xFKFQf485Amb9_h1SWoqCQPdk0dbbreXnIbtML-TA&oe=6B259A01",
+    "link": "https://www.facebook.com/story.php?story_fbid=1744285793756779&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "One hour before my wedding, trembling in pain while carrying our unborn child, I overheard my fiancé whisper the words that destroyed everything: ‘I never loved her… this baby doesn’t change anything.’ My world suddenly went quiet. But as the music began and the guests smiled, I made my choice. If he wanted the perfect wedding, everyone was going to hear the truth.”\n\nAn hour before the ceremony, I stood barefoot in the bridal suite of St. Andrew’s Chapel, one hand against my lower back and the other on my swollen belly, breathing through waves of sharp pain. Seven months pregnant, every movement felt heavier, slower, and more delicate. My maid of honor, Emily, was downstairs checking the flowers, while Mom arranged the place cards in the reception hall. For the first time that morning, I was alone.\n\nI thought I recognized Ethan’s voice outside.\n\nInitially, I smiled. He wasn't supposed to see me before the ceremony, but he'd always mocked such traditions. Perhaps he was nervous, wanted a moment with me, or simply wanted to tell me how beautiful I looked. I approached the door, ready to tease him about breaking tradition.\n\nThen another voice reached my ears. A man's voice. Probably Connor, his best man.\n\nEthan chuckled softly and said, “After today, it won’t matter anymore.”\n\nHis tone sent a chill through me.\n\nConnor asked, “Are you really going to do it?”\n\nEthan sighed impatiently. “What other choice do I have? Her father already paid half the deposit for the apartment. And when the baby is born, she’ll be too busy to ask questions.”\n\nMy chest tightened. Breathing became difficult.\n\nConnor spoke more quietly, but I could still hear him. “And Vanessa?”\n\nSilence followed.\n\nThen Ethan uttered the words that tore my world apart.\n\n“I never loved Claire. This baby doesn’t change anything. Vanessa is the one I want. I’m just doing what benefits me the most right now.”\n\nMy legs nearly buckled.\n\nI pressed a hand over my mouth to silence myself, but tears were already rolling down my cheeks. My baby suddenly shifted, and another sharp pain pierced my body. Dizzy, nauseous, and humiliated, I leaned against the wall, wearing a white dress that now felt like a costume for someone else's fairy tale.\n\nThe man I adored.\\\nThe father of my unborn child.\\\nThe man expecting me at the altar.\n\nHe wasn't anxious. He wasn't excited.\n\nHe was calculating.\n\nAs wedding music drifted upstairs, I stared at myself in the mirror, brushed away my tears, and made the riskiest decision of my life.\n\nI would still walk down that aisle.\n\nTo be continued in the comments 👇",
-    "wp_media_id": 2761,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1930-en2.jpg"
+    "text": "My daughter pleaded with me to secretly stay home and find out what happened when she was alone with her stepfather — I hid inside a closet, and what I heard that night became my worst nightmare.\n\nI'm 40, and my husband, Richard, is 42. We got married six months ago, and shortly afterward, he moved into the house where I lived with my 16-year-old daughter, Emily. Working frequent night shifts as a nurse at a local hospital, I was grateful someone could stay home with her.\n\nHowever, Emily always seemed uneasy around Richard. She often told me he acted strangely whenever I wasn't home, but when I pressed for details, she'd grow quiet and change the subject. At first, I assumed she was struggling to adjust to having someone new in our home.\n\nOne afternoon, while I was preparing dinner, Emily walked into the kitchen. With an unusually serious expression, she asked me to put everything aside and listen.\n\n\"\"Mom, you have to believe me. Something isn't right with him! I don't want to tell you what happens when you leave for your night shifts because you won't believe me. I want you to see it with your own eyes.\"\"\n\nI'd never seen Emily look so desperate. When I asked what she needed me to do, she proposed that I pretend to go to work one evening but secretly stay inside the house. She insisted it was the only way I'd understand what she'd been trying to tell me.\n\nI agreed. That Friday evening, I put on my nursing scrubs, grabbed my work bag, and told Richard I wouldn't be home until morning. He kissed me goodbye, reassuring me that I didn't need to worry about Emily.\n\nI walked out the front door, drove around the corner, and parked out of sight. A few minutes later, I returned through the garage, quietly entered the house, and hid in a storage closet. Emily was the only person who knew I was there.\n\nFor thirty minutes, I sat in complete darkness, listening carefully to every sound throughout the house. Nothing seemed unusual until my phone suddenly buzzed.\n\nIt was a text from Emily.\n\n\"\"Come out right now and go to the bedroom!\"\"\n\n…FULL STORY IN THE COMMENT 👇👇👇"
    },
-   "source_key": "post:100045261260562_1745107493674609",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
+   "source_key": "post:100045261260562_1744285793756779",
+   "status": "preparing"
   },
   "2026-12-14 21:00": {
    "langs": {
@@ -21611,14 +20908,6 @@
    "slot": "2026-12-09 17:00",
    "status": "used"
   },
-  "post:100045261260562_1742593217259370": {
-   "fingerprint": "7a74e8139febd0dd1a7c",
-   "link": "https://www.facebook.com/story.php?story_fbid=1742593217259370&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-15 00:00",
-   "status": "used"
-  },
   "post:100045261260562_1743776007141091": {
    "fingerprint": "0c95688f30e0a48079dc",
    "link": "https://www.facebook.com/story.php?story_fbid=1743776007141091&id=100045261260562",
@@ -21632,8 +20921,8 @@
    "link": "https://www.facebook.com/story.php?story_fbid=1744285793756779&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-14 21:00",
-   "status": "used"
+   "slot": "2026-12-14 19:30",
+   "status": "reserved"
   },
   "post:100045261260562_1744780353707323": {
    "fingerprint": "5b3acce73a28ad985d82",
@@ -21648,16 +20937,16 @@
    "link": "https://www.facebook.com/story.php?story_fbid=1745107493674609&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-14 19:30",
-   "status": "used"
+   "slot": "2026-12-14 17:00",
+   "status": "reserved"
   },
   "post:100045261260562_1746128513572507": {
    "fingerprint": "31370655e2d52ff60661",
    "link": "https://www.facebook.com/story.php?story_fbid=1746128513572507&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-14 17:00",
-   "status": "used"
+   "slot": "2026-12-14 14:30",
+   "status": "reserved"
   },
   "post:100045261260562_1746257936892898": {
    "fingerprint": "293f3f61c31b4cef5cf6",
@@ -21665,14 +20954,6 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 14:10",
-   "status": "used"
-  },
-  "post:100045261260562_1747147383470620": {
-   "fingerprint": "015ab609dbe605e2de5e",
-   "link": "https://www.facebook.com/story.php?story_fbid=1747147383470620&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-14 14:30",
    "status": "used"
   },
   "post:100050386034442_1716204673402384": {

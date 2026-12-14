@@ -31251,394 +31251,22 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1003672546173662": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:43:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122116046558602036",
-       "post_id": "1003672546173662_122116046588602036",
-       "publish_ts": 1797245160,
-       "status": "scheduled"
-      },
-      "1008693642337213": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:33:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122120323406640467",
-       "post_id": "1008693642337213_122120323436640467",
-       "publish_ts": 1797245100,
-       "status": "scheduled"
-      },
-      "1018759874664543": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:41:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122122443627294825",
-       "post_id": "1018759874664543_122122443657294825",
-       "publish_ts": 1797244620,
-       "status": "scheduled"
-      },
-      "1036597159544783": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:41:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122121538076642087",
-       "post_id": "1036597159544783_122121538106642087",
-       "publish_ts": 1797244620,
-       "status": "scheduled"
-      },
-      "1038143956055997": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:38:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122114779472600554",
-       "post_id": "1038143956055997_122114779502600554",
-       "publish_ts": 1797245400,
-       "status": "scheduled"
-      },
-      "1042837395585806": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:37:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122119213640623459",
-       "post_id": "1042837395585806_122119213670623459",
-       "publish_ts": 1797245520,
-       "status": "scheduled"
-      },
-      "1053133077892078": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:43:37+04:00",
-       "mode": "schedule",
-       "photo_id": "122109949514486560",
-       "post_id": "1053133077892078_122109949544486560",
-       "publish_ts": 1797244440,
-       "status": "scheduled"
-      },
-      "1066862079844179": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:39:26+04:00",
-       "mode": "schedule",
-       "photo_id": "122113336520596942",
-       "post_id": "1066862079844179_122113336550596942",
-       "publish_ts": 1797244380,
-       "status": "scheduled"
-      },
-      "1069814529551887": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:42:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122129794359303687",
-       "post_id": "1069814529551887_122129794389303687",
-       "publish_ts": 1797244860,
-       "status": "scheduled"
-      },
-      "1075346445663696": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:42:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122147057582775004",
-       "post_id": "1075346445663696_122147057612775004",
-       "publish_ts": 1797244980,
-       "status": "scheduled"
-      },
-      "1075712068960532": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:41:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122121061382628634",
-       "post_id": "1075712068960532_122121061412628634",
-       "publish_ts": 1797244320,
-       "status": "scheduled"
-      },
-      "1084212424777390": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:35:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122142416445300832",
-       "post_id": "1084212424777390_122142416475300832",
-       "publish_ts": 1797245520,
-       "status": "scheduled"
-      },
-      "1092061600653020": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:38:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122113236098588206",
-       "post_id": "1092061600653020_122113236128588206",
-       "publish_ts": 1797245220,
-       "status": "scheduled"
-      },
-      "1097710383424105": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:41:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122118885518343996",
-       "post_id": "1097710383424105_122118885548343996",
-       "publish_ts": 1797244260,
-       "status": "scheduled"
-      },
-      "1113548795169055": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:35:55+04:00",
-       "mode": "schedule",
-       "photo_id": "122145974402773833",
-       "post_id": "1113548795169055_122145974432773833",
-       "publish_ts": 1797244800,
-       "status": "scheduled"
-      },
-      "1117846738074068": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:36:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122138902737311273",
-       "post_id": "1117846738074068_122138902767311273",
-       "publish_ts": 1797244740,
-       "status": "scheduled"
-      },
-      "1118090254718709": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:40:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122104393802556634",
-       "post_id": "1118090254718709_122104393832556634",
-       "publish_ts": 1797245520,
-       "status": "scheduled"
-      },
-      "1125468037313193": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:36:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122121992541295429",
-       "post_id": "1125468037313193_122121992571295429",
-       "publish_ts": 1797245340,
-       "status": "scheduled"
-      },
-      "1125676667286378": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:34:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122144598836737651",
-       "post_id": "1125676667286378_122144598866737651",
-       "publish_ts": 1797245100,
-       "status": "scheduled"
-      },
-      "1128028420386002": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:41:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122125518758688821",
-       "post_id": "1128028420386002_122125518788688821",
-       "publish_ts": 1797244500,
-       "status": "scheduled"
-      },
-      "1146158698570676": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:38:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122132711331300293",
-       "post_id": "1146158698570676_122132711361300293",
-       "publish_ts": 1797244980,
-       "status": "scheduled"
-      },
-      "1167733113080371": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:40:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122132965623307779",
-       "post_id": "1167733113080371_122132965659307779",
-       "publish_ts": 1797244740,
-       "status": "scheduled"
-      },
-      "988042774402200": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:33:55+04:00",
-       "mode": "schedule",
-       "photo_id": "122139091940733774",
-       "post_id": "988042774402200_122139091970733774",
-       "publish_ts": 1797245700,
-       "status": "scheduled"
-      }
-     },
-     "title": "Дедушка отложил вилку и спросил, платит ли внук родителям за жильё, пока сестра с детьми живёт бесплатно",
-     "warnings": [
-      "длина текста FB 431 слов (исходник 517, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 1846,
-     "wp_status": "future"
-    },
-    "TR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1083701291497481": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:44:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122127361569304633",
-       "post_id": "1083701291497481_122127361599304633",
-       "publish_ts": 1797244260,
-       "status": "scheduled"
-      },
-      "1129620776897151": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:15:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122130596607311884",
-       "post_id": "1129620776897151_122130596637311884",
-       "publish_ts": 1797244260,
-       "status": "scheduled"
-      },
-      "1157031800834413": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:45:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122145940977400989",
-       "post_id": "1157031800834413_122145941013400989",
-       "publish_ts": 1797245040,
-       "status": "scheduled"
-      },
-      "1164575726728296": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:43:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122130230583307134",
-       "post_id": "1164575726728296_122130230613307134",
-       "publish_ts": 1797245580,
-       "status": "scheduled"
-      },
-      "1180583925128715": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:45:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122126409333305562",
-       "post_id": "1180583925128715_122126409369305562",
-       "publish_ts": 1797244260,
-       "status": "scheduled"
-      },
-      "1205654249300186": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:45:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122151232203384851",
-       "post_id": "1205654249300186_122151232233384851",
-       "publish_ts": 1797244320,
-       "status": "scheduled"
-      }
-     },
-     "title": "Büyükbaba Şükran Günü sofrasında çatalını bıraktı: Kızkardeşim bedava otururken benim ailemə kira ödediğimi öğrenince herkes sustu",
-     "warnings": [
-      "длина текста FB 400 слов (исходник 517, цель ±10%)",
-      "длина статьи 568 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 1847,
-     "wp_status": "future"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T09:21:23.210974+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T14:30:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932201541_1746257713559587_5882831525955162648_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YQytnho3ymMQ7kNvwHsS9Gs&_nc_oc=Adrd5Tb04X_SrmaO-4-JTpSsnyS6srLTd77vPU5oDHrR52e-ImWoKpgfPhXrDmSJbQI&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=wzjPIr0xYbefQeBdnqrIWA&_nc_tpa=Q5bMBQKitI0biOmf8GUQAlRbPaOJ00Cyk2uKzqflcljwG1KIVXXePLSh6n7bwzOaex6JUilhcK0ApxX6zQ&oh=00_AQUS12iZbunhMBHX3Ulc3Obn3XXAqaQabSz0wgr3DGLnpg&oe=6B24E547",
-    "link": "https://www.facebook.com/story.php?story_fbid=1746257936892898&id=100045261260562",
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932840862_1745816350270390_3151537799177825424_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kMVNxEY05qQQ7kNvwGb6kwB&_nc_oc=AdqgEnG53-qkkCP8L8r-jGVOw_GpJvzs_GStNlF8upayeAvHtpOCPTYRz-F2ucKp3GA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=CFmpYI3xdhoza9z7zgjAyg&_nc_tpa=Q5bMBQJdqeJv_xj4_BBVSOh-CcYCxgsbhKeGb6epry3Bs3tDuLEvb3MRzEwQV50zfytELF-xwH9p56fvyg&oh=00_AQUK9JRdltcd2lrR-H9KVOYhsjZsd6BTwS1P8gSsCrTHJQ&oe=6B257D72",
+    "link": "https://www.facebook.com/story.php?story_fbid=1745844636934228&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "Grandpa stopped eating after learning that I paid rent to my parents while my sister and her two children lived there for free. Dad insisted she needed more support, as though my life was less important. Everyone fell silent when Grandpa lowered his fork and said something nobody saw coming.\n\nGrandpa paused halfway through his meal.\n\n“Wait… you pay your parents rent?”\n\nI froze, my fork halfway to my lips. Across the Thanksgiving table, Mom's expression stiffened. My sister, Claire, stared at her plate as though the mashed potatoes had suddenly become incredibly interesting.\n\nBefore I could respond, Dad dismissively waved his hand.\n\n“Your sister has two kids,” Dad said. “She needs help more.”\n\nSilence fell across the table.\n\nGrandpa lowered his fork.\n\nHis next words caught everyone off guard.\n\n“No,” he said quietly. “I asked Ethan.”\n\nMy stomach dropped.\n\nDad reclined in his chair. “Dad, don’t start.”\n\nGrandpa kept his gaze fixed on me. “How much?”\n\nI swallowed hard. “Eight hundred a month.”\n\nGrandma murmured, “Eight hundred?”\n\nMom hurriedly replied, “It’s not rent. It’s helping with household expenses.”\n\n“I live in the basement,” I said before I could hold myself back. “I buy my own groceries. I pay for my phone, car insurance, gas, and half the utilities.”\n\nClaire abruptly lifted her head. “You make it sound like you’re being abused.”\n\n“I didn’t say that.”\n\n“But you’re acting like it,” she said. “I have two children, Ethan. Do you know how expensive daycare is?”\n\nI looked directly at her. “You don’t pay daycare. Mom watches them five days a week.”\n\nClaire's face flushed. Dad lightly struck the table with his palm.\n\n“That’s enough.”\n\nBut Grandpa had stopped eating entirely. His expression became unusually solemn, something I'd only witnessed once before, during my uncle's funeral.\n\n“Claire,” he said, “do you pay anything to live here?”\n\nClaire parted her lips but said nothing.\n\nDad responded on her behalf. “She’s rebuilding.”\n\nGrandpa slowly nodded. “How long has she been rebuilding?”\n\nMom spoke in a strained voice. “That’s not fair.”\n\nGrandpa surveyed everyone at the table. “No, what’s not fair is charging one child rent while giving the other a free room, free childcare, free meals, and then calling it family.”\n\nDad clenched his jaw. “Ethan is twenty-six. He should contribute.”\n\n“And Claire is thirty-two,” Grandpa said. “With two children she chose to have and a man she chose to marry, divorce, and keep going back to whenever he knocks.”\n\nClaire sprang to her feet, her chair scraping against the floor. “How dare you.”\n\nGrandpa remained calm. “Sit down.”\n\nShe obeyed.\n\nThen Grandpa faced me once more.\n\n“Ethan, where does your money go?”\n\nI gave a bitter laugh. “To them.”\n\nTears gathered in Mom's eyes. “We never forced you.”\n\n“You told me if I moved out, I was abandoning the family.”\n\nDad pointed his finger at me. “Because family helps family.”\n\nGrandpa moved his plate aside.\n\n“Then tonight,” he said, “family is going to tell the truth.”\n\nContinue reading the story below 👇",
-    "wp_media_id": 1841,
-    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1430-ru.jpg"
+    "text": "Two hours after my ex-husband said “I do,” he appeared in my hospital room alongside his bride, who was still dressed in her wedding gown. I'd just delivered our daughter. He hadn't come to meet her. He wanted me to sign an NDA. But within ten minutes, his face turned white, his new bride looked horrified, and nothing could have prepared them for what happened next...\n\nTwo hours after my ex-husband said “I do,” he entered my hospital room with his bride still in her wedding gown.\n\nI sat upright in bed, exhausted from childbirth, a hospital band around one wrist and my other arm wrapped protectively around my newborn daughter.\n\nShe was barely forty minutes old.\n\nHer hair remained damp. Her little mouth moved against the blanket as though discovering the world with every breath.\n\nThen Dominic walked in.\n\nBlack tuxedo.\n\nWhite rose pinned to his lapel.\n\nPanic in his eyes.\n\nBehind him was Celeste, his new bride, wearing a lace gown with a pearl-embroidered bodice. Her veil rested unevenly over one shoulder. Thin streaks of mascara marked her cheeks.\n\nFor a surreal moment, two different worlds seemed to collide.\n\nChildbirth and marriage.\n\nNew beginnings and betrayal.\n\nBlood and white lace.\n\nDominic gazed at the baby.\n\nThen his eyes shifted toward me.\n\n“Evelyn,” he said, breathless. “We need to talk.”\n\nI glanced beyond him at Celeste.\n\nShe barely resembled a bride. She looked like someone who'd just realized everything beneath her was an illusion.\n\nI straightened my daughter's blanket.\n\n“No,” I said. “You need something signed.”\n\nHis expression flickered.\n\nI immediately knew I'd guessed correctly.\n\nSix months before, Dominic Vale had stood in our penthouse kitchen and announced that our marriage had become “bad for his image.”\n\nHe never admitted he was leaving because he'd fallen in love.\n\nHe never mentioned his affair with Celeste, whose father was the investor capable of rescuing his struggling luxury hotel project.\n\nHe never revealed that he'd promised her father a merger free of scandals.\n\nInstead, he set a folder on the marble island and said, “This will be easier if you don’t fight.”\n\nI was eight weeks pregnant.\n\nDominic had no idea.\n\nNot because I'd kept it secret.\n\nBecause he'd stopped listening to me long before I'd stopped loving him.\n\nFor years, I'd quietly accompanied him to openings, galas, press conferences, and ribbon-cutting ceremonies. He introduced me as “my calm one,” as though I were merely a decorative accessory in his life.\n\nHe appreciated my soft voice.\n\nHe appreciated that I never challenged him publicly.\n\nHe appreciated how I allowed him to appear brilliant.\n\nWhat he failed to recognize was that I'd worked for seven years as the risk analyst behind Vale Hospitality. Every hotel acquisition he proudly announced had crossed my desk first. Every investor presentation contained figures I'd corrected at two in the morning. Every contract he signed included clauses I'd urged him not to overlook.\n\nDominic considered me overly cautious.\n\nHis board thought I was troublesome.\n\nCeleste regarded me as insignificant.\n\nWhen he requested a divorce, he expected me to quietly vanish.\n\nI nearly did.\n\nUntil I uncovered a second set of financial records.\n\nA concealed ledger.\n\nTwo offshore vendor accounts.\n\nThree inflated renovation agreements.\n\nAnd confidential emails between Dominic, Celeste, and her father discussing the removal of my name from corporate records before the merger.\n\nOne sentence remained etched in my mind.\n\nMake sure Evelyn doesn’t realize her signature is still required.\n\nI reread it three times.\n\nThen my tears stopped.\n\nBecause grief hurts.\n\nBut clarity brings focus.\n\nI left without an argument. I refused to sign anything. I switched doctors and disclosed my pregnancy only to my attorney, Simone Grant.\n\nInitially, Dominic kept sending messages.\n\nBe reasonable.\n\nDon’t embarrass yourself.\n\nYou were never built for war.\n\nThen Celeste contacted me from an unfamiliar number.\n\nA woman who cannot keep a husband should at least keep her dignity.\n\nI kept that message as well.\n\nNow she stood beside the foot of my hospital bed in her wedding gown, staring at the newborn she'd been told didn't exist.\n\nDominic moved closer.\n\n“Evelyn, listen carefully. There has been a complication with the merger.”\n\nI let out a short laugh.\n\nMy stitches hurt.\n\nIt was worth the pain.\n\n“A complication,” I repeated. “Is that what you call your daughter?”\n\nCeleste drew a sharp breath.\n\nDominic shot her a look. “Not now.”\n\nBut the damage was done.\n\nThe word daughter had transformed the atmosphere in the room.\n\nCeleste slowly turned toward him.\n\n“You said there was no child.”\n\nDominic continued staring at me.\n\n“There wasn’t supposed to be.”\n\nThe nurse beside the monitor went still.\n\nMy daughter shifted against my chest.\n\nAn icy sensation swept through me.\n\nIt wasn't sorrow.\n\nIt wasn't shock.\n\nIt was confirmation.\n\nDominic reached inside his jacket and produced several folded documents.\n\n“I need you to sign a temporary confidentiality agreement,” he said. “It protects everyone. You, the baby, the company.”\n\nI glanced at the documents.\n\nThen at his tuxedo.\n\n“You left your wedding reception to bring me an NDA?”\n\nHis jaw clenched.\n\n“This is bigger than you.”\n\nThere it was again.\n\nThe belief that had defined every year of our marriage.\n\nHis company mattered more than I did.\n\nHis reputation mattered more than I did.\n\nHis ambitions mattered more than I did.\n\nEven our daughter, born less than an hour earlier, was already being weighed against a hotel merger.\n\nCeleste's voice trembled.\n\n“Dominic, what is going on?”\n\nHe finally faced her.\n\n“If Evelyn signs, everything stays manageable.”\n\nManageable.\n\nThat was how he expected me to behave.\n\nAn obedient wife.\n\nA compliant ex.\n\nAn easily controlled mother.\n\nA manageable woman lying in a hospital bed with a newborn and fresh stitches beneath her gown.\n\nI reached toward the call button.\n\nDominic quickly stepped forward.\n\n“Don’t.”\n\nI pressed it regardless.\n\nWithin seconds, a nurse appeared.\n\n“Is everything okay?”\n\nI stared straight at Dominic.\n\n“No,” I said. “Please ask security to come in. My ex-husband is trying to force me to sign legal documents less than an hour after delivery.”\n\nThe color drained from Dominic's face.\n\nCeleste stepped backward.\n\nAnd I smiled.\n\nBecause for the first time in years, I spoke without lowering my voice.... To be continued in C0mments 👇"
    },
-   "source_key": "post:100045261260562_1746257936892898",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://peakproductions.co",
-    "wp_auth": "make_connector"
-   }
+   "source_key": "post:100045261260562_1745844636934228",
+   "status": "preparing"
   },
   "2026-12-14 15:00": {
    "langs": {},
@@ -31648,394 +31276,22 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1003672546173662": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:58:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122116046852602036",
-       "post_id": "1003672546173662_122116046882602036",
-       "publish_ts": 1797254520,
-       "status": "scheduled"
-      },
-      "1008693642337213": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:47:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122120324000640467",
-       "post_id": "1008693642337213_122120324030640467",
-       "publish_ts": 1797253500,
-       "status": "scheduled"
-      },
-      "1018759874664543": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:57:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122122444929294825",
-       "post_id": "1018759874664543_122122444959294825",
-       "publish_ts": 1797253620,
-       "status": "scheduled"
-      },
-      "1036597159544783": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:56:26+04:00",
-       "mode": "schedule",
-       "photo_id": "122121538682642087",
-       "post_id": "1036597159544783_122121538712642087",
-       "publish_ts": 1797254460,
-       "status": "scheduled"
-      },
-      "1038143956055997": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122114780162600554",
-       "post_id": "1038143956055997_122114780192600554",
-       "publish_ts": 1797253620,
-       "status": "scheduled"
-      },
-      "1042837395585806": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122119214042623459",
-       "post_id": "1042837395585806_122119214072623459",
-       "publish_ts": 1797253200,
-       "status": "scheduled"
-      },
-      "1053133077892078": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:59:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122109950624486560",
-       "post_id": "1053133077892078_122109950654486560",
-       "publish_ts": 1797254760,
-       "status": "scheduled"
-      },
-      "1066862079844179": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122113337042596942",
-       "post_id": "1066862079844179_122113337072596942",
-       "publish_ts": 1797254640,
-       "status": "scheduled"
-      },
-      "1069814529551887": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:58:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122129795085303687",
-       "post_id": "1069814529551887_122129795115303687",
-       "publish_ts": 1797253860,
-       "status": "scheduled"
-      },
-      "1075346445663696": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:58:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122147058692775004",
-       "post_id": "1075346445663696_122147058722775004",
-       "publish_ts": 1797254100,
-       "status": "scheduled"
-      },
-      "1075712068960532": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:55:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122121061814628634",
-       "post_id": "1075712068960532_122121061844628634",
-       "publish_ts": 1797254820,
-       "status": "scheduled"
-      },
-      "1084212424777390": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:51:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122142417201300832",
-       "post_id": "1084212424777390_122142417231300832",
-       "publish_ts": 1797255000,
-       "status": "scheduled"
-      },
-      "1092061600653020": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:50+04:00",
-       "mode": "schedule",
-       "photo_id": "122113236548588206",
-       "post_id": "1092061600653020_122113236578588206",
-       "publish_ts": 1797254820,
-       "status": "scheduled"
-      },
-      "1097710383424105": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:56:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122118886082343996",
-       "post_id": "1097710383424105_122118886112343996",
-       "publish_ts": 1797254040,
-       "status": "scheduled"
-      },
-      "1113548795169055": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:51:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122145975482773833",
-       "post_id": "1113548795169055_122145975512773833",
-       "publish_ts": 1797253980,
-       "status": "scheduled"
-      },
-      "1117846738074068": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:51:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122138903991311273",
-       "post_id": "1117846738074068_122138904021311273",
-       "publish_ts": 1797254820,
-       "status": "scheduled"
-      },
-      "1118090254718709": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:54:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122104394036556634",
-       "post_id": "1118090254718709_122104394066556634",
-       "publish_ts": 1797253500,
-       "status": "scheduled"
-      },
-      "1125468037313193": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122121993387295429",
-       "post_id": "1125468037313193_122121993417295429",
-       "publish_ts": 1797254340,
-       "status": "scheduled"
-      },
-      "1125676667286378": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:48:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122144599508737651",
-       "post_id": "1125676667286378_122144599538737651",
-       "publish_ts": 1797253380,
-       "status": "scheduled"
-      },
-      "1128028420386002": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:57:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122125520318688821",
-       "post_id": "1128028420386002_122125520354688821",
-       "publish_ts": 1797253440,
-       "status": "scheduled"
-      },
-      "1146158698570676": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122132712291300293",
-       "post_id": "1146158698570676_122132712321300293",
-       "publish_ts": 1797253380,
-       "status": "scheduled"
-      },
-      "1167733113080371": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:55:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122132966745307779",
-       "post_id": "1167733113080371_122132966781307779",
-       "publish_ts": 1797254340,
-       "status": "scheduled"
-      },
-      "988042774402200": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:49:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122139093368733774",
-       "post_id": "988042774402200_122139093398733774",
-       "publish_ts": 1797253320,
-       "status": "scheduled"
-      }
-     },
-     "title": "Через два часа после свадьбы бывший муж ворвался в мою палату с невестой в подвенечном платье — и положил на одеяло бумаги",
-     "warnings": [
-      "длина текста FB 829 слов (исходник 1070, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 1851,
-     "wp_status": "future"
-    },
-    "TR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1083701291497481": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:59:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122127362679304633",
-       "post_id": "1083701291497481_122127362709304633",
-       "publish_ts": 1797255000,
-       "status": "scheduled"
-      },
-      "1129620776897151": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:16:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122130596847311884",
-       "post_id": "1129620776897151_122130596877311884",
-       "publish_ts": 1797254040,
-       "status": "scheduled"
-      },
-      "1157031800834413": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:00:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122145943041400989",
-       "post_id": "1157031800834413_122145943071400989",
-       "publish_ts": 1797254460,
-       "status": "scheduled"
-      },
-      "1164575726728296": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T03:59:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122130231135307134",
-       "post_id": "1164575726728296_122130231165307134",
-       "publish_ts": 1797253440,
-       "status": "scheduled"
-      },
-      "1180583925128715": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:00:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122126410047305562",
-       "post_id": "1180583925128715_122126410077305562",
-       "publish_ts": 1797254820,
-       "status": "scheduled"
-      },
-      "1205654249300186": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-14T04:00:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122151233853384851",
-       "post_id": "1205654249300186_122151233889384851",
-       "publish_ts": 1797253740,
-       "status": "scheduled"
-      }
-     },
-     "title": "Düğününden iki saat sonra gelinliğiyle hastane odama girdi, ama yeni doğum yapmış eski karısına imzalatmak istediği kâğıt her şeyi değiştirdi",
-     "warnings": [
-      "длина текста FB 742 слов (исходник 1070, цель ±10%)",
-      "длина статьи 516 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 1852,
-     "wp_status": "future"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
+   "langs": {},
+   "prepared": false,
+   "replaced": {
+    "at": "2026-12-14T09:21:23.210974+00:00",
+    "old_link": null
    },
-   "prepared": true,
    "slot_iso": "2026-12-14T17:00:00+04:00",
    "source": {
-    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932840862_1745816350270390_3151537799177825424_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kMVNxEY05qQQ7kNvwEibDkt&_nc_oc=AdoNQjEvU8kOcw9bUQGZbvB2y5x6d8iCQu_XcauSjahOz5EGGARYxr-Qtu75zHEVXYI&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VyZAAT07RLY6QBz-0U8ZJw&_nc_tpa=Q5bMBQK-92sa3zY-f1A5zMVrQHH0tzJ9H35c7azBq8n-6us4xVmTT7sEWZeGgoRSEoYy8g0uQLZF62zRKQ&oh=00_AQVMX4jfkqcwkEHOUYweBsmA2gsNf4qwWRffyalSiBZecg&oe=6B250CF2",
-    "link": "https://www.facebook.com/story.php?story_fbid=1745844636934228&id=100045261260562",
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932457827_1744424537076238_7157024894910343061_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=x1TGyXYcGwYQ7kNvwGptdW5&_nc_oc=AdpT-1vCTsX-lyzmW26aBOZhFm6Si5OH0K6hoPdUBXCe8g8RLM5kcrV3RHFB3bkaewE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=TDOjY7KHol-9k7NgMrlwOQ&_nc_tpa=Q5bMBQJ5Ao-o-iKxBQkdht8I2xFVtWgNGe_52Dszbli0FxT4QgpHJg7JPfUOaYefQrSTjsbex_Oqli17oA&oh=00_AQW_fdfDXZJ2OPe1uqsx3kpjexaTENpyR6ELhsl-SkGgEA&oe=6B259156",
+    "link": "https://www.facebook.com/story.php?story_fbid=1744424680409557&id=100045261260562",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "Two hours after my ex-husband said “I do,” he appeared in my hospital room alongside his bride, who was still dressed in her wedding gown. I'd just delivered our daughter. He hadn't come to meet her. He wanted me to sign an NDA. But within ten minutes, his face turned white, his new bride looked horrified, and nothing could have prepared them for what happened next...\n\nTwo hours after my ex-husband said “I do,” he entered my hospital room with his bride still in her wedding gown.\n\nI sat upright in bed, exhausted from childbirth, a hospital band around one wrist and my other arm wrapped protectively around my newborn daughter.\n\nShe was barely forty minutes old.\n\nHer hair remained damp. Her little mouth moved against the blanket as though discovering the world with every breath.\n\nThen Dominic walked in.\n\nBlack tuxedo.\n\nWhite rose pinned to his lapel.\n\nPanic in his eyes.\n\nBehind him was Celeste, his new bride, wearing a lace gown with a pearl-embroidered bodice. Her veil rested unevenly over one shoulder. Thin streaks of mascara marked her cheeks.\n\nFor a surreal moment, two different worlds seemed to collide.\n\nChildbirth and marriage.\n\nNew beginnings and betrayal.\n\nBlood and white lace.\n\nDominic gazed at the baby.\n\nThen his eyes shifted toward me.\n\n“Evelyn,” he said, breathless. “We need to talk.”\n\nI glanced beyond him at Celeste.\n\nShe barely resembled a bride. She looked like someone who'd just realized everything beneath her was an illusion.\n\nI straightened my daughter's blanket.\n\n“No,” I said. “You need something signed.”\n\nHis expression flickered.\n\nI immediately knew I'd guessed correctly.\n\nSix months before, Dominic Vale had stood in our penthouse kitchen and announced that our marriage had become “bad for his image.”\n\nHe never admitted he was leaving because he'd fallen in love.\n\nHe never mentioned his affair with Celeste, whose father was the investor capable of rescuing his struggling luxury hotel project.\n\nHe never revealed that he'd promised her father a merger free of scandals.\n\nInstead, he set a folder on the marble island and said, “This will be easier if you don’t fight.”\n\nI was eight weeks pregnant.\n\nDominic had no idea.\n\nNot because I'd kept it secret.\n\nBecause he'd stopped listening to me long before I'd stopped loving him.\n\nFor years, I'd quietly accompanied him to openings, galas, press conferences, and ribbon-cutting ceremonies. He introduced me as “my calm one,” as though I were merely a decorative accessory in his life.\n\nHe appreciated my soft voice.\n\nHe appreciated that I never challenged him publicly.\n\nHe appreciated how I allowed him to appear brilliant.\n\nWhat he failed to recognize was that I'd worked for seven years as the risk analyst behind Vale Hospitality. Every hotel acquisition he proudly announced had crossed my desk first. Every investor presentation contained figures I'd corrected at two in the morning. Every contract he signed included clauses I'd urged him not to overlook.\n\nDominic considered me overly cautious.\n\nHis board thought I was troublesome.\n\nCeleste regarded me as insignificant.\n\nWhen he requested a divorce, he expected me to quietly vanish.\n\nI nearly did.\n\nUntil I uncovered a second set of financial records.\n\nA concealed ledger.\n\nTwo offshore vendor accounts.\n\nThree inflated renovation agreements.\n\nAnd confidential emails between Dominic, Celeste, and her father discussing the removal of my name from corporate records before the merger.\n\nOne sentence remained etched in my mind.\n\nMake sure Evelyn doesn’t realize her signature is still required.\n\nI reread it three times.\n\nThen my tears stopped.\n\nBecause grief hurts.\n\nBut clarity brings focus.\n\nI left without an argument. I refused to sign anything. I switched doctors and disclosed my pregnancy only to my attorney, Simone Grant.\n\nInitially, Dominic kept sending messages.\n\nBe reasonable.\n\nDon’t embarrass yourself.\n\nYou were never built for war.\n\nThen Celeste contacted me from an unfamiliar number.\n\nA woman who cannot keep a husband should at least keep her dignity.\n\nI kept that message as well.\n\nNow she stood beside the foot of my hospital bed in her wedding gown, staring at the newborn she'd been told didn't exist.\n\nDominic moved closer.\n\n“Evelyn, listen carefully. There has been a complication with the merger.”\n\nI let out a short laugh.\n\nMy stitches hurt.\n\nIt was worth the pain.\n\n“A complication,” I repeated. “Is that what you call your daughter?”\n\nCeleste drew a sharp breath.\n\nDominic shot her a look. “Not now.”\n\nBut the damage was done.\n\nThe word daughter had transformed the atmosphere in the room.\n\nCeleste slowly turned toward him.\n\n“You said there was no child.”\n\nDominic continued staring at me.\n\n“There wasn’t supposed to be.”\n\nThe nurse beside the monitor went still.\n\nMy daughter shifted against my chest.\n\nAn icy sensation swept through me.\n\nIt wasn't sorrow.\n\nIt wasn't shock.\n\nIt was confirmation.\n\nDominic reached inside his jacket and produced several folded documents.\n\n“I need you to sign a temporary confidentiality agreement,” he said. “It protects everyone. You, the baby, the company.”\n\nI glanced at the documents.\n\nThen at his tuxedo.\n\n“You left your wedding reception to bring me an NDA?”\n\nHis jaw clenched.\n\n“This is bigger than you.”\n\nThere it was again.\n\nThe belief that had defined every year of our marriage.\n\nHis company mattered more than I did.\n\nHis reputation mattered more than I did.\n\nHis ambitions mattered more than I did.\n\nEven our daughter, born less than an hour earlier, was already being weighed against a hotel merger.\n\nCeleste's voice trembled.\n\n“Dominic, what is going on?”\n\nHe finally faced her.\n\n“If Evelyn signs, everything stays manageable.”\n\nManageable.\n\nThat was how he expected me to behave.\n\nAn obedient wife.\n\nA compliant ex.\n\nAn easily controlled mother.\n\nA manageable woman lying in a hospital bed with a newborn and fresh stitches beneath her gown.\n\nI reached toward the call button.\n\nDominic quickly stepped forward.\n\n“Don’t.”\n\nI pressed it regardless.\n\nWithin seconds, a nurse appeared.\n\n“Is everything okay?”\n\nI stared straight at Dominic.\n\n“No,” I said. “Please ask security to come in. My ex-husband is trying to force me to sign legal documents less than an hour after delivery.”\n\nThe color drained from Dominic's face.\n\nCeleste stepped backward.\n\nAnd I smiled.\n\nBecause for the first time in years, I spoke without lowering my voice.... To be continued in C0mments 👇",
-    "wp_media_id": 1848,
-    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1700-ru.jpg"
+    "text": "My husband volunteered to do my ultrasound so we could discover our baby’s gender together — but after examining the monitor, he looked at me and said, “Forget the gender. There’s something else we need to discuss!”\n\nMy husband, Baylor, and I had been married for seven years, and becoming parents had always been our dream.\n\nSadly, conceiving proved more difficult than we'd imagined.\n\nMonth after month, my excitement ended in disappointment. Some evenings, I'd sob in Baylor's arms, questioning whether we'd ever become parents. It was emotionally exhausting for us both, but we refused to give up hope.\n\nThen, when we least anticipated it, those two little pink lines finally appeared!\n\nGoodness, we couldn't have been happier!\n\nPregnancy wasn't particularly easy, especially throughout the first few months. Morning sickness, fatigue, and endless worries made certain days challenging.\n\nStill, considering everything we'd endured, I treasured every moment.\n\nHaving a doctor for a husband also came with certain advantages. Although Baylor wasn't supervising my pregnancy, he was highly experienced in performing ultrasounds.\n\nAs I approached 20 weeks, he suggested performing the ultrasound himself so we could discover our baby's gender together. I found the idea incredibly sweet!\n\nWe'd been eagerly anticipating that moment for weeks. Baylor was certain we were expecting a girl, whereas my intuition told me it was a boy.\n\nWhen I reached the clinic that afternoon, neither of us could contain our excitement.\n\n\"All right, babe! Let's see which one of us was right!\"\n\nWe laughed and teased each other until Baylor abruptly fell silent. His smile faded, replaced by an unusually serious expression.\n\n\"What? Is our little munchkin being stubborn?\" I chuckled.\n\nBaylor hardly responded. He repositioned the ultrasound probe and silently examined the monitor.\n\n\"Baylor? Honey, what's going on?\"\n\nHe studied the screen for several more seconds before turning toward me.\n\n\"Forget the gender. There's something else we need to discuss!\n\nContinue to read in the comments 👇"
    },
-   "source_key": "post:100045261260562_1745844636934228",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://peakproductions.co",
-    "wp_auth": "make_connector"
-   }
+   "source_key": "post:100045261260562_1744424680409557",
+   "status": "preparing"
   },
   "2026-12-14 18:00": {
    "langs": {},
@@ -32103,7 +31359,7 @@
        "photo_id": "122116047260602036",
        "post_id": "1003672546173662_122116047290602036",
        "publish_ts": 1797262380,
-       "status": "scheduled"
+       "status": "cancelled"
       },
       "1008693642337213": {
        "attempts": 1,
@@ -32113,7 +31369,7 @@
        "photo_id": "122120324390640467",
        "post_id": "1008693642337213_122120324420640467",
        "publish_ts": 1797262260,
-       "status": "scheduled"
+       "status": "cancelled"
       },
       "1018759874664543": {
        "attempts": 1,
@@ -32123,7 +31379,7 @@
        "photo_id": "122122445313294825",
        "post_id": "1018759874664543_122122445343294825",
        "publish_ts": 1797263220,
-       "status": "scheduled"
+       "status": "cancelled"
       },
       "1036597159544783": {
        "attempts": 1,
@@ -32133,7 +31389,7 @@
        "photo_id": "122121539684642087",
        "post_id": "1036597159544783_122121539714642087",
        "publish_ts": 1797263820,
-       "status": "scheduled"
+       "status": "cancelled"
       },
       "1038143956055997": {
        "attempts": 1,
@@ -32143,7 +31399,7 @@
        "photo_id": "122114780924600554",
        "post_id": "1038143956055997_122114780954600554",
        "publish_ts": 1797262980,
-       "status": "scheduled"
+       "status": "cancelled"
       },
       "1042837395585806": {
        "attempts": 1,
@@ -32153,7 +31409,7 @@
        "photo_id": "122119214786623459",
        "post_id": "1042837395585806_122119214816623459",
        "publish_ts": 1797263340,
-       "status": "scheduled"
+       "status": "cancelled"
       },
       "1053133077892078": {
        "attempts": 1,
@@ -34043,22 +33299,6 @@
    "slot": "2026-12-09 14:30",
    "status": "used"
   },
-  "post:100045261260562_1741428184042540": {
-   "fingerprint": "27d1daea0e91e413c277",
-   "link": "https://www.facebook.com/story.php?story_fbid=1741428184042540&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-15 00:00",
-   "status": "used"
-  },
-  "post:100045261260562_1742907937227898": {
-   "fingerprint": "e270dafb70c0be524a15",
-   "link": "https://www.facebook.com/story.php?story_fbid=1742907937227898&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-14 21:00",
-   "status": "used"
-  },
   "post:100045261260562_1743300833855275": {
    "fingerprint": "0e751ac0bbcc0161cd52",
    "link": "https://www.facebook.com/story.php?story_fbid=1743300833855275&id=100045261260562",
@@ -34080,8 +33320,8 @@
    "link": "https://www.facebook.com/story.php?story_fbid=1744424680409557&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-14 19:30",
-   "status": "used"
+   "slot": "2026-12-14 17:00",
+   "status": "reserved"
   },
   "post:100045261260562_1745095687009123": {
    "fingerprint": "d2369cebb51ce854b2f7",
@@ -34096,8 +33336,8 @@
    "link": "https://www.facebook.com/story.php?story_fbid=1745844636934228&id=100045261260562",
    "origin": "manual",
    "page_id": "100045261260562",
-   "slot": "2026-12-14 17:00",
-   "status": "used"
+   "slot": "2026-12-14 14:30",
+   "status": "reserved"
   },
   "post:100045261260562_1746250430226982": {
    "fingerprint": "6c9e75ef9857d85a2cc9",
@@ -34105,14 +33345,6 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-13 14:10",
-   "status": "used"
-  },
-  "post:100045261260562_1746257936892898": {
-   "fingerprint": "293f3f61c31b4cef5cf6",
-   "link": "https://www.facebook.com/story.php?story_fbid=1746257936892898&id=100045261260562",
-   "origin": "manual",
-   "page_id": "100045261260562",
-   "slot": "2026-12-14 14:30",
    "status": "used"
   },
   "post:100050386034442_1714848903537961": {
