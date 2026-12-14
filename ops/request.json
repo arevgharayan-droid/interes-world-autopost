@@ -1,1 +1,1 @@
-{"id":"tokens-1512a","cmd":"tokens-status","args":{}}
+{"id":"setup-1512-a10","cmd":"batch","args":{"steps":[{"cmd":"setup-facebook","args":{}},{"cmd":"tokens-status","args":{}}]}}
