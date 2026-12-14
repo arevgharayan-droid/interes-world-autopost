@@ -75,6 +75,7 @@
   "4ebe3c1e0b7b2add2792": "2026-12-07T15:39:44+00:00",
   "4fccf20ccced71c2dc57": "2026-12-08T23:01:16+00:00",
   "50dd74f9deb9c810eb12": "2026-12-05T13:19:23+00:00",
+  "543f040d81832a45d927": "2026-12-14T11:03:05+00:00",
   "54b620ecb1ceeb6fd788": "2026-12-10T10:56:28+00:00",
   "580da5141945e16dfa85": "2026-12-06T22:53:49+00:00",
   "590f04a45f39d39443be": "2026-12-03T20:14:47+00:00",
@@ -155,6 +156,7 @@
   "c0c5d9b728e06438afdd": "2026-12-03T20:41:24+00:00",
   "c2bb937a15ce1f63bf12": "2026-12-13T18:33:40+00:00",
   "c2fed8fb539bc9cd4dd2": "2026-12-02T13:20:03+00:00",
+  "c698e9d7a762d57425ff": "2026-12-14T11:03:05+00:00",
   "c72ec44c6a24df93e474": "2026-12-05T12:11:27+00:00",
   "c790b3d8578e95628b49": "2026-12-03T00:17:05+00:00",
   "caf1e53157c248ad6770": "2026-12-03T20:14:47+00:00",
@@ -185,6 +187,7 @@
   "f0947ffee02ed1e84abf": "2026-12-06T16:39:00+00:00",
   "f1672137a1be0ce34482": "2026-12-03T00:29:48+00:00",
   "f57b5359d9383451f67d": "2026-12-06T16:39:00+00:00",
+  "f58b6b2559479faafb81": "2026-12-14T11:03:05+00:00",
   "f68250f992a37a76af48": "2026-12-07T12:47:02+00:00",
   "f6daac26e66a25ae1dee": "2026-12-08T23:12:50+00:00",
   "f81a597febecb89d11cf": "2026-12-11T01:28:49+00:00",
@@ -25838,8 +25841,96 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich dachte, mein Mann habe mich nur wegen meines Geldes geheiratet – doch als ich 80 Kilo abgenommen hatte, legte er mir Scheidungspapiere vor",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2847,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik dacht dat mijn man alleen met me trouwde voor mijn geld, maar toen ik bijna 82 kilo was afgevallen, legde hij scheidingspapieren op tafel",
+     "warnings": [
+      "длина статьи 970 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2846,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Achei que meu marido só queria meu dinheiro por eu pesar 150 quilos, mas, quando perdi peso e ele me entregou os papéis do divórcio, a verdade me deixou sem chão",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1929,
+     "wp_media_id": 1928,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-2100-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T10:33:52.719900+00:00",
     "old_link": null
@@ -25855,7 +25946,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-2100-nl.jpg"
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27047,7 +27138,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742534760598549": {
    "fingerprint": "bdc2b240ea3aaaa79e77",
