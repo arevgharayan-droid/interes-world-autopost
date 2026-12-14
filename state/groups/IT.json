@@ -84,6 +84,7 @@
   "6e42fd8e012db45f2a50": "2026-11-30T19:28:20+00:00",
   "72ce9facbd1da96cb346": "2026-12-03T00:43:57+00:00",
   "73144f26d3565a7432d4": "2026-12-03T21:55:47+00:00",
+  "733a077c58ce3ac595f9": "2026-12-14T09:54:28+00:00",
   "748d9667599ff3ebc45a": "2026-12-06T23:30:58+00:00",
   "74edfa2a0dfc5251ab93": "2026-11-30T17:33:43+00:00",
   "74fb78bb01c1ea978eab": "2026-12-05T11:38:10+00:00",
@@ -151,6 +152,7 @@
   "c3a7a2f995f5fe6b06f4": "2026-12-01T17:39:04+00:00",
   "c4753f8e7238c4c2a40b": "2026-12-03T21:01:24+00:00",
   "c67a2c6c268498bc40d4": "2026-12-13T23:15:30+00:00",
+  "ccc7cb6e16309c84cca9": "2026-12-14T09:54:28+00:00",
   "cdc6e754c1ff9de40ca4": "2026-12-06T23:17:48+00:00",
   "cff4deab27bd90ddbc91": "2026-12-01T00:03:33+00:00",
   "d30d0d0009ca7d020693": "2026-12-12T14:36:45+00:00",
@@ -161,6 +163,7 @@
   "dcab840f2851431f9807": "2026-12-03T00:32:08+00:00",
   "de25d560a7c9f8f422ef": "2026-12-06T23:30:58+00:00",
   "dfa1a6e40342fca97757": "2026-12-06T23:09:56+00:00",
+  "dfa272f5401453055a31": "2026-12-14T09:54:28+00:00",
   "e0d2b86ff72b8ee60c3c": "2026-11-30T23:45:31+00:00",
   "e221397fa66795dddb74": "2026-12-08T22:57:41+00:00",
   "e22813770a0553f5f8ad": "2026-12-05T12:08:55+00:00",
@@ -33080,7 +33083,80 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Týden po Henryho pohřbu jsem v obchodě uviděla jeho snubní prsten na ruce muže, který mu byl k nerozeznání podobný",
+     "warnings": []
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una settimana dopo la morte di mio marito, ho visto la sua fede al dito di un uomo identico a lui",
+     "warnings": [
+      "длина статьи 965 слов"
+     ]
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tydzień po śmierci męża zobaczyłam jego obrączkę na dłoni mężczyzny, który wyglądał identycznie jak on",
+     "warnings": [
+      "длина текста FB 257 слов (исходник 308, цель ±10%)"
+     ]
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "prepared": false,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
