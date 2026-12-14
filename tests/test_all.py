@@ -60,6 +60,9 @@ def temp_cfg():
     cfg.settings["lang_sites"] = {}
     # разброс по страницам проверяет отдельный тест; остальным нужны точные времена
     cfg.settings["spread"] = {}
+    # формат выбирает владелица (config/settings.yaml); тесты по умолчанию — classic, «по частям» включают сами
+    cfg.settings["post_format"] = "classic"
+    cfg.settings["post_format_by_group"] = {}
     return cfg, tmp
 
 
