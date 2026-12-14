@@ -33,6 +33,7 @@
   "187a0ddda4cdbb0b2f1d": "2026-12-07T15:39:49+00:00",
   "18f07bf054b300b18d3a": "2026-12-08T23:18:14+00:00",
   "19dbd07cd1b178052eb8": "2026-12-03T20:59:11+00:00",
+  "1a8f2e1b06fc12f8cbd3": "2026-12-14T11:03:49+00:00",
   "1aafdbd4a3c8717f481d": "2026-12-03T00:46:02+00:00",
   "1ac5e1aed60b2188d35e": "2026-12-13T23:17:48+00:00",
   "1b0f62fba79a8b8ae7a0": "2026-12-02T13:45:03+00:00",
@@ -47657,9 +47658,24 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 1,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на FR, а нужен ES",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fui a buscar a mi hija al colegio y encontré su cara cubierta de curitas, pero lo que me reveló la directora me rompió el corazón",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1930,
+     "wp_media_id": 1909,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "FR": {
      "backend": "subscription",
@@ -47705,7 +47721,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
-   "prepared": false,
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -47721,7 +47737,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-fr.jpg"
    },
    "source_key": "post:100045261260562_1746082123577146",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -49278,7 +49294,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1747103350141690": {
    "fingerprint": "b8066cbdbf9372a9373b",
