@@ -24,12 +24,14 @@
   "1d44b588ca3125b8ca56": "2026-12-03T21:15:01+00:00",
   "1e036d2df431e287da36": "2026-12-10T10:56:26+00:00",
   "1e1610a99758380b6571": "2026-12-05T12:08:55+00:00",
+  "209a8609cbe5bd890852": "2026-12-14T11:06:10+00:00",
   "20c81b33911057b2e81e": "2026-12-13T23:16:31+00:00",
   "222a1dda6aefe7bfee76": "2026-12-10T18:50:45+00:00",
   "229a4a6c9d9d7e8eb39d": "2026-12-02T13:19:54+00:00",
   "22fb3e8fc456ccee6beb": "2026-12-02T23:37:05+00:00",
   "23bb756b7dc4916a50ea": "2026-12-02T09:08:43+00:00",
   "24b23e80648ba4347dd9": "2026-12-13T23:14:18+00:00",
+  "25fa950f3a4ab8fe7876": "2026-12-14T11:06:10+00:00",
   "262c4affcee1871e555f": "2026-12-08T23:05:41+00:00",
   "26ec34f229d21bca0182": "2026-12-07T13:46:31+00:00",
   "27f81e1e0dd5a5d675f6": "2026-12-07T12:46:59+00:00",
@@ -168,6 +170,7 @@
   "d54c0857f1d13918a6e8": "2026-12-08T22:49:59+00:00",
   "d8378ad3f419e0de1065": "2026-12-06T23:25:53+00:00",
   "d8ec485411221b669a59": "2026-12-13T18:33:29+00:00",
+  "d9c819e6b759026b9d15": "2026-12-14T11:06:10+00:00",
   "dc67c254b2849cdbf0df": "2026-12-13T18:33:29+00:00",
   "dcab840f2851431f9807": "2026-12-03T00:32:08+00:00",
   "de25d560a7c9f8f422ef": "2026-12-06T23:30:58+00:00",
@@ -33904,8 +33907,90 @@
    }
   },
   "2026-12-15 00:00": {
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Manžel tvrdil, že bude o víkendu pracovat, ale pak zavolal jeho šéf. Vzala jsem kreditní kartu a vyrazila s dětmi nakupovat",
+     "warnings": [
+      "длина текста FB 591 слов (исходник 702, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2866,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito diceva di dover lavorare tutto il weekend, ma poi il suo capo mi ha chiamata: la mia vendetta è stata una giornata di shopping senza limiti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2864,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mąż twierdził, że pracuje cały weekend, ale gdy zadzwonił jego szef, wyciągnęłam czarną kartę kredytową",
+     "warnings": [
+      "длина текста FB 590 слов (исходник 702, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2865,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T10:33:52.719900+00:00",
     "old_link": null
@@ -33921,7 +34006,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-0000-it.jpg"
    },
    "source_key": "post:100045261260562_1746250430226982",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -34733,7 +34818,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
