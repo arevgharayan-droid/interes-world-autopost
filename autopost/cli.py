@@ -1320,7 +1320,10 @@ def reassign_sources(cfg, items: list, tokens=None, now=None, services_for=None)
         st, key = states[it["group"]], it["slot"]
         s = st.slots[key]
         old[(it["group"], key)] = (s.get("source_key"), dict(s.get("source") or {}))
-        if s.get("source_key"):
+        rec = st.sources.get(s.get("source_key") or "")
+        # запись освобождается, только если она принадлежит этому выпуску: история могла уже
+        # перейти к другому выпуску (прерванная перестановка) — его запись не трогаем
+        if rec is not None and rec.get("slot") in (key, None):
             st.sources.pop(s["source_key"], None)
     for st in states.values():
         st.save()
