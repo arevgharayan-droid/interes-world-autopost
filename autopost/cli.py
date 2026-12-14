@@ -1030,6 +1030,13 @@ def cmd_ops(cfg, args, req=None) -> int:
                        + replace_source(cfg, it.get("group", ""), it.get("slot", ""), it.get("link", "")))
         summary("\n".join(out) + "\n", "previews/replace-source.md", cfg)
         return 0
+    if cmd == "reassign-sources":
+        # {"items": [{"group": "EN", "slot": "2026-12-14 14:30", "link": "https://…"}, …]}
+        # истории переставляются между ещё не вышедшими выпусками (ссылка может стоять в другом выпуске из списка)
+        out = ["## Перестановка историй между выпусками", ""]
+        out += reassign_sources(cfg, list(a.get("items") or []))
+        summary("\n".join(out) + "\n", "previews/reassign-sources.md", cfg)
+        return 0
     if cmd == "redo-slot":
         out = [f"## Заново подготовить выпуск {a.get('slot', '')}", ""]
         for g, st in _group_states(cfg).items():
@@ -1284,6 +1291,69 @@ def replace_source(cfg, g: str, key: str, link: str, services=None, tokens=None,
         notes.append("часть старых постов удалить не удалось — см. отчёт отмены")
     return ("⚠️ " if notes else "✅ ") + msg + (f" ({'; '.join(notes)})" if notes else "") \
         + " — следующий запуск подготовит фото, статьи и посты"
+
+
+def reassign_sources(cfg, items: list, tokens=None, now=None, services_for=None) -> list:
+    """Перестановка историй между ещё не вышедшими выпусками. Сначала проверяются все выпуски списка;
+    затем их истории освобождаются, и по времени выпуска: отложенные посты, статьи и фото старой истории
+    удаляются, выпуск получает новую ссылку (replace_source) и готовится заново следующим запуском."""
+    now = now or datetime.now(timezone.utc)
+    tokens = tokens or load_tokens(cfg)
+    states, out, ok = {}, [], []
+    for it in items:
+        g, key = it.get("group", ""), it.get("slot", "")
+        st = states.setdefault(g, State(config_mod.group_state_path(cfg, g)))
+        s = st.slots.get(key)
+        if not s:
+            out.append(f"- {g} {key}: ❌ выпуск не найден — не трогаю")
+        elif s.get("status") in ("done", "done_with_errors", "missed"):
+            out.append(f"- {g} {key}: ❌ уже вышел ({s.get('status')}) — не трогаю")
+        elif datetime.fromisoformat(s["slot_iso"]) <= now + timedelta(minutes=25):
+            out.append(f"- {g} {key}: ❌ до выхода меньше 25 минут — не трогаю")
+        else:
+            ok.append(it)
+    if len(ok) != len(items):
+        return out + ["", "Ничего не переставлено: исправьте список."]
+    # 1) все старые истории этих выпусков освобождаются (их ссылки могут понадобиться соседним выпускам)
+    old = {}
+    for it in ok:
+        st, key = states[it["group"]], it["slot"]
+        s = st.slots[key]
+        old[(it["group"], key)] = (s.get("source_key"), dict(s.get("source") or {}))
+        if s.get("source_key"):
+            st.sources.pop(s["source_key"], None)
+    for st in states.values():
+        st.save()
+    # 2) по времени выпуска: снять старое, поставить новое
+    for it in sorted(ok, key=lambda x: x["slot"]):
+        g, key, link = it["group"], it["slot"], it["link"]
+        st = states[g]
+        s = st.slots[key]
+        gcfg = config_mod.group_view(cfg, g)
+        try:
+            if services_for:
+                services = services_for(g, s)
+            else:
+                services = real_services(gcfg)
+                if s.get("wp_site"):
+                    services = (services[0], real_wp(s["wp_site"]), services[2])
+            rc = cmd_cancel_slot(gcfg, key, services=services, tokens=tokens, state=st)
+            removed = sum(1 for L in (s.get("langs") or {}).values() for e in (L.get("pages") or {}).values()
+                          if e.get("status") == "cancelled")
+            note = "" if not rc else " ⚠️ часть старых постов снять не удалось — см. previews/cancel-…"
+            old_key, old_src = old[(g, key)]
+            if old_src.get("wp_media_id"):
+                try:
+                    services[1].delete_media(old_src["wp_media_id"])
+                except WordPressError:
+                    pass
+            s.update(source={}, source_key=None, langs={})
+            st.save()
+            res = replace_source(cfg, g, key, link, tokens=tokens, st=st, now=now)
+            out.append(f"- {cfg.group_label(g)} {key}: старых постов снято {removed}{note}; {res}")
+        except Exception as e:      # один выпуск не должен остановить остальные
+            out.append(f"- {cfg.group_label(g)} {key}: ❌ ошибка {type(e).__name__}: {e}")
+    return out
 
 
 def redo_slot(cfg, g: str, key: str, services=None, tokens=None) -> str:

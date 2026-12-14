@@ -10,7 +10,7 @@ languages:
     pages:   # 7
       - {page_id: "1202025962997153", name: "Au Cœur des Vies", profile_id: "61592279849604", make_post_module: 100}
       - {page_id: "1250374694822508", name: "Le Fil de la Vie", profile_id: "61592469170510", make_post_module: 102, disabled: true}  # отключена 13.12.2026 (просьба владелицы — передана ручным работникам)
-      - {page_id: "1079295351933311", name: "Destins Touchants", profile_id: "61588970250161", make_post_module: 104}
+      - {page_id: "1079295351933311", name: "Destins Touchants", profile_id: "61588970250161", make_post_module: 104, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
       - {page_id: "1145306638657445", name: "Larmes de Vie", profile_id: "61589095164260", make_post_module: 106}
       - {page_id: "1032441206625600", name: "La Vie Telle Qu’elle Est", profile_id: "61569006174952", make_post_module: 108}
       - {page_id: "1011074408765807", name: "Émotions Virales | Paris", profile_id: "61566092952750", make_post_module: 110, disabled: true}  # отключена 29.10.2026, снова включена 21.11.2026 (назначена autopost2), отключена 26.11.2026 (просьба владелицы)
@@ -35,7 +35,7 @@ languages:
       - {page_id: "1079964265201139", name: "Voci di Vita | Paris", profile_id: "61565192828569", make_post_module: 206, disabled: true}  # отключена 13.12.2026 (просьба владелицы — передана ручным работникам)
       - {page_id: "1064982806700854", name: "Racconti Quotidiani | Monaco", profile_id: "61563696872359", make_post_module: 208, disabled: true}  # отключена 13.12.2026 (просьба владелицы — передана ручным работникам)
       - {page_id: "1140835409106424", name: "Vita Virale | Paris", profile_id: "61566290205912", make_post_module: 210, disabled: true}  # отключена 13.12.2026 (просьба владелицы — передана ручным работникам)
-      - {page_id: "1058598924006917", name: "Moments Français | Paris", profile_id: "61563722852853", make_post_module: 212, lang: FR}  # французская страница (в Make стояла среди IT), исправлено 29.10.2026
+      - {page_id: "1058598924006917", name: "Moments Français | Paris", profile_id: "61563722852853", make_post_module: 212, lang: FR, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: французская страница (в Make стояла среди IT), исправлено 29.10.2026
       - {page_id: "1191480207389219", name: "Vite da Raccontare", profile_id: "61592155259651", added: "2026-11-09"}
       - {page_id: "1114015015119414", name: "Frammenti di Vita", profile_id: "61574342054808", make_post_module: 214, disabled: true}  # отключена 13.12.2026 (просьба владелицы — передана ручным работникам)
       - {page_id: "1030877436782212", name: "Una Storia che Ti Toccherà", profile_id: "61574268372445", make_post_module: 216, disabled: true}  # отключена 13.12.2026 (просьба владелицы — передана ручным работникам)
@@ -103,8 +103,8 @@ languages:
     name: Dutch
     make_modules: "claude 542, wordpress 40"
     pages:   # 2
-      - {page_id: "633031599904551", name: "Het is interessant", profile_id: "61577900372290", make_post_module: 400}
-      - {page_id: "715935674934966", name: "Mooie kinderen", profile_id: "61577669504867", make_post_module: 402}
+      - {page_id: "633031599904551", name: "Het is interessant", profile_id: "61577900372290", make_post_module: 400, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
+      - {page_id: "715935674934966", name: "Mooie kinderen", profile_id: "61577669504867", make_post_module: 402, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
       - {page_id: "1210451145474950", name: "Levensmomenten Nederland", profile_id: "61589185122398", added: "2026-11-13"}
       - {page_id: "1144269682096701", name: "Verhalen uit het Hart", profile_id: "61589136614352", added: "2026-11-13"}
       - {page_id: "1239848699214091", name: "Leven in Beeld", profile_id: "61593190855543", added: "2026-11-16"}
@@ -144,26 +144,26 @@ languages:
     name: Turkish
     # с 09.11.2026 турецкие страницы — в группе RU (одна история на RU + TR + PT)
     pages:   # добавлены 25.10.2026
-      - {page_id: "1129620776897151", name: "Hayatın Anları", profile_id: "61589356530734", added: "2026-10-25", group: RU}  # снова включена 09.11.2026
+      - {page_id: "1129620776897151", name: "Hayatın Anları", profile_id: "61589356530734", added: "2026-10-25", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: снова включена 09.11.2026
       - {page_id: "1164575726728296", name: "Kalpten Hikayeler", profile_id: "61589214036555", added: "2026-10-25", group: RU}  # снова включена 09.11.2026
-      - {page_id: "1083701291497481", name: "Hayatın Saklı Yüzü", profile_id: "61589139011747", added: "2026-11-16", group: RU}
-      - {page_id: "1180583925128715", name: "Kalpte Kalan Hikayeler", profile_id: "61589166879771", added: "2026-11-16", group: RU}
-      - {page_id: "1157031800834413", name: "Yaşamdan Kareler", added: "2026-11-26", group: RU}  # портфолио Em Virals, партнёр Interes World; autopost3
-      - {page_id: "1205654249300186", name: "Herkesin Hikayesi", added: "2026-11-26", group: RU}  # портфолио Em Virals, партнёр Interes World; autopost4
+      - {page_id: "1083701291497481", name: "Hayatın Saklı Yüzü", profile_id: "61589139011747", added: "2026-11-16", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
+      - {page_id: "1180583925128715", name: "Kalpte Kalan Hikayeler", profile_id: "61589166879771", added: "2026-11-16", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
+      - {page_id: "1157031800834413", name: "Yaşamdan Kareler", added: "2026-11-26", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: портфолио Em Virals, партнёр Interes World; autopost3
+      - {page_id: "1205654249300186", name: "Herkesin Hikayesi", added: "2026-11-26", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: портфолио Em Virals, партнёр Interes World; autopost4
   DE:
     name: German
     # новые немецкие страницы — в группе NL (одна история на NL + DE)
     pages:   # добавлены 25.10.2026
       - {page_id: "363312640206172", name: "Es ist interessant", profile_id: "61563855510395", added: "2026-10-25", group: NL, disabled: true}  # отключена 29.10.2026, снова включена 21.11.2026, отключена 26.11.2026 (просьба владелицы)
       - {page_id: "444776585382502", name: "Schöne Welt", profile_id: "61566315690409", added: "2026-10-25", group: NL, disabled: true}  # отключена 29.10.2026, снова включена 21.11.2026, отключена 26.11.2026 (просьба владелицы)
-      - {page_id: "1208422892355505", name: "Geschichten des Lebens", profile_id: "61592558064466", added: "2026-11-09", group: NL}
-      - {page_id: "1268633826332790", name: "Lebenswege", profile_id: "61593091482615", added: "2026-11-09", group: NL}
+      - {page_id: "1208422892355505", name: "Geschichten des Lebens", profile_id: "61592558064466", added: "2026-11-09", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
+      - {page_id: "1268633826332790", name: "Lebenswege", profile_id: "61593091482615", added: "2026-11-09", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
       - {page_id: "1102464712951594", name: "Momente aus der Schweiz", profile_id: "61589270979795", added: "2026-11-13", group: NL}
       - {page_id: "1129908326870761", name: "Geschichten aus Österreich", profile_id: "61589481059697", added: "2026-11-13", group: NL}
       - {page_id: "1028964020310052", name: "Momente des Lebens", profile_id: "61589308206601", added: "2026-11-13", group: NL}
-      - {page_id: "1089186904280406", name: "Herzgeschichten Deutschland", profile_id: "61589640981859", added: "2026-11-13", group: NL}
-      - {page_id: "1174913505713830", name: "Geschichten des Alltags", added: "2026-11-26", group: NL}  # портфолио Em Virals, партнёр Interes World; autopost4
-      - {page_id: "1028186380387490", name: "Schweizer Herzgeschichten", profile_id: "61589639964107", added: "2026-11-26", group: NL}  # через Arev в Interes World; autopost4
+      - {page_id: "1089186904280406", name: "Herzgeschichten Deutschland", profile_id: "61589640981859", added: "2026-11-13", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
+      - {page_id: "1174913505713830", name: "Geschichten des Alltags", added: "2026-11-26", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: портфолио Em Virals, партнёр Interes World; autopost4
+      - {page_id: "1028186380387490", name: "Schweizer Herzgeschichten", profile_id: "61589639964107", added: "2026-11-26", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: через Arev в Interes World; autopost4
       - {page_id: "1343243972194882", name: "Augenblicke des Herzens", profile_id: "61592820460652", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost2
       - {page_id: "1284638831394976", name: "Geschichten von Heute", profile_id: "61592913786457", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost2
 
@@ -172,8 +172,8 @@ languages:
     # с 26.11.2026 — группа NL (одна история на NL + DE + PT); до этого — RU+TR+PT
     pages:   # добавлены 09.11.2026
       - {page_id: "1448441201677530", name: "Segredos que a Vida Guarda", profile_id: "61595167986420", added: "2026-11-09", group: NL}  # 26.11.2026: из RU+TR+PT в NL+DE+PT
-      - {page_id: "1338630212673029", name: "Histórias que Ninguém Esquece", profile_id: "61594155721036", added: "2026-11-09", group: NL}  # 26.11.2026: из RU+TR+PT в NL+DE+PT
-      - {page_id: "1138572272664180", name: "Vidas em História", profile_id: "61589189490980", added: "2026-11-16", group: NL}  # 26.11.2026: из RU+TR+PT в NL+DE+PT
+      - {page_id: "1338630212673029", name: "Histórias que Ninguém Esquece", profile_id: "61594155721036", added: "2026-11-09", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: 26.11.2026: из RU+TR+PT в NL+DE+PT
+      - {page_id: "1138572272664180", name: "Vidas em História", profile_id: "61589189490980", added: "2026-11-16", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: 26.11.2026: из RU+TR+PT в NL+DE+PT
       - {page_id: "1384241228111675", name: "Por Trás de Cada Sorriso", profile_id: "61594946896307", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost3
       - {page_id: "1326260617244165", name: "Vidas que Surpreendem", profile_id: "61594945545842", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost3
   PL:
@@ -181,9 +181,9 @@ languages:
     # группа IT (одна история на IT + PL + CS) — с 14.11.2026
     pages:   # добавлены 13.11.2026
       - {page_id: "1083785318156771", name: "Serca i Sekrety", profile_id: "61560792371463", added: "2026-11-13", group: IT}
-      - {page_id: "1089456087587677", name: "Historie z Życia", profile_id: "61589084236835", added: "2026-11-13", group: IT}
+      - {page_id: "1089456087587677", name: "Historie z Życia", profile_id: "61589084236835", added: "2026-11-13", group: IT, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
       - {page_id: "1107966229066828", name: "Historie, które zostają w sercu", profile_id: "61589404443231", added: "2026-11-13", group: IT}
-      - {page_id: "1079800528556354", name: "Życie, które porusza", profile_id: "61589143814163", added: "2026-11-13", group: IT}
+      - {page_id: "1079800528556354", name: "Życie, które porusza", profile_id: "61589143814163", added: "2026-11-13", group: IT, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
   CS:
     name: Czech
     # группа IT — с 14.11.2026
@@ -235,8 +235,8 @@ languages:
   RO:
     name: Romanian
     pages:
-      - {page_id: "1150924154761110", name: "Povești care Ating Inima", profile_id: "61589502950390", added: "2026-11-16", group: FR}  # 26.11.2026: из Mix в FR+ES+RO+AR
-      - {page_id: "1017413568132885", name: "Momente din Viață", profile_id: "61589054979500", added: "2026-11-16", group: FR}  # 26.11.2026: из Mix в FR+ES+RO+AR
+      - {page_id: "1150924154761110", name: "Povești care Ating Inima", profile_id: "61589502950390", added: "2026-11-16", group: FR, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: 26.11.2026: из Mix в FR+ES+RO+AR
+      - {page_id: "1017413568132885", name: "Momente din Viață", profile_id: "61589054979500", added: "2026-11-16", group: FR, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: 26.11.2026: из Mix в FR+ES+RO+AR
   AR:
     name: Arabic
     pages:
