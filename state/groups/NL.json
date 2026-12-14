@@ -64,6 +64,7 @@
   "44e29e4b5a7a86444b4c": "2026-12-06T23:23:20+00:00",
   "49073152430daf906d9e": "2026-12-06T22:59:47+00:00",
   "4a87512b859bd6fe250c": "2026-12-05T11:57:48+00:00",
+  "4b98b50d2190694abf05": "2026-12-14T09:53:12+00:00",
   "4c158a8054060b54df2f": "2026-12-01T12:46:50+00:00",
   "4c82f1182ae48c924c14": "2026-12-06T23:05:20+00:00",
   "4cd15be007de264c2a7f": "2026-12-09T23:42:12+00:00",
@@ -95,6 +96,7 @@
   "6ac59c6ba70aabd0676e": "2026-12-07T12:53:39+00:00",
   "6bfd676504c6bc956d91": "2026-12-05T11:38:06+00:00",
   "6db09c87deebbc325a74": "2026-12-05T16:01:27+00:00",
+  "6f185d9f9cddee68b59e": "2026-12-14T09:53:12+00:00",
   "6f3c9aebcb1c21d8aaa2": "2026-12-05T12:11:27+00:00",
   "713bae66b0eea31431c3": "2026-12-05T11:38:06+00:00",
   "71a8ad1b42dbe426674a": "2026-12-03T00:17:05+00:00",
@@ -139,6 +141,7 @@
   "a9d9f91a0746a1b3fcbd": "2026-12-08T23:01:16+00:00",
   "ac7a3811c7d096980f6d": "2026-12-02T09:09:08+00:00",
   "ac810138cf75854e2154": "2026-12-06T23:23:20+00:00",
+  "adf7cf85f997b790cb0c": "2026-12-14T09:53:12+00:00",
   "adfd230a63c8616b7daf": "2026-12-13T10:11:43+00:00",
   "b081f8930f4c68c5b720": "2026-11-30T17:33:05+00:00",
   "b179a6e2c856bf9f37e7": "2026-12-13T23:20:11+00:00",
@@ -25591,8 +25594,94 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Als meine Karte im Supermarkt abgelehnt wurde, lachte mein Mann nur – doch ein Anruf bei dem Bankier meines verstorbenen Vaters veränderte alles",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2797,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man blokkeerde al mijn passen terwijl ik bij Walmart babyvoeding voor onze dochter kocht, maar één telefoontje naar de bankier van mijn overleden vader veranderde alles",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2796,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido bloqueou todos os meus cartões enquanto eu comprava fórmula para nossa bebê no Walmart, mas um telefonema ao banqueiro do meu falecido pai mudou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1901,
+     "wp_media_id": 1900,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -25608,7 +25697,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1700-nl.jpg"
    },
    "source_key": "post:100045261260562_1744859427032749",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27715,7 +27804,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745107493674609": {
    "fingerprint": "e6d93d3f9ed3ac80e362",
