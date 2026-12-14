@@ -1071,6 +1071,7 @@
   "122126005443498229": "2026-12-01T12:54:12+00:00",
   "122126040135498184": "2026-12-14T09:53:38+00:00",
   "122126040585498184": "2026-12-14T09:54:57+00:00",
+  "122126057367498184": "2026-12-14T11:03:24+00:00",
   "122126072937498229": "2026-12-01T17:47:22+00:00",
   "122126264313498229": "2026-12-02T09:17:55+00:00",
   "122126292537505599": "2026-12-05T11:48:30+00:00",
@@ -2453,6 +2454,7 @@
   "1326260617244165_122125970409498184": "2026-12-13T23:22:59+00:00",
   "1326260617244165_122126040165498184": "2026-12-14T09:53:38+00:00",
   "1326260617244165_122126040621498184": "2026-12-14T09:54:57+00:00",
+  "1326260617244165_122126057397498184": "2026-12-14T11:03:24+00:00",
   "1338630212673029_122122194339471857": "2026-11-30T10:44:44+00:00",
   "1338630212673029_122122197927471857": "2026-11-30T13:15:48+00:00",
   "1338630212673029_122122200801471857": "2026-11-30T15:44:33+00:00",
@@ -25854,7 +25856,16 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1102464712951594": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1343243972194882": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Ich dachte, mein Mann habe mich nur wegen meines Geldes geheiratet – doch als ich 80 Kilo abgenommen hatte, legte er mir Scheidungspapiere vor",
      "warnings": [],
      "wp_error": null,
@@ -25881,7 +25892,12 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1247269808471997": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Ik dacht dat mijn man alleen met me trouwde voor mijn geld, maar toen ik bijna 82 kilo was afgevallen, legde hij scheidingspapieren op tafel",
      "warnings": [
       "длина статьи 970 слов"
@@ -25898,7 +25914,18 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1326260617244165": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-14T15:03:21+04:00",
+       "mode": "schedule",
+       "photo_id": "122126057367498184",
+       "post_id": "1326260617244165_122126057397498184",
+       "publish_ts": 1797267600,
+       "status": "scheduled"
+      }
+     },
      "title": "Achei que meu marido só queria meu dinheiro por eu pesar 150 quilos, mas, quando perdi peso e ele me entregou os papéis do divórcio, a verdade me deixou sem chão",
      "warnings": [],
      "wp_error": null,
@@ -25946,7 +25973,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-2100-nl.jpg"
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
