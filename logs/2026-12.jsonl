@@ -18924,3 +18924,6 @@
 {"slot": "2026-12-15 12:00", "lang": "TR", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 352 слов (исходник 517, цель ±10%)", "длина статьи 558 слов"], "t": "2026-12-14T09:54:19+00:00", "group": "RU"}
 {"slot": "2026-12-15 12:00", "lang": "RU", "action": "wp_post", "id": 1905, "status": "future", "t": "2026-12-14T09:54:20+00:00", "group": "RU"}
 {"slot": "2026-12-15 12:00", "lang": "TR", "action": "wp_post", "id": 1906, "status": "future", "t": "2026-12-14T09:54:21+00:00", "group": "RU"}
+{"slot": "2026-12-14 14:30", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-14T09:54:21+00:00", "group": "EN2"}
+{"slot": "2026-12-14 14:30", "lang": "EN", "page": "237939756073256", "action": "fb_schedule", "photo_id": "122362538282234096", "post_id": "237939756073256_122362538312234096", "t": "2026-12-14T09:54:22+00:00", "group": "EN"}
+{"slot": "2026-12-14 14:30", "lang": "EN", "action": "wp_post", "id": 2803, "status": "future", "t": "2026-12-14T09:54:22+00:00", "group": "EN2"}

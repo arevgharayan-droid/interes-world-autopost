@@ -48,6 +48,7 @@
   "b3997619e6294844abcd": "2026-12-05T23:12:49+00:00",
   "b3b7d1c41a06265707f7": "2026-12-08T22:49:59+00:00",
   "b5e63493c6cb9b0d2d04": "2026-12-06T23:09:41+00:00",
+  "b6d8d4c53ba148d930a2": "2026-12-14T09:54:21+00:00",
   "b8ef0a2285d3a165e58b": "2026-12-10T18:52:57+00:00",
   "bc0d742a9b86d072899e": "2026-12-05T11:57:04+00:00",
   "bd9d46f202acbdf15b39": "2026-12-07T17:37:10+00:00",
@@ -19661,8 +19662,72 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "At 59, I Said Yes to the Perfect Man, Then My Ex-Husband's Plastic Surgeon Called Me With a Warning",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2803,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -19678,7 +19743,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-en2.jpg"
    },
    "source_key": "post:100045261260562_1746128513572507",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20967,7 +21032,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746257936892898": {
    "fingerprint": "293f3f61c31b4cef5cf6",
