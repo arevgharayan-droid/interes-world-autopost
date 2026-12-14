@@ -18,6 +18,7 @@
   "163fbc186b4e98acdfac": "2026-12-07T12:55:04+00:00",
   "19b3a130c0265526ed36": "2026-12-14T09:52:58+00:00",
   "1ae8b9808b9bb0a775bd": "2026-12-08T23:13:59+00:00",
+  "1b0fbb21a73fcc58ab1c": "2026-12-14T11:04:35+00:00",
   "1bc2423445828cba8630": "2026-12-13T18:33:29+00:00",
   "1c4eece3d28687af80e5": "2026-12-06T23:09:56+00:00",
   "1d44b588ca3125b8ca56": "2026-12-03T21:15:01+00:00",
@@ -100,6 +101,7 @@
   "770ca93048e6e2341256": "2026-12-05T11:38:10+00:00",
   "77a1a81e6acc88e5cc02": "2026-12-08T22:49:59+00:00",
   "7839094c6b992a717699": "2026-12-03T21:55:47+00:00",
+  "783a369cb4da246d2a35": "2026-12-14T11:04:35+00:00",
   "7c8bc806b10f8bb8dced": "2026-12-06T14:35:33+00:00",
   "7ea25350c996cc6a4ca7": "2026-12-05T13:25:49+00:00",
   "7f09c91b9f3d7f5611cd": "2026-12-13T23:15:30+00:00",
@@ -122,6 +124,7 @@
   "95237050c55052a4134b": "2026-12-10T10:56:26+00:00",
   "9575ed13d9d3a040a03a": "2026-12-05T13:39:54+00:00",
   "9970d34865cf089fe128": "2026-12-07T12:55:04+00:00",
+  "9a5ee2cadc36119c1e8a": "2026-12-14T11:04:35+00:00",
   "9a9c949826f5af7ae5a1": "2026-12-03T19:25:12+00:00",
   "9ba73c7100a245f104b0": "2026-12-01T12:46:58+00:00",
   "9bd4c8a6cdafd870c1f3": "2026-12-08T23:21:39+00:00",
@@ -33755,8 +33758,90 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Manžel znal přesný zůstatek na mém účtu, i když jsem mu ho nikdy neřekla. Pravdu jsem zjistila na nemocniční chodbě",
+     "warnings": [
+      "длина текста FB 888 слов (исходник 1060, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2860,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito sapeva la cifra esatta dei miei risparmi, 42.500 dollari, senza che gliel'avessi mai detta: quello che ho sentito fuori dalla stanza di suo padre mi ha gelata",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2858,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mąż kazał mi przelać wszystkie oszczędności i nie przyjeżdżać do szpitala. Gdy zobaczyłam, co dzieje się za drzwiami sali jego ojca, zrozumiałam, że chodziło o coś znacznie większego",
+     "warnings": [
+      "длина текста FB 740 слов (исходник 1060, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 2859,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T10:33:52.719900+00:00",
     "old_link": null
@@ -33772,7 +33857,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-2100-it.jpg"
    },
    "source_key": "post:100045261260562_1741475870704438",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -34506,7 +34591,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741475870704438#2026-12-09 17:00": {
    "fingerprint": "2dbd9b54b75244db4521",
