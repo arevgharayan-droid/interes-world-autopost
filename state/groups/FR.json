@@ -48528,8 +48528,11 @@
        "status": "scheduled"
       },
       "1236104599583009": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-14T19:41:30+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797268260,
+       "status": "sending"
       },
       "1261706237023863": {
        "attempts": 1,
