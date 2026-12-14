@@ -22,18 +22,18 @@
   - Cuando tú estás [ES] — autopost7
   - Una vez [ES] — autopost3
   - Me voy de nuevo. [ES] — autopost7
-  - Mi tarde en paz [ES] — autopost2
+  - Mi tarde en paz [ES] — autopost10
   - Acontecimientos mundiales [ES] — autopost8
-  - Mundo maravilloso [ES] — autopost2
+  - Mundo maravilloso [ES] — autopost10
   - Una vida interesante [ES] — autopost6
-  - Siempre serás dulce conmigo. [ES] — autopost2
-  - Yo estoy feliz. [ES] — autopost2
+  - Siempre serás dulce conmigo. [ES] — autopost10
+  - Yo estoy feliz. [ES] — autopost10
   - En el cuento de hadas [ES] — autopost3
   - Historias que Impactan [ES] — autopost7
   - Miradas del Destino [ES] — autopost6
   - La Vida en Historias [ES] — autopost3
   - Vidas al Descubierto [ES] — autopost9
-  - Cielo despejado [ES] — autopost2
+  - Cielo despejado [ES] — autopost10
   - Pensamientos [ES] — autopost7
   - Bienaventurados [ES] — autopost6
   - El Secreto que Cambió Todo [ES] — autopost8
@@ -41,28 +41,28 @@
   - Cuando estás aquí [ES] — autopost3
   - Episodios interesantes [ES] — autopost6
   - Sueño con volver a verte. [ES] — autopost8
-  - Aquí y allá y en todas partes [ES] — autopost2
+  - Aquí y allá y en todas partes [ES] — autopost10
   - لحظات الحياة [AR] — autopost9
   - قصص من القلب [AR] — autopost7
 - **IT+PL+CS**
-  - Vite in Primo Piano [IT] — autopost2
+  - Vite in Primo Piano [IT] — autopost10
   - Vite da Raccontare [IT] — autopost8
   - Cuori in Storia [IT] — autopost6
   - Lacrime di Vita [IT] — autopost7
-  - Vite Spezzate [IT] — autopost2
+  - Vite Spezzate [IT] — autopost10
   - Storie Che Toccano [IT] — autopost7
   - Vita e Sentimenti [IT] — autopost7
-  - Éclats de vie [IT] — autopost2
+  - Éclats de vie [IT] — autopost10
   - Racconti del Destino [IT] — autopost6
-  - Emozioni Italiane [IT] — autopost2
+  - Emozioni Italiane [IT] — autopost10
   - Momenti di Vita #2 [IT] — autopost6
   - Storie del Cuore [IT] — autopost9
   - Traccw di Vita [IT] — autopost3
-  - Sguardi sul Mondo [IT] — autopost2
+  - Sguardi sul Mondo [IT] — autopost10
   - Momenti del Cuore [IT] — autopost8
   - Oltre Ogni Momento [IT] — autopost7
   - Serca i Sekrety [PL] — autopost8
-  - Historie, które zostają w sercu [PL] — autopost2
+  - Historie, które zostają w sercu [PL] — autopost10
   - Příběhy ze Srdce [CS] — autopost7
   - Střípky Života [CS] — autopost8
   - Jenom tohle [CS] — autopost9
@@ -89,7 +89,7 @@
   - Baby Lovers [EN] — autopost7
   - Fine Baby [EN] — autopost6
   - Life Between Moments [EN] — autopost3
-  - When Love Turned Cold [EN] — autopost2
+  - When Love Turned Cold [EN] — autopost10
   - The Lie That Broke Us [EN] — autopost8
   - Stories That Stay [EN] — autopost6
   - Sweet paws #3 [EN] — autopost9
@@ -99,11 +99,11 @@
   - Leven in Beeld [NL] — autopost9
   - Verhalen van het Leven [NL] — autopost7
   - Echte Levensverhalen [NL] — autopost7
-  - Stemmen van Vandaag [NL] — autopost2
-  - Momente aus der Schweiz [DE] — autopost2
+  - Stemmen van Vandaag [NL] — autopost10
+  - Momente aus der Schweiz [DE] — autopost10
   - Geschichten aus Österreich [DE] — autopost8
   - Momente des Lebens [DE] — autopost6
-  - Augenblicke des Herzens [DE] — autopost2
+  - Augenblicke des Herzens [DE] — autopost10
   - Geschichten von Heute [DE] — autopost7
   - Segredos que a Vida Guarda [PT] — autopost9
   - Por Trás de Cada Sorriso [PT] — autopost8
@@ -134,4 +134,4 @@
   - Життя без прикрас [RU] — autopost9
   - Kalpten Hikayeler [TR] — autopost7
 
-Итого: autopost7: 23 · autopost8: 21 · autopost3: 19 · autopost6: 22 · autopost9: 25 · autopost2: 16 · autopost4: 1
+Итого: autopost7: 23 · autopost8: 21 · autopost3: 19 · autopost6: 22 · autopost9: 25 · autopost10: 16 · autopost4: 1
