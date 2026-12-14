@@ -21,6 +21,7 @@
   "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
   "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
   "21acfbad350ec9905ade": "2026-12-14T11:02:46+00:00",
+  "2496954f5fe300b3d25a": "2026-12-14T11:03:51+00:00",
   "255a1744e3fffe004b2b": "2026-12-06T16:38:54+00:00",
   "288b316972a75fdc79f6": "2026-12-07T12:49:45+00:00",
   "2a578ee6b2b68f3e1e70": "2026-12-07T12:49:45+00:00",
@@ -57,6 +58,7 @@
   "65fcd54f5ffcb6363afd": "2026-12-07T12:46:54+00:00",
   "66ad587f875b0100156a": "2026-12-13T18:33:26+00:00",
   "6a9e465acf86e7e019f1": "2026-12-13T23:13:57+00:00",
+  "6f517ed16b0e81d4fe56": "2026-12-14T11:03:51+00:00",
   "72d67f1cc607780323cf": "2026-12-03T20:40:38+00:00",
   "73890dffcbd1a1d34cbd": "2026-12-10T10:03:58+00:00",
   "738b7f4fc7e8a6a3fca6": "2026-12-14T09:52:47+00:00",
@@ -32139,8 +32141,83 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж, который младше меня на 15 лет, заявил, что имеет право «развлекаться» с другими женщинами. Утром он уже кричал в трубку: «Ты не имела права!",
+     "warnings": [
+      "длина текста FB 476 слов (исходник 578, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1931,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam \"Ben gencim, başka kadınlarla eğlenmeye hakkım var\" dedi; ertesi sabah öfkeyle aradığında ona verecek bir cevabım vardı",
+     "warnings": [
+      "длина текста FB 410 слов (исходник 578, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 1932,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T10:33:52.719900+00:00",
     "old_link": null
@@ -32156,7 +32233,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1741428184042540",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -33015,7 +33092,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742907937227898": {
    "fingerprint": "e270dafb70c0be524a15",
