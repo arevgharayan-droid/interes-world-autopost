@@ -104,6 +104,7 @@
   "69fab165d8ade85116cc": "2026-12-06T22:54:06+00:00",
   "6cda1beb53906380073a": "2026-12-10T18:55:42+00:00",
   "6d057f19a78ecf46a39c": "2026-12-11T01:29:01+00:00",
+  "704a151db23c9d43ef3e": "2026-12-14T09:57:12+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
   "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
   "73956bce396ab5150431": "2026-12-06T23:03:55+00:00",
@@ -112,6 +113,7 @@
   "77df11589cb5ec69763c": "2026-12-03T00:30:23+00:00",
   "787788d1927fb5555867": "2026-11-30T19:28:59+00:00",
   "78bf68b96be3aa8642ec": "2026-12-13T23:26:33+00:00",
+  "78f234031b74b8358999": "2026-12-14T09:57:12+00:00",
   "79ffebe850e6ae169951": "2026-12-12T14:37:13+00:00",
   "7a0d15e191369c7bb03c": "2026-12-03T20:59:11+00:00",
   "7abcf97fa0e4e5bdfc82": "2026-11-30T17:33:21+00:00",
@@ -186,6 +188,7 @@
   "ba6fa35bde1b8e45c689": "2026-12-06T14:35:35+00:00",
   "baec64732c3bdf9aa7f3": "2026-12-13T23:26:33+00:00",
   "bc72e0d70e14d1abbab2": "2026-12-03T20:01:41+00:00",
+  "bce96be0ecbf00868c6d": "2026-12-14T09:57:12+00:00",
   "c0006e36c8e2a0adc284": "2026-12-03T20:59:11+00:00",
   "c43889c65fd71113808c": "2026-12-06T23:31:29+00:00",
   "c49a8c9f1f3654d10b37": "2026-12-09T23:42:10+00:00",
@@ -48327,8 +48330,107 @@
   },
   "2026-12-14 17:00": {
    "adhoc": true,
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أغلق أبي الباب بالسلسلة وتركني أنام في سيارتي بعد أن أنقذتُ رجلاً في العاصفة، وفي الصباح وقف طاقم تلفزيوني أمام بيتنا",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1913,
+     "wp_media_id": 1911,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padre me dejó fuera con la cadena puesta por llegar 12 minutos tarde, y a la mañana siguiente una cámara de televisión llegó a nuestro jardín",
+     "warnings": [
+      "длина статьи 978 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 1912,
+     "wp_media_id": 1911,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261214-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon père m'a enfermée dehors par -24 °C parce que j'avais dépassé le couvre-feu : le lendemain, une équipe de télévision sonnait à notre porte",
+     "warnings": [
+      "длина текста FB 1301 слов (исходник 1045, цель ±10%)",
+      "длина статьи 1034 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2821,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -48344,7 +48446,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1700-fr.jpg"
    },
    "source_key": "post:100045261260562_1745097887008903",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50285,7 +50387,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746015286917163": {
    "fingerprint": "046bce25559f97715bc0",
