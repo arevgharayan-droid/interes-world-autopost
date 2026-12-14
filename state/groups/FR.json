@@ -48770,11 +48770,13 @@
      "pages": {
       "1085853177948572": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1145996375255489": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       }
      },
      "title": "ذهبت لاصطحاب ابنتها من المدرسة فوجدت وجهها مغطى بالضمادات، وما كشفته المديرة أبكاها",
@@ -48984,7 +48986,8 @@
       },
       "1261706237023863": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1263459716855777": {
        "attempts": 0,
@@ -49022,7 +49025,8 @@
       },
       "1298438873352338": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1331724433353003": {
        "attempts": 1,
@@ -49252,7 +49256,8 @@
       },
       "1150924154761110": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       }
      },
      "title": "Când am ajuns la școală după fiica mea, avea fața plină de plasturi, dar ce mi-a spus directoarea m-a făcut să plâng",
