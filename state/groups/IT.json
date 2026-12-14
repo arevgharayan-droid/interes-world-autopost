@@ -4,6 +4,7 @@
  "output_fps": {
   "01e10d71dd51246df208": "2026-12-05T11:36:48+00:00",
   "059a0be7d203509a5a24": "2026-12-08T23:13:59+00:00",
+  "06bb65e4cd64be169b19": "2026-12-14T09:52:58+00:00",
   "0aa0969c2f22870dfe3a": "2026-12-03T21:01:24+00:00",
   "0d309b0c92da8301b823": "2026-12-06T23:17:48+00:00",
   "0d8fa2a69bd2996d19f1": "2026-11-30T19:28:20+00:00",
@@ -15,6 +16,7 @@
   "12f1cab6c337b73af88b": "2026-12-03T20:41:17+00:00",
   "13f52adf8a791c74c8a5": "2026-12-07T17:37:45+00:00",
   "163fbc186b4e98acdfac": "2026-12-07T12:55:04+00:00",
+  "19b3a130c0265526ed36": "2026-12-14T09:52:58+00:00",
   "1ae8b9808b9bb0a775bd": "2026-12-08T23:13:59+00:00",
   "1bc2423445828cba8630": "2026-12-13T18:33:29+00:00",
   "1c4eece3d28687af80e5": "2026-12-06T23:09:56+00:00",
@@ -164,6 +166,7 @@
   "e22813770a0553f5f8ad": "2026-12-05T12:08:55+00:00",
   "e3d229fe18664eb94f49": "2026-12-13T23:16:31+00:00",
   "e40811a5b26a640eba65": "2026-12-06T23:25:53+00:00",
+  "e45c7b1a76e3efea5a3d": "2026-12-14T09:52:58+00:00",
   "e55ae14c1db2f800eeff": "2026-12-02T13:44:49+00:00",
   "e55f7d2230dbd96b31e6": "2026-12-08T23:21:39+00:00",
   "e5f2030f055d00371ba3": "2026-12-06T23:17:48+00:00",
@@ -32928,8 +32931,86 @@
   },
   "2026-12-14 14:30": {
    "adhoc": true,
-   "langs": {},
-   "prepared": false,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ráno v den svatby jsem našla auto plné holicí pěny. Když mi dvanáctiletý syn řekl proč, sundala jsem si zásnubní prsten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2794,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La mattina delle nozze ho trovato l'auto piena di schiuma da barba: quando mio figlio di 12 anni mi ha mostrato cosa aveva nascosto Brian, mi sono tolta l'anello",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2792,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "W dniu ślubu znalazłam samochód zasypany pianką do golenia. Gdy 12-letni syn wyjaśnił mi dlaczego, zdjęłam pierścionek zaręczynowy",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2793,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "replaced": {
     "at": "2026-12-14T09:21:23.210974+00:00",
     "old_link": null
@@ -32945,7 +33026,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261214-1430-it.jpg"
    },
    "source_key": "post:100045261260562_1745911663594192",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -34643,7 +34724,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745911663594192#2026-12-13 14:10": {
    "fingerprint": "b4939409f6d64400daa8",
