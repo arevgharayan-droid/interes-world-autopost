@@ -21,6 +21,7 @@
   "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
   "21acfbad350ec9905ade": "2026-12-14T11:02:46+00:00",
   "2341d0575c521c5ab0c8": "2026-12-15T01:08:05+00:00",
+  "23f6d4bbb082e9617f68": "2026-12-15T09:51:54+00:00",
   "2496954f5fe300b3d25a": "2026-12-14T11:03:51+00:00",
   "255a1744e3fffe004b2b": "2026-12-06T16:38:54+00:00",
   "288b316972a75fdc79f6": "2026-12-07T12:49:45+00:00",
@@ -40,6 +41,7 @@
   "3cbdcde02d55a176086a": "2026-12-08T22:57:32+00:00",
   "3f18e712707f5df0fc6b": "2026-12-08T22:54:40+00:00",
   "409cf624760d81b6f48e": "2026-12-03T21:01:10+00:00",
+  "45ae82b1615493d86b0d": "2026-12-15T09:51:54+00:00",
   "48717072e95b7f32600e": "2026-12-08T22:54:40+00:00",
   "4b503ae1dcdf51944db8": "2026-12-05T16:05:42+00:00",
   "4bab6abd276e12498279": "2026-12-03T20:21:25+00:00",
@@ -30940,7 +30942,72 @@
   },
   "2026-12-15 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я рожала одна, потому что бывший муж заявил, что это больше не его проблема, но врач взглянул на моего новорождённого сына и побледнел",
+     "warnings": []
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam hamileliğimin artık sorunu olmadığını söyleyip beni yalnız bıraktı, ama doğumdan on dakika sonra doktor bebeğime bakıp gözleri dolarak \"Bu imkânsız\" dedi",
+     "warnings": []
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-15T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932700737_1748497353335623_4976514422616455221_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Xh1VT0yBwlEQ7kNvwHno8-3&_nc_oc=Adp8wDz2iQoD1LJNtctjcS4axHWXKPm-d2pHcGfFZqLEUnTELBNf-xAIMqjzXvDJqR4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=27GIxotuzDrhD_0klBcrVw&_nc_tpa=Q5bMBQLo79R39IupAVZ0wFNXwE2V4Jf766O0K8F5-dqcLr1_0BIqaaiAtEuUeOTfD23nJRaZfuNorEw1yA&oh=00_AQXLEDA-y95ZTKpDYUG1pd8FHuEI6QwY-Qk3Q6Heu3XfzA&oe=6B26CD12",
