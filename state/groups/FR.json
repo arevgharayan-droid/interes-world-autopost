@@ -47608,8 +47608,11 @@
        "status": "scheduled"
       },
       "1277107925482426": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-16T00:37:19+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797367039,
+       "status": "sending"
       },
       "1285042228018768": {
        "attempts": 1,
