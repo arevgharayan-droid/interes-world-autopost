@@ -47435,6 +47435,8 @@
      "pages": {},
      "title": "عاد ابني من حمّام الطائرة وهمس لي إن أباه المفقود منذ ثلاث سنوات يجلس في المقدمة، وحين تبعته خارج الطائرة نادته امرأة باسم آخر",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 1969,
      "wp_media_id": 1967,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-1200-fr.jpg",
      "wp_site": {
@@ -47442,7 +47444,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -47521,6 +47524,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935089794_1748017073383651_1534123137386795869_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9G9xI0xULwsQ7kNvwEaTrlt&_nc_oc=AdoUhWwb9M-onMnvC5wRrgjixCwpvYytsYzKVcEweM9gtkrI8TMzCR3r_JNfpk-BNsQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=sIhLgj0ZKpd4_TbZquXnQw&_nc_tpa=Q5bMBQJ98DuM0dsMZd4r7dXlGVWS6sxdsg2xscdPSlJmfhltwhgHLCTrO0r2YaP2zVJSNkH9FedHynHpkQ&oh=00_AQU2Dl9hsgohS-4dOEF6yfDl-vDINAH2FyotxG0slYlLIQ&oe=6B266464",
@@ -47532,7 +47536,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1748017246716967",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48356,7 +48360,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
