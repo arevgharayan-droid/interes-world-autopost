@@ -22,6 +22,8 @@
   "0d20931e4e93428c0c3c": "2026-12-14T11:10:51+00:00",
   "0d213e384efb7333d7cd": "2026-12-02T13:45:03+00:00",
   "0dc6ce72b257c9f84f46": "2026-12-05T11:39:04+00:00",
+  "0e4dcd13298a0323368d": "2026-12-15T01:08:05+00:00",
+  "0f30cc06634424537f14": "2026-12-15T01:08:05+00:00",
   "0fca07b8b039b565bd71": "2026-12-06T23:24:41+00:00",
   "11d28e1e296ff7131720": "2026-12-03T00:56:16+00:00",
   "12a18e6dcd6ec5b56ccf": "2026-12-11T01:29:01+00:00",
@@ -109,6 +111,7 @@
   "69fab165d8ade85116cc": "2026-12-06T22:54:06+00:00",
   "6cda1beb53906380073a": "2026-12-10T18:55:42+00:00",
   "6d057f19a78ecf46a39c": "2026-12-11T01:29:01+00:00",
+  "6fec2aca21cbd33475fb": "2026-12-15T01:08:05+00:00",
   "704a151db23c9d43ef3e": "2026-12-14T09:57:12+00:00",
   "71572f625c6dfddf99b3": "2026-12-03T20:01:41+00:00",
   "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
@@ -47424,7 +47427,87 @@
    }
   },
   "2026-12-15 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عاد ابني من حمّام الطائرة وهمس لي إن أباه المفقود منذ ثلاث سنوات يجلس في المقدمة، وحين تبعته خارج الطائرة نادته امرأة باسم آخر",
+     "warnings": []
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo de diez años volvió del baño del avión y susurró que su padre, desaparecido hacía tres años, estaba sentado delante, pero cuando una mujer lo llamó por otro nombre, todo cambió",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils de dix ans m'a chuchoté en plein vol que son père, disparu depuis trois ans, était assis près de l'avant, et quand une femme l'a appelé par un autre prénom, tout a basculé",
+     "warnings": [
+      "часть 1: 685 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2909,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-15T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935089794_1748017073383651_1534123137386795869_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9G9xI0xULwsQ7kNvwEaTrlt&_nc_oc=AdoUhWwb9M-onMnvC5wRrgjixCwpvYytsYzKVcEweM9gtkrI8TMzCR3r_JNfpk-BNsQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=sIhLgj0ZKpd4_TbZquXnQw&_nc_tpa=Q5bMBQJ98DuM0dsMZd4r7dXlGVWS6sxdsg2xscdPSlJmfhltwhgHLCTrO0r2YaP2zVJSNkH9FedHynHpkQ&oh=00_AQU2Dl9hsgohS-4dOEF6yfDl-vDINAH2FyotxG0slYlLIQ&oe=6B266464",

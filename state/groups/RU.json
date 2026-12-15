@@ -21,6 +21,7 @@
   "1e748755bf4b737f18ed": "2026-12-03T19:25:20+00:00",
   "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
   "21acfbad350ec9905ade": "2026-12-14T11:02:46+00:00",
+  "2341d0575c521c5ab0c8": "2026-12-15T01:08:05+00:00",
   "2496954f5fe300b3d25a": "2026-12-14T11:03:51+00:00",
   "255a1744e3fffe004b2b": "2026-12-06T16:38:54+00:00",
   "288b316972a75fdc79f6": "2026-12-07T12:49:45+00:00",
@@ -71,6 +72,7 @@
   "7e977dbcfa971fe9ccbc": "2026-12-06T22:53:55+00:00",
   "809419e594cadff9295f": "2026-12-02T13:19:38+00:00",
   "8188f89d6313d7a3b41c": "2026-12-03T00:43:43+00:00",
+  "81f19c6505524ed6174e": "2026-12-15T01:08:05+00:00",
   "8378adb1145c6ce30b6a": "2026-12-03T21:25:11+00:00",
   "887ec0ecb0c97fd3c978": "2026-12-10T18:50:55+00:00",
   "9012499680709a6c9f99": "2026-12-06T16:38:54+00:00",
@@ -31117,7 +31119,79 @@
    }
   },
   "2026-12-15 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Родители сказали бабушке, что везут её на обед, а через три часа мне позвонили из дома престарелых, и в машине бабушка тихо сказала: не звони им",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1965,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Annemle babam büyükanneme öğle yemeği sözü verip onu huzurevinde bırakıp kayboldu, ama büyannem arabaya binince \"Onları arama, sana nereye gideceğimizi söyleyeceğim\" dedi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1966,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/932700554_1748489846669707_6175072254676948712_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G2zN2Mqo4yIQ7kNvwGRRQyJ&_nc_oc=Adq2tgp7VJ0xgoW0JqJHoP-5bcJzc3DUwCjApBNTO8e7DcCSv7dvvXe8t3Ma5bnCAR0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=_BhALj5QTN9KMm6vCCTprw&_nc_tpa=Q5bMBQLYyvuN399Y6eEOz1DRiD7wFuEvAUDpH6y_0qFH3DnPpj8URzYxG2LW6GkuKa5ShOk3kvaTn8rorw&oh=00_AQVYmc8VsvRJx-Cztg-MfEIyoD0vvMmvO3AdijwnQAiWAA&oe=6B267F80",
@@ -31129,7 +31203,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1748490103336348",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32062,7 +32136,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
