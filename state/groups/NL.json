@@ -24461,7 +24461,10 @@
      "title": "Meine Schwiegermutter sperrte mich hochschwanger aus und flog mit meinem Mann nach Miami, doch als sie eine Woche später vor der Haustür standen, ließ sich kein Schlüssel mehr drehen",
      "warnings": [
       "часть 2: 541 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2934,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24485,7 +24488,10 @@
      "generated": true,
      "pages": {},
      "title": "Mijn schoonmoeder zei dat mijn man de deuren op slot moest doen terwijl ik aan het bevallen was, maar toen ze na een week thuiskwamen, kon niemand van hen de voordeur meer open krijgen",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2933,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -24497,7 +24503,18 @@
      "generated": true,
      "pages": {},
      "title": "Minha sogra mandou trancarem as duas portas e me deixarem dar à luz sozinha, mas quando voltaram de Miami, a chave deles já não abria nada",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1979,
+     "wp_media_id": 1978,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -24516,6 +24533,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933195651_1746678910184134_3022209927864396314_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bdD0JcNijIwQ7kNvwFkA72q&_nc_oc=AdoQwsediUFq6xeGqcqYEmrOzr7AKcd7xV0YBRtuPQDb43g7HUz0oxguXoOhRih0Cb0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=JwB39FUS_k9HrIpHSOes5w&_nc_tpa=Q5bMBQJn5OHbXvsiwI-dgwzWhdvR2q1KAk5i3JmEUcSU7Gk_STng-cicORi3JEKapV3dY0KFmBl0wfoIxA&oh=00_AQURG0UOCW4Fy83Uo_QFkmEWr4z7gjZ-mRS497BISOTPeg&oe=6B26C532",
@@ -24527,7 +24545,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-1430-nl.jpg"
    },
    "source_key": "post:100045261260562_1746679090184116",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25800,7 +25818,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1747069163478442": {
    "fingerprint": "92af94f7592731e30530",
