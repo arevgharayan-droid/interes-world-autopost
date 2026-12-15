@@ -32010,10 +32010,17 @@
     "wp_auth": "make_connector"
    }
   },
+  "2026-12-15 14:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-15T14:30:00+04:00",
+   "status": "new"
+  },
   "2026-12-15 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2026-12-15T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
   },
   "2026-12-15 18:00": {
    "langs": {},

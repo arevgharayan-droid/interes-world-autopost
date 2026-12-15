@@ -1,148 +1,18 @@
-## Подключение Facebook
+## Пропустить выпуск 2026-12-15 15:00
 
-✅ Получены токены страниц: **127 из 127**
-Системные пользователи видят страниц — autopost10: 24 (id 122096511933588388), autopost9: 33 (id 122099766165574585), autopost6: 28 (id 122105278605566644), autopost7: 27 (id 122106550077566021), autopost8: 28 (id 122102970447570254), autopost4: 59 (id 122098086093554721), autopost5: 52 (id 122099040261574145), autopost2: 62 (id 122093497425559105), autopost3: 60 (id 122094640689558656)
-Срок действия токенов страниц: бессрочно
-Разрешения: pages_show_list, business_management, pages_read_engagement, pages_read_user_content, pages_manage_posts, pages_manage_engagement, public_profile
+- FR+ES+AR: пропущен
+- IT+PL+CS: пропущен
+- EN-1: пропущен
+- EN-2: пропущен
+- NL+DE+PT: пропущен
+- RU+TR: пропущен
 
-Новыми историями считаются посты, опубликованные на ваших страницах ПОСЛЕ этого момента (старые посты и всё, что публиковал Make, не берутся).
-Секрет FB_USER_TOKEN не удаляйте: когда в портфолио добавятся новые страницы, этот шаг можно просто запустить ещё раз.
+## Внеочередной выпуск
 
-## Доступ к страницам
-
-- **FR+ES+AR**
-  - Au Cœur des Vies [FR] — autopost7
-  - Larmes de Vie [FR] — autopost8
-  - La Vie Telle Qu’elle Est [FR] — autopost3
-  - Visages de la Vie [FR] — autopost6
-  - Une Histoire Qui Vous Touchera [FR] — autopost7
-  - Cœurs en Images [FR] — autopost9
-  - Vies en Regard [FR] — autopost8
-  - Au Fil des Vies [FR] — autopost8
-  - Instants du Cœur [FR] — autopost7
-  - Pages de Vie [FR] — autopost3
-  - Fragments de Vie [FR] — autopost6
-  - Récits du Quotidien [FR] — autopost9
-  - Secretos del Destino [ES] — autopost9
-  - Lágrimas de la Vida [ES] — autopost9
-  - La vida tal como es [ES] — autopost8
-  - Mi planeta [ES] — autopost8
-  - La Verdad Sale a la Luz [ES] — autopost9
-  - El Nombre Prohibido [ES] — autopost3
-  - Cuando tú estás [ES] — autopost7
-  - Una vez [ES] — autopost3
-  - Me voy de nuevo. [ES] — autopost7
-  - Mi tarde en paz [ES] — autopost10
-  - Acontecimientos mundiales [ES] — autopost8
-  - Mundo maravilloso [ES] — autopost10
-  - Una vida interesante [ES] — autopost6
-  - Siempre serás dulce conmigo. [ES] — autopost10
-  - Yo estoy feliz. [ES] — autopost10
-  - En el cuento de hadas [ES] — autopost3
-  - Historias que Impactan [ES] — autopost7
-  - Miradas del Destino [ES] — autopost6
-  - La Vida en Historias [ES] — autopost3
-  - Vidas al Descubierto [ES] — autopost9
-  - Cielo despejado [ES] — autopost10
-  - Pensamientos [ES] — autopost7
-  - Bienaventurados [ES] — autopost6
-  - El Secreto que Cambió Todo [ES] — autopost8
-  - Lo que Nunca Dijimos [ES] — autopost6
-  - Cuando estás aquí [ES] — autopost3
-  - Episodios interesantes [ES] — autopost6
-  - Sueño con volver a verte. [ES] — autopost8
-  - Aquí y allá y en todas partes [ES] — autopost10
-  - لحظات الحياة [AR] — autopost9
-  - قصص من القلب [AR] — autopost7
-- **IT+PL+CS**
-  - Vite in Primo Piano [IT] — autopost10
-  - Vite da Raccontare [IT] — autopost8
-  - Cuori in Storia [IT] — autopost6
-  - Lacrime di Vita [IT] — autopost7
-  - Vite Spezzate [IT] — autopost10
-  - Storie Che Toccano [IT] — autopost7
-  - Vita e Sentimenti [IT] — autopost7
-  - Éclats de vie [IT] — autopost10
-  - Racconti del Destino [IT] — autopost6
-  - Emozioni Italiane [IT] — autopost10
-  - Momenti di Vita #2 [IT] — autopost6
-  - Storie del Cuore [IT] — autopost9
-  - Traccw di Vita [IT] — autopost3
-  - Sguardi sul Mondo [IT] — autopost10
-  - Momenti del Cuore [IT] — autopost8
-  - Oltre Ogni Momento [IT] — autopost7
-  - Serca i Sekrety [PL] — autopost8
-  - Historie, które zostają w sercu [PL] — autopost10
-  - Příběhy ze Srdce [CS] — autopost7
-  - Střípky Života [CS] — autopost8
-  - Jenom tohle [CS] — autopost9
-- **EN-1**
-  - Life’s Echo [EN] — autopost8
-  - The Golden Touch [EN] — autopost3
-  - Pet Lover [EN] — autopost6
-  - Sweet Paws #1 [EN] — autopost3
-  - Sweet Paws #2 [EN] — autopost7
-  - Love This World [EN] — autopost3
-  - Talent The Best [EN] — autopost3
-  - True American Tales [EN] — autopost6
-- **EN-2**
-  - Cute Stories [EN] — autopost8
-  - Sunny Days [EN] — autopost7
-  - Fragments of Life [EN] — autopost3
-  - Your Daily Drama [EN] — autopost6
-  - Musical Devotee [EN] — autopost3
-  - Talent Spotlight [EN] — autopost3
-  - Kids in Motion [EN] — autopost7
-  - Little Legends Live [EN] — autopost8
-  - Deepest Lessons [EN] — autopost3
-  - Cute Animals [EN] — autopost3
-  - Baby Lovers [EN] — autopost7
-  - Fine Baby [EN] — autopost6
-  - Life Between Moments [EN] — autopost3
-  - When Love Turned Cold [EN] — autopost10
-  - The Lie That Broke Us [EN] — autopost8
-  - Stories That Stay [EN] — autopost6
-  - Sweet paws #3 [EN] — autopost9
-- **NL+DE+PT**
-  - Levensmomenten Nederland [NL] — autopost8
-  - Verhalen uit het Hart [NL] — autopost6
-  - Leven in Beeld [NL] — autopost9
-  - Verhalen van het Leven [NL] — autopost7
-  - Echte Levensverhalen [NL] — autopost7
-  - Stemmen van Vandaag [NL] — autopost10
-  - Momente aus der Schweiz [DE] — autopost10
-  - Geschichten aus Österreich [DE] — autopost8
-  - Momente des Lebens [DE] — autopost6
-  - Augenblicke des Herzens [DE] — autopost10
-  - Geschichten von Heute [DE] — autopost7
-  - Segredos que a Vida Guarda [PT] — autopost9
-  - Por Trás de Cada Sorriso [PT] — autopost8
-  - Vidas que Surpreendem [PT] — autopost3
-- **RU+TR**
-  - Из глубины сердца [RU] — autopost9
-  - Из глубины души [RU] — autopost9
-  - Моменты жизни [RU] — autopost7
-  - Истории [RU] — autopost8
-  - Правда жизни [RU] — autopost9
-  - Тайны Судьбы [RU] — autopost9
-  - Сердце Помнит [RU] — autopost6
-  - Сердце помнит [RU] — autopost9
-  - Между строк жизни [RU] — autopost9
-  - Жизненные истории [RU] — autopost4
-  - Судьбы и слёзы [RU] — autopost9
-  - Судьбы людей [RU] — autopost8
-  - То, что трогает душу [RU] — autopost9
-  - Судьба Расскажет [RU] — autopost7
-  - Линии судьбы [RU] — autopost6
-  - Жизнь без масок [RU] — autopost9
-  - Эхо души [RU] — autopost9
-  - Голос сердца [RU] — autopost6
-  - Тени Прошлого [RU] — autopost6
-  - Жизнь как она есть [RU] — autopost6
-  - Следы судьбы [RU] — autopost9
-  - Там, де говорить серце [RU] — autopost9
-  - Життя без прикрас [RU] — autopost9
-  - Kalpten Hikayeler [TR] — autopost7
-
-Итого: autopost7: 23 · autopost8: 21 · autopost3: 19 · autopost6: 22 · autopost9: 25 · autopost10: 16 · autopost4: 1
+- FR+ES+AR: выпуск 2026-12-15 14:30 — возьмёт ссылку из очереди и выйдет в 14:30
+- IT+PL+CS: выпуск 2026-12-15 14:30 — возьмёт ссылку из очереди и выйдет в 14:30
+- EN-1: выпуск 2026-12-15 14:30 — возьмёт ссылку из очереди и выйдет в 14:30
+- EN-2: выпуск 2026-12-15 14:30 — возьмёт ссылку из очереди и выйдет в 14:30
+- NL+DE+PT: выпуск 2026-12-15 14:30 — возьмёт ссылку из очереди и выйдет в 14:30
+- RU+TR: выпуск 2026-12-15 14:30 — возьмёт ссылку из очереди и выйдет в 14:30
 
