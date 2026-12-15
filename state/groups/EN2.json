@@ -49,6 +49,7 @@
   "b3997619e6294844abcd": "2026-12-05T23:12:49+00:00",
   "b3b1bb1ad334b56f7965": "2026-12-14T11:03:03+00:00",
   "b3b7d1c41a06265707f7": "2026-12-08T22:49:59+00:00",
+  "b473e22c18335c0d168b": "2026-12-15T09:51:29+00:00",
   "b5e63493c6cb9b0d2d04": "2026-12-06T23:09:41+00:00",
   "b6d8d4c53ba148d930a2": "2026-12-14T09:54:21+00:00",
   "b8ef0a2285d3a165e58b": "2026-12-10T18:52:57+00:00",
@@ -19826,7 +19827,72 @@
   },
   "2026-12-15 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "===TITLE===",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2929,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936169103_1748954866623205_7736094414849281835_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CvzxbuH35TMQ7kNvwGPHQXJ&_nc_oc=AdrMdgGZJS53L_r9JWlOlD1hOvCPa9ByAMZg25MdrHs7AHDfzfzo030kHrhKkbWbHdE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Tv5k7YlA4ILIicbjVXenlQ&_nc_tpa=Q5bMBQJZ0FN_mI26jN21mcrnnqEVjiAz3E6lnGvoEasOhwQQJiVED7K9XvRbG75IvFg_I_UePGAPeqUH9g&oh=00_AQVcfTGuoSRe6Mh6fzaTDlLwH-dVQGYTPYHoRQoVgQUqyw&oe=6B26CDC2",
@@ -19838,7 +19904,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-1430-en2.jpg"
    },
    "source_key": "post:100045261260562_1748954973289861",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20635,7 +20701,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
