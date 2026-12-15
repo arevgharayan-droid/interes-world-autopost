@@ -2617,7 +2617,7 @@
   "1448441201677530_122128912077505599": "2026-12-15T10:41:51+00:00",
   "1448441201677530_122128989189505599": "2026-12-15T16:43:31+00:00",
   "1448441201677530_122129000943505599": "2026-12-15T18:39:15+00:00",
-  "1448441201677530_122129039151505599": "2026-12-15T19:59:16+00:00",
+  "1448441201677530_122129039151505599": "2026-12-15T20:54:45+00:00",
   "633031599904551_122225626922930012": "2026-12-02T09:09:49+00:00",
   "633031599904551_122225659490930012": "2026-12-02T13:20:32+00:00",
   "633031599904551_122225662292930012": "2026-12-02T16:07:21+00:00",
@@ -24895,13 +24895,15 @@
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129039151505599_2135738450390861",
        "error": null,
        "last_attempt": "2026-12-15T23:59:12+04:00",
        "mode": "schedule",
        "photo_id": "122129039109505599",
        "post_id": "1448441201677530_122129039151505599",
        "publish_ts": 1797367320,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Minha nora mandou eu deixar o presunto de Natal na porta e ir embora antes do jantar, então levei o presunto comigo, e a ligação da mãe dela mudou tudo",
@@ -24948,7 +24950,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-0015-nl.jpg"
    },
    "source_key": "post:100067526447776_1479573324303535",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
