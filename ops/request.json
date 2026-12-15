@@ -1,1 +1,1 @@
-{"id":"setup-1512-a10","cmd":"batch","args":{"steps":[{"cmd":"setup-facebook","args":{}},{"cmd":"tokens-status","args":{}}]}}
+{"id":"slots-1512-1430","cmd":"batch","args":{"steps":[{"cmd":"skip-slot","args":{"slot":"2026-12-15 15:00"}},{"cmd":"start-now","args":{"at":"2026-12-15 14:30"}}]}}
