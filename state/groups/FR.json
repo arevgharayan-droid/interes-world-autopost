@@ -47378,7 +47378,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1032441206625600": {
+       "attempts": 1,
+       "last_attempt": "2026-12-15T23:52:13+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797367260,
+       "status": "sending"
+      }
+     },
      "title": "Je suis allée apporter ses médicaments à mon mari au bureau, mais en le suivant le lendemain, j'ai découvert avec qui il se cachait",
      "warnings": [
       "часть 2: 545 слов"
