@@ -30846,13 +30846,15 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130448881307134_1894587555075090",
        "error": null,
        "last_attempt": "2026-12-15T19:42:11+04:00",
        "mode": "schedule",
        "photo_id": "122130448851307134",
        "post_id": "1164575726728296_122130448881307134",
        "publish_ts": 1797351180,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Kocamın cenazesinden üç gün sonra kayınvalidem beni ve kızımı evden kovdu, anahtarları sessizce uzattım ama iki saat sonra telefonda çığlık çığlığa \"Lütfen bir yanlışlık olduğunu söyle!\" dedi",
@@ -30879,7 +30881,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-2000-ru.jpg"
    },
    "source_key": "post:100045261260562_1749388609913164",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
