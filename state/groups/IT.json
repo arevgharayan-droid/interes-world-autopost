@@ -31425,7 +31425,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-15T19:30:35+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797350400,
+       "status": "sending"
+      }
+     },
      "title": "Mentre tagliavo il pollo a mia figlia, la direttrice del ristorante disse che quelli come noi non c'entravano nulla lì, ma con un solo messaggio la sua carriera finì in due minuti",
      "warnings": [],
      "wp_error": null,

@@ -30506,7 +30506,10 @@
      "generated": true,
      "pages": {},
      "title": "Через три дня после похорон мужа свекровь выставила меня с дочкой за дверь, сказав, что всегда меня терпела, но спустя два часа она позвонила в панике и закричала в трубку",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1993,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -30514,13 +30517,17 @@
      "generated": true,
      "pages": {},
      "title": "Kocamın cenazesinden üç gün sonra kayınvalidem beni ve kızımı evden kovdu, anahtarları sessizce uzattım ama iki saat sonra telefonda çığlık çığlığa \"Lütfen bir yanlışlık olduğunu söyle!\" dedi",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1994,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T20:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/934107356_1749388549913170_4010623243860497151_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=iKxDFXv87PYQ7kNvwEDxJ2P&_nc_oc=AdoDRUMug4rtgdjZ0veZgp7z0HCT3NvT1cXMyL1MRNd2LiF04RtBRnpv3hFdmCCBbVM&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=rSGa7mJB02fSGUg4jCPy6Q&_nc_tpa=Q5bMBQK_4ZtZhJznWzQ02JPNZ-e60LoL3XSCDBZdgK3uQzV76jXZG_7MN62wI0PMHaCneztB5MEoEX_Kxg&oh=00_AQXaABKdFacFY0JLTvAUxBIzoEr4L8I2d88W3OGmb_nBOg&oe=6B273093",
@@ -30532,7 +30539,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-2000-ru.jpg"
    },
    "source_key": "post:100045261260562_1749388609913164",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31488,7 +31495,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 20:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
