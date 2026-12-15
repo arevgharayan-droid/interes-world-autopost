@@ -6,6 +6,7 @@
   "0703af57c5595b449fc3": "2026-12-08T23:09:43+00:00",
   "0b3c30794eed0951f4da": "2026-12-06T22:57:51+00:00",
   "0bec25acc10d13089bde": "2026-12-01T17:38:54+00:00",
+  "0e9431f149bfbc2d5888": "2026-12-15T16:36:09+00:00",
   "0f3a09ca779140b11fab": "2026-12-15T01:07:45+00:00",
   "1104851a039af3d5bb9b": "2026-12-07T15:39:09+00:00",
   "12b20461be4223ee70b2": "2026-12-14T09:59:49+00:00",
@@ -19853,7 +19854,74 @@
   },
   "2026-12-15 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "At our Christmas party my husband announced he'd sold his business and was divorcing me, but the next morning the buyer's lawyer called and asked for me",
+     "warnings": [
+      "часть 1: 706 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2976,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937289774_122159867559170576_6360164902057813823_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XD5qfqaH_5AQ7kNvwHu2aCL&_nc_oc=Ado4d42hUnMCFB8hAJBMDuFK-f40sMgN947xfSVwv-8SA60AukMQyoy6sVQSoscfTOk&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Q4XaQi6aAJI1O3xZjHwGpg&_nc_tpa=Q5bMBQI2G6z4-Z1J3uutwa88QdLAUl18nKF_i35vTamY30a3HdoSyUFPwjMv31lBtH8OcYZSnwq-1U0Fmw&oh=00_AQVc0W8m1oWk03TntjfnveHca22BVS1CVakMH_sWWtIGdA&oe=6B274B14",
@@ -19865,7 +19933,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-2230-en2.jpg"
    },
    "source_key": "post:61585117295331_122159867577170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21343,7 +21411,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-15 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143953849210709": {
    "fingerprint": "9c3d29c96b1e678cb01b",
