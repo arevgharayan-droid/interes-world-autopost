@@ -2199,7 +2199,7 @@
   "1247269808471997_122134994877430469": "2026-12-15T08:39:17+00:00",
   "1247269808471997_122135034207430469": "2026-12-15T10:43:35+00:00",
   "1247269808471997_122135071503430469": "2026-12-15T16:39:46+00:00",
-  "1247269808471997_122135078697430469": "2026-12-15T16:46:28+00:00",
+  "1247269808471997_122135078697430469": "2026-12-15T19:10:08+00:00",
   "1268633826332790_122136705411436382": "2026-12-02T09:13:17+00:00",
   "1268633826332790_122136732759436382": "2026-12-02T13:23:56+00:00",
   "1268633826332790_122136735405436382": "2026-12-02T16:11:16+00:00",
@@ -24527,13 +24527,15 @@
       },
       "1247269808471997": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135078697430469_1150972487929767",
        "error": null,
        "last_attempt": "2026-12-15T20:46:25+04:00",
        "mode": "schedule",
        "photo_id": "122135078643430469",
        "post_id": "1247269808471997_122135078697430469",
        "publish_ts": 1797361140,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mijn man dwong me de scheidingspapieren te tekenen omdat zijn minnares beneden wachtte, maar uren later kreeg ik in een bus weeën en sprak een vreemdeling me bij mijn naam aan",
@@ -24633,7 +24635,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-2230-nl.jpg"
    },
    "source_key": "post:61585117295331_122160103353170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
