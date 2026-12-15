@@ -24669,7 +24669,10 @@
      "generated": true,
      "pages": {},
      "title": "Meine Schwiegertochter schickte mich an Weihnachten samt meinem Schinken von der Tür weg, doch dann rief mich ihre Mutter aus dem Badezimmer an und erzählte, was ein siebenjähriges Mädchen vor allen gesagt hatte",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2997,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24708,7 +24711,13 @@
      "generated": true,
      "pages": {},
      "title": "Minha nora mandou eu deixar o presunto de Natal na porta e ir embora antes do jantar, então levei o presunto comigo, e a ligação da mãe dela mudou tudo",
-     "warnings": []
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "RO": {
      "pages": {},
