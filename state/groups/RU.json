@@ -30993,7 +30993,10 @@
      "generated": true,
      "pages": {},
      "title": "Я рожала одна, потому что бывший муж заявил, что это больше не его проблема, но врач взглянул на моего новорождённого сына и побледнел",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1983,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -31001,13 +31004,17 @@
      "generated": true,
      "pages": {},
      "title": "Kocam hamileliğimin artık sorunu olmadığını söyleyip beni yalnız bıraktı, ama doğumdan on dakika sonra doktor bebeğime bakıp gözleri dolarak \"Bu imkânsız\" dedi",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1984,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932700737_1748497353335623_4976514422616455221_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Xh1VT0yBwlEQ7kNvwHno8-3&_nc_oc=Adp8wDz2iQoD1LJNtctjcS4axHWXKPm-d2pHcGfFZqLEUnTELBNf-xAIMqjzXvDJqR4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=27GIxotuzDrhD_0klBcrVw&_nc_tpa=Q5bMBQLo79R39IupAVZ0wFNXwE2V4Jf766O0K8F5-dqcLr1_0BIqaaiAtEuUeOTfD23nJRaZfuNorEw1yA&oh=00_AQXLEDA-y95ZTKpDYUG1pd8FHuEI6QwY-Qk3Q6Heu3XfzA&oe=6B26CD12",
@@ -31019,7 +31026,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-1430-ru.jpg"
    },
    "source_key": "post:100045261260562_1748497660002259",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31967,7 +31974,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
