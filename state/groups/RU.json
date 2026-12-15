@@ -11,6 +11,7 @@
   "0b7589e98cacaeea26ea": "2026-12-15T15:30:33+00:00",
   "0d0cd9bb54eea1f0f80c": "2026-12-03T19:25:20+00:00",
   "0dc0a7edeff0eecbbe33": "2026-12-05T13:24:01+00:00",
+  "1299c665c41106a3169c": "2026-12-15T16:35:21+00:00",
   "1425c320d5ebe6b00616": "2026-12-03T21:25:11+00:00",
   "1550b9499f7f1d50140b": "2026-12-02T23:36:51+00:00",
   "17c026b98b0a7bd86470": "2026-12-15T15:30:33+00:00",
@@ -50,6 +51,7 @@
   "4e537f2617bb612924e8": "2026-12-06T22:59:18+00:00",
   "4e9601af837f58910b9e": "2026-12-03T00:16:04+00:00",
   "4fd4b82e6f9863c0c1db": "2026-12-05T13:24:01+00:00",
+  "5175b12e4ead2bb9e86b": "2026-12-15T16:35:21+00:00",
   "546051d2e91d45d3e52b": "2026-12-14T09:53:25+00:00",
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
@@ -30845,7 +30847,79 @@
   },
   "2026-12-15 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Дочь сказала, что я «убиваю атмосферу» на Рождество в моей же квартире у моря, и я приехала туда раньше с тремя подругами и увидела то, что меняет всё",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2004,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kızım yılbaşında kendi plajdaki dairemde \"havayı bozacağımı\" söyleyince üç arkadaşımla önceden gidip orada şok edici bir sır buldum",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2005,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935420192_1482896773971190_1449830960088840354_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bI8JgsCyYpcQ7kNvwEMNAmQ&_nc_oc=Adr00OXXtdM3Mh1KbaAr3q4bS2vysuoAce8mRHC3VFHzNnRD070C0elLN7W87YmnCDw&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qOD-nTBmQk3g7z0evClFFw&_nc_tpa=Q5bMBQKjTrP3M-T62DQlXA3bDWdiEErUq1XVAf2AYWfvFzJOUWNLKmMB511XBIQfnva0Z6aXAw1YT8pgbw&oh=00_AQWJ5hTYZHyfriPu44qx6kl0fYuAK-wp9GiB3Tg5n8XEFw&oe=6B272DF1",
@@ -30857,7 +30931,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-2230-ru.jpg"
    },
    "source_key": "post:100067526447776_1482896963971171",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32225,7 +32299,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-15 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
