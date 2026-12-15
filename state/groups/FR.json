@@ -10,6 +10,7 @@
   "02060db47f560ff18308": "2026-12-13T10:11:59+00:00",
   "029790a26ae4f740d430": "2026-12-07T12:46:56+00:00",
   "05a93d756771579fdcba": "2026-12-06T23:14:42+00:00",
+  "07418ecddcd50d34b043": "2026-12-15T19:51:42+00:00",
   "0882b06b8d18ce1c8f2a": "2026-12-06T22:54:06+00:00",
   "0a011d332f516dcd7fe5": "2026-12-13T20:36:57+00:00",
   "0a31e0623f7cccb8f35b": "2026-12-03T20:30:10+00:00",
@@ -46,6 +47,7 @@
   "25840a4c88c42a9f0377": "2026-12-08T23:30:15+00:00",
   "2593f0f50e8374e77932": "2026-12-07T13:47:10+00:00",
   "25c6f2be200627c84a0f": "2026-12-07T12:57:06+00:00",
+  "27361b664fbca5200198": "2026-12-15T19:51:42+00:00",
   "27c24fb9309a5ea2783a": "2026-12-07T12:46:56+00:00",
   "298236ba0e21eee61e37": "2026-12-08T22:59:24+00:00",
   "2e235bea0779f8af2966": "2026-12-13T23:21:29+00:00",
@@ -217,6 +219,7 @@
   "d64d1882afc191cbed00": "2026-12-06T23:03:55+00:00",
   "d8b62a2c6e42985d7dcb": "2026-12-14T10:05:45+00:00",
   "da03d336c5cf8f72746d": "2026-12-13T23:14:16+00:00",
+  "da2a42fc7b9062e079fe": "2026-12-15T19:51:42+00:00",
   "daaa9d75baa262f98fd3": "2026-12-15T15:30:51+00:00",
   "dbbf8d434817d684cdb4": "2026-12-13T18:33:22+00:00",
   "dbc66c5f974127754dcd": "2026-12-05T16:13:27+00:00",
@@ -47320,7 +47323,104 @@
   },
   "2026-12-16 00:15": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "ذهبتُ لأوصل دواء زوجي إلى مكتبه، فقالت الموظفة إنه في إجازة منذ أسبوع، وحين تبعته في الصباح التالي خرج معه من مبنى غريب شخصٌ لم أعانقه منذ عامين",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2023,
+     "wp_media_id": 2021,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-0015-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Seguí a mi marido hasta un edificio desconocido y la persona que salió con él era alguien a quien llevaba dos años sin abrazar, y su pregunta sobre 84.000 dólares lo cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2022,
+     "wp_media_id": 2021,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-0015-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis allée apporter ses médicaments à mon mari au bureau, mais en le suivant le lendemain, j'ai découvert avec qui il se cachait",
+     "warnings": [
+      "часть 2: 545 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2998,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T00:15:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/935832129_1479538757640325_3043794864156240031_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ssmJyUFpNd0Q7kNvwGB45AU&_nc_oc=AdpDXjHhwfLKY0dyfqA9oKXoYdjM1MtWpn_ZhoQSuUKytJZcUX4idAqWFs1WLx4aKTo&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=6rRNnuPzIpTpNUsupz4jjA&_nc_tpa=Q5bMBQId1SgYGDs2_ZPbAoDhJawNam11AGx3_uoXKqn0p5Q0sGd_0eqCafonBcxZUUbh-mxe4yC_VBfzWg&oh=00_AQXTI844TI_v3kspFO7y9i7s6XUpPM8NQrGq4Kc4DNjrCA&oe=6B27698F",
@@ -47332,7 +47432,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-0015-fr.jpg"
    },
    "source_key": "post:100067526447776_1481111727483028",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48712,7 +48812,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-16 00:15",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1483524947241706": {
    "fingerprint": "38153e624fdc005d9c94",
