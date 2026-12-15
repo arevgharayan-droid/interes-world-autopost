@@ -58,6 +58,7 @@
   "317e37b3637d18a70e2b": "2026-12-13T23:21:29+00:00",
   "320df6f522c532ac0177": "2026-12-13T23:30:49+00:00",
   "32a7e7e0bb3941b068bf": "2026-12-08T23:08:43+00:00",
+  "32effb9c2e3b37da73db": "2026-12-15T09:51:45+00:00",
   "35bee31e9892adc1e0f8": "2026-12-07T15:39:49+00:00",
   "38d3c447b50e4fae8ac0": "2026-12-10T19:30:37+00:00",
   "394cca8df8e6aa31c387": "2026-12-08T23:30:15+00:00",
@@ -91,6 +92,7 @@
   "5740380fa27f0d6e50e5": "2026-12-03T20:01:41+00:00",
   "580f877154497d8aa368": "2026-12-05T13:19:42+00:00",
   "5a1441423cbd8ba426ef": "2026-12-10T10:56:32+00:00",
+  "5a418c26c8cd60225365": "2026-12-15T09:51:45+00:00",
   "5a5aba6eeb2ae9b04442": "2026-12-01T17:39:07+00:00",
   "5b7880815d48e8dd1d46": "2026-12-08T22:50:09+00:00",
   "5ec67165b09b8d638953": "2026-12-05T13:19:42+00:00",
@@ -208,6 +210,7 @@
   "ce0695a9360af29e4512": "2026-12-05T13:48:12+00:00",
   "ce12fbbaf04fb7f75391": "2026-12-03T19:25:10+00:00",
   "ce556111fcaad19683f7": "2026-12-06T23:15:24+00:00",
+  "cfe341246b6821271063": "2026-12-15T09:51:45+00:00",
   "d023ed3d06364fa15ec2": "2026-12-08T22:50:09+00:00",
   "d1930cb0e19c105fcfd1": "2026-12-07T17:37:43+00:00",
   "d29098e89f4fac848002": "2026-12-03T00:56:16+00:00",
@@ -47288,7 +47291,104 @@
   },
   "2026-12-15 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "ولدتُ ابني وحدي بعد أن تخلّى عني زوجي، لكن الطبيب حدّق في وجه طفلي وبكى وقال إن هذا مستحيل، وحين دخل زوجي شحب وجهه",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1982,
+     "wp_media_id": 1980,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Di a luz sola después de que mi exmarido me abandonara, pero cuando el médico vio a mi bebé se echó a llorar y mi ex palideció al entrar en la sala",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 1981,
+     "wp_media_id": 1980,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Seule à l'accouchement après que mon mari m'a abandonnée, le médecin a pâli en voyant mon bébé, et quand Julian est entré, la peur a envahi son visage",
+     "warnings": [
+      "часть 1: 719 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2935,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932700737_1748497353335623_4976514422616455221_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Xh1VT0yBwlEQ7kNvwHno8-3&_nc_oc=Adp8wDz2iQoD1LJNtctjcS4axHWXKPm-d2pHcGfFZqLEUnTELBNf-xAIMqjzXvDJqR4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vTcZL718wBNDa9WG7c6hVg&_nc_tpa=Q5bMBQK9ZRMZGoaWn1v9fW8dEb6NSgTe9XP-80L_Y_7JFt8KOq4ov4DgA1rl3qPRfhLifmgKHNlDK3EE0A&oh=00_AQV6AHxlNQY9Jhc2MK0VDPxA00yP9bvCzQGrjfy0z30YSQ&oe=6B26CD12",
@@ -47300,7 +47400,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-1430-fr.jpg"
    },
    "source_key": "post:100045261260562_1748497660002259",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48139,7 +48239,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
