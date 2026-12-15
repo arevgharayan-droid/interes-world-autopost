@@ -61,6 +61,7 @@
   "35bee31e9892adc1e0f8": "2026-12-07T15:39:49+00:00",
   "38d3c447b50e4fae8ac0": "2026-12-10T19:30:37+00:00",
   "394cca8df8e6aa31c387": "2026-12-08T23:30:15+00:00",
+  "3a7e3c88dde5bc68adbc": "2026-12-15T16:37:26+00:00",
   "3ce74e4487060a446b15": "2026-12-13T23:17:48+00:00",
   "3dc54c19fe6647d4138f": "2026-12-06T16:38:52+00:00",
   "3e7996204fff567bfad5": "2026-12-03T00:30:23+00:00",
@@ -238,6 +239,7 @@
   "e394c654024deac35986": "2026-12-13T10:11:59+00:00",
   "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
   "e567cd66f61757d19ef9": "2026-12-03T20:30:10+00:00",
+  "e678f1e332c8bb81b8f1": "2026-12-15T16:37:26+00:00",
   "e775ac694139793d7552": "2026-12-02T13:19:43+00:00",
   "e7e09b2774573e32ecef": "2026-12-14T10:01:32+00:00",
   "e969a35ff432517c89e7": "2026-12-05T11:39:04+00:00",
@@ -258,6 +260,7 @@
   "f6613f8e3803ad2a9c50": "2026-12-06T23:31:29+00:00",
   "f6c7a5113b435cedfbf7": "2026-12-05T11:39:04+00:00",
   "f6fa46e1da76fa7443ab": "2026-12-06T23:15:24+00:00",
+  "f7f7d8f87d7b23951ae5": "2026-12-15T16:37:26+00:00",
   "fdad90d0efead89c8f98": "2026-12-10T18:52:32+00:00"
  },
  "outputs": {
@@ -47179,7 +47182,108 @@
   },
   "2026-12-15 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أفسدت أختي أربعة من أعياد ميلادي بحجة حاجتها للمساعدة، وفي الخامس ادّعت أن زوجها يحتاج جراحة طارئة، وحين مدّت أمي يدها إلى حقيبتها غيّرت ثلاثة أسئلة كل شيء",
+     "warnings": [
+      "часть 3: 390 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2010,
+     "wp_media_id": 2008,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-2230-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hermana arruinó cuatro de mis cumpleaños fingiendo emergencias, y en el quinto, con tres preguntas de mi padre, mi madre se quedó sin palabras",
+     "warnings": [
+      "часть 1: 711 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2009,
+     "wp_media_id": 2008,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-2230-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma sœur a gâché quatre de mes anniversaires avec de fausses urgences, mais à la cinquième, trois questions ont tout fait basculer",
+     "warnings": [
+      "часть 1: 773 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2977,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936173077_1749347959917229_5534517512881624063_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=B6N97_F6BOkQ7kNvwGWgCn3&_nc_oc=Adp9j_jGbAxgstUTSQ5kzUbX1cxSlQhBYx5VhRl7ghwpe5b2xa96WDCGVAmVSwZX9pU&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6KmBoHywMLOtDQs3Z5Qttg&_nc_tpa=Q5bMBQIogpdQx2RvMI-B_K3iSZFRjebbo7ahlB1jhW4qULxQMwFRWWOclgCWS9Kq2rD0TNF65w-mChtX1w&oh=00_AQUlhUj-Rn0jJctwSZ4vDJ87CCVmRafSC4Mk9x3zqgwtbg&oe=6B2751BF",
@@ -47191,7 +47295,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-2230-fr.jpg"
    },
    "source_key": "post:100045261260562_1749348013250557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48034,7 +48138,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-15 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
