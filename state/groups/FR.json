@@ -46548,7 +46548,13 @@
      "title": "Embarazada de seis meses, devolví el anillo ante trescientos invitados cuando mi prometido eligió a su ex, pero en el vestíbulo alguien me sostuvo y descubrí una traición mucho peor",
      "warnings": [
       "часть 1: 716 слов"
-     ]
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "FR": {
      "backend": "subscription",
@@ -46558,7 +46564,10 @@
      "title": "Enceinte de six mois, j'ai rendu ma bague à mon fiancé devant 300 invités, sans savoir qu'un homme du passé m'observait et détenait le secret de leur piège",
      "warnings": [
       "часть 1: 723 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2956,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
