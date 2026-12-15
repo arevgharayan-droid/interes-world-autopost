@@ -55,6 +55,7 @@
   "9f4b74ec69d241f71531": "2026-12-08T23:04:11+00:00",
   "a1912d14f689955f10a2": "2026-12-08T23:14:39+00:00",
   "a3b4715d1ffd8fa934c3": "2026-12-03T20:20:27+00:00",
+  "a90f861d830e9726c6bf": "2026-12-15T16:35:45+00:00",
   "b40bc288087c53e0b5bd": "2026-12-02T23:53:59+00:00",
   "c188e16fcdb0e3ce3111": "2026-12-07T17:37:18+00:00",
   "c2787cf4c2316afdae3d": "2026-12-10T10:56:08+00:00",
@@ -18463,7 +18464,72 @@
   },
   "2026-12-15 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I told my husband to go spend Christmas with his ex, then packed our bags, and by morning a $38,000 transfer exposed a lie far bigger than I imagined",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2969,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936037803_1482864697307731_8825088523234162643_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=L9D2tCWNwLwQ7kNvwHzeEt6&_nc_oc=AdrYmR9iXsBJZYu67rRlPY6SxUCv43Njjw_EZA2WWDcaT011kk6ApGBN7QQj1yfE2qk&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7j3JNVpc_-5LwFSeZ84u1A&_nc_tpa=Q5bMBQJdQSAUrMxSPadNVyW7atCE1W4YucHhu226TKDIdqmIk4fUO8PMVuyV8kHqrFiQhbuHgdTMwVSaDg&oh=00_AQVE0tZSvUjG0BHHZ56uneVwIEgxluTzNRwf7NlaDnDY_A&oe=6B2730E8",
@@ -18475,7 +18541,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-2230-en.jpg"
    },
    "source_key": "post:100067526447776_1483599117234289",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19635,7 +19701,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-15 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100081660603136_1088006870597990": {
    "fingerprint": "2c6c535d56910cdd0475",
