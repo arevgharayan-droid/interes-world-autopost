@@ -46526,7 +46526,13 @@
      "title": "أمام ثلاثمئة ضيف أعلن خطيبي أنه اختار حبيبته السابقة وأنا حامل في شهري السادس، فأعدت إليه الخاتم بهدوء، لكن رجلاً من ماضيَّ كان يراقب كل شيء",
      "warnings": [
       "часть 3: 381 слов"
-     ]
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "CS": {
      "pages": {},
@@ -46549,12 +46555,17 @@
      "warnings": [
       "часть 1: 716 слов"
      ],
+     "wp_error": null,
+     "wp_id": 1996,
+     "wp_media_id": 1995,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-2000-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
