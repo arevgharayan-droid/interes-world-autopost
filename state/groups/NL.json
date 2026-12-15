@@ -24694,7 +24694,10 @@
      "title": "Mein Mann ließ mich mit Drillingen im Bauch die Scheidung unterschreiben, doch im Bus nannte mich ein Fremder plötzlich beim Namen",
      "warnings": [
       "часть 1: 686 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2971,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24718,7 +24721,10 @@
      "generated": true,
      "pages": {},
      "title": "Mijn man dwong me de scheidingspapieren te tekenen omdat zijn minnares beneden wachtte, maar uren later kreeg ik in een bus weeën en sprak een vreemdeling me bij mijn naam aan",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2970,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -24730,7 +24736,18 @@
      "generated": true,
      "pages": {},
      "title": "Meu marido me obrigou a assinar o divórcio porque a amante o esperava lá embaixo, mas horas depois, em um ônibus, um desconhecido me chamou pelo nome",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2007,
+     "wp_media_id": 2006,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261215-2230-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -24749,6 +24766,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/963062145_122160103329170576_8410357968496228294_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=e58BBL-YzUAQ7kNvwHx5dmA&_nc_oc=Adobgys1y-JMHGwC35yk7B4QQw4pnz3KjooQESddPVtexYGJ4KNDJF8WaSmgNDH14o8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=v7CQ2cT8bq_EqKZ0NYpN9w&_nc_tpa=Q5bMBQKREvJKtYPgJ8hy5jIocJrrKuAQxvi9ayhmgSm0-9HOIuwNJW31gpJgA9FgYdCcbM0kmpbQqI2CrQ&oh=00_AQVboWANqXnkqwGWVxOyC7Khpxs9A9etwQ4RgJqeq4R63Q&oe=6B273862",
@@ -24760,7 +24778,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-2230-nl.jpg"
    },
    "source_key": "post:61585117295331_122160103353170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27200,7 +27218,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-15 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
