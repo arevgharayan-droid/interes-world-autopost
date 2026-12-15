@@ -2275,7 +2275,7 @@
   "994273113779575_122143373318776189": "2026-12-15T10:38:12+00:00",
   "994273113779575_122143408658776189": "2026-12-15T16:52:25+00:00",
   "994273113779575_122143415210776189": "2026-12-15T18:43:39+00:00",
-  "994273113779575_122143435226776189": "2026-12-15T19:50:47+00:00"
+  "994273113779575_122143435226776189": "2026-12-15T20:36:53+00:00"
  },
  "slots": {
   "2026-12-02 00:00": {
@@ -20092,13 +20092,15 @@
       },
       "648976361631351": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198533430829482_1155550553896525",
        "error": null,
        "last_attempt": "2026-12-15T23:51:01+04:00",
        "mode": "schedule",
        "photo_id": "122198533400829482",
        "post_id": "648976361631351_122198533430829482",
        "publish_ts": 1797366540,
-       "status": "published"
+       "status": "done"
       },
       "673710079162922": {
        "attempts": 1,
@@ -20132,13 +20134,15 @@
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122143435226776189_1977018520347313",
        "error": null,
        "last_attempt": "2026-12-15T23:50:44+04:00",
        "mode": "schedule",
        "photo_id": "122143435190776189",
        "post_id": "994273113779575_122143435226776189",
        "publish_ts": 1797366120,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I mowed my 82-year-old widowed neighbor's lawn while 34 weeks pregnant and drowning in debt, and the next morning a sheriff pounded on my door and made me open my mailbox",
