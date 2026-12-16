@@ -47691,13 +47691,15 @@
       },
       "1189173560952218": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122124442299411249_2619644991888909",
        "error": null,
        "last_attempt": "2026-12-16T18:40:49+04:00",
        "mode": "immediate",
        "photo_id": "122124442275411249",
        "post_id": "1189173560952218_122124442299411249",
        "publish_ts": 1797432049,
-       "status": "published"
+       "status": "done"
       },
       "1212899855244235": {
        "attempts": 1,
@@ -47785,6 +47787,7 @@
       },
       "1263459716855777": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-16T18:41:20+04:00",
        "mode": "immediate",
