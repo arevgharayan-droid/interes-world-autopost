@@ -47604,13 +47604,15 @@
       },
       "1145996375255489": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136404151310364_5044301725796856",
        "error": null,
        "last_attempt": "2026-12-16T23:47:39+04:00",
        "mode": "immediate",
        "photo_id": "122136404127310364",
        "post_id": "1145996375255489_122136404151310364",
        "publish_ts": 1797450459,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "أوقفت الشرطة زوجتي بسبب السرعة، وبعد أن فحص الشرطي رخصتها طلب مني النزول وحدي، وما همس به غيّر حياتي إلى الأبد",
@@ -47719,13 +47721,15 @@
       },
       "1164564340084301": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136546891419127_1668644657729596",
        "error": null,
        "last_attempt": "2026-12-16T23:44:12+04:00",
        "mode": "immediate",
        "photo_id": "122136546867419127",
        "post_id": "1164564340084301_122136546891419127",
        "publish_ts": 1797450252,
-       "status": "published"
+       "status": "done"
       },
       "1167098496495843": {
        "attempts": 1,
@@ -48209,7 +48213,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-2327-fr.jpg"
    },
    "source_key": "post:61585117295331_122160285357170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
