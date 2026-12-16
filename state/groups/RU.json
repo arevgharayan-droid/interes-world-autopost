@@ -76,6 +76,7 @@
   "81f19c6505524ed6174e": "2026-12-15T01:08:05+00:00",
   "8378adb1145c6ce30b6a": "2026-12-03T21:25:11+00:00",
   "887ec0ecb0c97fd3c978": "2026-12-10T18:50:55+00:00",
+  "8ed7593bf5a4d4428456": "2026-12-16T14:01:31+00:00",
   "9012499680709a6c9f99": "2026-12-06T16:38:54+00:00",
   "904177d5b1b5486c5322": "2026-12-05T11:37:04+00:00",
   "90b6ad5eb7d74478e322": "2026-12-08T23:00:16+00:00",
@@ -91,6 +92,7 @@
   "a10a163b5d2102889326": "2026-12-06T23:14:27+00:00",
   "a6e53c6271a061083b2f": "2026-12-08T23:02:45+00:00",
   "a8f11d9bd55f0deaf710": "2026-12-07T19:39:53+00:00",
+  "a9723d8385372a5d8874": "2026-12-16T14:01:31+00:00",
   "ab905ddf2d3ff2f41179": "2026-12-08T22:53:58+00:00",
   "b1de2d84ec0783da83d3": "2026-12-06T23:14:27+00:00",
   "b1f5409ea12f9f7638f8": "2026-12-03T00:31:42+00:00",
@@ -30982,7 +30984,81 @@
   },
   "2026-12-16 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Сыновья отказались прийти на похороны отца, умершего с долгом в 6,2 миллиона, но в багажнике старого синего «Форда» я нашла то, что заставило их умолять о прощении",
+     "warnings": [
+      "часть 3: 410 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2038,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam 6,2 milyon dolar borçla öldü, oğullarım cenazesine bile gelmedi; ama gizli mektuptaki eski mavi Ford'un bagajını açtığımda her şey değişti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2039,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938308133_122160272001170576_7793782121622772467_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7fraGOLJ48AQ7kNvwGK11tt&_nc_oc=AdrcwrRg4_2egLH4O7XhKPrdcTleiA5uNEATIRCQk0ysH4-erXwpkRk47o7rFzVtlpg&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VoOZJHT8H6gvtBTgXVZrsQ&_nc_tpa=Q5bMBQJUCS_cHpmN-1dGOTn06qh0W7Rb7rl-cS4Yqz_zgaapmu-6vR_b_0jAZp9V6VTm6pDFQQcwDsn8fg&oh=00_AQW6zq_ODAO--7elbrMenCPpBV_OC1gJs18PgBD4S0zFAA&oe=6B28750C",
@@ -30994,7 +31070,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-1830-ru.jpg"
    },
    "source_key": "post:61585117295331_122160272019170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32880,7 +32956,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-16 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
