@@ -31705,13 +31705,15 @@
       },
       "1107966229066828": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144459505313481_1536274925014204",
        "error": null,
        "last_attempt": "2026-12-16T23:38:23+04:00",
        "mode": "immediate",
        "photo_id": "122144459481313481",
        "post_id": "1107966229066828_122144459505313481",
        "publish_ts": 1797449903,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Wróciłam z delegacji i zastałam w swoim wymarzonym domu obcych teściów siostry, a mama kazała mi się wynieść, więc wystawiłam ich rzeczy na trawnik i zadzwoniłam na policję",
@@ -31754,7 +31756,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-2327-it.jpg"
    },
    "source_key": "post:100045261260562_1749629796555712",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
