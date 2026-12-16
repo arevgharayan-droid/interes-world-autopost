@@ -180,6 +180,9 @@ def assemble_parts(lang: str, title: str, p1: str, p2: str, p3: str) -> tuple:
 
 
 PARTS_WORD_FACTOR = {"TR": 0.75}
+# во французском и итальянском элизии (l'homme, qu'il, dell'amore) words() считает за два слова —
+# верхние границы частей для них шире (16.12.2026: FR часть 1 = 868 «слов» при исходнике 823 слова)
+PARTS_WORD_HI_FACTOR = {"FR": 1.15, "IT": 1.1}
 
 
 def validate_parts(lang: str, source_text: str, title: str, p1: str, p2: str, p3: str) -> tuple:
@@ -191,7 +194,8 @@ def validate_parts(lang: str, source_text: str, title: str, p1: str, p2: str, p3
     k = PARTS_WORD_FACTOR.get(lang, 1.0)
     for name, w, lo, hi, soft in (("часть 1", w1, 250, 800, (330, 680)), ("часть 2", w2, 180, 700, (280, 530)),
                                   ("часть 3", w3, 300, 1000, (420, 750))):
-        lo, soft = int(lo * k), (int(soft[0] * k), soft[1])
+        kh = PARTS_WORD_HI_FACTOR.get(lang, 1.0)
+        lo, hi, soft = int(lo * k), int(hi * kh), (int(soft[0] * k), int(soft[1] * kh))
         if not (lo <= w <= hi):
             errors.append(f"{name}: {w} слов")
         elif not (soft[0] <= w <= soft[1]):
