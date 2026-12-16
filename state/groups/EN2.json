@@ -59,6 +59,7 @@
   "c5c53aaaffdee026faa7": "2026-12-13T23:16:00+00:00",
   "c81c5a96c0ddf1efe79c": "2026-12-10T18:50:31+00:00",
   "ce4c0e088ebdca26611f": "2026-12-13T23:26:58+00:00",
+  "d0d59df39d9c2aab4d10": "2026-12-16T12:00:01+00:00",
   "d27356159471b23f3e19": "2026-12-15T15:30:29+00:00",
   "d793a9e0efb1563a339b": "2026-12-13T10:11:42+00:00",
   "e22d0f98eeee91f2d49c": "2026-12-07T12:46:30+00:00",
@@ -19939,7 +19940,74 @@
   },
   "2026-12-16 15:59": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "On Christmas Eve my 88-year-old mother quietly told me she never got a single dollar I'd sent for 18 months, and then my husband's car pulled into the driveway",
+     "warnings": [
+      "часть 1: 693 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3013,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T15:59:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932503240_1482895603971307_6907626709097565846_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tkFX9waWJXwQ7kNvwEaUyGA&_nc_oc=AdoJKhNatPUNONevqrAwb4rSfR8bY6-4ARKLs5Cj1hGY2Q9FXuzEbHvQYfkMn43Bq5A&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sW5i0lz973XB7pm4k64lwg&_nc_tpa=Q5bMBQJVWwlh3QUT2UuDaSkr4pyZJ3Q5y2dALf0QlfCVogcUi-F8J1rmZKlNqx-koh_fM79fSz0gIB07Yw&oh=00_AQUEUblLuxlzzlG6ieWlLRxUbPtlAflYor17rUKCoSUvEw&oe=6B284603",
@@ -19951,7 +20019,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-1559-en2.jpg"
    },
    "source_key": "post:100067526447776_1482895790637955",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21111,7 +21179,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-16 15:59",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1484014987192702": {
    "fingerprint": "7b0da8ec704792e999bf",
