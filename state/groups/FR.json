@@ -47460,7 +47460,10 @@
      "title": "Mes parents ont volé mon passeport et m'ont fait arrêter à l'aéroport devant tout le monde, mais un douanier a reconnu la fille qu'ils avaient voulu détruire",
      "warnings": [
       "часть 1: 914 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 3032,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -47495,6 +47498,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939604812_1749637413221617_61877696405568002_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JR_FoSpGhOEQ7kNvwGik_-Q&_nc_oc=Adpw69FZTVKo6_MwxUvsvrE80C_FtlIabz4n4uRVN7TfLv3EeGOTcBK9FOv2W8aHwQw&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=reCgI7VgwkBHkxoka-vTog&_nc_tpa=Q5bMBQJogA-iCU4AX2O36lOUYdLFu6WS08_XsquupOmS849VWSdPLAi45ZWj17K79g0DtJAcpw9mMJ-HnA&oh=00_AQUv3ioa4ChEgOzBfWIcc7mkZEWEzSiLqUyfLVClb34HAA&oe=6B286F18",
@@ -47506,7 +47510,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-1830-fr.jpg"
    },
    "source_key": "post:100045261260562_1749637669888258",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48366,7 +48370,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-16 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750108339841191": {
    "fingerprint": "90d562a835480a127fec",
