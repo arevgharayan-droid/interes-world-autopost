@@ -51,6 +51,7 @@
   "4e9601af837f58910b9e": "2026-12-03T00:16:04+00:00",
   "4fd4b82e6f9863c0c1db": "2026-12-05T13:24:01+00:00",
   "5175b12e4ead2bb9e86b": "2026-12-15T16:35:21+00:00",
+  "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
   "546051d2e91d45d3e52b": "2026-12-14T09:53:25+00:00",
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
@@ -84,6 +85,7 @@
   "9523321af3dc29439788": "2026-12-03T20:01:41+00:00",
   "978dfc8ab0f3b82fa2fd": "2026-12-05T23:13:01+00:00",
   "97a9126c6418b42a7b26": "2026-12-07T17:37:40+00:00",
+  "984ad9ac73ba863509b0": "2026-12-16T12:00:46+00:00",
   "99295752937b155f4c91": "2026-12-13T18:33:26+00:00",
   "9a154c1c2462fcce46b0": "2026-12-14T11:02:46+00:00",
   "9e2d4277ad14f2daba6f": "2026-12-10T10:03:58+00:00",
@@ -30950,7 +30952,79 @@
   },
   "2026-12-16 15:59": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж без объяснений собрал чемодан и уехал к двадцатилетней любовнице, решив, что я останусь его бесплатной женой, но я улыбнулась и пожелала ему насладиться ближайшими двумя неделями",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2035,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam boşanmayı reddedip yirmi yaşındaki sevgilisiyle evi terk etti, ama iki hafta sonra brunch masasında dünyası başına yıkıldı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2036,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T15:59:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740724_1749639946554697_5281653232136779789_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Y_Q9Bfp5KSgQ7kNvwGwC9CS&_nc_oc=AdojBXbfary02j8U5vltdX3iK6VZNMH6RM8IEnY-DMbP0x3UMgATLT8RtcVZ8owk9fo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=965fOW14wZ1bsXC029tLbg&_nc_tpa=Q5bMBQJBmzjLrZXDCkzZavK0mVh-Z8_K7F_y-9-zaO765zihpABY4YC-dm5zDZiKKjJLoyavVtX9BfjoxQ&oh=00_AQW40pvMrPShRUshpqNzhr7XjYRO6JzVuBylTs8f2M07HQ&oe=6B286422",
@@ -30962,7 +31036,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-1559-ru.jpg"
    },
    "source_key": "post:100045261260562_1749640376554654",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -31937,7 +32011,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-16 15:59",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
