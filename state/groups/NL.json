@@ -10,6 +10,7 @@
   "074470273d0cd4d46953": "2026-12-13T23:15:49+00:00",
   "07dc569bd62e8b544be2": "2026-12-06T22:59:47+00:00",
   "08f90ad9da881fa5cdbf": "2026-12-10T18:50:44+00:00",
+  "0ac5ad952785f433cf9d": "2026-12-16T12:00:12+00:00",
   "0c1f11fa1cc9321bcf4d": "2026-12-02T13:46:05+00:00",
   "0e261bc25d64c9c57ac0": "2026-12-03T20:56:45+00:00",
   "12029ed1f9a98f5f16b7": "2026-12-06T14:35:18+00:00",
@@ -94,6 +95,7 @@
   "6db09c87deebbc325a74": "2026-12-05T16:01:27+00:00",
   "6f185d9f9cddee68b59e": "2026-12-14T09:53:12+00:00",
   "6f3c9aebcb1c21d8aaa2": "2026-12-05T12:11:27+00:00",
+  "702fd0019281496d4958": "2026-12-16T12:00:12+00:00",
   "713bae66b0eea31431c3": "2026-12-05T11:38:06+00:00",
   "71a8ad1b42dbe426674a": "2026-12-03T00:17:05+00:00",
   "74a178da8fe10037838f": "2026-12-13T23:17:26+00:00",
@@ -177,6 +179,7 @@
   "e0470a1b5fe465332d57": "2026-12-06T23:05:20+00:00",
   "e04c55abdd3c0a8f0b6a": "2026-12-13T10:11:43+00:00",
   "e1d5d6ea22cb823b4768": "2026-12-13T20:36:48+00:00",
+  "e379718a66f783b67b64": "2026-12-16T12:00:12+00:00",
   "e52653a34b698457bedc": "2026-12-05T13:19:23+00:00",
   "eb1c6e3a859c1066c58c": "2026-12-02T23:37:11+00:00",
   "eb84a29744ee9be81e2b": "2026-12-08T23:01:16+00:00",
@@ -24592,7 +24595,94 @@
   },
   "2026-12-16 15:59": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Auf Papas Ruhestandsfeier schenkte ich ihm eine Rolex, er nannte mich vor allen seine Enttäuschung, also nahm ich sie zurück und er ahnte nicht, was ich noch mitnahm",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3015,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op het pensioenfeest van mijn vader gaf ik hem een Rolex van tienduizend dollar, maar hij noemde me nog steeds een teleurstelling, dus nam ik het horloge terug en de volgende ochtend ontdekten ze wat ik nog meer had ingetrokken",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3014,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na festa de aposentadoria do meu pai, ele disse que eu continuava sendo uma decepção e eu levei o Rolex de volta, mas na manhã seguinte eles descobriram o que mais eu tinha retirado",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2031,
+     "wp_media_id": 2030,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-1559-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T15:59:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939721623_1749634329888592_4067008196135375374_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SjgeziInqyYQ7kNvwEXXdp1&_nc_oc=AdpFkFhLg2u2Azw-kLj0wS31RCOAmajPTOfshy7-9DVU6SuN1B-gHt4YxVCxSnGLNEU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2YOdYZ2fEFPoOKJmYyq-9g&_nc_tpa=Q5bMBQLxL31UNvVfgdwtWlbtmuAOPOCMNlugT74BC8RreqeeMBbuX2QMDT5lPCvtoGCXGTBDg1PCnZ5x_A&oh=00_AQXBszI_Qs-bJOMAh6qliEA7_1XjVK0Ac0NRZJq_n2OP6Q&oe=6B286437",
@@ -24604,7 +24694,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-1559-nl.jpg"
    },
    "source_key": "post:100045261260562_1749634706555221",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25912,7 +26002,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-16 15:59",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",

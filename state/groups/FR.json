@@ -67,10 +67,12 @@
   "3e7ee6dd326a3cce9f21": "2026-12-09T23:42:10+00:00",
   "420710633a7640951945": "2026-12-12T14:37:13+00:00",
   "42ec3b7381eb3b4821a7": "2026-12-07T19:39:59+00:00",
+  "461a789ee1f67361218e": "2026-12-16T12:00:15+00:00",
   "46455b5aebf8fcd344d9": "2026-12-10T10:56:32+00:00",
   "481ce3a2c2b22830b83e": "2026-12-14T10:01:32+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
   "492a76ce7ab327ad41d4": "2026-12-08T22:59:24+00:00",
+  "496175f3ea0610fb9a6c": "2026-12-16T12:00:15+00:00",
   "498c91d04df318e271a0": "2026-12-02T13:19:43+00:00",
   "4a616d150326b553381f": "2026-12-07T12:57:06+00:00",
   "4ae38f037c4ceb91adbe": "2026-12-13T23:30:49+00:00",
@@ -155,6 +157,7 @@
   "9998febb250ba4cb3c61": "2026-12-06T22:54:06+00:00",
   "9a5adbb9b85b4baea1ca": "2026-12-05T14:01:21+00:00",
   "9aeb076f9df39bf96b86": "2026-12-03T00:46:02+00:00",
+  "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
   "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
   "9f2d19625a7c81418e84": "2026-12-03T21:16:15+00:00",
   "9f5593e3deb9d3a56900": "2026-12-05T16:13:27+00:00",
@@ -47375,7 +47378,102 @@
   },
   "2026-12-16 15:59": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "خطيبي لم يكن يعلم أنني اشتريت سماعات جديدة، وحين سمعته يتحدث عني على الهاتف قررت أن أغيّر ترتيبات يوم زفافنا",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2034,
+     "wp_media_id": 2032,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-1559-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Con mis audífonos nuevos escuché a mi prometido decir lo que realmente pensaba de mí y de mis hijos, así que cambié los planes de la boda",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2033,
+     "wp_media_id": 2032,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-1559-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deux semaines avant le mariage, mes nouvelles prothèses auditives m'ont fait entendre ce que mon fiancé pensait vraiment de moi, et j'ai changé le programme de la noce",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3016,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T15:59:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939673418_1750107919841233_7863474038289856019_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gfYkrB55lBMQ7kNvwHbLKHS&_nc_oc=AdrPPgdKCs1X0A0XxQkqvVZRfQjzFNUu74GZ7h4ktUHOlkEEQNJz9V3wfRPTJe6xqbM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ct0q5DXK7PMgOnS2nDmf8g&_nc_tpa=Q5bMBQL8ucbEbBmOS3uxYe6OpFXNYyJNMtd7eFDJqoqD8s6q22q2I-lLN8l_8LRRZCFwHjd78wqay7SWhA&oh=00_AQUSSIMxjyFpj7KKL-lJ0gL472dVeSoG_RLEmpPblAnfgQ&oe=6B286AA6",
@@ -47387,7 +47485,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-1559-fr.jpg"
    },
    "source_key": "post:100045261260562_1750108339841191",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -48245,7 +48343,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-16 15:59",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
