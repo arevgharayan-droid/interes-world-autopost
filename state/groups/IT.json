@@ -31667,6 +31667,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 3019,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "DE": {
@@ -31692,13 +31693,15 @@
      "pages": {
       "1012250151981057": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137197387302250_1698285555298513",
        "error": null,
        "last_attempt": "2026-12-16T16:03:52+04:00",
        "mode": "immediate",
        "photo_id": "122137197363302250",
        "post_id": "1012250151981057_122137197387302250",
        "publish_ts": 1797422632,
-       "status": "published"
+       "status": "done"
       },
       "1068567606345452": {
        "attempts": 1,
@@ -31732,13 +31735,15 @@
       },
       "1087342844462554": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125211247296683_1772322237616759",
        "error": null,
        "last_attempt": "2026-12-16T16:03:41+04:00",
        "mode": "immediate",
        "photo_id": "122125211223296683",
        "post_id": "1087342844462554_122125211247296683",
        "publish_ts": 1797422621,
-       "status": "published"
+       "status": "done"
       },
       "1093003583899107": {
        "attempts": 1,
@@ -31792,13 +31797,15 @@
       },
       "1160240797163045": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132513919300955_1005967552196906",
        "error": null,
        "last_attempt": "2026-12-16T16:02:49+04:00",
        "mode": "immediate",
        "photo_id": "122132513895300955",
        "post_id": "1160240797163045_122132513919300955",
        "publish_ts": 1797422569,
-       "status": "published"
+       "status": "done"
       },
       "1174674892385169": {
        "attempts": 1,
@@ -31813,13 +31820,14 @@
       "1191480207389219": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122129852355405175_1971589057167596",
        "error": null,
        "last_attempt": "2026-12-16T16:02:07+04:00",
        "mode": "immediate",
        "photo_id": "122129852331405175",
        "post_id": "1191480207389219_122129852355405175",
        "publish_ts": 1797422527,
-       "status": "published"
+       "status": "done"
       },
       "1229344506930563": {
        "attempts": 1,
@@ -31895,6 +31903,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 3018,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "PT": {
