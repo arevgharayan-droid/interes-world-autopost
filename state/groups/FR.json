@@ -232,6 +232,7 @@
   "e2b203ca327df364ffe9": "2026-12-13T23:30:49+00:00",
   "e394c654024deac35986": "2026-12-13T10:11:59+00:00",
   "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
+  "e46fbad17c5ede7c310f": "2026-12-16T14:17:46+00:00",
   "e567cd66f61757d19ef9": "2026-12-03T20:30:10+00:00",
   "e5ca155273a896588092": "2026-12-16T14:02:49+00:00",
   "e678f1e332c8bb81b8f1": "2026-12-15T16:37:26+00:00",
@@ -47451,9 +47452,15 @@
      "wp_status": "future"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 1,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: часть 1: 868 слов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mes parents ont volé mon passeport et m'ont fait arrêter à l'aéroport devant tout le monde, mais un douanier a reconnu la fille qu'ils avaient voulu détruire",
+     "warnings": [
+      "часть 1: 914 слов"
+     ]
     },
     "IT": {
      "pages": {},
