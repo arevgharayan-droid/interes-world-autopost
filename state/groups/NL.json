@@ -5,6 +5,7 @@
   "013266d2c72ff5b11aa7": "2026-12-15T19:51:25+00:00",
   "0253e1282bc30a4de08f": "2026-12-13T20:36:48+00:00",
   "04be18cd7977d963caa7": "2026-12-12T14:36:50+00:00",
+  "061154b89eee4f34d119": "2026-12-16T19:29:11+00:00",
   "06ed04fc78993460dbc8": "2026-12-15T16:35:51+00:00",
   "06eef58abdaeadf34b0b": "2026-12-08T22:50:09+00:00",
   "074470273d0cd4d46953": "2026-12-13T23:15:49+00:00",
@@ -129,6 +130,7 @@
   "9432330fe896944dcbc1": "2026-12-06T22:53:49+00:00",
   "953eacf2e5d1e3338d9c": "2026-12-10T18:53:24+00:00",
   "9581c6c58439db768b03": "2026-12-07T13:17:54+00:00",
+  "97b0f3ce058fcc0c6c4c": "2026-12-16T19:29:11+00:00",
   "9a23e892ec1c0b18d76f": "2026-12-15T09:51:37+00:00",
   "9bcd7f7012ac823bcc13": "2026-12-15T09:51:37+00:00",
   "9d8f7c6cd82ac6951fdb": "2026-12-15T01:08:16+00:00",
@@ -195,6 +197,7 @@
   "f8b012d1bf7cafaba865": "2026-12-07T13:17:54+00:00",
   "f9c0ee2adbd763383455": "2026-12-13T18:33:40+00:00",
   "f9fd46623f9d2d849dd9": "2026-12-14T09:54:32+00:00",
+  "fa3c745b1c73baa67b0a": "2026-12-16T19:29:11+00:00",
   "fa4aee38ce8ef0656062": "2026-12-07T19:39:49+00:00",
   "fd18ae7ed77d04256b29": "2026-12-14T09:54:32+00:00"
  },
@@ -24483,7 +24486,100 @@
   },
   "2026-12-16 23:27": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nach der Scheidung höhnte mein Ex, ich solle unter einer Autobahnbrücke schlafen, doch vierzig Minuten später wurden am Flughafen alle fünf Platinkarten seiner Familie abgelehnt",
+     "warnings": [
+      "часть 1: 719 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3052,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na de scheiding riep mijn ex lachend dat ik maar onder een viaduct moest gaan slapen, maar veertig minuten later werden de vijf creditcards van zijn familie op het vliegveld geweigerd",
+     "warnings": [
+      "часть 2: 566 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3051,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele riu de mim na porta do tribunal e mandou eu dormir debaixo de um viaduto, mas quarenta minutos depois os cartões da família dele foram recusados no aeroporto",
+     "warnings": [
+      "часть 2: 569 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2052,
+     "wp_media_id": 2051,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261216-2327-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T23:27:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939650979_1749621406556551_443596650748377297_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pY0E38jXuOYQ7kNvwGdWbpX&_nc_oc=AdrOSkdQvg2-FSZetcJ-eMMNgdvJIe-Jg3q8a-BdaGpH454fmQ2aapi0x-FU8a4ty4c&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=vHrzOJFetHPkwf4uXvRwIA&_nc_tpa=Q5bMBQLFdyCpN0qXPqYpqGUzkRTvLVu3w0B9WF-20alF_0y2YQAO-mg8W3mw6136X6Ui0Cq90rkievGYkA&oh=00_AQURwi-lZ4xr35XPwtbCZCxi293_OHus9T9pRwaaU61-iQ&oe=6B28C4CA",
@@ -24495,7 +24591,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-2327-nl.jpg"
    },
    "source_key": "post:100045261260562_1749621619889863",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25805,7 +25901,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-16 23:27",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749632489888776": {
    "fingerprint": "39358e608fdb6160b4a7",
