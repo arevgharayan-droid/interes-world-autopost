@@ -19998,7 +19998,10 @@
      "generated": true,
      "pages": {},
      "title": "I told my three children I was broke and facing a $38,400 tax lien, and only one showed up, but on Christmas Day my envelopes changed everything",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3026,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -20041,6 +20044,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/957389902_1703816291412399_52863796141903627_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0MG-w1O4wxsQ7kNvwH43EpH&_nc_oc=AdqK2OE46DS81pMJJ8zmwSJKGd3yI4ZxLhY1vjZdDOBc_4t9Lo84FICD6wlPtymm7C0&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Q53jPLaDJMYd4EqeqbrSWQ&_nc_tpa=Q5bMBQID4URPgqm8HTV_sRu07qbwn7P0PagyRlcD-HKRG7cNsQHGfie7kmsdGF5aea4MG3m9tn80bdcPeg&oh=00_AQVbl3VQOEm01VQr8U5FeKsonmHVZyW78ng6GshPux5LoQ&oe=6B286A98",
@@ -20052,7 +20056,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261216-1830-en2.jpg"
    },
    "source_key": "post:100053521322779_1703816581412370",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20872,7 +20876,7 @@
    "origin": "manual",
    "page_id": "100053521322779",
    "slot": "2026-12-16 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1651562726665782": {
    "fingerprint": "8c28eb1ccf12480ef275",
