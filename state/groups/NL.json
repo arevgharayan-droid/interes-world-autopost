@@ -164,6 +164,7 @@
   "cb98a09ba65420a97fe5": "2026-12-03T20:56:45+00:00",
   "cc46b5b4c1d00215551a": "2026-12-13T23:20:11+00:00",
   "ce9e8c4fb84a1b3faa01": "2026-12-02T23:37:11+00:00",
+  "cf61eea389bc6992c38e": "2026-12-16T14:01:34+00:00",
   "d0809b1761e2fe3005a0": "2026-12-13T23:17:26+00:00",
   "d2c10790c87504109d74": "2026-12-03T20:28:20+00:00",
   "d62352d2ac6a9fd3421a": "2026-12-05T11:38:06+00:00",
@@ -174,11 +175,13 @@
   "daa7e72fe2b5d688fbd8": "2026-12-13T23:20:11+00:00",
   "db0a01a7446bdfc26551": "2026-12-10T10:56:28+00:00",
   "dc451a03605a62d8e019": "2026-12-13T23:21:49+00:00",
+  "de764b1ecc4e71dafe11": "2026-12-16T14:01:34+00:00",
   "e0470a1b5fe465332d57": "2026-12-06T23:05:20+00:00",
   "e04c55abdd3c0a8f0b6a": "2026-12-13T10:11:43+00:00",
   "e1d5d6ea22cb823b4768": "2026-12-13T20:36:48+00:00",
   "e379718a66f783b67b64": "2026-12-16T12:00:12+00:00",
   "e52653a34b698457bedc": "2026-12-05T13:19:23+00:00",
+  "e7bc737bdb683b974319": "2026-12-16T14:01:34+00:00",
   "eb1c6e3a859c1066c58c": "2026-12-02T23:37:11+00:00",
   "eb84a29744ee9be81e2b": "2026-12-08T23:01:16+00:00",
   "eb9d23a97102cc446dfb": "2026-12-10T18:50:44+00:00",
@@ -24546,7 +24549,76 @@
   },
   "2026-12-16 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Der Schwiegersohn des Chefs warf mich nach 19 Jahren um 9:14 Uhr raus, doch ich ging lächelnd, denn er hatte nie nach meinem Mädchennamen gefragt",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na negentien jaar zette de schoonzoon van de directeur me om 9:14 uur op straat, maar ik liep glimlachend weg, want hij had nooit naar mijn meisjesnaam gevraagd",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "O genro do CEO me demitiu em silêncio às 9h14, depois de 19 anos, e saí sorrindo com uma caixa de papelão, porque ele nunca quis saber meu nome de solteira",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939604904_1749631756555516_603290381767155834_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z1EjjGxSbB0Q7kNvwEuqv46&_nc_oc=AdpHdN2_wwabg2mmBfVGh4WKinylJquJ-TCFYYfivgDnH5EWAw4om2XflKSuoon32o0&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yTOkCc_H-VsnEs124Ge4yg&_nc_tpa=Q5bMBQKom8nh0wR8yS0NUq4V0PlbdWfhD_iTajI5UY8oTNXkrQvbmndmOsultsPuzj_Vsl47vQp0JNVo0g&oh=00_AQUN31iKxjNrBzK23ZffoxiQyos7436JFIr74QlLR4KFxQ&oe=6B28666C",
