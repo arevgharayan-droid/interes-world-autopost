@@ -8,6 +8,7 @@
   "02060db47f560ff18308": "2026-12-13T10:11:59+00:00",
   "029790a26ae4f740d430": "2026-12-07T12:46:56+00:00",
   "04aa5a852f7bb332a85f": "2026-12-17T22:30:48+00:00",
+  "0584d261cd840b90d9e7": "2026-12-17T22:40:19+00:00",
   "05a93d756771579fdcba": "2026-12-06T23:14:42+00:00",
   "07418ecddcd50d34b043": "2026-12-15T19:51:42+00:00",
   "0882b06b8d18ce1c8f2a": "2026-12-06T22:54:06+00:00",
@@ -141,6 +142,7 @@
   "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
   "9f5593e3deb9d3a56900": "2026-12-05T16:13:27+00:00",
   "a36c67c774fbec816dc7": "2026-12-13T23:30:49+00:00",
+  "a5737b8e26e9bb426b9a": "2026-12-17T22:40:19+00:00",
   "a57e8fac17fc48542b31": "2026-12-13T23:14:16+00:00",
   "a5dd689aa326a6978a55": "2026-12-13T23:34:04+00:00",
   "a6feb26d0485b2cd520c": "2026-12-05T14:09:05+00:00",
@@ -225,6 +227,7 @@
   "f6fa46e1da76fa7443ab": "2026-12-06T23:15:24+00:00",
   "f7400d7225f426eea55a": "2026-12-16T19:29:26+00:00",
   "f7f7d8f87d7b23951ae5": "2026-12-15T16:37:26+00:00",
+  "fbb5248e2fd6f1bb448d": "2026-12-17T22:40:19+00:00",
   "fdad90d0efead89c8f98": "2026-12-10T18:52:32+00:00"
  },
  "outputs": {
@@ -44653,7 +44656,104 @@
   },
   "2026-12-18 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد خمسة عشر عامًا وقفت أمي أمام بيتي تعرض عليّ \"المسامحة\" وهي تحمل طبقًا وتمدّ يديها لابنتي، لكن حين نطقتُ جملة واحدة في قاعة الكنيسة تجمّد وجه أبي",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2112,
+     "wp_media_id": 2110,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi madre apareció con una cazuela tras quince años y dijo que me perdonaba, pero cuando le pedí a mi padre que dijera el nombre de mi esposo, todo cambió",
+     "warnings": [
+      "часть 1: 681 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2111,
+     "wp_media_id": 2110,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quinze ans après m'avoir jetée sous la pluie, ma mère est revenue me pardonner avec un plat à la main, mais quand j'ai prononcé une phrase devant le pasteur, tout le monde a blêmi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3145,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933670612_1749476766571015_7200932360549649588_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0zioLQYC9lsQ7kNvwEcp2pl&_nc_oc=Adre-q5H2qtChaC5BBsn9Dym4EUaghwXL-yvFlsgBBqK5ngGQCyD8fBF_8ThiXulZwU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=fF2Mexz-eltlXCLIs70r8Q&_nc_tpa=Q5bMBQL8oXTPbDtpJrjMFj0qyxJZ0FbowrL8L9ccXr9IfJnb80yXyJE3BMHB2Ew4L1vZ49a1AovPtiqEYQ&oh=00_AQVQByuDBP88sbm4xUnRQvLiKuAYQTTO8wH6NpOYIhooIg&oe=6B2A4134",
@@ -44665,7 +44765,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1930-fr.jpg"
    },
    "source_key": "post:100045261260562_1749476816571010",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -45538,7 +45638,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749637669888258": {
    "fingerprint": "9cdecff0810402e82d88",
