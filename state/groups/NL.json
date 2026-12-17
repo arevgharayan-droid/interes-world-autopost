@@ -22892,6 +22892,8 @@
      "pages": {},
      "title": "O cunhado tirou uma foto do meu marido segurando minhas fraldas geriátricas para me humilhar, mas ele esqueceu que o Tom via todas as minhas mensagens",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2102,
      "wp_media_id": 2101,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1930-nl.jpg",
      "wp_site": {
@@ -22899,7 +22901,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -22918,6 +22921,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937648844_1748859696632722_6593732352990409143_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MDGulM1zTgwQ7kNvwGn0gck&_nc_oc=Ado-ltoWvFZ8JcKHDyrQqV59Lw1yN2KqCCFzx4FSPXAYSG788rqCtYrTehtlNXhztOk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9HwtpD-6jlgtu4v3iIROBA&_nc_tpa=Q5bMBQKJiTEtRCLpjAce4RkSx1nZVUNHUQRttlpka_ZBsRyZaXNCq4U1c1FaD1Q02Yov3q-CN8xIoosSZw&oh=00_AQX63caII4Hq9T_v9-8EoddomYbgZ9YVZZke0UM5N9odWw&oe=6B2A35E0",
@@ -22929,7 +22933,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1930-nl.jpg"
    },
    "source_key": "post:100045261260562_1748859969966028",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -24260,7 +24264,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749621619889863": {
    "fingerprint": "b42a5f3c0254915bd2d9",
