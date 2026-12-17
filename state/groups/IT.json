@@ -28670,7 +28670,10 @@
      "generated": true,
      "pages": {},
      "title": "Ve 1:47 ráno mi policie vyrazila dveře a rodina to živě přenášela miliónu lidí, jenže na služebně policisté při pohledu do mého spisu zbledli",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3086,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -28735,6 +28738,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939674365_1751420963043262_8884280015978589859_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GswTSbG4tXkQ7kNvwE36Ktu&_nc_oc=AdrjPlSmevMW9hvtfxV2KueDaHVGBdtOY38N3F08ycrRboQlkfETmh-pweAvSo-6hGE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=EkZqoIexx3GmSULr-XXwMA&_nc_tpa=Q5bMBQLoZoh9Xrf0fsHMvDCm9nSKPz9h46YPwRTdCXzcMBiJW6h94dfohOQfcZeL-0_Od6T5gKLmWJrXTw&oh=00_AQW29yzAMvkvxaS8yQKErcBBeyNQqAQxBtUK0f5jAlcwSA&oe=6B2A3EEF",
@@ -28746,7 +28750,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1751420999709925",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -29678,7 +29682,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
