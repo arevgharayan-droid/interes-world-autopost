@@ -192,7 +192,7 @@ def validate_parts(lang: str, source_text: str, title: str, p1: str, p2: str, p3
     w1, w2, w3 = words(p1), words(p2), words(p3)
     # в агглютинативных языках (турецкий) слов меньше при той же длине текста — нижние границы мягче
     k = PARTS_WORD_FACTOR.get(lang, 1.0)
-    for name, w, lo, hi, soft in (("часть 1", w1, 250, 800, (330, 680)), ("часть 2", w2, 180, 700, (280, 530)),
+    for name, w, lo, hi, soft in (("часть 1", w1, 250, 900, (330, 680)), ("часть 2", w2, 180, 700, (280, 530)),
                                   ("часть 3", w3, 300, 1000, (420, 750))):
         kh = PARTS_WORD_HI_FACTOR.get(lang, 1.0)
         lo, hi, soft = int(lo * k), int(hi * kh), (int(soft[0] * k), int(soft[1] * kh))
