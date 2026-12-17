@@ -12,6 +12,7 @@
   "0b709550993b39e11a95": "2026-12-07T13:11:18+00:00",
   "0b7589e98cacaeea26ea": "2026-12-15T15:30:33+00:00",
   "0dc0a7edeff0eecbbe33": "2026-12-05T13:24:01+00:00",
+  "11ac02dec705da7f05ae": "2026-12-17T22:35:33+00:00",
   "1299c665c41106a3169c": "2026-12-15T16:35:21+00:00",
   "17c026b98b0a7bd86470": "2026-12-15T15:30:33+00:00",
   "1ad29275984a50b06e5a": "2026-12-14T09:53:25+00:00",
@@ -48,6 +49,7 @@
   "5175b12e4ead2bb9e86b": "2026-12-15T16:35:21+00:00",
   "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
   "546051d2e91d45d3e52b": "2026-12-14T09:53:25+00:00",
+  "56ac526cf201659c147d": "2026-12-17T22:35:33+00:00",
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
   "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
@@ -28887,7 +28889,81 @@
    }
   },
   "2026-12-19 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через неделю после потери собственных близнецов я нашла на пороге двух новорождённых, а спустя 18 лет дети сказали: нам нужно рассказать тебе правду о нашем рождении",
+     "warnings": [
+      "часть 1: 318 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2099,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kendi ikizlerimi kaybettikten bir hafta sonra kapımda yeni doğmuş ikizler buldum, on sekiz yıl sonra bana doğumlarıyla ilgili bir şey söylemek istediklerinde yüzümdeki renk çekildi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2100,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932619939_1745981413587217_6214170102725108901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Hb4kO1pV9SUQ7kNvwFjh87E&_nc_oc=AdptvdYtsvSy6j2rZhI1WeM85gwO0ETDWm8YzQVTcVl__NRMIGzN0l4tb8_lQR3m25g&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=KgnwNa1yKWLkFLVB_dEf7w&_nc_tpa=Q5bMBQL8l8oKQiX7vR3yRcK3un5-iB1TNQ8Z_AzJf0zthxv5FygZLqQxd4z8y6r8zwKsLUpPYjt9-MvtSA&oh=00_AQXpzubZlwSPaVbN5ImmKqSJUQjZTYdpgogcAbuFerK3kg&oe=6B2A21C1",
@@ -28899,7 +28975,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-0000-ru.jpg"
    },
    "source_key": "post:100045261260562_1745981473587211",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -29842,7 +29918,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746250430226982": {
    "fingerprint": "6c9e75ef9857d85a2cc9",
