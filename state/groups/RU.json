@@ -29254,7 +29254,8 @@
      "pages": {
       "1003672546173662": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1008693642337213": {
        "attempts": 1,
@@ -29268,11 +29269,13 @@
       },
       "1018759874664543": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1036597159544783": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1038143956055997": {
        "attempts": 1,
@@ -29296,7 +29299,8 @@
       },
       "1053133077892078": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1066862079844179": {
        "attempts": 1,
@@ -29310,15 +29314,18 @@
       },
       "1069814529551887": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1075346445663696": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1075712068960532": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1084212424777390": {
        "attempts": 1,
@@ -29342,7 +29349,8 @@
       },
       "1097710383424105": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1113548795169055": {
        "attempts": 1,
@@ -29396,7 +29404,8 @@
       },
       "1128028420386002": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1146158698570676": {
        "attempts": 1,
@@ -29410,7 +29419,8 @@
       },
       "1167733113080371": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "988042774402200": {
        "attempts": 1,
@@ -29436,7 +29446,8 @@
      "pages": {
       "1164575726728296": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       }
      },
      "title": "Kocam beni üç bbörekle değil üç bavulla kapı dışarı etti, ertesi sabah paniğe kapılıp aradığında o evden tam olarak neyi çıkardığımı anlamıştı",
