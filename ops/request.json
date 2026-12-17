@@ -1,1 +1,8 @@
-{"id":"now-1612-2326","cmd":"start-now","args":{}}
+{"id":"slots-1812","cmd":"batch","args":{"steps":[
+ {"cmd":"skip-slot","args":{"slot":"2026-12-18 15:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2026-12-18 18:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2026-12-18 21:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-18 14:30"}},
+ {"cmd":"start-now","args":{"at":"2026-12-18 17:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-18 19:30"}},
+ {"cmd":"start-now","args":{"at":"2026-12-18 21:30"}}]}}
