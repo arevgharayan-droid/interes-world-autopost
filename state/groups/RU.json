@@ -107,9 +107,11 @@
   "cc62d107f9981de642ba": "2026-12-07T12:46:54+00:00",
   "d1bb0474356ccc949321": "2026-12-07T17:37:40+00:00",
   "d2c89b780f9ffb2ef22c": "2026-12-05T11:38:11+00:00",
+  "d8f54c130c7cd65778b3": "2026-12-17T22:33:44+00:00",
   "daed552039760228f8d9": "2026-12-10T18:52:24+00:00",
   "dba90e655ec4d9440ba1": "2026-12-08T22:57:32+00:00",
   "dc25aae16edfc5000b4a": "2026-12-07T19:39:53+00:00",
+  "dd7e7c0b8aa0e7aaa7f0": "2026-12-17T22:33:44+00:00",
   "df983b2a0a5e2d5defeb": "2026-12-13T10:11:54+00:00",
   "e23f3951148eb298729e": "2026-12-08T22:50:02+00:00",
   "e6de197cd12fae77b8c7": "2026-12-14T11:04:37+00:00",
@@ -28690,7 +28692,79 @@
   },
   "2026-12-18 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж отдал мою падчерицу бывшей жене на Рождество и сказал, что я ей не мать, но я подписала развод, уехала и отправила одно письмо её мужу",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2091,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam üvey kızımı Noel'de eski karısının yanına götürüp bana asla gerçek annesi olmadığımı söyledi, ben de boşanma kâğıdını imzalayıp tek bir e-postayla her şeyi değiştirdim",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2092,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939721909_1749626966555995_7051247760054845588_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vIg72eYM240Q7kNvwGgCSqs&_nc_oc=AdppIV2JBhYQfDGqGfEeEEmRQvMcOeAklW-ZXhJOVHqMUqlseWGvQmA5hHYnhBCZ79s&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3Uv7HMoCiDsTKBmendG8Zg&_nc_tpa=Q5bMBQJHinOIM39c1moJ5Ixgiv-JpzFST9Mu-70Rzw2Pu8yWCXODnkKaAZthsQb-r6XcoIKqeGhPOUJMbw&oh=00_AQU6z_6KNS-GRFysUBrNJLTCcJ_duUlYb0r_roNmXw_RSA&oe=6B2A3C04",
@@ -28702,7 +28776,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1749627439889281",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -29700,7 +29774,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749640376554654": {
    "fingerprint": "e1c6d17672594d76938e",
