@@ -57,6 +57,7 @@
   "3ce74e4487060a446b15": "2026-12-13T23:17:48+00:00",
   "3dc54c19fe6647d4138f": "2026-12-06T16:38:52+00:00",
   "3e7ee6dd326a3cce9f21": "2026-12-09T23:42:10+00:00",
+  "3fbd4fb5255edf117116": "2026-12-17T22:36:23+00:00",
   "420710633a7640951945": "2026-12-12T14:37:13+00:00",
   "42ec3b7381eb3b4821a7": "2026-12-07T19:39:59+00:00",
   "461a789ee1f67361218e": "2026-12-16T12:00:15+00:00",
@@ -135,6 +136,7 @@
   "98dd88b27817161de2fb": "2026-12-14T10:01:32+00:00",
   "9998febb250ba4cb3c61": "2026-12-06T22:54:06+00:00",
   "9a5adbb9b85b4baea1ca": "2026-12-05T14:01:21+00:00",
+  "9aa2fcad2f9695b1e19b": "2026-12-17T22:36:23+00:00",
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
   "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
   "9f5593e3deb9d3a56900": "2026-12-05T16:13:27+00:00",
@@ -147,6 +149,7 @@
   "a86e3899e1ed3c8707a3": "2026-12-05T11:37:52+00:00",
   "a90c1a3a47906bd1560a": "2026-12-14T11:06:32+00:00",
   "a9854a6c7eb5200865da": "2026-12-13T18:33:22+00:00",
+  "a99c2eedd27fcee5f8e8": "2026-12-17T22:36:23+00:00",
   "a9d33d13a11a869dbc04": "2026-12-08T23:30:15+00:00",
   "aaaac351b377485f3951": "2026-12-03T21:43:38+00:00",
   "aaf417cb588aab5ff4b4": "2026-12-06T16:38:52+00:00",
@@ -44439,7 +44442,104 @@
   },
   "2026-12-18 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قال زوجي الأصغر مني بخمسة عشر عامًا إن من حقه أن يتسلى مع نساء أخريات، فلم أصرخ ولم أطلب الطلاق، وفي الصباح التالي اتصل بي يصرخ غاضبًا",
+     "warnings": [
+      "часть 3: 404 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2105,
+     "wp_media_id": 2103,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido, quince años menor, dijo que tenía derecho a divertirse con otras mujeres; sonreí, lo dejé salir, y a la mañana siguiente me llamó furioso gritando que yo no tenía derecho",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2104,
+     "wp_media_id": 2103,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari, de quinze ans mon cadet, m'a annoncé qu'il avait le droit de voir d'autres femmes, mais le lendemain matin il hurlait au téléphone que je n'avais pas le droit de faire ça",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3131,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934600995_1741428167375875_3276931572190338702_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fdA4DrlUB54Q7kNvwFUJJSs&_nc_oc=AdoQw-2rZODou8KQulvT7qehE2vo4fZP-DxmwB4ZWMJTfWg3JIv0WgVQO3JrV0Aipno&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Lo3MQnkqBcLkDOMbnnK_aw&_nc_tpa=Q5bMBQL21DKt7B0kl4IYS50wADr4O_7btfPky6Lbev9q_L-a1OTWXgxw-lakezyXKJCqHY0BgIaXHaisTw&oh=00_AQU8w7lB65OOwO77Cfg1XDaaGTNsFunIycIwdtT4ToajBw&oe=6B2A314B",
@@ -44451,7 +44551,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1700-fr.jpg"
    },
    "source_key": "post:100045261260562_1741428184042540",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -45223,7 +45323,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742500927268599": {
    "fingerprint": "0a9941387f0b71e758e1",
