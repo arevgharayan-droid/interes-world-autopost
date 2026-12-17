@@ -28,6 +28,7 @@
   "244f5b12f2566b7cd64c": "2026-12-13T23:21:49+00:00",
   "24bbaad3e38f6c55541a": "2026-12-12T14:36:50+00:00",
   "270c3481cad4dbd885a1": "2026-12-08T22:50:09+00:00",
+  "27592f47c10a46e9593d": "2026-12-17T22:34:20+00:00",
   "28c919c7b873ccb442d6": "2026-12-08T22:50:09+00:00",
   "2b241b48b485bf2c509d": "2026-12-07T19:39:49+00:00",
   "2ca31c489095706a7c75": "2026-12-17T22:30:30+00:00",
@@ -37,6 +38,7 @@
   "30e7659cd356c1a2e301": "2026-12-17T22:33:29+00:00",
   "3210d2afae136938a88e": "2026-12-14T11:04:11+00:00",
   "3316ef93b0c218e89a87": "2026-12-09T23:42:12+00:00",
+  "3498e7e382277542d5cd": "2026-12-17T22:34:20+00:00",
   "39bd64d3d2d3786fb410": "2026-12-11T01:28:49+00:00",
   "39c74e16033c5f0a7cd4": "2026-12-14T11:04:11+00:00",
   "3b1c8e801176699d1910": "2026-12-07T12:53:39+00:00",
@@ -74,6 +76,7 @@
   "63e030e9937d0444b924": "2026-12-05T13:19:23+00:00",
   "64715dce11287fc77b4f": "2026-12-05T16:01:27+00:00",
   "647fb91a19660a7dbe00": "2026-12-06T14:35:18+00:00",
+  "64e268a8a4e7a22e4b14": "2026-12-17T22:34:20+00:00",
   "67848c8e2913a3e4e0ce": "2026-12-06T22:53:49+00:00",
   "68bac6d51c4d49d0d196": "2026-12-06T23:05:20+00:00",
   "69d718feaed8db97bc22": "2026-12-08T23:12:50+00:00",
@@ -22700,7 +22703,94 @@
   },
   "2026-12-18 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Morgen meiner Hochzeit fand ich mein Auto voller Rasierschaum, doch als mein zwölfjähriger Sohn mir den Grund zeigte, zog ich meinen Verlobungsring ab",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3113,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn trouwdag vond ik mijn auto vol scheerschuim, en toen mijn twaalfjarige zoon liet zien wat hij in de opslagkamer had gevonden, deed ik mijn verlovingsring af",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3112,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na manhã do meu casamento, encontrei o carro cheio de espuma de barbear, mas quando meu filho de 12 anos me mostrou o que escondia, tirei o anel do dedo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2095,
+     "wp_media_id": 2094,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935259139_1745911616927530_483356801330284934_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oIC22NsAEeQQ7kNvwEcdHWJ&_nc_oc=Adq1XdSMzles2dR0EGd-lHT087WCeEZ3haQsoXTlCpAiFbTMeNal_2nz5TftBFULmts&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9riGnz4TdjnMuopbuaU3oA&_nc_tpa=Q5bMBQKVU_kfAra5oxjBKiyd93icgV3ycjetgnNOq0O0qT_WEEFdgK_4eYjmb24lXclw87c8qCSB1gPgJw&oh=00_AQWlrr39ZsEOHdgMEDhwc5rrf-eKl5H2xrr6ewnrrZ8fkA&oe=6B2A36F4",
@@ -22712,7 +22802,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1700-nl.jpg"
    },
    "source_key": "post:100045261260562_1745911663594192",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23998,7 +24088,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745981473587211": {
    "fingerprint": "9d88707e3cdce599c596",
