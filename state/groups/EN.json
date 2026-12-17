@@ -41,6 +41,7 @@
   "7fe6c1bd56e3bc7e0161": "2026-12-05T16:00:35+00:00",
   "8902b45ab083de1ec792": "2026-12-08T22:59:27+00:00",
   "92ea7c075576d89943a2": "2026-12-06T22:53:44+00:00",
+  "9bb69b6d925679c6c698": "2026-12-17T22:31:50+00:00",
   "9c45032b9c7194c9d0a7": "2026-12-07T19:39:28+00:00",
   "9f4b74ec69d241f71531": "2026-12-08T23:04:11+00:00",
   "a1912d14f689955f10a2": "2026-12-08T23:14:39+00:00",
@@ -16622,7 +16623,72 @@
   },
   "2026-12-18 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I bragged to my ex-wife's old doctor that I was finally having a son, but he put two test results from five years ago on the table and my mistress stopped smiling",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3091,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936520255_1485051813755686_862096869781398104_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yz7pNOKbmgkQ7kNvwEOQZxN&_nc_oc=Adqi6oSRHgHmvlNBEePTHXL27Dwflc1kg6wZOvXjdCmDCHsJvWNqOeUbvsM863Y7U_I&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vA8t2o5NlaOLksyYHw0Frw&_nc_tpa=Q5bMBQKbM2D1SFuXBNq5RxBttcXmVOtp9PY9gAsL3PfE1y1r0xzVLwzz08qbAZdf200p31UfXOaTb9SeMA&oh=00_AQVDa_-wFHwmPJWMZLI7cfULWFeqRWxiuCFYLCR-iadeLA&oe=6B2A1C79",
@@ -16634,7 +16700,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1430-en.jpg"
    },
    "source_key": "post:100067526447776_1486222313638636",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -17862,7 +17928,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-18 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100081660603136_1088006870597990": {
    "fingerprint": "2c6c535d56910cdd0475",
