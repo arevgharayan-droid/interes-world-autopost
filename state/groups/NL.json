@@ -23488,7 +23488,8 @@
      "pages": {
       "1028964020310052": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1102464712951594": {
        "attempts": 1,
@@ -23522,7 +23523,8 @@
       },
       "1343243972194882": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       }
      },
      "title": "Mein Mann verließ mich schwanger mit der Krebsdiagnose, doch als ich die Glocke der Klinik läutete, stand er im Flur und sagte: Frag deine Mutter",
@@ -23640,11 +23642,13 @@
       },
       "1384241228111675": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1448441201677530": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       }
      },
      "title": "Meu marido me abandonou quando descobri o câncer, grávida de sete meses, mas no dia em que toquei o sino do hospital ele apareceu e me mandou perguntar à minha própria mãe",
