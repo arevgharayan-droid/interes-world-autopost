@@ -48232,7 +48232,18 @@
      "generated": true,
      "pages": {},
      "title": "اتصل مدير زوجي ليسأل لماذا لم يحضر إلى العمل، فأخذت بطاقتي السوداء واصطحبت أطفالي في أغرب جولة تسوق في حياتنا، وقبل أن تنتهي سمعت صوت زوجي يرتجف",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2065,
+     "wp_media_id": 2063,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261217-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -48253,12 +48264,17 @@
      "pages": {},
      "title": "Mi marido dijo que trabajaría todo el fin de semana, pero cuando su jefe me llamó para preguntar por qué no había ido, saqué su tarjeta negra y me llevé a los niños de compras",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2064,
+     "wp_media_id": 2063,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261217-1200-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -48304,6 +48320,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-17T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935089932_1746249470227078_6522851313041545951_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FtTIVIERtQAQ7kNvwFENBe_&_nc_oc=AdqHK2UTheOV0F9w3TeDPJwAwpsCjhS4GS94nErNHBN3uTzzWKurv8sRChbRwyAkAuM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=O-w9JyvjMu7Ylo5d9tXZDQ&_nc_tpa=Q5bMBQL0iG1_0zoeOzHUBDX3ohPOKsjg-RXyqfDTm0RWDroCwYZMO-wBdPC8i5TKtgT3XkjR-WHNWfd18A&oh=00_AQU7S2JGRIgZkPadxN1dxxDrro77zosKjYVOwswbrpiM4g&oe=6B28C2F3",
@@ -48315,7 +48332,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261217-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1746250430226982",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -49140,7 +49157,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-17 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1747103350141690": {
    "fingerprint": "b8066cbdbf9372a9373b",
