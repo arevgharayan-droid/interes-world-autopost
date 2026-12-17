@@ -3515,7 +3515,7 @@
   "1240142009184080_122134641729399398": "2026-12-16T12:10:12+00:00",
   "1240142009184080_122134657557399398": "2026-12-16T14:42:20+00:00",
   "1240142009184080_122134699281399398": "2026-12-16T19:39:52+00:00",
-  "1240142009184080_122134725171399398": "2026-12-17T01:10:19+00:00",
+  "1240142009184080_122134725171399398": "2026-12-17T09:48:05+00:00",
   "1266426573217032_122131804335429703": "2026-12-03T10:45:54+00:00",
   "1266426573217032_122131807023429703": "2026-12-03T13:19:28+00:00",
   "1266426573217032_122131808001429703": "2026-12-03T15:47:31+00:00",
@@ -31138,23 +31138,27 @@
       },
       "1220855754440320": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149835223392187_1807091530371171",
        "error": null,
        "last_attempt": "2026-12-17T05:10:01+04:00",
        "mode": "schedule",
        "photo_id": "122149835193392187",
        "post_id": "1220855754440320_122149835223392187",
        "publish_ts": 1797494820,
-       "status": "published"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134725171399398_29414466824879017",
        "error": null,
        "last_attempt": "2026-12-17T05:10:16+04:00",
        "mode": "schedule",
        "photo_id": "122134725141399398",
        "post_id": "1240142009184080_122134725171399398",
        "publish_ts": 1797494820,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Hodinu po podpisu rozvodu jsem zrušila bývalé tchyni luxusní kartu, a když mi druhý den v 6:42 začala dobývat dveře, pochopila jsem, že válka teprve začíná",
@@ -31461,7 +31465,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261217-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1750476366471055",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
