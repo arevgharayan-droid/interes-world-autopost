@@ -45,6 +45,7 @@
   "9c45032b9c7194c9d0a7": "2026-12-07T19:39:28+00:00",
   "9f4b74ec69d241f71531": "2026-12-08T23:04:11+00:00",
   "a1912d14f689955f10a2": "2026-12-08T23:14:39+00:00",
+  "a29f4c51d71318ceb5a7": "2026-12-17T22:38:07+00:00",
   "a90f861d830e9726c6bf": "2026-12-15T16:35:45+00:00",
   "bc5dc105ee0deb3e2adb": "2026-12-17T01:00:59+00:00",
   "c188e16fcdb0e3ce3111": "2026-12-07T17:37:18+00:00",
@@ -17187,7 +17188,72 @@
    }
   },
   "2026-12-19 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My husband screamed that my new mansion was his and threatened to throw me out, but when he arrived with his whole family, the empty house and one envelope made all four of them freeze",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3139,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938412618_1700429761751052_3860038948159906852_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=g0PhvSFHUZgQ7kNvwHmKR77&_nc_oc=AdqNLSSGhjVT1sEt-BEwiEIJR4HzcjQ8C2c2qUDKrQWRoy7gMdkOu9Ag9AD4Se1x_F4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qQBkPvF9eQ5-3Q8SVbsPhg&_nc_tpa=Q5bMBQKkh118yF-c9iU9hj0uU5t89Km_7-xxH-M48ufbTeH0ifXEmp-M-4visvsm99HKlMt16Zg76nTSsA&oh=00_AQXg1cCjDdM_VwQCKvdaWCAuiNDkuVOBQQFKqDTL8IZS0g&oe=6B2A4112",
@@ -17199,7 +17265,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-0000-en.jpg"
    },
    "source_key": "post:100053521322779_1700430225084339",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18030,7 +18096,7 @@
    "origin": "manual",
    "page_id": "100053521322779",
    "slot": "2026-12-19 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1702656214861740": {
    "fingerprint": "e7df32af9fdaab75371a",
