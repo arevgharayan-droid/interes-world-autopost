@@ -44,6 +44,7 @@
   "3b1c8e801176699d1910": "2026-12-07T12:53:39+00:00",
   "3b5291fe342d53dd4f7a": "2026-12-14T09:54:32+00:00",
   "3c3fd317c53149ce5688": "2026-12-13T18:33:40+00:00",
+  "3cc15539ec3a008ff28f": "2026-12-17T22:36:47+00:00",
   "3ed371b5fc877fb55dee": "2026-12-06T23:11:45+00:00",
   "405022943d61456bac9c": "2026-12-08T22:55:43+00:00",
   "40e0d6b7c6d187744c2a": "2026-12-13T23:14:06+00:00",
@@ -93,6 +94,7 @@
   "786f5f13b73d9e9176d5": "2026-12-08T23:06:48+00:00",
   "790707be1982a7a99b41": "2026-12-13T23:17:26+00:00",
   "79e3c5fbd05a8f7880a3": "2026-12-05T16:01:27+00:00",
+  "7ad5bdbd57c73678532c": "2026-12-17T22:36:47+00:00",
   "7cae2605f23146f08097": "2026-12-05T11:57:48+00:00",
   "7fc233091b2d42cf6d7c": "2026-12-15T15:30:14+00:00",
   "8031f49e0942c3f3133c": "2026-12-08T23:18:56+00:00",
@@ -143,6 +145,7 @@
   "cb72510998437e54bb04": "2026-12-07T15:39:44+00:00",
   "cc46b5b4c1d00215551a": "2026-12-13T23:20:11+00:00",
   "cf61eea389bc6992c38e": "2026-12-16T14:01:34+00:00",
+  "d04fad4e68a2bc3b8b9e": "2026-12-17T22:36:47+00:00",
   "d0809b1761e2fe3005a0": "2026-12-13T23:17:26+00:00",
   "d62352d2ac6a9fd3421a": "2026-12-05T11:38:06+00:00",
   "d78d755d3b93f6e4fb60": "2026-12-07T12:53:39+00:00",
@@ -22962,7 +22965,94 @@
   },
   "2026-12-18 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann verließ mich schwanger mit der Krebsdiagnose, doch als ich die Glocke der Klinik läutete, stand er im Flur und sagte: Frag deine Mutter",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3133,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man verliet me toen ik zeven maanden zwanger was en kanker kreeg, maar toen hij maanden later in het ziekenhuis opdook, wees hij naar mijn moeder",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3132,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido me abandonou quando descobri o câncer, grávida de sete meses, mas no dia em que toquei o sino do hospital ele apareceu e me mandou perguntar à minha própria mãe",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2107,
+     "wp_media_id": 2106,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-2130-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935937516_1741353967383295_687791347787853510_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=QXeUwdJOVCAQ7kNvwHsB6-P&_nc_oc=AdqydTsQsfiszklzW0flWO0SWo9a66unoOa_JQfGMNAZglmfMYexkxSLcQF0-R8djuE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ZzvW-LXaz-aU0HQ2Nx6ybw&_nc_tpa=Q5bMBQL0P8wcmuPFCVgk_DfV3nJ9kImDcnemWD32f11rQ0rICAZ-l8nfkkhkkTgDkx9OP0RIYioYeL1_8w&oh=00_AQVdr2r7qno3zebczAmuV4r-qp_5noNXH1UscCxOUj2P-Q&oe=6B2A4F03",
@@ -22974,7 +23064,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-2130-nl.jpg"
    },
    "source_key": "post:100045261260562_1741354014049957",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -24158,7 +24248,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741428184042540": {
    "fingerprint": "27d1daea0e91e413c277",
