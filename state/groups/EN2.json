@@ -60,6 +60,7 @@
   "e3f1e65d25f23aa54155": "2026-12-13T18:33:10+00:00",
   "e6d93d3f9ed3ac80e362": "2026-12-14T09:57:01+00:00",
   "e835f619857b92e97889": "2026-12-06T22:53:51+00:00",
+  "f387b9b19f8a2811fef3": "2026-12-17T22:35:59+00:00",
   "fc9aaab3108ea2abf028": "2026-12-17T01:00:59+00:00",
   "fe6ada2ed2c2ac589d41": "2026-12-08T22:53:28+00:00"
  },
@@ -19178,7 +19179,72 @@
   },
   "2026-12-18 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My new husband had no idea our Ring doorbell recorded sound, but what he said to my twelve-year-old son on the porch made me burst into tears",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3129,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937399981_1740230137495678_3830453133563751635_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=swD8vgEZtEgQ7kNvwH2wHz4&_nc_oc=AdrFVWdDzVxvj1FT55raUgLue3QjQgf5jIVkV7afZHsu34S35XXarO4Xvgx06bpZDP4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=al9VXIwiBpKFfOFPe6_Xyw&_nc_tpa=Q5bMBQKITHNRgNTE5-GQZ68Gdsl4XXVBUNmuekbr-54gnsUKlaBSiUVoRmxnAlbtnW8f9fBatmMEtjFu8Q&oh=00_AQWYzbpfRBlWjwRfPH3wneJKGrZrCzxFKWy0ozlNGnrwfQ&oe=6B2A504B",
@@ -19190,7 +19256,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1930-en2.jpg"
    },
    "source_key": "post:100045261260562_1740230204162338",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19869,7 +19935,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741234934061865": {
    "fingerprint": "65f89d7e47c4ac196fb2",
