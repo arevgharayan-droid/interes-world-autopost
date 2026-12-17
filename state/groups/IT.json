@@ -28812,7 +28812,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-18T02:32:25+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797591480,
+       "status": "sending"
+      }
+     },
      "title": "Alle tre di notte ho scoperto una chat segreta dove la mia famiglia mi chiamava parassita delle feste, e prima dell'alba ho preparato un messaggio di Natale che non avrebbero mai dimenticato",
      "warnings": [],
      "wp_error": null,

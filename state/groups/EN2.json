@@ -4,6 +4,7 @@
  "output_fps": {
   "03aadea126e7a96bbda9": "2026-12-14T11:05:12+00:00",
   "0703af57c5595b449fc3": "2026-12-08T23:09:43+00:00",
+  "07bd4db06aaa686241f4": "2026-12-17T22:32:27+00:00",
   "0b3c30794eed0951f4da": "2026-12-06T22:57:51+00:00",
   "0e9431f149bfbc2d5888": "2026-12-15T16:36:09+00:00",
   "0f3a09ca779140b11fab": "2026-12-15T01:07:45+00:00",
@@ -18844,7 +18845,72 @@
   },
   "2026-12-18 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My daughter's in-laws stopped me at the door of a luxury hotel and asked if I could afford to be there, but they had no idea who owned the building",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3096,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939738734_1751246903060668_5949646302893668823_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=byfEaG1m0tkQ7kNvwE5fU84&_nc_oc=Adq80ag1eN3IoGGkET1mIO69YPNEQClw6pNKyhzTm367Hy2sXTAiTVDJCtcJNyxeZc0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OPx7g8Vjb8eykbXQ7I3avg&_nc_tpa=Q5bMBQLgNVr6OIm6VAeSHLcv5PDNHgPPkwsvzvO1XcLDUA594-mVuJMN-ln2UN9EGl6ut55DEqC31tM4CA&oh=00_AQUZpZ7jnoWAHqE_bmqeJJBH9M4Fr587FJrtVO0yMjYLSA&oe=6B2A4ED5",
@@ -18856,7 +18922,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1430-en2.jpg"
    },
    "source_key": "post:100045261260562_1751247096393982",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19693,7 +19759,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751744653010893": {
    "fingerprint": "08603d61a9cfba5c5d2c",
