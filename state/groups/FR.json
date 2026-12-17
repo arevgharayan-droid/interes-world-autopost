@@ -143,6 +143,7 @@
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
   "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
   "9f5593e3deb9d3a56900": "2026-12-05T16:13:27+00:00",
+  "a2dfc9dbe340b130e826": "2026-12-17T22:46:15+00:00",
   "a36c67c774fbec816dc7": "2026-12-13T23:30:49+00:00",
   "a5737b8e26e9bb426b9a": "2026-12-17T22:40:19+00:00",
   "a57e8fac17fc48542b31": "2026-12-13T23:14:16+00:00",
@@ -180,6 +181,7 @@
   "c47bae71c69343bcb752": "2026-12-16T19:29:26+00:00",
   "c49a8c9f1f3654d10b37": "2026-12-09T23:42:10+00:00",
   "c4abcf1ac399d93f4ac6": "2026-12-08T23:26:25+00:00",
+  "c5e6985dacd0f9ee5917": "2026-12-17T22:46:15+00:00",
   "c715da19e576f7a8c439": "2026-12-10T18:52:32+00:00",
   "c848775fccf39ef6f520": "2026-12-13T23:21:29+00:00",
   "c9031e05369cc6bb061d": "2026-12-14T09:56:01+00:00",
@@ -224,6 +226,7 @@
   "f431dfb7a8a17a1dc4de": "2026-12-13T10:11:59+00:00",
   "f4c36302c13bf0ab489f": "2026-12-07T13:47:10+00:00",
   "f5db612ecc2c07e48268": "2026-12-11T01:29:01+00:00",
+  "f63bce640d835296de23": "2026-12-17T22:46:15+00:00",
   "f6613f8e3803ad2a9c50": "2026-12-06T23:31:29+00:00",
   "f6c7a5113b435cedfbf7": "2026-12-05T11:39:04+00:00",
   "f6fa46e1da76fa7443ab": "2026-12-06T23:15:24+00:00",
@@ -44972,7 +44975,104 @@
    }
   },
   "2026-12-19 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "ابني ذو الاثني عشر عامًا بنى منحدرًا لطفل على كرسي متحرك، فحطمته جارتنا بقضيب حديدي، وفي الصباح التالي توقفت ثلاث سيارات سوداء أمام بيتها",
+     "warnings": [
+      "часть 3: 412 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2117,
+     "wp_media_id": 2115,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo de doce años construyó una rampa para el niño en silla de ruedas de al lado, pero una vecina la destrozó, y a la mañana siguiente tres SUV negras frenaron frente a su casa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2116,
+     "wp_media_id": 2115,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-0000-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils de douze ans a construit une rampe pour son voisin en fauteuil roulant, une voisine l'a fracassée à coups de barre de fer, mais le lendemain trois SUV noirs se sont garés devant chez elle",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3151,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hn--d4pQTaYQ7kNvwHxnc28&_nc_oc=AdrRpKxKXIg1_r7v9e1aaKMPmfchX2H6Agp6Z74ZFV-sXflq04JNq6kRjGHrE4IzfbA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=w75MyyfrmxMinfbn9tmmlw&_nc_tpa=Q5bMBQJX8cFBqemLpL7NqXYX2WWg_kTiLrsZmUZdOyEIN5eqaWLwgi_P0CB7Xq5IM5SKT8fSsTx-fH1crw&oh=00_AQW_BtYa8zLAXslM2MmQ49Ua0Er54-EB9ARFJILXn7GkZw&oe=6B2A52BF",
@@ -44984,7 +45084,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-0000-fr.jpg"
    },
    "source_key": "post:100045261260562_1740004254184933",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -45714,7 +45814,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740230204162338": {
    "fingerprint": "8acc48897452642ab7c5",
