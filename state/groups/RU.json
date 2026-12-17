@@ -31496,7 +31496,10 @@
      "generated": true,
      "pages": {},
      "title": "Соседка разбила железным прутом пандус, который мой сын построил для мальчика в инвалидной коляске, но утром у её дома остановились три чёрных внедорожника",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2061,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -31504,13 +31507,17 @@
      "generated": true,
      "pages": {},
      "title": "Komşumuzun tekerlekli sandalyedeki oğluna oğlum rampa yaptı, bir kadın onu parçaladı ama ertesi sabah kapısına gelen siyah araçları görünce titremeye başladı",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2062,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-17T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mCXjY-FnWMYQ7kNvwHtvsOJ&_nc_oc=AdoL97y8PrbUJPXe9mAnc1Jnqo6qQt5StEnxkY6eYCdAbBdnCnlKAXXuiz021yBD2_Q&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qL04eBID6bCbUKlPfrrIZA&_nc_tpa=Q5bMBQLfXTD85d_Xhfxn-C5R-fFK9Dp4_3wVPn3kTsFO5IzBKxQcNRtORm7rEUz1YlJyei9B3XPiBpR7Kg&oh=00_AQV7cRz68pdkOsBm8-yL_5l9sNkTgSLXQVEnpEixV5eAJA&oe=6B28C8FF",
@@ -31522,7 +31529,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261217-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1740004254184933",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -32360,7 +32367,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-17 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740564110795614": {
    "fingerprint": "7afd6740f88468bab0b2",
