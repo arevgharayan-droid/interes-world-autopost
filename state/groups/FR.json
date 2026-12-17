@@ -69,6 +69,7 @@
   "496175f3ea0610fb9a6c": "2026-12-16T12:00:15+00:00",
   "4a616d150326b553381f": "2026-12-07T12:57:06+00:00",
   "4ae38f037c4ceb91adbe": "2026-12-13T23:30:49+00:00",
+  "4b0923fc3b0c34c8d19a": "2026-12-17T22:45:22+00:00",
   "4b176edf0c65c6a1b813": "2026-12-05T13:19:42+00:00",
   "4bcf500805290fe320eb": "2026-12-13T23:34:04+00:00",
   "4ce120b785b39c384796": "2026-12-13T18:33:22+00:00",
@@ -123,6 +124,7 @@
   "87be620603b9a7c24e89": "2026-12-06T23:24:41+00:00",
   "897cb435d89a338bf6f4": "2026-12-07T12:57:06+00:00",
   "8be9cea934785896498f": "2026-12-05T17:48:25+00:00",
+  "8cf1370cf57eb7a1599f": "2026-12-17T22:45:22+00:00",
   "8feca694ea43de8fcf97": "2026-12-13T23:26:33+00:00",
   "9071b79d3980b033a2ba": "2026-12-06T23:24:41+00:00",
   "90f1e9d4ff12620de960": "2026-12-06T23:14:42+00:00",
@@ -44867,7 +44869,89 @@
   },
   "2026-12-18 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أمام قاعة المحكمة المكتظة اتهمني والداي بسرقة أموال العائلة وزوّرا عقداً ليأخذا ستين بالمئة من شركتي، لكن كلمتين فقط نطقتُ بهما قلبتا وجه أبي رأساً على عقب",
+     "warnings": [
+      "часть 1: 326 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2114,
+     "wp_media_id": 2113,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "gen_attempts": 1,
+     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: язык (часть 1) похож на NL, а нужен ES; язык (часть 3) похож на IT, а нужен ES",
+     "pages": {}
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Devant le tribunal, mes parents ont brandi un faux contrat pour s'emparer de mon entreprise, mais quand j'ai demandé « Quelle grand-mère ? », mon père a blêmi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3149,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-18T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935411619_1751655329686492_8408541960754390819_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=DMMErswY3BMQ7kNvwH8Dnfw&_nc_oc=AdqVSUZcMW1Iioi-XIZGm-U6X80M9XKhzAbpGX4ouHfEBSQBcO-ujvmSkCN6_f3Qsl4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=f0OxpllsSSh29YMIZ8ACMA&_nc_tpa=Q5bMBQKr6vjP40lnEJSt1Mq9rweGkr8eCC5St9iphqlPn2Fc0ASFvTqz7Ap2cqCJ-wkDJSM46Wnv2ita9A&oh=00_AQXSBPK6ufmwcEhX8MdBgFTqTuPekMitx-QFJCOvkE4oqQ&oe=6B2A1CE5",
