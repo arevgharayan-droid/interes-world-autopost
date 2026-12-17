@@ -50,6 +50,7 @@
   "32a7e7e0bb3941b068bf": "2026-12-08T23:08:43+00:00",
   "32effb9c2e3b37da73db": "2026-12-15T09:51:45+00:00",
   "35bee31e9892adc1e0f8": "2026-12-07T15:39:49+00:00",
+  "36dc7a38d7511f8eb68f": "2026-12-17T22:33:26+00:00",
   "38d3c447b50e4fae8ac0": "2026-12-10T19:30:37+00:00",
   "394cca8df8e6aa31c387": "2026-12-08T23:30:15+00:00",
   "3a7e3c88dde5bc68adbc": "2026-12-15T16:37:26+00:00",
@@ -70,6 +71,7 @@
   "4bcf500805290fe320eb": "2026-12-13T23:34:04+00:00",
   "4ce120b785b39c384796": "2026-12-13T18:33:22+00:00",
   "4e39393600b67581eac0": "2026-12-07T15:39:49+00:00",
+  "4fe5d9072e24c49a0d2d": "2026-12-17T22:33:26+00:00",
   "51a0ba3024a97f007b2c": "2026-12-07T00:11:11+00:00",
   "52aef3c1f4d2eaf280b8": "2026-12-07T19:39:59+00:00",
   "541c03434f39b8fff18e": "2026-12-08T23:08:43+00:00",
@@ -109,6 +111,7 @@
   "7ec3bca0ce6088bb45cb": "2026-12-14T09:56:01+00:00",
   "7f5d2ffb83e8828ea2e7": "2026-12-08T23:26:25+00:00",
   "8227401b5af2f62e88e0": "2026-12-06T23:03:55+00:00",
+  "82b6237ad67411b91a44": "2026-12-17T22:33:26+00:00",
   "82c329236f068df35df5": "2026-12-06T23:31:29+00:00",
   "836df011969354f2fb41": "2026-12-13T23:21:29+00:00",
   "83cea6ce8e2f4d197c38": "2026-12-07T15:39:49+00:00",
@@ -44222,7 +44225,107 @@
   },
   "2026-12-18 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "في الثانية فجراً وجدت زوجي المقعد منذ ثلاث سنوات يقف في المطبخ على قدميه، وعندما سمعت ما قاله لأبيه أخرجت هاتفي وبدأت أسجّل",
+     "warnings": [
+      "часть 3: 407 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2088,
+     "wp_media_id": 2086,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A las 2:07 de la madrugada vi a mi marido, paralítico desde hacía tres años, caminando por la cocina, y lo que dijo por teléfono me hizo empezar a grabar",
+     "warnings": [
+      "часть 2: 589 слов",
+      "часть 1 не обрывается на «…»"
+     ],
+     "wp_error": null,
+     "wp_id": 2087,
+     "wp_media_id": 2086,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "À 2 h 07 du matin, j'ai surpris mon mari, paralysé depuis trois ans, debout dans la cuisine en train de planifier comment me prendre l'héritage de mon père",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3105,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938450984_1485053490422185_3210842098465386706_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uKtlvOJ3OrkQ7kNvwEnuFl8&_nc_oc=AdoHZ1aL_-xStFSHlfYjLPtXgJW2PlF5q9rIERMKFZeHW36FrcY_AtaWpYAWpFloIR0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8srB6CRgFYCgqAigiaqFnw&_nc_tpa=Q5bMBQKozJ5s99ixfZ7_un_UEmwQfAt8u4hh1_xZVE1WEIHU60dFW4rvU3nNSZ2F8FLr2IcFxarXyfTp5g&oh=00_AQWuWnu_HYTMKy2pPLd1gr6SxQSn9htJ5JwDZlpLqrbiow&oe=6B2A428A",
@@ -44234,7 +44337,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1430-fr.jpg"
    },
    "source_key": "post:100067526447776_1485732693687598",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -45689,7 +45792,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-18 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",

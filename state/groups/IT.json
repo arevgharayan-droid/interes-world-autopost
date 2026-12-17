@@ -28935,7 +28935,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-18T02:33:27+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797599820,
+       "status": "sending"
+      }
+     },
      "title": "Mi finsi un pensionato al verde al club esclusivo della famiglia della fidanzata di mio figlio, ma quando chiesi del loro debito da diciotto milioni, il padre lasciò cadere la forchetta",
      "warnings": [],
      "wp_error": null,
