@@ -12,6 +12,7 @@
   "07dc569bd62e8b544be2": "2026-12-06T22:59:47+00:00",
   "08f90ad9da881fa5cdbf": "2026-12-10T18:50:44+00:00",
   "0ac5ad952785f433cf9d": "2026-12-16T12:00:12+00:00",
+  "0f9b828bfaf2fbeccc12": "2026-12-17T22:38:29+00:00",
   "12029ed1f9a98f5f16b7": "2026-12-06T14:35:18+00:00",
   "15675c5272f5e0e0591f": "2026-12-17T01:01:15+00:00",
   "15ffe21ec6fd312276db": "2026-12-13T10:11:43+00:00",
@@ -20,6 +21,7 @@
   "1900d81a99daa04a3219": "2026-12-17T01:01:15+00:00",
   "19127e51bbfce73f3785": "2026-12-17T01:01:15+00:00",
   "19372c4841b5dff7dcf3": "2026-12-05T11:36:44+00:00",
+  "1cdebe9807c677b478a8": "2026-12-17T22:38:29+00:00",
   "1d184ba0b5cb6661cad2": "2026-12-05T11:36:44+00:00",
   "207f3756f5765f5e5e69": "2026-12-13T23:18:25+00:00",
   "21faab1f2fb40ad63e3f": "2026-12-05T23:13:09+00:00",
@@ -58,6 +60,7 @@
   "4b98b50d2190694abf05": "2026-12-14T09:53:12+00:00",
   "4c82f1182ae48c924c14": "2026-12-06T23:05:20+00:00",
   "4cd15be007de264c2a7f": "2026-12-09T23:42:12+00:00",
+  "4e66f31b8c46bdfec9eb": "2026-12-17T22:38:29+00:00",
   "4eabf175dad02e4bee84": "2026-12-08T22:55:43+00:00",
   "4ebe3c1e0b7b2add2792": "2026-12-07T15:39:44+00:00",
   "4fccf20ccced71c2dc57": "2026-12-08T23:01:16+00:00",
@@ -23086,7 +23089,94 @@
    }
   },
   "2026-12-19 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Schwiegertochter schickte mich an Heiligabend in den eiskalten Wohnwagen, doch um zwei Uhr nachts klopften meine Enkel mit einem Geheimnis an die Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3142,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn schoondochter stuurde me met kerst naar een ijskoude camper, maar om twee uur 's nachts klopten mijn kleinkinderen aan met alle dekens van hun bed",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3141,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha nora me mandou dormir num trailer a catorze graus negativos no Natal, mas às duas da manhã meus netos bateram à porta com todos os cobertores e me contaram o motivo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2109,
+     "wp_media_id": 2108,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-0000-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937097276_122160376347170576_5700637521423570949_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Wv1f8hrNdecQ7kNvwFp8uX4&_nc_oc=Adp-o7XYq0yaQ9chItzZ5DEK4FiOSZFZkX0F6lKekKwQHQl_Uqs-OSHrJHcBXC3fSSo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Bpeb5gttC2c06JISXgeiVQ&_nc_tpa=Q5bMBQKCJuLsaYQucLWWB78xYm0xdJxzBFpITBNHgTNp3MM3nzoiFRg4j9U0RFqQxcHGcakyvJO9gdZV7Q&oh=00_AQUcKowedz7DAIpfglP10nHKpq-gC_WnK9ZpzaCJBTFMAw&oe=6B2A2329",
@@ -23098,7 +23188,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-0000-nl.jpg"
    },
    "source_key": "post:61585117295331_122160376371170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25617,7 +25707,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-19 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
