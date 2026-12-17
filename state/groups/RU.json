@@ -28889,7 +28889,23 @@
   "2026-12-19 00:00": {
    "langs": {},
    "slot_iso": "2026-12-19T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932619939_1745981413587217_6214170102725108901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Hb4kO1pV9SUQ7kNvwFjh87E&_nc_oc=AdptvdYtsvSy6j2rZhI1WeM85gwO0ETDWm8YzQVTcVl__NRMIGzN0l4tb8_lQR3m25g&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=KgnwNa1yKWLkFLVB_dEf7w&_nc_tpa=Q5bMBQL8l8oKQiX7vR3yRcK3un5-iB1TNQ8Z_AzJf0zthxv5FygZLqQxd4z8y6r8zwKsLUpPYjt9-MvtSA&oh=00_AQXpzubZlwSPaVbN5ImmKqSJUQjZTYdpgogcAbuFerK3kg&oe=6B2A21C1",
+    "link": "https://www.facebook.com/story.php?story_fbid=1745981473587211&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"I discovered newborn twins on my doorstep just a week after losing my own — 18 years later, they said, \"\"Mom, there's something about our birth you need to know.\"\"\n\nI'd barely returned from the hospital when an unfamiliar noise came from outside my front door.\n\nA large laundry basket had been abandoned on my porch. Inside lay two newborn babies, a boy and a girl, bundled in faded blue blankets.\n\nI could hardly believe my eyes.\n\nTwo weeks before, at thirty-four weeks pregnant, my husband had admitted he was in love with another woman.\n\nAs I pleaded with him to stay and consider our babies, he kept packing his belongings.\n\nAfter his departure, I hardly ate or slept. Several days later, severe abdominal pain sent me rushing to the hospital.\n\nMy twins were born prematurely. Neither survived.\n\nI'd spent six years trying to conceive. Within days, I'd lost the family I'd always dreamed of having.\n\nFinding those two newborns on my porch seemed like a miracle. Tears streamed down my face.\n\n\"\"Oh, my God. What on earth?\"\" I gasped, gazing at them in astonishment.\n\nI brought them inside and notified the authorities. No one stepped forward to claim them.\n\nFollowing months of interviews and paperwork, I became their foster mother before eventually adopting them.\n\nBeing a single mother to Nora and Eli was challenging.\n\nI took extra shifts, kept the same winter coat for eleven years, and occasionally survived on toast at dinner so they could have second helpings.\n\nYet I'd never felt happier.\n\nOn my fortieth birthday, the twins combined their allowance savings to purchase a necklace with four small birthstones — one representing each of my children.\n\nEvery year, we marked the anniversary of their arrival with what we called their second birthday. I'd make an apple pie, light two candles, and recount how they'd entered my life.\n\nBut this year, not long after their eighteenth birthday, both left their pie untouched.\n\nNora repeatedly glanced toward Eli, seemingly waiting for him to speak.\n\n\"\"What's going on, sweetheart? Is something wrong?\"\"\n\nRead full story in 1st comment 👇\"",
+    "wp_media_id": 2098,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-0000-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1745981473587211",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-10-29T16:40:38+00:00",
@@ -28923,6 +28939,7 @@
   "link:1b3d6d8adddade6084da": {},
   "link:1bad419ca7ab4182f38c": {},
   "link:1e60dd17dd8cec226956": {},
+  "link:1eed91ed244daad3afc5": {},
   "link:213538921ec074ed57e9": {},
   "link:235be320017a40f1079d": {},
   "link:23bfd53c96eef336be01": {},
@@ -29818,6 +29835,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-14 14:30",
    "status": "used"
+  },
+  "post:100045261260562_1745981473587211": {
+   "fingerprint": "9d88707e3cdce599c596",
+   "link": "https://www.facebook.com/story.php?story_fbid=1745981473587211&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-19 00:00",
+   "status": "reserved"
   },
   "post:100045261260562_1746250430226982": {
    "fingerprint": "6c9e75ef9857d85a2cc9",
