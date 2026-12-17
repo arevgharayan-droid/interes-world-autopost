@@ -53,6 +53,7 @@
   "d162fd363445a3f791bd": "2026-12-17T22:34:18+00:00",
   "d2bcb9c414d83124a1d6": "2026-12-16T14:01:18+00:00",
   "d54ee97ac07474f0f452": "2026-12-13T10:11:37+00:00",
+  "dffb878e538f1be65b8d": "2026-12-17T22:36:02+00:00",
   "e08dd17e999499b3bd15": "2026-12-17T22:30:22+00:00",
   "e167bce7e6eef38a7cae": "2026-12-06T22:58:15+00:00",
   "e76dcf5e86238c1dda34": "2026-12-10T18:50:35+00:00",
@@ -17051,7 +17052,72 @@
   },
   "2026-12-18 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My fiancé's mistress swapped his name on our wedding invitations, and he laughed, sure I'd beg him to fix it, but I accepted the name printed in gold",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3130,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936230181_1751587879693237_4859943614403891728_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8VQAttcBTRAQ7kNvwGoxOcS&_nc_oc=AdpBfrt4moE_rC1wq4CZyhgKIIYMYIiTvj-ZTURsnElcp062WewYZFTY2iEB-H1Z5SM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=HXdokhE_ee27iZ8BmYvABg&_nc_tpa=Q5bMBQKCh7KkADiiirJ5It-vat61ycXCZgqZoYeOiI3iDrdCwD54svkm6GEyF23xYP_vJ4iNE_7teb4bJw&oh=00_AQV9U-4d7MNh1Z_d9OXuQTTWSnYEGA8F10MDsHTecMQyYQ&oe=6B2A48E0",
@@ -17063,7 +17129,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-2130-en.jpg"
    },
    "source_key": "post:100045261260562_1751587913026567",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -17874,7 +17940,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
