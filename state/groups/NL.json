@@ -24829,7 +24829,10 @@
      "generated": true,
      "pages": {},
      "title": "Meine Schwiegermutter stand plötzlich in meiner winzigen Wohnung und flüsterte entsetzt, wie ihr Sohn uns hatte leben lassen, doch erst ein Beleg über 20.000 Dollar zeigte ihr, wozu er wirklich fähig war",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3065,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24868,7 +24871,18 @@
      "generated": true,
      "pages": {},
      "title": "Minha sogra chegou de surpresa e viu o apartamento onde meus filhos viviam, mas quando coloquei sobre a mesa o recibo de 20 mil dólares assinado pelo filho dela, ela entendeu que ele havia cruzado um limite",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2060,
+     "wp_media_id": 2059,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261217-1200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -24887,6 +24901,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-17T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/932783556_1479574147636786_8702887846277563237_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GxAjmaUOuYcQ7kNvwEt7bpI&_nc_oc=AdqL9-uHF7Jkv9h4xu3O57xbdVJhBk5jfDhj6nwYT_xtA9ZPOPj3Oeq0Wqr6tTyukYA&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dhrQeWFKFq-QBdDhLnT6Eg&_nc_tpa=Q5bMBQJhINdWHpqtv642zPZyfqgu9758jZjqQyFbvZnyHkkruHkMbZzKDrY_eU5vNjaLVN6Ayn3cA-Dqkg&oh=00_AQXUP7c_-wmkZsy4_a5zdPUEH0J2mHpEXI9C0k3tf_-Osw&oe=6B28CFCC",
@@ -24898,7 +24913,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261217-1200-nl.jpg"
    },
    "source_key": "post:100067526447776_1479574384303429",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -26671,7 +26686,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-17 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1463262675987813": {
    "fingerprint": "bb02176043329ab66fc7",

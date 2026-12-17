@@ -50,6 +50,7 @@
   "4e537f2617bb612924e8": "2026-12-06T22:59:18+00:00",
   "4e9601af837f58910b9e": "2026-12-03T00:16:04+00:00",
   "4fd4b82e6f9863c0c1db": "2026-12-05T13:24:01+00:00",
+  "5059e1a0cd40902c1b43": "2026-12-17T01:01:19+00:00",
   "5175b12e4ead2bb9e86b": "2026-12-15T16:35:21+00:00",
   "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
   "546051d2e91d45d3e52b": "2026-12-14T09:53:25+00:00",
@@ -115,6 +116,7 @@
   "c6af51fe563af38a4119": "2026-12-05T12:09:29+00:00",
   "c708fd4971ca6460d7ea": "2026-12-06T22:59:18+00:00",
   "c83d38558a06b14f106c": "2026-12-06T23:04:15+00:00",
+  "c8d00bd8ba73ff4aacbf": "2026-12-17T01:01:19+00:00",
   "ca59ff6ae960ac558188": "2026-12-06T14:35:51+00:00",
   "ca5aeac7d9b06cce5f07": "2026-12-07T13:11:18+00:00",
   "cc62d107f9981de642ba": "2026-12-07T12:46:54+00:00",
@@ -31443,7 +31445,72 @@
    "status": "missed"
   },
   "2026-12-17 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Соседка разбила железным прутом пандус, который мой сын построил для мальчика в инвалидной коляске, но утром у её дома остановились три чёрных внедорожника",
+     "warnings": []
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Komşumuzun tekerlekli sandalyedeki oğluna oğlum rampa yaptı, bir kadın onu parçaladı ama ertesi sabah kapısına gelen siyah araçları görünce titremeye başladı",
+     "warnings": []
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-17T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mCXjY-FnWMYQ7kNvwHtvsOJ&_nc_oc=AdoL97y8PrbUJPXe9mAnc1Jnqo6qQt5StEnxkY6eYCdAbBdnCnlKAXXuiz021yBD2_Q&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qL04eBID6bCbUKlPfrrIZA&_nc_tpa=Q5bMBQLfXTD85d_Xhfxn-C5R-fFK9Dp4_3wVPn3kTsFO5IzBKxQcNRtORm7rEUz1YlJyei9B3XPiBpR7Kg&oh=00_AQV7cRz68pdkOsBm8-yL_5l9sNkTgSLXQVEnpEixV5eAJA&oe=6B28C8FF",
