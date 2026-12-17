@@ -19653,11 +19653,13 @@
       },
       "101588396361082": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "104114086037068": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1060733217128705": {
        "attempts": 1,
@@ -19671,15 +19673,18 @@
       },
       "106713875762456": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1124356437436072": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1216797458177204": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1220745651126185": {
        "attempts": 1,
@@ -19693,7 +19698,8 @@
       },
       "1262322626965582": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "233545296514172": {
        "attempts": 1,
