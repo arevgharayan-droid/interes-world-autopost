@@ -68,7 +68,6 @@
   "fcf79c844d29d28a8839": "2026-12-13T23:13:51+00:00"
  },
  "outputs": {
-  "1016419758218222_122149479261204972": "2026-12-03T10:36:23+00:00",
   "1016419758218222_122149479963204972": "2026-12-03T13:07:24+00:00",
   "1016419758218222_122149480923204972": "2026-12-03T15:37:13+00:00",
   "1016419758218222_122149481511204972": "2026-12-03T17:12:22+00:00",
@@ -112,7 +111,6 @@
   "1016419758218222_122150485821204972": "2026-12-11T08:35:53+00:00",
   "1016419758218222_122150673441204972": "2026-12-12T14:37:06+00:00",
   "1016419758218222_122150765925204972": "2026-12-13T10:12:26+00:00",
-  "108881571809093_1179213844785568": "2026-12-03T10:36:42+00:00",
   "108881571809093_1179219881451631": "2026-12-03T13:07:59+00:00",
   "108881571809093_1179225688117717": "2026-12-03T15:37:21+00:00",
   "108881571809093_1179231424783810": "2026-12-03T17:12:29+00:00",
@@ -179,7 +177,6 @@
   "108881571809093_1194104919963127": "2026-12-16T14:37:31+00:00",
   "108881571809093_1194376256602660": "2026-12-16T19:31:12+00:00",
   "108881571809093_1194592376581048": "2026-12-17T09:40:03+00:00",
-  "1165836896614851_122148558327384677": "2026-12-03T10:37:12+00:00",
   "1165836896614851_122148559161384677": "2026-12-03T13:08:31+00:00",
   "1165836896614851_122148560499384677": "2026-12-03T15:37:34+00:00",
   "1165836896614851_122148561741384677": "2026-12-03T17:12:43+00:00",
@@ -223,7 +220,6 @@
   "1165836896614851_122150165283384677": "2026-12-11T08:36:15+00:00",
   "1165836896614851_122150490621384677": "2026-12-12T14:36:49+00:00",
   "1165836896614851_122150659365384677": "2026-12-13T10:11:58+00:00",
-  "1167352663135230_122151032745384760": "2026-12-03T10:37:46+00:00",
   "1167352663135230_122151033327384760": "2026-12-03T13:09:07+00:00",
   "1167352663135230_122151034821384760": "2026-12-03T15:38:07+00:00",
   "1167352663135230_122151036159384760": "2026-12-03T17:13:16+00:00",
@@ -1842,285 +1838,6 @@
   "975714512286925_122153166585209153": "2026-12-13T10:18:24+00:00"
  },
  "slots": {
-  "2026-12-03 14:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1016419758218222": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122149479261204972_1173561221793633",
-       "error": null,
-       "last_attempt": "2026-12-03T03:47:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122149479225204972",
-       "post_id": "1016419758218222_122149479261204972",
-       "status": "done"
-      },
-      "108881571809093": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1179213844785568_975831442027869",
-       "error": null,
-       "last_attempt": "2026-12-03T03:50:29+04:00",
-       "mode": "schedule",
-       "photo_id": "1179213824785570",
-       "post_id": "108881571809093_1179213844785568",
-       "status": "done"
-      },
-      "1165836896614851": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122148558327384677_4095614447248205",
-       "error": null,
-       "last_attempt": "2026-12-03T03:45:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122148558297384677",
-       "post_id": "1165836896614851_122148558327384677",
-       "status": "done"
-      },
-      "1167352663135230": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122151032745384760_3216270205246096",
-       "error": null,
-       "last_attempt": "2026-12-03T03:45:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122151032709384760",
-       "post_id": "1167352663135230_122151032745384760",
-       "status": "done"
-      },
-      "117220714573166": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1169755812654313_1851441139222670",
-       "error": null,
-       "last_attempt": "2026-12-03T03:49:27+04:00",
-       "mode": "schedule",
-       "photo_id": "1169755785987649",
-       "post_id": "117220714573166_1169755812654313",
-       "status": "done"
-      },
-      "1210639158790064": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122156101533346409_1149444580816908",
-       "error": null,
-       "last_attempt": "2026-12-03T03:53:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122156101497346409",
-       "post_id": "1210639158790064_122156101533346409",
-       "status": "done"
-      },
-      "1235940142932696": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120996505408404_1650264466878988",
-       "error": null,
-       "last_attempt": "2026-12-03T03:44:30+04:00",
-       "mode": "schedule",
-       "photo_id": "122120996475408404",
-       "post_id": "1235940142932696_122120996505408404",
-       "status": "done"
-      },
-      "162144310308183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122263879484093350_1125930886950107",
-       "error": null,
-       "last_attempt": "2026-12-03T03:50:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122263879418093350",
-       "post_id": "162144310308183_122263879484093350",
-       "status": "done"
-      },
-      "220697507802568": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122346490952237583_4584759731841200",
-       "error": null,
-       "last_attempt": "2026-12-03T03:48:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122346490922237583",
-       "post_id": "220697507802568_122346490952237583",
-       "status": "done"
-      },
-      "236129656261330": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122231814578294596_1147686654635875",
-       "error": null,
-       "last_attempt": "2026-12-03T03:48:19+04:00",
-       "mode": "schedule",
-       "photo_id": "122231814548294596",
-       "post_id": "236129656261330_122231814578294596",
-       "status": "done"
-      },
-      "237939756073256": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122359795742234096_1146903284608273",
-       "error": null,
-       "last_attempt": "2026-12-03T03:50:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122359795712234096",
-       "post_id": "237939756073256_122359795742234096",
-       "status": "done"
-      },
-      "353293117873308": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122162814278416253_2433953400742338",
-       "error": null,
-       "last_attempt": "2026-12-03T03:52:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122162814248416253",
-       "post_id": "353293117873308_122162814278416253",
-       "status": "done"
-      },
-      "621364207735841": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122217131534909607_2354389032079109",
-       "error": null,
-       "last_attempt": "2026-12-03T03:51:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122217131504909607",
-       "post_id": "621364207735841_122217131534909607",
-       "status": "done"
-      },
-      "708817825659143": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122150344779010869_1700728204866271",
-       "error": null,
-       "last_attempt": "2026-12-03T03:52:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122150344749010869",
-       "post_id": "708817825659143_122150344779010869",
-       "status": "done"
-      },
-      "914823471720372": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122150340741209718_1015053224396514",
-       "error": null,
-       "last_attempt": "2026-12-03T03:46:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122150340711209718",
-       "post_id": "914823471720372_122150340741209718",
-       "status": "done"
-      },
-      "921611111039858": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122146477341200344_1778177517062213",
-       "error": null,
-       "last_attempt": "2026-12-03T03:46:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122146477311200344",
-       "post_id": "921611111039858_122146477341200344",
-       "status": "done"
-      },
-      "975714512286925": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122152013745209153_1158939070020309",
-       "error": null,
-       "last_attempt": "2026-12-03T03:47:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122152013715209153",
-       "post_id": "975714512286925_122152013745209153",
-       "status": "done"
-      }
-     },
-     "title": "I Drove Nine Hours to Celebrate My Brother's Engagement After Funding His Ring, But His Fiancée Called Me \"Unimportant,\" So I Walked Out and Canceled the $10,000",
-     "warnings": [
-      "длина статьи 994 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 1795,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "moved_from": "2026-12-03 15:30",
-   "prepared": true,
-   "slot_iso": "2026-12-03T14:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939604734_1578671657617179_6530682018112145272_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JNx7BepKNsQQ7kNvwHcut0H&_nc_oc=Adr0SeSZyX0_Mz5YL35DLcnred7ZtqajplNvkyS0GbHg2ECJ_Hbrv5Q5i6OrOgJmiZo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ro-OlduXvRuw7wVgsbraMg&_nc_tpa=Q5bMBQIWQAKRD0FKcKMmM-Ei0_j4kLWiWdLRxQooKDJGV_Eqwx8tS1lIsmzkZJezKX_acECwzaaPRMADtQ&oh=00_AQVddvIpzlDr3Z-fkvEIDU6x4TO_usWqaRAjszHawJTMmA&oe=6B1683CA",
-    "link": "https://www.facebook.com/story.php?story_fbid=1578671767617168&id=100064230806326",
-    "origin": "manual",
-    "page_id": "100064230806326",
-    "text": "I Drove Nine Hours to Celebrate My Brother's Engagement After Offering Him $10,000 for the Ring. But When His Fiancée Saw Me, She Looked Me Up and Down and Remarked, “Oh, You Actually Came? We Already Have Enough Unimportant People Here.” I Simply Smiled and Left. That Evening, I Canceled the Pending Transfer, Blocked Them Both, and Shared a Screenshot With One Message: “Congratulations to the Happy Couple. Let's See How Far Entitlement Gets You Without My Contribution.”\n\nMy name is Aaron. I'm thirty-one years old, and until recently, I genuinely believed my younger brother, Jake, and I had a strong relationship.\n\nWe weren't the kind of siblings who called each other every day, but we had shared plenty of wonderful childhood memories.\n\nWe slept in bunk beds, constructed elaborate Lego cities, and occasionally helped each other avoid trouble during our teenage years.\n\nWhen Jake moved three states away to pursue a career in finance and met his future fiancée, Courtney, I was genuinely excited for him.\n\nAlthough I hadn't met her personally, Jake frequently sent me photographs and spoke enthusiastically about their relationship.\n\n“She's elegant and sophisticated,” he would say. “Being with her makes me want to achieve more.”\n\nI wasn't entirely sure what he meant, but I told him how proud I was.\n\nWhen he mentioned that he was considering proposing, I offered to contribute toward the engagement ring.\n\nInitially, he politely declined.\n\nSeveral weeks later, however, he called and somewhat awkwardly asked whether my offer was still available.\n\n“Absolutely,” I replied. “How does ten thousand dollars sound? Just make sure you're getting something worthwhile.”\n\nI arranged the transfer the following morning.\n\nNo conditions.\n\nNo written agreement.\n\nJust an older brother wanting to support someone he loved.\n\nWhen the engagement party approached, Jake called to ask whether I would be attending.\n\nAlthough I lived nine hours away, I assured him I wouldn't miss such an important occasion.\n\n“Courtney's relatives are coming from California,” he explained. “It's going to be a pretty impressive celebration.”\n\nI reserved a hotel room for two nights, cleaned my car, and packed a special bottle of vintage wine I had been saving since my college days.\n\nI thought it would make a thoughtful engagement present.\n\nI even purchased a new dress shirt because I wanted to make a good impression on Courtney's family.\n\nOn Saturday afternoon, I arrived at an elegant country club located just outside town.\n\nThe parking lot was filled with luxury sedans and expensive SUVs.\n\nAlmost immediately, I felt slightly out of place.\n\nNevertheless, I reminded myself why I was there.\n\nI had come to celebrate my brother's happiness.\n\nAs soon as I entered the reception hall, I recognized Courtney from the photographs Jake had shared.\n\nShe was standing beside two elegantly dressed women, laughing and enjoying a conversation.\n\nSince Jake hadn't noticed my arrival, I decided to introduce myself.\n\n“Hello! You must be Courtney. I'm Aaron, Jake's older brother.”\n\nShe turned toward me.\n\nThere was no welcoming smile.\n\nNo friendly greeting.\n\nInstead, she slowly examined my appearance, from my shoes to the collar of my shirt.\n\nThen she tilted her head and replied in an overly sweet voice.\n\n“Oh… you actually came?”\n\nFor a moment, I wondered whether I had misunderstood her.\n\nBut before I could respond, she turned toward one of her companions.\n\n“We already have enough unimportant people here.”\n\nShe spoke just loudly enough for me to hear.\n\nThe woman beside her quietly laughed.\n\nI stood there, struggling to understand what had just happened.\n\nPerhaps it was an awkward joke.\n\nPerhaps her sense of humor was different from mine.\n\nI wanted to give her the benefit of the doubt, but her expression made her intentions perfectly clear.\n\nShe didn't introduce me to her friends.\n\nShe didn't offer to find Jake.\n\nShe simply returned to her conversation, leaving me standing there as though my presence had interrupted something far more important.\n\nThat was when I realized this wasn't an innocent misunderstanding.\n\nI had spent nine hours traveling nearly six hundred miles to celebrate my brother's engagement, only to be treated like someone who didn't belong.\n\nI glanced around the crowded ballroom.\n\nWaiters carried trays of champagne.\n\nGuests laughed beneath beautiful chandeliers.\n\nAcross the room, I spotted Jake speaking with Courtney's father and another man wearing an expensive gray blazer.\n\nFor a moment, I considered approaching him and explaining what his fiancée had just said.\n\nBut another thought stopped me.\n\nIf Courtney felt comfortable treating me this way before they were even married, what would happen during future family gatherings?\n\nAnd had Jake ever noticed this side of her?\n\nRather than creating an uncomfortable situation, I quietly turned around and walked outside.\n\nThe afternoon sun was beginning to disappear behind the buildings.\n\nI sat inside my car for several minutes, still holding the bottle of wine I had intended to give them.\n\nThen my phone vibrated.\n\nTwo messages from Jake appeared.\n\n“Where are you?”\n\nFollowed by another.\n\n“Courtney mentioned seeing you. Is everything all right?”\n\nI didn't reply.\n\nInstead, I opened my banking application.\n\nThe $10,000 contribution I had arranged for his engagement ring was still pending because the transaction had been flagged for review.\n\nI checked whether I could cancel it before the funds were fully transferred.\n\nThe option was still available.\n\nI selected it.\n\nA few seconds later, a confirmation appeared on my screen.\n\nThe pending transfer had been successfully canceled.\n\nTen thousand dollars.\n\nBack under my control.\n\nSurprisingly, I didn't feel particularly pleased or guilty.\n\nI simply felt as though I had corrected a decision that no longer made sense.\n\nI saved the confirmation and blocked both Jake's and Courtney's numbers.\n\nThe unopened bottle of vintage wine remained on the passenger seat.\n\nAs I drove away, I glanced once more at the beautifully illuminated country club in my rearview mirror.\n\nEveryone inside apparently belonged there.\n\nI had finally decided that I didn't need their approval to know where I belonged.\n\nThat evening, back in my hotel room, I ordered a burger, sat on the edge of the bed, and uploaded a single screenshot to Instagram.\n\nIt showed the canceled $10,000 transfer.\n\nMy caption was simple:\n\n“Congratulations to the happy couple. Hopefully, entitlement is worth more than my financial support.”\n\nThe following morning, my phone remained unusually quiet.\n\nNo calls.\n\nNo messages.\n\nNo explanations.\n\nIt felt as though everyone was waiting for someone else to respond first.\n\nWhen I briefly checked social media, I noticed that several cousins and longtime friends had quietly liked my post.\n\nNobody commented publicly, but by midday, private messages began arriving.\n\nMy cousin Lexi was the first.\n\n“Wait… did that actually happen?”\n\nThen came a message from my aunt, who had always worried that Jake rushed into relationships.\n\n“I had a feeling something wasn't quite right about her.”\n\nFinally, my old friend Malik reached out.\n\n“That's quite a situation, man. Are you doing okay?”\n\nBut there was still nothing from Jake.\n\nI opened WhatsApp and noticed that he hadn't even read the message I had sent three days earlier about the driving conditions on my way to the celebration.\n\nIt was still sitting there, unopened.\n\nFor years, I had made myself available whenever my younger brother needed something.\n\nNow, for the first time, I wondered whether he appreciated me as a brother or simply valued what I could provide.\n\nWhat I didn't know was that Courtney and her family were already discussing how to get the $10,000 back—and their next decision would turn an uncomfortable engagement party into a much bigger family conflict.\n\nContinue reading in the comments to discover what happened next… 👇",
-    "wp_media_id": 1794,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261203-1530-en.jpg"
-   },
-   "source_key": "post:100064230806326_1578671767617168",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-03 15:00": {
    "langs": {},
    "note": "пропущен по просьбе",
