@@ -28856,13 +28856,17 @@
      "generated": true,
      "pages": {},
      "title": "Kilo verince kocam elime boşanma kâğıtlarını tutuşturdu, parası için evlendiğini sanıyordum ama ailemle ilgili gerçeği duyunca yerimde donup kaldım",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2097,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/928224527_1742083850643640_561139163694242196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3IidEmoX6BgQ7kNvwHGMMZT&_nc_oc=Ado8P_zjUcjqvqZHOH-AryA4gjBqPxEsoCYiOy9SbR5beINoTcPWY_fY3Ux7QnM1LIg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6pvh0VoIQ59Cp0luN-GIgg&_nc_tpa=Q5bMBQKQC343fZ3xfjIkRB5Tif6p8oBbx9qLRCzuEpMYdNbL7cjrvCmI9qVpsd78ieDzBVYZqKbNC7M9og&oh=00_AQU7ZYMBkG0bETp9kNwcwp0Kt7X79I4x_LtVO9sX1o9oPA&oe=6B2A27E6",
@@ -28874,7 +28878,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261218-2130-ru.jpg"
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -29757,7 +29761,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742500927268599": {
    "fingerprint": "0a9941387f0b71e758e1",
