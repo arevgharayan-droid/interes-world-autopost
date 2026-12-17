@@ -18703,7 +18703,10 @@
      "generated": true,
      "pages": {},
      "title": "He gave me until Saturday to leave my own apartment for his mistress, but when his family arrived with suitcases and a cake, the person waiting behind the door wiped every smile away",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3081,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -18746,6 +18749,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936711406_1751744613010897_6846953824609639455_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=pxpUg6EgR7MQ7kNvwFPxg94&_nc_oc=Adp03uHdgKdFRQlPazEBc7m83yRoUGZj2DIwnUVjfo0a5s-T5uHDc42-wm1QaxXvDfc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=yJuRnsH0vrZLTwMYQmxIlg&_nc_tpa=Q5bMBQIwKT6fyrBd_3iNJneowRDzoFUANSc8sW_A2lWhxg2Gdg_XUzGR0jp0kGXR1h1Kyh87rajHm1Kuwg&oh=00_AQW4P5hxMKR_PCIesIYgzm5wtMtg_lV518RMbplpYzEQ3A&oe=6B2A335F",
@@ -18757,7 +18761,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1200-en2.jpg"
    },
    "source_key": "post:100045261260562_1751744653010893",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19599,7 +19603,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
