@@ -31,6 +31,7 @@
   "24bbaad3e38f6c55541a": "2026-12-12T14:36:50+00:00",
   "270c3481cad4dbd885a1": "2026-12-08T22:50:09+00:00",
   "27592f47c10a46e9593d": "2026-12-17T22:34:20+00:00",
+  "27628862e3b25db34010": "2026-12-17T23:07:35+00:00",
   "28c919c7b873ccb442d6": "2026-12-08T22:50:09+00:00",
   "2b241b48b485bf2c509d": "2026-12-07T19:39:49+00:00",
   "2ca31c489095706a7c75": "2026-12-17T22:30:30+00:00",
@@ -22875,9 +22876,15 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 1,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: часть 1: 817 слов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man eiste dat ik al mijn spaargeld overmaakte voor de operatie van zijn vader, maar in het ziekenhuis hoorde ik de waarheid achter zijn paniek",
+     "warnings": [
+      "часть 1: 875 слов"
+     ]
     },
     "PL": {
      "pages": {},
