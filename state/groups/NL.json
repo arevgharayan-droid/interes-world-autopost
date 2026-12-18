@@ -647,6 +647,7 @@
   "1180417388497186_122135798799424769": "2026-12-18T22:49:30+00:00",
   "1180417388497186_122135799165424769": "2026-12-18T22:53:44+00:00",
   "1180417388497186_122135799813424769": "2026-12-18T22:59:06+00:00",
+  "1180417388497186_122135800401424769": "2026-12-18T23:05:01+00:00",
   "1205543595981082_122133591081430924": "2026-12-05T11:41:08+00:00",
   "1205543595981082_122133594303430924": "2026-12-05T13:31:39+00:00",
   "1205543595981082_122133595941430924": "2026-12-05T16:14:52+00:00",
@@ -1658,6 +1659,7 @@
   "122135798745424769": "2026-12-18T22:49:30+00:00",
   "122135799111424769": "2026-12-18T22:53:44+00:00",
   "122135799783424769": "2026-12-18T22:59:06+00:00",
+  "122135800347424769": "2026-12-18T23:05:01+00:00",
   "122135832759310273": "2026-12-15T15:35:21+00:00",
   "122135840163310273": "2026-12-15T16:47:14+00:00",
   "122135860437310273": "2026-12-15T19:58:05+00:00",
@@ -23194,7 +23196,28 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1028964020310052": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1102464712951594": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1129908326870761": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1284638831394976": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1343243972194882": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Während mein Ex-Mann in Napa Valley seine Sekretärin heiratete, baute ich mir in Dubai ein neues Leben auf, und dann sagte ein einziger Gast einen Satz, der ihm das Lächeln vom Gesicht wischte",
      "warnings": [
       "часть 1: 724 слов"
@@ -23236,10 +23259,13 @@
       },
       "1180417388497186": {
        "attempts": 1,
+       "error": null,
        "last_attempt": "2026-12-19T03:04:57+04:00",
        "mode": "schedule",
+       "photo_id": "122135800347424769",
+       "post_id": "1180417388497186_122135800401424769",
        "publish_ts": 1797702120,
-       "status": "sending"
+       "status": "scheduled"
       },
       "1205543595981082": {
        "attempts": 1,
@@ -23270,6 +23296,10 @@
        "post_id": "1239848699214091_122131639173439695",
        "publish_ts": 1797702600,
        "status": "scheduled"
+      },
+      "1247269808471997": {
+       "attempts": 0,
+       "status": "new"
       }
      },
      "title": "Ik vertrok naar Dubai terwijl mijn ex haastig met zijn secretaresse trouwde, maar na één zin van een gast op hun bruiloft verdween zijn glimlach en werd het doodstil in de zaal",
@@ -23296,6 +23326,14 @@
        "post_id": "1326260617244165_122127252849498184",
        "publish_ts": 1797702720,
        "status": "scheduled"
+      },
+      "1384241228111675": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1448441201677530": {
+       "attempts": 0,
+       "status": "new"
       }
      },
      "title": "Mudei-me para Dubai depois do divórcio enquanto meu ex corria para casar com a secretária, mas uma única frase de um convidado no casamento dele apagou o seu sorriso",
