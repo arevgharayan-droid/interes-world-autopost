@@ -728,6 +728,8 @@ def cmd_ops(cfg, args, req=None) -> int:
         return cmd_pages_followers(cfg)
     if cmd == "post-stats":
         return cmd_post_stats(cfg, a)
+    if cmd == "page-posts-stats":
+        return cmd_page_posts_stats(cfg, a)
     if cmd == "retry-sources":
         # ссылки, которые не прочитались (например, не было страницы-«читателя»), снова в очередь
         out = ["## Повторить непрочитанные ссылки", ""]
@@ -1589,6 +1591,119 @@ def cmd_post_stats(cfg, a: dict) -> int:
     path = cfg.path("previews/post-stats.csv")
     path.write_text(buf.getvalue(), encoding="utf-8")
     summary("\n".join(out) + "\n", "previews/post-stats.md", cfg)
+    return 0
+
+
+def cmd_page_posts_stats(cfg, a: dict) -> int:
+    """Все посты каждой страницы за период (и включённые, и отключённые страницы, если есть ключ):
+    реакции, комментарии, репосты; просмотры — если Graph отдаёт их с нашими ключами. Только чтение.
+    Итог: previews/page-posts-days.csv (страница × день) и previews/page-posts-top.csv (лучшие посты)."""
+    import csv
+    import io
+    from collections import defaultdict
+    tokens = load_tokens(cfg)
+    graph = Graph(cfg.graph_version)
+    tz = ZoneInfo(cfg.tz)
+    s_ts = int(datetime.strptime(a["from"], "%Y-%m-%d").replace(tzinfo=tz).timestamp())
+    u_ts = int((datetime.strptime(a["to"], "%Y-%m-%d") + timedelta(days=1)).replace(tzinfo=tz).timestamp())
+    pages = [p for p in cfg.all_pages if p.page_id in tokens]
+    # какие метрики просмотров доступны с нашими ключами — проверяем на одном свежем посте
+    probe, metrics = {}, []
+    for p in pages:
+        if p.disabled:
+            continue
+        try:
+            d = graph.get(f"{p.page_id}/published_posts", tokens[p.page_id], fields="id", limit=1)
+            pid0 = ((d.get("data") or [{}])[0]).get("id")
+        except FacebookError:
+            pid0 = None
+        if not pid0:
+            continue
+        for m in a.get("probe") or ["post_media_view", "post_total_media_view_unique", "post_clicks",
+                                    "post_clicks_by_type", "post_impressions", "post_impressions_unique"]:
+            try:
+                graph.get(f"{pid0}/insights", tokens[p.page_id], metric=m)
+                probe[m] = "ok"
+                metrics.append(m)
+            except FacebookError as ex:
+                probe[m] = ex.short()[:110]
+        break
+    use = [m for m in metrics if m in ("post_media_view", "post_total_media_view_unique", "post_clicks")]
+    fields = ("id,created_time,message,reactions.summary(total_count).limit(0),"
+              "comments.summary(total_count).limit(0),shares")
+    if use:
+        fields += f",insights.metric({','.join(use)})"
+
+    def one(p):
+        rows, err, after = [], "", None
+        for _ in range(12):
+            kw = dict(fields=fields, since=s_ts, until=u_ts, limit=50 if use else 100)
+            if after:
+                kw["after"] = after
+            try:
+                d = graph.get(f"{p.page_id}/published_posts", tokens[p.page_id], **kw)
+            except FacebookError as ex:
+                err = ex.short()[:120]
+                break
+            for x in d.get("data") or []:
+                ins = {}
+                for it in ((x.get("insights") or {}).get("data") or []):
+                    v = ((it.get("values") or [{}])[0]).get("value")
+                    ins[it.get("name")] = v if isinstance(v, (int, float)) else 0
+                ct = datetime.fromisoformat(x["created_time"].replace("+0000", "+00:00")).astimezone(tz)
+                rows.append(dict(page_id=p.page_id, name=p.name, lang=p.lang, off=int(bool(p.disabled)),
+                                 day=ct.strftime("%Y-%m-%d"), time=ct.strftime("%H:%M"), post_id=x["id"],
+                                 msg=" ".join((x.get("message") or "").split())[:60],
+                                 reactions=((x.get("reactions") or {}).get("summary") or {}).get("total_count", 0),
+                                 comments=((x.get("comments") or {}).get("summary") or {}).get("total_count", 0),
+                                 shares=(x.get("shares") or {}).get("count", 0),
+                                 views=ins.get("post_media_view", ""), viewers=ins.get("post_total_media_view_unique", ""),
+                                 clicks=ins.get("post_clicks", "")))
+            after = (((d.get("paging") or {}).get("cursors") or {}).get("after")) if (d.get("paging") or {}).get("next") else None
+            if not after:
+                break
+        return rows, (p, err)
+
+    allrows, errs = [], []
+    with ThreadPoolExecutor(max_workers=int(a.get("workers", 6))) as ex:
+        for rows, (p, err) in ex.map(one, pages):
+            allrows += rows
+            if err:
+                errs.append(f"{p.name} [{p.lang}]: {err}")
+    agg = defaultdict(lambda: dict(posts=0, reactions=0, comments=0, shares=0, views=0, clicks=0))
+    meta = {}
+    for r in allrows:
+        k = (r["page_id"], r["day"])
+        meta[r["page_id"]] = (r["name"], r["lang"], r["off"])
+        g = agg[k]
+        g["posts"] += 1
+        for f in ("reactions", "comments", "shares"):
+            g[f] += r[f]
+        g["views"] += r["views"] or 0
+        g["clicks"] += r["clicks"] or 0
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["page_id", "name", "lang", "off", "day", "posts", "reactions", "comments", "shares", "views", "clicks"])
+    for (pid, day), g in sorted(agg.items()):
+        n, lg, off = meta[pid]
+        w.writerow([pid, n, lg, off, day, g["posts"], g["reactions"], g["comments"], g["shares"], g["views"], g["clicks"]])
+    cfg.path("previews/page-posts-days.csv").write_text(buf.getvalue(), encoding="utf-8")
+    key = (lambda r: r["views"] or 0) if use else (lambda r: r["reactions"] + r["comments"] + r["shares"])
+    top = sorted(allrows, key=key, reverse=True)[: int(a.get("top", 400))]
+    buf = io.StringIO()
+    cols = ["page_id", "name", "lang", "off", "day", "time", "post_id", "msg", "reactions", "comments", "shares",
+            "views", "viewers", "clicks"]
+    w = csv.DictWriter(buf, fieldnames=cols)
+    w.writeheader()
+    for r in top:
+        w.writerow(r)
+    cfg.path("previews/page-posts-top.csv").write_text(buf.getvalue(), encoding="utf-8")
+    out = ["## Посты страниц за период (только чтение)", "",
+           f"Период: {a['from']} — {a['to']}; страниц с ключом: {len(pages)}; постов: {len(allrows)}", "",
+           "Метрики просмотров:"] + [f"- {m}: {v}" for m, v in probe.items()]
+    if errs:
+        out += ["", f"Ошибок чтения: {len(errs)}"] + [f"- {e}" for e in errs[:15]]
+    summary("\n".join(out) + "\n", "previews/page-posts-stats.md", cfg)
     return 0
 
 

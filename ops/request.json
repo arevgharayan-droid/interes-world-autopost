@@ -1,8 +1,1 @@
-{"id":"slots-1912","cmd":"batch","args":{"steps":[
- {"cmd":"skip-slot","args":{"slot":"2026-12-19 15:00"}},
- {"cmd":"skip-slot","args":{"slot":"2026-12-19 18:00"}},
- {"cmd":"skip-slot","args":{"slot":"2026-12-19 21:00"}},
- {"cmd":"start-now","args":{"at":"2026-12-19 14:30"}},
- {"cmd":"start-now","args":{"at":"2026-12-19 17:00"}},
- {"cmd":"start-now","args":{"at":"2026-12-19 19:30"}},
- {"cmd":"start-now","args":{"at":"2026-12-19 21:30"}}]}}
+{"id":"page-posts-1912","cmd":"page-posts-stats","args":{"from":"2026-11-10","to":"2026-12-18","top":600}}
