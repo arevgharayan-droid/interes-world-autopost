@@ -22323,12 +22323,17 @@
      "pages": {},
      "title": "Deixei um xerife arrogante algemar-me sem resistir, só para ver até onde iria o seu abuso, mas quando o jovem deputado abriu a minha carteira, o pânico tomou conta da delegacia",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2169,
+     "wp_media_id": 2168,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1700-nl.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -22347,6 +22352,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939704834_1752442926274399_8700999470690256735_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=obHWjLhaDQUQ7kNvwFHfvY_&_nc_oc=AdpgbwnZOFysOfmcoKDfUYjAuszgrNYfVfaxBarlbeSza_F8Nf6utZ4g6mvLW_ve_Uc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=oSuA0ZSqGA3onlgewrdHcQ&_nc_tpa=Q5bMBQIfKnv_VpH47HlZw2NeboR9LyMHixPwuucxaIQoUK_h9FVkjaabdpGSzQCIQFRGkg-a_lAz37WoUw&oh=00_AQVT2g9AMAryG00t_MK8z7k47nWm8MON_meXCKSY4D8RdQ&oe=6B2B77CB",
@@ -22358,7 +22364,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1700-nl.jpg"
    },
    "source_key": "post:100045261260562_1752443112941047",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23762,7 +23768,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
