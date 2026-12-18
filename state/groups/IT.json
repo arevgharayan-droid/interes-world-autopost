@@ -28348,7 +28348,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-19T02:39:17+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797695700,
+       "status": "sending"
+      }
+     },
      "title": "Ho visto mio marito tenere per mano un'altra donna al centro commerciale, ma mia suocera mi ha sussurrato \"Guarda me\" e ha cambiato tutto",
      "warnings": [],
      "wp_error": null,

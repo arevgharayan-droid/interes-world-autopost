@@ -42,6 +42,7 @@
   "7a480e4dec86b339b745": "2026-12-05T11:46:34+00:00",
   "7fe6c1bd56e3bc7e0161": "2026-12-05T16:00:35+00:00",
   "8902b45ab083de1ec792": "2026-12-08T22:59:27+00:00",
+  "8c0e01f4275a0bfca30a": "2026-12-18T22:39:17+00:00",
   "92ea7c075576d89943a2": "2026-12-06T22:53:44+00:00",
   "9bb69b6d925679c6c698": "2026-12-17T22:31:50+00:00",
   "9c45032b9c7194c9d0a7": "2026-12-07T19:39:28+00:00",
@@ -16359,7 +16360,72 @@
   },
   "2026-12-19 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My daughter-in-law ordered me to empty my new lakeside cabin for her parents, but when I opened a slim blue folder on the porch, her smile vanished",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3246,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939650777_1752440742941284_3873697235721096794_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GYBapFiNmyEQ7kNvwEL3x_T&_nc_oc=AdpsVxI4wTkEpbsc4zdi6dlB-rKoPiNlY386ww18ALai5FmPW8bwEPx8oM-D_tSbeSk&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=z9MmLytPqDeF8Gp_Iqz2mw&_nc_tpa=Q5bMBQKec3Dg3EbqIUkC1_4B2ungC-jneBa5ogJ_RFQnQWpVU78bubdgMVgRXKVB6WFeQawkGWH1FNWAcw&oh=00_AQXhVpOQ0wRMbe9SAEhQnO6WGhudr0uuaioWfEWjyPlNFw&oe=6B2B7337",
@@ -16371,7 +16437,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1930-en.jpg"
    },
    "source_key": "post:100045261260562_1752441012941257",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -17215,7 +17281,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
