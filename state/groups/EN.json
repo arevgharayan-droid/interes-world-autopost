@@ -1634,7 +1634,7 @@
   "914823471720372_122151863403209718": "2026-12-17T09:41:35+00:00",
   "914823471720372_122151982587209718": "2026-12-18T08:39:09+00:00",
   "914823471720372_122151983055209718": "2026-12-18T10:58:38+00:00",
-  "914823471720372_122151983289209718": "2026-12-17T22:46:35+00:00",
+  "914823471720372_122151983289209718": "2026-12-18T13:41:26+00:00",
   "914823471720372_122151983565209718": "2026-12-17T22:48:46+00:00",
   "914823471720372_122151983769209718": "2026-12-17T22:51:37+00:00",
   "914823471720372_122151984021209718": "2026-12-17T22:54:40+00:00",
@@ -16442,13 +16442,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122349487940237583_3384202388430302",
        "error": null,
        "last_attempt": "2026-12-18T02:46:49+04:00",
        "mode": "schedule",
        "photo_id": "122349487910237583",
        "post_id": "220697507802568_122349487940237583",
        "publish_ts": 1797600540,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -16488,13 +16490,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151983289209718_1634069065073653",
        "error": null,
        "last_attempt": "2026-12-18T02:46:32+04:00",
        "mode": "schedule",
        "photo_id": "122151983253209718",
        "post_id": "914823471720372_122151983289209718",
        "publish_ts": 1797600600,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Fourteen hours after our wedding, my mother-in-law threw a filthy rag at my feet before thirty relatives, but they had no idea what my thumb was about to do",
@@ -16557,7 +16561,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1700-en.jpg"
    },
    "source_key": "post:100067526447776_1485922873668580",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
