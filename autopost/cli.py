@@ -1622,8 +1622,8 @@ def cmd_page_posts_stats(cfg, a: dict) -> int:
         for m in a.get("probe") or ["post_media_view", "post_total_media_view_unique", "post_clicks",
                                     "post_clicks_by_type", "post_impressions", "post_impressions_unique"]:
             try:
-                graph.get(f"{pid0}/insights", tokens[p.page_id], metric=m)
-                probe[m] = "ok"
+                raw = graph.get(f"{pid0}/insights", tokens[p.page_id], metric=m)
+                probe[m] = "ok " + json.dumps(raw.get("data"), ensure_ascii=False)[:420]
                 metrics.append(m)
             except FacebookError as ex:
                 probe[m] = ex.short()[:110]
@@ -1649,6 +1649,10 @@ def cmd_page_posts_stats(cfg, a: dict) -> int:
                 ins = {}
                 for it in ((x.get("insights") or {}).get("data") or []):
                     v = ((it.get("values") or [{}])[0]).get("value")
+                    if v is None:
+                        v = (it.get("total_value") or {}).get("value")
+                    if isinstance(v, dict):
+                        v = sum(y for y in v.values() if isinstance(y, (int, float)))
                     ins[it.get("name")] = v if isinstance(v, (int, float)) else 0
                 ct = datetime.fromisoformat(x["created_time"].replace("+0000", "+00:00")).astimezone(tz)
                 rows.append(dict(page_id=p.page_id, name=p.name, lang=p.lang, off=int(bool(p.disabled)),
