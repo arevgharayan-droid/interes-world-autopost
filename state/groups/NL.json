@@ -15,6 +15,7 @@
   "0ac5ad952785f433cf9d": "2026-12-16T12:00:12+00:00",
   "0f9b828bfaf2fbeccc12": "2026-12-17T22:38:29+00:00",
   "12029ed1f9a98f5f16b7": "2026-12-06T14:35:18+00:00",
+  "12b273c4a5b2a12f9624": "2026-12-18T22:39:11+00:00",
   "15675c5272f5e0e0591f": "2026-12-17T01:01:15+00:00",
   "15ffe21ec6fd312276db": "2026-12-13T10:11:43+00:00",
   "16869c107b00681287c1": "2026-12-18T22:38:01+00:00",
@@ -154,6 +155,7 @@
   "c698e9d7a762d57425ff": "2026-12-14T11:03:05+00:00",
   "c72ec44c6a24df93e474": "2026-12-05T12:11:27+00:00",
   "c9544a1f3ffd56b4270b": "2026-12-15T19:51:25+00:00",
+  "ca898d76c24df6053645": "2026-12-18T22:39:11+00:00",
   "cb72510998437e54bb04": "2026-12-07T15:39:44+00:00",
   "cc46b5b4c1d00215551a": "2026-12-13T23:20:11+00:00",
   "cf61eea389bc6992c38e": "2026-12-16T14:01:34+00:00",
@@ -187,6 +189,7 @@
   "f5ca293f3832c3675e98": "2026-12-17T22:30:30+00:00",
   "f68250f992a37a76af48": "2026-12-07T12:47:02+00:00",
   "f6daac26e66a25ae1dee": "2026-12-08T23:12:50+00:00",
+  "f6f76acf68e759b3afcc": "2026-12-18T22:39:11+00:00",
   "f81a597febecb89d11cf": "2026-12-11T01:28:49+00:00",
   "f8b012d1bf7cafaba865": "2026-12-07T13:17:54+00:00",
   "f9c0ee2adbd763383455": "2026-12-13T18:33:40+00:00",
@@ -22393,7 +22396,101 @@
   },
   "2026-12-19 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann schickte meine Stieftochter zu Weihnachten zu seiner Ex und sagte, ich sei nie ihre echte Mutter, doch dann schickte ich eine einzige E-Mail an ihren Ehemann",
+     "warnings": [
+      "часть 1: 732 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3245,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man bracht mijn stiefdochter naar zijn ex voor kerst en zei dat ik nooit echt haar moeder was, dus tekende ik de scheidingspapieren, nam de baan aan en stuurde één mail die alles veranderde",
+     "warnings": [
+      "часть 1: 725 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3244,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido levou minha enteada para passar o Natal com a ex-mulher e me disse que eu nunca fui a mãe dela, então assinei o divórcio e enviei um e-mail ao marido dela",
+     "warnings": [
+      "часть 1: 746 слов",
+      "часть 2: 547 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2178,
+     "wp_media_id": 2177,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1930-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939721909_1749626966555995_7051247760054845588_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vIg72eYM240Q7kNvwHuVy5h&_nc_oc=AdqAi4gtN_JdIfOUNJeZgvj0D6srFR3ZbIZDhuYhgNV-5Qi0SGICalSPSwgAl2qwaR0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=xZJFsLllDKZUcnVI92uG8Q&_nc_tpa=Q5bMBQKKIZ_2SIz4XhKxeZxFVGaDMTL2SA9x4z_0hRL3hRtX0EL2-7W2bTwbg4WOvtxbhkQ3xnYfxM7GMw&oh=00_AQXeanGYlMrEvf9eJU2ULEXZd3spu1shLLbXPlu5On9YyA&oe=6B2B8D84",
@@ -22405,7 +22502,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1930-nl.jpg"
    },
    "source_key": "post:100045261260562_1749627439889281",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23766,7 +23863,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749632489888776": {
    "fingerprint": "39358e608fdb6160b4a7",
