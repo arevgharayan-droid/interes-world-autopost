@@ -93,7 +93,7 @@ class Generated:
 
 # --- формат «по частям» (с 17.11.2026, как у страниц Georgia Daily Stories, One też czują, Er fragte sie lachte):
 # пост = заголовок + часть 1 (обрыв на интриге) + «спасибо… продолжение в первом комментарии 👇»;
-# первый комментарий = «ЧАСТЬ 2» + часть 2 (новый обрыв) + «напишите „Да“» + «ЧАСТЬ 3» + ссылка;
+# первый комментарий = «ЧАСТЬ 2» + часть 2 (новый обрыв) + «финал — по ссылке ниже» + «ЧАСТЬ 3» + ссылка;
 # статья на сайте = вся история: часть 1, «ЧАСТЬ 2», «ЧАСТЬ 3» с развязкой.
 PART_WORD = {"FR": "PARTIE", "IT": "PARTE", "EN": "PART", "NL": "DEEL", "RU": "ЧАСТЬ", "TR": "BÖLÜM", "DE": "TEIL",
              "PT": "PARTE", "PL": "CZĘŚĆ", "CS": "ČÁST", "UK": "ЧАСТИНА", "ES": "PARTE", "RO": "PARTEA", "AR": "الجزء"}
@@ -113,23 +113,23 @@ POST_OUTRO = {
     "RO": "Vă mulțumim că ați citit până aici.\nContinuarea este în primul comentariu 👇",
     "AR": "شكرًا لأنكم قرأتم حتى هنا.\nالتتمة في التعليق الأول 👇",
 }
+# С 19.12.2026 — без «поставьте лайк и напишите „Да“»: Facebook считает такие просьбы engagement bait
+# и режет охват постов и страниц, которые делают это постоянно (решение владелицы 19.12: «сделай, как лучше»).
 COMMENT_OUTRO = {
-    "FR": "Merci d’avoir lu jusqu’au bout ! Si vous voulez connaître la fin, aimez l’histoire et écrivez « Oui »",
-    "IT": "Grazie per aver letto fino alla fine! Se volete sapere come finisce, mettete un like e scrivete «Sì»",
-    "EN": "Thank you for reading to the end! If you want to know how it ends, like the story and write “Yes”",
-    "NL": "Bedankt voor het lezen tot het einde! Wil je weten hoe het afloopt? Geef een like en schrijf „Ja”",
-    "RU": "Спасибо, что дочитали до конца! Если хотите узнать финал, поставьте лайк и напишите «Да»",
-    "TR": "Sonuna kadar okuduğunuz için teşekkürler! Sonunu öğrenmek istiyorsanız beğenin ve “Evet” yazın",
-    "DE": "Danke, dass Sie bis zum Ende gelesen haben! Wenn Sie wissen möchten, wie es ausgeht, "
-          "geben Sie ein Gefällt mir und schreiben Sie „Ja“",
-    "PT": "Obrigado por ler até ao fim! Se quiser saber o final, deixe o seu like e escreva “Sim”",
-    "PL": "Dziękuję, że przeczytaliście do końca! Jeśli chcecie poznać zakończenie, zostawcie polubienie "
-          "i napiszcie „Tak”",
-    "CS": "Děkuji, že jste dočetli až do konce! Pokud chcete znát konec, dejte like a napište „Ano“",
-    "UK": "Дякуємо, що дочитали до кінця! Якщо хочете дізнатися фінал, поставте вподобайку й напишіть «Так»",
-    "ES": "¡Gracias por leer hasta el final! Si quieres saber cómo termina, dale me gusta y escribe «Sí»",
-    "RO": "Vă mulțumim că ați citit până la capăt! Dacă vreți să aflați finalul, dați like și scrieți „Da”",
-    "AR": "شكرًا لأنكم قرأتم حتى النهاية! إذا أردتم معرفة النهاية، اضغطوا إعجاب واكتبوا «نعم»",
+    "FR": "Merci d’avoir lu jusqu’ici ! La fin de l’histoire se trouve dans le lien ci-dessous 👇",
+    "IT": "Grazie per aver letto fin qui! Il finale della storia è nel link qui sotto 👇",
+    "EN": "Thank you for reading this far! The ending of the story is at the link below 👇",
+    "NL": "Bedankt voor het lezen tot hier! Het einde van het verhaal staat in de link hieronder 👇",
+    "RU": "Спасибо, что дочитали до этого места! Финал истории — по ссылке ниже 👇",
+    "TR": "Buraya kadar okuduğunuz için teşekkürler! Hikâyenin sonu aşağıdaki bağlantıda 👇",
+    "DE": "Danke, dass Sie bis hierher gelesen haben! Das Ende der Geschichte finden Sie im Link unten 👇",
+    "PT": "Obrigado por ler até aqui! O final da história está no link abaixo 👇",
+    "PL": "Dziękuję, że dotarliście aż tutaj! Zakończenie historii znajdziecie w linku poniżej 👇",
+    "CS": "Děkuji, že jste dočetli až sem! Konec příběhu najdete v odkazu níže 👇",
+    "UK": "Дякуємо, що дочитали до цього місця! Фінал історії — за посиланням нижче 👇",
+    "ES": "¡Gracias por leer hasta aquí! El final de la historia está en el enlace de abajo 👇",
+    "RO": "Vă mulțumim că ați citit până aici! Finalul poveștii este în linkul de mai jos 👇",
+    "AR": "شكرًا لأنكم قرأتم حتى هنا! نهاية القصة في الرابط أدناه 👇",
 }
 
 

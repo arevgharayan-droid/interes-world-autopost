@@ -277,7 +277,7 @@ class PipelineTests(unittest.TestCase):
         orig = graph.comment
 
         def picky(obj_id, token, message):
-            if "Grazie per aver letto fino alla fine" in message:
+            if "Il finale della storia è nel link" in message:
                 raise FacebookError("An unknown error occurred", code=1, subcode=1446042)
             return orig(obj_id, token, message)
         graph.comment = picky
@@ -288,7 +288,7 @@ class PipelineTests(unittest.TestCase):
         it_key = next(k for k in graph.comments_by if k.split("_")[0] in it_ids)
         msgs = [c["message"] for c in graph.comments_by[it_key]]
         self.assertEqual(len(msgs), 1)
-        self.assertNotIn("Grazie per aver letto fino alla fine", msgs[0])
+        self.assertNotIn("Il finale della storia è nel link", msgs[0])
         self.assertIn("PARTE 3", msgs[0])
         self.assertEqual(sum(len(v) for v in graph.comments_by.values()), len(cfg.pages) - 1)
 
