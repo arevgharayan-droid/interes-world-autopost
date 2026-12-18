@@ -19945,9 +19945,12 @@
        "status": "failed"
       },
       "104114086037068": {
-       "attempts": 0,
+       "attempts": 1,
        "error": "не удалось скачать изображение: ConnectionError",
-       "status": "failed"
+       "last_attempt": "2026-12-18T05:32:53+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797615780,
+       "status": "sending"
       },
       "1060733217128705": {
        "attempts": 1,
