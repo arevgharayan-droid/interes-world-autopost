@@ -726,6 +726,8 @@ def cmd_ops(cfg, args, req=None) -> int:
         return cmd_tokens_status(cfg, check=a.get("check", True))
     if cmd == "pages-followers":
         return cmd_pages_followers(cfg)
+    if cmd == "post-stats":
+        return cmd_post_stats(cfg, a)
     if cmd == "retry-sources":
         # ссылки, которые не прочитались (например, не было страницы-«читателя»), снова в очередь
         out = ["## Повторить непрочитанные ссылки", ""]
@@ -1508,6 +1510,85 @@ def cmd_tokens_status(cfg, check=True) -> int:
         out += rows
     out += ["", "Итого: " + " · ".join(f"{k}: {v}" for k, v in total.items())]
     summary("\n".join(out) + "\n", "previews/tokens-status.md", cfg)
+    return 0
+
+
+def cmd_post_stats(cfg, a: dict) -> int:
+    """Отклик на вышедшие посты по дням (только чтение): реакции, комментарии, репосты.
+    Выборка — первые per_group включённых страниц каждой группы, все выпуски с from по to.
+    Просмотры Graph отдаёт только с разрешением read_insights — пробуем один раз и пишем, вышло ли."""
+    import csv
+    import io
+    from collections import defaultdict
+    tokens = load_tokens(cfg)
+    graph = Graph(cfg.graph_version)
+    d_from, d_to = a.get("from", "2026-12-08"), a.get("to", "2026-12-17") + " 23:59"
+    per_group = int(a.get("per_group", 4))
+    parts_from = a.get("parts_from", "2026-12-15 12:00")
+    rows, views_note = [], None
+    for g in cfg.groups():
+        st = State(config_mod.group_state_path(cfg, g))
+        chosen = []
+        for lang in cfg.languages:
+            for p in cfg.pages_for(lang):
+                if not p.disabled and (p.group or p.lang) == g and p.page_id in tokens and len(chosen) < per_group:
+                    chosen.append(p.page_id)
+        for key, s in sorted(st.slots.items()):
+            if not (d_from <= key <= d_to):
+                continue
+            for L in (s.get("langs") or {}).values():
+                for pid, e in (L.get("pages") or {}).items():
+                    if pid not in chosen or e.get("status") != "done" or not e.get("post_id"):
+                        continue
+                    fields = "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares"
+                    try:
+                        d = graph.get(e["post_id"], tokens[pid], fields=fields)
+                    except FacebookError as ex:
+                        rows.append(dict(group=cfg.group_label(g), slot=key, page=pid, error=ex.short()))
+                        continue
+                    if views_note is None:
+                        try:
+                            graph.get(f"{e['post_id']}/insights", tokens[pid], metric="post_impressions_unique")
+                            views_note = "просмотры доступны"
+                        except FacebookError as ex:
+                            views_note = f"просмотры недоступны: {ex.short()}"
+                    rows.append(dict(group=cfg.group_label(g), slot=key, page=pid,
+                                     format="parts" if key >= parts_from else "classic",
+                                     reactions=((d.get("reactions") or {}).get("summary") or {}).get("total_count", 0),
+                                     comments=max(0, (((d.get("comments") or {}).get("summary") or {}).get("total_count", 0)) - 1),
+                                     shares=(d.get("shares") or {}).get("count", 0), error=""))
+    ok = [r for r in rows if not r["error"]]
+    by_day = defaultdict(list)
+    for r in ok:
+        by_day[r["slot"][:10]].append(r)
+    out = ["## Отклик на посты по дням (выборка)", "",
+           f"Страниц в выборке: до {per_group} на группу; комментарии — без нашего комментария со ссылкой.",
+           f"Просмотры: {views_note or 'не проверялись'}", "",
+           "| День | Формат | Постов | Реакции/пост | Комментарии/пост | Репосты/пост |", "|---|---|---|---|---|---|"]
+    for day in sorted(by_day):
+        rs = by_day[day]
+        n = len(rs)
+        fm = ",".join(sorted({r["format"] for r in rs}))
+        out.append(f"| {day} | {fm} | {n} | {sum(r['reactions'] for r in rs)/n:.1f} | "
+                   f"{sum(r['comments'] for r in rs)/n:.1f} | {sum(r['shares'] for r in rs)/n:.1f} |")
+    by_g = defaultdict(lambda: defaultdict(list))
+    for r in ok:
+        by_g[r["group"]][r["format"]].append(r["reactions"] + r["comments"] + r["shares"])
+    out += ["", "| Группа | classic: отклик/пост | parts: отклик/пост |", "|---|---|---|"]
+    for gl, fm in sorted(by_g.items()):
+        c, p = fm.get("classic") or [], fm.get("parts") or []
+        out.append(f"| {gl} | {sum(c)/len(c):.1f} ({len(c)}) | " + (f"{sum(p)/len(p):.1f} ({len(p)})" if p else "—") + " |")
+    errs = [r for r in rows if r["error"]]
+    if errs:
+        out += ["", f"Ошибок чтения: {len(errs)} (пример: {errs[0]['error']})"]
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=["group", "slot", "page", "format", "reactions", "comments", "shares", "error"])
+    w.writeheader()
+    for r in rows:
+        w.writerow({k: r.get(k, "") for k in w.fieldnames})
+    path = cfg.path("previews/post-stats.csv")
+    path.write_text(buf.getvalue(), encoding="utf-8")
+    summary("\n".join(out) + "\n", "previews/post-stats.md", cfg)
     return 0
 
 
