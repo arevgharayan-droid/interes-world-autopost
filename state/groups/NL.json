@@ -22885,7 +22885,9 @@
      "warnings": [
       "часть 1: 875 слов"
      ],
-     "wp_error": "проверка перед созданием: сеть: HTTPSConnectionPool(host='hetaqrqir.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?slug=iw-20261218-1430-nl-nl&status=publish%2Cfuture%2Cdraft%2Cpending%2Cprivate&context=edit&per_page=5 (Caused by NewConnectionError(\"HTTPSConnection(host='hetaqrqir.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+     "wp_error": null,
+     "wp_id": 3152,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -22929,6 +22931,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934748319_1741478140704211_261230634200395832_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=zJqV2Fq4JkAQ7kNvwHIh090&_nc_oc=AdqC5J9WcxkPCVnbir8G7M0VB3Z5_y3hbIvr6r2mfKfwlRkNR1zmYN_u5pJAvsYnt1g&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9_8deOQ-B1bViPbcuLxSSA&_nc_tpa=Q5bMBQKyFZEvPrepaZBhc855XUpcLnxYZtDERIpx4TwVcuv2aftSLvMgOOE7RHcS-qQ06jBClYS6ksP1GQ&oh=00_AQXU52Fw_I5BcuDZqMV1FYfSzLZq3g_mZdlfKG3qn3dyWQ&oe=6B2A1B02",
@@ -22940,7 +22943,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1430-nl.jpg"
    },
    "source_key": "post:100045261260562_1741475870704438",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25076,7 +25079,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741638804021478": {
    "fingerprint": "1809ff057b9412abee32",
