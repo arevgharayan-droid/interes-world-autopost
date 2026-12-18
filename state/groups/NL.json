@@ -2366,7 +2366,7 @@
   "1448441201677530_122129430201505599": "2026-12-17T09:45:24+00:00",
   "1448441201677530_122129641437505599": "2026-12-18T08:41:07+00:00",
   "1448441201677530_122129642397505599": "2026-12-18T13:44:55+00:00",
-  "1448441201677530_122129643753505599": "2026-12-17T22:59:44+00:00",
+  "1448441201677530_122129643753505599": "2026-12-18T16:12:42+00:00",
   "1448441201677530_122129662599505599": "2026-12-18T10:52:59+00:00",
   "1448441201677530_122129662971505599": "2026-12-18T01:34:06+00:00",
   "1448441201677530_122129664555505599": "2026-12-18T01:39:28+00:00",
@@ -22227,13 +22227,15 @@
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129643753505599_2314847092415998",
        "error": null,
        "last_attempt": "2026-12-18T02:59:41+04:00",
        "mode": "schedule",
        "photo_id": "122129643723505599",
        "post_id": "1448441201677530_122129643753505599",
        "publish_ts": 1797609600,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "O cunhado tirou uma foto do meu marido segurando minhas fraldas geriátricas para me humilhar, mas ele esqueceu que o Tom via todas as minhas mensagens",
@@ -22280,7 +22282,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1930-nl.jpg"
    },
    "source_key": "post:100045261260562_1748859969966028",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
