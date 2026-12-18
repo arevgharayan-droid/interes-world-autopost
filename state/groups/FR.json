@@ -35,6 +35,7 @@
   "1ac5e1aed60b2188d35e": "2026-12-13T23:17:48+00:00",
   "1b158d15b38142fa254c": "2026-12-18T22:30:53+00:00",
   "20aa77c94902f72f0979": "2026-12-06T23:15:24+00:00",
+  "2176a8bf504f84172265": "2026-12-18T22:38:02+00:00",
   "23082e1c4743224c0c8c": "2026-12-15T15:30:51+00:00",
   "236fc9ac3b9a07491358": "2026-12-08T23:18:14+00:00",
   "239ac22ed34b8eae4770": "2026-12-07T17:37:43+00:00",
@@ -72,6 +73,7 @@
   "4b0923fc3b0c34c8d19a": "2026-12-17T22:45:22+00:00",
   "4b176edf0c65c6a1b813": "2026-12-05T13:19:42+00:00",
   "4bcf500805290fe320eb": "2026-12-13T23:34:04+00:00",
+  "4c3822ca717c16adf49d": "2026-12-18T22:38:02+00:00",
   "4ce120b785b39c384796": "2026-12-13T18:33:22+00:00",
   "4e39393600b67581eac0": "2026-12-07T15:39:49+00:00",
   "4fe5d9072e24c49a0d2d": "2026-12-17T22:33:26+00:00",
@@ -84,6 +86,7 @@
   "5a1441423cbd8ba426ef": "2026-12-10T10:56:32+00:00",
   "5a418c26c8cd60225365": "2026-12-15T09:51:45+00:00",
   "5b7880815d48e8dd1d46": "2026-12-08T22:50:09+00:00",
+  "5d3f8a7787654b73c5ea": "2026-12-18T22:38:02+00:00",
   "5ec67165b09b8d638953": "2026-12-05T13:19:42+00:00",
   "5fb7939684cb38ff77d2": "2026-12-10T10:56:32+00:00",
   "605894aa1ddc43e3ef74": "2026-12-06T22:54:06+00:00",
@@ -44132,7 +44135,90 @@
   },
   "2026-12-19 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "وجدتُ لحاف حفيدي معلّقًا في متجر للملابس المستعملة بأربعة دولارات، وحين أعدتُه إلى مائدة عيد الميلاد تجمّد وجه زوجة ابني",
+     "warnings": [
+      "часть 2: 263 слов",
+      "часть 3: 371 слов"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Encontré las mantas que tejí para mis nietos en una tienda de segunda mano, y en la cena de Navidad le devolví a mi nuera lo que había hecho",
+     "warnings": [
+      "часть 1 не обрывается на «…»"
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "J'ai retrouvé les couvertures de mes petits-enfants dans une friperie à quatre dollars, et quand j'ai sorti le ticket de caisse à Noël, ma belle-fille a blêmi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3236,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-19T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937546920_122160549501170576_5179317630288109640_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BH0wk8utruEQ7kNvwE1s6MY&_nc_oc=AdoMapt4LHMwzuuBvWHTgOVzINTmSA_o6l3IH5SLw1FvKPQ4zYE7e8_XhVM32mV_AqA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vPaA26CJmP2VvQV-9HTkog&_nc_tpa=Q5bMBQIO8s0KtF-_xV9ETc55aB_ArA_LhYcYo07m2OdNfKqChdXdyYB_Gl7KuCLPPYh1afQhCLMHpPqx2g&oh=00_AQVnk-0F1YoUUCQ8KV23SNLCeHj2uy3kW9rp-MYEmpOf-w&oe=6B2B99F2",

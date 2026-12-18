@@ -34,6 +34,7 @@
   "2e586f520011fc708e87": "2026-12-08T22:50:02+00:00",
   "2f0907f6213e3a532119": "2026-12-07T15:40:02+00:00",
   "2fc0cf92bb26a3f3b3a1": "2026-12-05T13:38:15+00:00",
+  "300654f76928f0da750d": "2026-12-18T22:38:02+00:00",
   "34da67b818ef3ab5267c": "2026-12-13T10:11:54+00:00",
   "3549da1d1bf5ca14eef3": "2026-12-13T23:14:52+00:00",
   "37c7302c1c7fc2b1254f": "2026-12-10T10:56:37+00:00",
@@ -91,6 +92,7 @@
   "ab905ddf2d3ff2f41179": "2026-12-08T22:53:58+00:00",
   "b1de2d84ec0783da83d3": "2026-12-06T23:14:27+00:00",
   "b4a4c2857faa5808f7af": "2026-12-05T11:37:04+00:00",
+  "b5d329d5ea23d40f09ea": "2026-12-18T22:38:02+00:00",
   "b6b4022b1b006b2d4903": "2026-12-05T23:13:01+00:00",
   "b7156538a2e216c1c973": "2026-12-15T19:51:05+00:00",
   "b9c7de44574a89103ba8": "2026-12-09T05:38:51+00:00",
@@ -28254,7 +28256,83 @@
   },
   "2026-12-19 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через минуту после родов дедушка спросил, почему я не потратила двести тысяч долларов, которые он присылал мне каждый месяц, а вошедшие муж со свекровью выронили пакеты",
+     "warnings": [
+      "часть 1: 303 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2166,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Doğum yaptığım hastane odasına giren büyükbabam, her ay gönderdiği 200 bin doları sorunca kalbim durdu, kocam ve kayınvalidem poşetlerle içeri girince yüzleri bembeyaz oldu",
+     "warnings": [
+      "часть 1 не обрывается на «…»"
+     ],
+     "wp_error": null,
+     "wp_id": 2167,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935411525_1750629023122456_1032984396380006538_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=UfxwrRkB0-4Q7kNvwF2D7_X&_nc_oc=AdpBh6HPx3ekUq0VIghn-ACnVkvxHoheiW3qsLWCm1kfygAx1RkpAZrbZZz_mpCXMAg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=-gw32bWMRPD7ru4sF6-Kpw&_nc_tpa=Q5bMBQIxQbm76LpWkWldjTnwVAVh8c8X5rtEWn4dm2spvUAHYDbtOdyZCaixo7R5VQke49IuNaVKGWnuug&oh=00_AQW6BnAJ8sUi6tAkVm9ZAcq1bQnemfnrSdZl7cBCua243w&oe=6B2B8C0A",
@@ -28266,7 +28344,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1750629099789115",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -29318,7 +29396,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750659363119422": {
    "fingerprint": "ff200b9965beb79ee235",
