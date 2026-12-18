@@ -1695,6 +1695,23 @@ def cmd_page_posts_stats(cfg, a: dict) -> int:
         n, lg, off = meta[pid]
         w.writerow([pid, n, lg, off, day, g["posts"], g["reactions"], g["comments"], g["shares"], g["views"], g["clicks"]])
     cfg.path("previews/page-posts-days.csv").write_text(buf.getvalue(), encoding="utf-8")
+    # язык × час публикации (местное время): когда посты собирают больше отклика
+    hrs = defaultdict(lambda: [0, 0, 0, 0])
+    h_from = a.get("hours_from", a["from"])
+    for r in allrows:
+        if r["day"] < h_from:
+            continue
+        h = hrs[(r["lang"], r["off"], r["time"][:2])]
+        h[0] += 1
+        h[1] += r["reactions"]
+        h[2] += r["comments"]
+        h[3] += r["shares"]
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["lang", "off", "hour", "posts", "reactions", "comments", "shares"])
+    for (lg, off, hh), h in sorted(hrs.items()):
+        w.writerow([lg, off, hh, *h])
+    cfg.path("previews/page-posts-hours.csv").write_text(buf.getvalue(), encoding="utf-8")
     key = (lambda r: r["views"] or 0) if use else (lambda r: r["reactions"] + r["comments"] + r["shares"])
     top = sorted(allrows, key=key, reverse=True)[: int(a.get("top", 400))]
     buf = io.StringIO()
