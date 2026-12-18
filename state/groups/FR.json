@@ -43933,12 +43933,17 @@
      "warnings": [
       "часть 3: 401 слов"
      ],
+     "wp_error": null,
+     "wp_id": 2156,
+     "wp_media_id": 2152,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1200-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -44019,6 +44024,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939781514_1486138643647003_3082586670038039137_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RHYCvpeKZQUQ7kNvwE_Zg8F&_nc_oc=Adr7YStgVfdxHwxA0ZNFo7gWn-Pt1c2PeuFBreyEl8IybDescNCs5RNiNiS7AjvwNnI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=5maGU5YV3we9sUhfk0fV_Q&_nc_tpa=Q5bMBQJnHIFpf2Yzzm6Pcgx-t_1yvXBXyt6CLXjiWeWnUFoqkYGHTwWBG23bvT-hD4tAGoQnExI3wGfMFQ&oh=00_AQXj6zd_XYidn3_q-PXFXzM5qi64Fhpfsq5Cd_1FGmHH7w&oe=6B2B7E36",
@@ -44030,7 +44036,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1200-fr.jpg"
    },
    "source_key": "post:100067526447776_1486553743605493",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -45536,7 +45542,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-19 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
