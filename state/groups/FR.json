@@ -45665,8 +45665,8 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
-     "gen_attempts": 2,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: язык (часть 1) похож на NL, а нужен ES; язык (часть 2) похож на IT, а нужен ES",
+     "gen_attempts": 3,
+     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your 5-hour limit · resets 2:30am (UTC)",
      "pages": {}
     },
     "FR": {
