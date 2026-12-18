@@ -1623,8 +1623,11 @@ def cmd_page_posts_stats(cfg, a: dict) -> int:
                                     "post_clicks_by_type", "post_impressions", "post_impressions_unique"]:
             try:
                 raw = graph.get(f"{pid0}/insights", tokens[p.page_id], metric=m)
-                probe[m] = "ok " + json.dumps(raw.get("data"), ensure_ascii=False)[:420]
-                metrics.append(m)
+                if raw.get("data"):
+                    probe[m] = "ok " + json.dumps(raw.get("data"), ensure_ascii=False)[:420]
+                    metrics.append(m)
+                else:
+                    probe[m] = "пустой ответ — у ключей нет разрешения read_insights"
             except FacebookError as ex:
                 probe[m] = ex.short()[:110]
         break
