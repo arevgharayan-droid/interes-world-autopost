@@ -10,6 +10,7 @@
   "118afb92a3b856cfaeb2": "2026-12-13T18:33:23+00:00",
   "17f1f86f2580760a2a5c": "2026-12-07T15:39:00+00:00",
   "1805369df666c6b5f917": "2026-12-15T15:30:09+00:00",
+  "183f32abc8b8d5069261": "2026-12-18T22:31:59+00:00",
   "1a3594a48a83439207d9": "2026-12-13T23:21:15+00:00",
   "1b6aa828f3834bc88ed4": "2026-12-06T23:03:13+00:00",
   "20573360ddbb27fd02c4": "2026-12-10T18:53:44+00:00",
@@ -16073,7 +16074,72 @@
   },
   "2026-12-19 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I slept in winter coats with my two kids because I couldn't afford a furnace repair, until a stranger knocked and said my daughter had made him an offer he couldn't refuse",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3217,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934074854_1750582223127136_1946485188703310094_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=rGimfdyo4zkQ7kNvwHH9W2o&_nc_oc=AdoMUFt6A13OZuN9h5EtIXY_6C5S8lGTH3G3ebQdS-yD42E0pQIjOkKklrMPMbhNtgc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=nDhB2F8VWJ444jzNQnvQmg&_nc_tpa=Q5bMBQIPvMmXKJG5CISy67HcSkNDnu0jqn7E48QYSinWWeHu5UbcIKuE1VOU2vWEUgPuVQrqYzQ_aRflCA&oh=00_AQXVeqG0ZpiMEsVn-ZrARNaUFi5VP6dA3KFLTPBnrEv5vA&oe=6B2BA234",
@@ -16085,7 +16151,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1430-en.jpg"
    },
    "source_key": "post:100045261260562_1750582283127130",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -16919,7 +16985,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750664113118947": {
    "fingerprint": "e7a1fdfd6cef0a103e80",
