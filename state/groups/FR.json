@@ -43932,7 +43932,13 @@
      "title": "صعدتُ بالخطأ إلى طائرة مليونير بعد 22 ساعة بلا نوم، أنقذتُ جدته فطردتني الشركة، وبعد يومين وجدته ينتظرني أمام دار أمي",
      "warnings": [
       "часть 3: 401 слов"
-     ]
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
     },
     "CS": {
      "pages": {},
@@ -43954,7 +43960,18 @@
      "title": "Me subí por error a un jet privado tras 22 horas sin dormir, salvé a la abuela de un millonario y me despidieron, pero dos días después su coche llegó a la residencia de mi madre",
      "warnings": [
       "часть 1: 820 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2154,
+     "wp_media_id": 2152,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -43964,7 +43981,10 @@
      "title": "Je suis montée par erreur dans le jet d'un milliardaire, j'ai sauvé sa grand-mère, on m'a licenciée, et deux jours plus tard sa voiture m'attendait devant la maison de ma mère",
      "warnings": [
       "часть 1: 903 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 3213,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},

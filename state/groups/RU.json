@@ -18,6 +18,7 @@
   "1ad29275984a50b06e5a": "2026-12-14T09:53:25+00:00",
   "1e3039120500383faa70": "2026-12-13T23:19:19+00:00",
   "1fa57347c57db6103e60": "2026-12-05T11:38:11+00:00",
+  "2136b6d98cb6973de2b0": "2026-12-18T22:30:54+00:00",
   "21acfbad350ec9905ade": "2026-12-14T11:02:46+00:00",
   "2341d0575c521c5ab0c8": "2026-12-15T01:08:05+00:00",
   "23f6d4bbb082e9617f68": "2026-12-15T09:51:54+00:00",
@@ -36,6 +37,7 @@
   "34da67b818ef3ab5267c": "2026-12-13T10:11:54+00:00",
   "3549da1d1bf5ca14eef3": "2026-12-13T23:14:52+00:00",
   "37c7302c1c7fc2b1254f": "2026-12-10T10:56:37+00:00",
+  "3a888478bd2c786d469d": "2026-12-18T22:30:54+00:00",
   "3b7161c8d9f491e68f13": "2026-12-14T11:04:37+00:00",
   "3cbdcde02d55a176086a": "2026-12-08T22:57:32+00:00",
   "3f18e712707f5df0fc6b": "2026-12-08T22:54:40+00:00",
@@ -27954,7 +27956,79 @@
    }
   },
   "2026-12-19 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж пнул мой чемодан и велел уходить ни с чем, но когда у особняка остановился чёрный «Бентли», он понял, кого выгнал из дома",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2153,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam bavulumu tekmeleyip beni evden eli boş kovdu, ama bir telefon mesajından on dakika sonra kapıya siyah bir Bentley yanaştı ve her şey değişti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2155,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939741109_1486984080229126_6318530069967885467_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jKVsHRoFgKgQ7kNvwE4zvCW&_nc_oc=AdpOoyi5JOGOlYSArPE1nBrZU4SZwYoIvr3NyRaGlGuoB4llhu5q_tcycfyyKYigyLg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5gcnFzq_jRphWG4zmLVitw&_nc_tpa=Q5bMBQKKqX3Gjl5SSx63dRqb9DVUkLx6U8d2mn_QCKU80giraS7uhijD1YyQx1hGRXrNvDsBmLI3RVnXKA&oh=00_AQVOP6eie26JOwPqtqI664yc8XFCHbzsVB5kX7RN7Jy6JA&oe=6B2B97B4",
@@ -27966,7 +28040,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1200-ru.jpg"
    },
    "source_key": "post:100067526447776_1486984200229114",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -29461,7 +29535,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-19 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
