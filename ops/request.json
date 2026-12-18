@@ -1,1 +1,8 @@
-{"id":"post-stats-1812","cmd":"post-stats","args":{"from":"2026-12-04","to":"2026-12-17","per_group":4}}
+{"id":"slots-1912","cmd":"batch","args":{"steps":[
+ {"cmd":"skip-slot","args":{"slot":"2026-12-19 15:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2026-12-19 18:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2026-12-19 21:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-19 14:30"}},
+ {"cmd":"start-now","args":{"at":"2026-12-19 17:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-19 19:30"}},
+ {"cmd":"start-now","args":{"at":"2026-12-19 21:30"}}]}}
