@@ -27,6 +27,7 @@
   "624530d4023ff7acf9ee": "2026-12-07T19:39:25+00:00",
   "660535b68155161efe52": "2026-12-08T23:05:32+00:00",
   "6aa7b8b21a2b7776ce7a": "2026-12-16T14:01:18+00:00",
+  "6e79683fd029ccde1209": "2026-12-18T22:38:19+00:00",
   "720bc3c7d31b63f5cd7b": "2026-12-05T11:36:23+00:00",
   "758d633e7ae1bf3cbb18": "2026-12-17T22:33:49+00:00",
   "7c44b17aedad3400da9d": "2026-12-06T23:01:42+00:00",
@@ -19220,7 +19221,72 @@
   },
   "2026-12-19 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The CEO's son-in-law fired me after nineteen years without even knowing my maiden name, so I walked out smiling with a cardboard box and one quiet sentence",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3238,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939604904_1749631756555516_603290381767155834_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CVNBOL366OEQ7kNvwFnCK69&_nc_oc=AdqiWezI53giSRYh6TsCbppDJx4tcRu5zHznUqNzHC3Hvzlgc-t3RyneB5Ry_Nc9W4s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-EaQRwT3g6T1KZ1lgxQ90A&_nc_tpa=Q5bMBQLcoRYSo1Bof4JF_5y6sKm3JHqTLjo09nkq4N8FwfsmeeT99K71R0mzmYD6_-Gwy3xEm5-z5nCDEw&oh=00_AQXdLnzcrKbiIpe9EIynrglN3ddWT4u-0lSB258qd0_X9g&oe=6B2B79EC",
@@ -19232,7 +19298,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1700-en2.jpg"
    },
    "source_key": "post:100045261260562_1749632489888776",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20072,7 +20138,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751247096393982": {
    "fingerprint": "a83507b3e59b179c9024",
