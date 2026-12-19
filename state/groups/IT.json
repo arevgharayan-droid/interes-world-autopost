@@ -3325,7 +3325,7 @@
   "1240142009184080_122134869429399398": "2026-12-18T20:32:06+00:00",
   "1240142009184080_122134989921399398": "2026-12-19T11:30:36+00:00",
   "1240142009184080_122134990545399398": "2026-12-19T11:37:59+00:00",
-  "1240142009184080_122134997211399398": "2026-12-19T00:25:42+00:00",
+  "1240142009184080_122134997211399398": "2026-12-19T13:48:26+00:00",
   "1240142009184080_122134998327399398": "2026-12-19T00:40:32+00:00",
   "1240142009184080_122134998627399398": "2026-12-19T00:46:19+00:00",
   "1240142009184080_122134998987399398": "2026-12-19T00:52:58+00:00",
@@ -28089,23 +28089,27 @@
       },
       "1220855754440320": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150158821392187_1751699063327850",
        "error": null,
        "last_attempt": "2026-12-19T03:04:28+04:00",
        "mode": "schedule",
        "photo_id": "122150158791392187",
        "post_id": "1220855754440320_122150158821392187",
        "publish_ts": 1797685860,
-       "status": "published"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134997211399398_1586796699925229",
        "error": null,
        "last_attempt": "2026-12-19T04:25:38+04:00",
        "mode": "schedule",
        "photo_id": "122134997175399398",
        "post_id": "1240142009184080_122134997211399398",
        "publish_ts": 1797686880,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Tajně jsem se oženil a až doma jsem ženu představil šestnáctileté dceři, ta na ni jen pohlédla a vykřikla, jestli vůbec vím, kdo doopravdy je",
@@ -28414,7 +28418,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1700-it.jpg"
    },
    "source_key": "post:100045261260562_1750434759808549",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
