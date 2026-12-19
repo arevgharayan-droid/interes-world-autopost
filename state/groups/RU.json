@@ -28591,13 +28591,15 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130812667307134_1724260205739803",
        "error": null,
        "last_attempt": "2026-12-19T02:48:15+04:00",
        "mode": "schedule",
        "photo_id": "122130812613307134",
        "post_id": "1164575726728296_122130812667307134",
        "publish_ts": 1797668760,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Kocam bavulumu tekmeleyip beni evden eli boş kovdu, ama bir telefon mesajından on dakika sonra kapıya siyah bir Bentley yanaştı ve her şey değişti",
@@ -28624,7 +28626,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1200-ru.jpg"
    },
    "source_key": "post:100067526447776_1486984200229114",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
