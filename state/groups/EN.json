@@ -1628,7 +1628,7 @@
   "914823471720372_122151983769209718": "2026-12-18T17:54:41+00:00",
   "914823471720372_122151984021209718": "2026-12-18T20:29:27+00:00",
   "914823471720372_122152162443209718": "2026-12-19T11:24:15+00:00",
-  "914823471720372_122152162833209718": "2026-12-19T00:34:25+00:00",
+  "914823471720372_122152162833209718": "2026-12-19T11:27:11+00:00",
   "914823471720372_122152163139209718": "2026-12-19T00:37:40+00:00",
   "914823471720372_122152163763209718": "2026-12-19T00:39:33+00:00",
   "921611111039858_122146751373200344": "2026-12-05T11:38:11+00:00",
@@ -16245,13 +16245,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122349715280237583_4487271638268203",
        "error": null,
        "last_attempt": "2026-12-19T04:35:10+04:00",
        "mode": "schedule",
        "photo_id": "122349715244237583",
        "post_id": "220697507802568_122349715280237583",
        "publish_ts": 1797676620,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -16291,13 +16293,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122152162833209718_1725498362293457",
        "error": null,
        "last_attempt": "2026-12-19T04:34:22+04:00",
        "mode": "schedule",
        "photo_id": "122152162803209718",
        "post_id": "914823471720372_122152162833209718",
        "publish_ts": 1797678000,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I slept in winter coats with my two kids because I couldn't afford a furnace repair, until a stranger knocked and said my daughter had made him an offer he couldn't refuse",
@@ -16360,7 +16364,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1430-en.jpg"
    },
    "source_key": "post:100045261260562_1750582283127130",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
