@@ -1653,7 +1653,7 @@
   "1164575726728296_122130723111307134": "2026-12-18T20:33:53+00:00",
   "1164575726728296_122130812667307134": "2026-12-19T11:31:50+00:00",
   "1164575726728296_122130816345307134": "2026-12-19T11:40:46+00:00",
-  "1164575726728296_122130832689307134": "2026-12-19T00:28:35+00:00",
+  "1164575726728296_122130832689307134": "2026-12-19T13:49:53+00:00",
   "1164575726728296_122130834153307134": "2026-12-19T00:43:33+00:00",
   "1164575726728296_122130834777307134": "2026-12-19T00:54:14+00:00",
   "1164575726728296_122130879933307134": "2026-12-19T11:41:42+00:00",
@@ -27948,13 +27948,15 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130832689307134_1479908357601560",
        "error": null,
        "last_attempt": "2026-12-19T04:28:31+04:00",
        "mode": "schedule",
        "photo_id": "122130832659307134",
        "post_id": "1164575726728296_122130832689307134",
        "publish_ts": 1797686880,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Annem on beş yıl sonra elinde bir yemekle kapıma geldi ve beni affetmeye hazır olduğunu söyledi, ama babamın mutfakta düşüp kalbinin durduğu geceyi anlatmaya başlayınca odadaki herkes sustu",
@@ -27981,7 +27983,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1700-ru.jpg"
    },
    "source_key": "post:100045261260562_1749476816571010",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
