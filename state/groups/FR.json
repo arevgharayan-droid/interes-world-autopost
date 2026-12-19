@@ -44027,6 +44027,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2203,
+     "wp_live": true,
      "wp_media_id": 2201,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-2130-fr.jpg",
      "wp_site": {
@@ -44341,13 +44342,15 @@
       },
       "1373965575792725": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144323029471071_1724970085645261",
        "error": null,
        "last_attempt": "2026-12-19T16:07:32+04:00",
        "mode": "schedule",
        "photo_id": "122144322993471071",
        "post_id": "1373965575792725_122144323029471071",
        "publish_ts": 1797701400,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Les dije a mis tres hijos que estaba en la ruina y que Hacienda me embargaba la casa, pero al abrir los sobres de Navidad mi hijo mayor se quedó pálido",
