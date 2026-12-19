@@ -171,6 +171,7 @@
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
   "b193e297365f525b6662": "2026-12-13T23:26:33+00:00",
   "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
+  "b27c7ab146a3da14f2c2": "2026-12-19T11:30:10+00:00",
   "b3bd6bf0230ea38ff33f": "2026-12-07T12:57:06+00:00",
   "b45374b87b8a8e5240a6": "2026-12-06T14:35:35+00:00",
   "b5ce009dcca02a1f7713": "2026-12-13T23:17:48+00:00",
@@ -210,10 +211,12 @@
   "dbf4604f9b7245eaba7a": "2026-12-05T13:48:12+00:00",
   "dd1c238c16d6eb019394": "2026-12-13T23:14:16+00:00",
   "deffb4419716e73b167b": "2026-12-10T18:55:42+00:00",
+  "e095b55db3e682ad93f2": "2026-12-19T11:30:10+00:00",
   "e0bbc703984df947d61a": "2026-12-06T16:38:52+00:00",
   "e1747b9e697681322650": "2026-12-05T14:09:05+00:00",
   "e24404273c232c13b78f": "2026-12-08T23:08:43+00:00",
   "e2b203ca327df364ffe9": "2026-12-13T23:30:49+00:00",
+  "e3897d167421d4265420": "2026-12-19T11:30:10+00:00",
   "e394c654024deac35986": "2026-12-13T10:11:59+00:00",
   "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
   "e46fbad17c5ede7c310f": "2026-12-16T14:17:46+00:00",
@@ -45470,9 +45473,24 @@
    "adhoc": true,
    "langs": {
     "AR": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد ثمانية عشر عامًا من طلاقي من المليونير الخائن، وقفت أمام ابني على المسرح وقلت أمام زوجي السابق وعشيقته إن زوجي مات يوم ولادته، لكن ما كشفناه عن مبلغ لم يصلني قط قلب حياتهم رأسًا على عقب",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2199,
+     "wp_media_id": 2197,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -45487,14 +45505,36 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dieciocho años después de divorciarme del millonario infiel, mi hijo recibió el mayor honor académico ante él, y mi respuesta lo dejó sin aliento",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2198,
+     "wp_media_id": 2197,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dix-huit ans après mon divorce, mon fils a reçu la plus haute distinction de l'université sous les yeux de mon ex-mari millionnaire, et quand on m'a parlé de son père, ma réponse a glacé toute la salle",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3287,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -45529,6 +45569,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/941123330_1486132493647618_4831088933346618673_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=s4vywMxla6kQ7kNvwFxE50g&_nc_oc=AdqKv8WxS_Xdi6O0oiZ8IMY8qxJuvvfc9YnqAUpDLA_YWtxF7ps6SgKCuNiSR1rd3mQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=mGVX5gGjBabcKJsPc1Hpvw&_nc_tpa=Q5bMBQKGmLPqtvn19GS-k3eFr3pYqTUZtkys_-cX1YsEYZaLcoTNm5AKzeHeSMJPsdwnjHMbbPK2sn9FEQ&oh=00_AQXZIKdwPtcD_ypw3TaMf64VGJhKLmD-e4B3-mJ-JhRC5Q&oe=6B2BA45C",
@@ -45540,7 +45581,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1930-fr.jpg"
    },
    "source_key": "post:100067526447776_1486808550246679",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47122,7 +47163,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-19 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1464103662570381": {
    "fingerprint": "5e043c7c07a396d6110a",
