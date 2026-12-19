@@ -21256,13 +21256,15 @@
       },
       "1343243972194882": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137729617427348_1480913320236355",
        "error": null,
        "last_attempt": "2026-12-19T04:40:00+04:00",
        "mode": "schedule",
        "photo_id": "122137729587427348",
        "post_id": "1343243972194882_122137729617427348",
        "publish_ts": 1797712200,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Eine Frau pumpte das Benzin ab, das ich bezahlt hatte, und nannte mich eine alte Dame, doch dann ging ich zurück in die Tankstelle und plötzlich schrie sie so laut, dass alle sie hörten",
@@ -21463,7 +21465,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261220-0000-nl.jpg"
    },
    "source_key": "post:100045261260562_1752277582957600",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
