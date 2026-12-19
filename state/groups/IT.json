@@ -28757,8 +28757,11 @@
        "status": "scheduled"
       },
       "1240142009184080": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-19T04:25:38+04:00",
+       "mode": "schedule",
+       "publish_ts": 1797686880,
+       "status": "sending"
       }
      },
      "title": "Tajně jsem se oženil a až doma jsem ženu představil šestnáctileté dceři, ta na ni jen pohlédla a vykřikla, jestli vůbec vím, kdo doopravdy je",
