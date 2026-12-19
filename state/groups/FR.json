@@ -46,6 +46,7 @@
   "27361b664fbca5200198": "2026-12-15T19:51:42+00:00",
   "27c24fb9309a5ea2783a": "2026-12-07T12:46:56+00:00",
   "298236ba0e21eee61e37": "2026-12-08T22:59:24+00:00",
+  "2bbd2f41eec87aefc138": "2026-12-19T11:26:46+00:00",
   "2e235bea0779f8af2966": "2026-12-13T23:21:29+00:00",
   "317e37b3637d18a70e2b": "2026-12-13T23:21:29+00:00",
   "320df6f522c532ac0177": "2026-12-13T23:30:49+00:00",
@@ -62,8 +63,10 @@
   "3fbd4fb5255edf117116": "2026-12-17T22:36:23+00:00",
   "420710633a7640951945": "2026-12-12T14:37:13+00:00",
   "42ec3b7381eb3b4821a7": "2026-12-07T19:39:59+00:00",
+  "45b6a9ae8d5b15715a7d": "2026-12-19T11:26:46+00:00",
   "461a789ee1f67361218e": "2026-12-16T12:00:15+00:00",
   "46455b5aebf8fcd344d9": "2026-12-10T10:56:32+00:00",
+  "48196a759a0c14829dca": "2026-12-19T11:26:46+00:00",
   "481ce3a2c2b22830b83e": "2026-12-14T10:01:32+00:00",
   "487b36a35eddaaf87b15": "2026-12-05T14:01:21+00:00",
   "492a76ce7ab327ad41d4": "2026-12-08T22:59:24+00:00",
@@ -45249,9 +45252,26 @@
    "adhoc": true,
    "langs": {
     "AR": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أمام أربعين ضيفاً قالت حماتي إن أولادي «أبناء رجل آخر» ومنعتهم من حفلتها التي دفعت ثمنها، ودخل زوجي دون أن ينظر إلينا، فطلبت الطلاق وكشفت لهم من يملك كل شيء",
+     "warnings": [
+      "часть 1: 792 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2196,
+     "wp_media_id": 2194,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -45266,14 +45286,40 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegra prohibió la entrada a mis hijos a la fiesta que yo pagué, y cuando mi marido entró sin nosotros, supe qué iba a descubrir toda su familia al día siguiente",
+     "warnings": [
+      "часть 1: 729 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2195,
+     "wp_media_id": 2194,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma belle-mère a interdit à mes enfants d'entrer à la fête que j'avais payée, mon mari est entré sans nous, et cette nuit-là j'ai décidé de tout reprendre",
+     "warnings": [
+      "часть 1: 862 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3286,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -45308,6 +45354,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939721639_1751841069667918_2781910470030809275_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r3So0aVq6ssQ7kNvwHv0teR&_nc_oc=Adpk_rFpnp7n4S_xToNm1AWXaLM9mXNSZ1EDDr1hG724o644NhZQc4tl3ZzWY3KXD20&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=-rObq1G0mQ7OWp0ttj99_w&_nc_tpa=Q5bMBQLfl8fOCHPrObvfRHwArAZSiHTVJVfe21HbN7oG8AAmUe4h_O0TTFqN54_m75qR93YXNBnQz-HWKA&oh=00_AQUe4T7OdmayJn7WdMra68Gq39gw6N510rO_uMjaH9gLlg&oe=6B2B8075",
@@ -45319,7 +45366,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-1700-fr.jpg"
    },
    "source_key": "post:100045261260562_1751841466334545",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -46413,7 +46460,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
