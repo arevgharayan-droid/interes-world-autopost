@@ -34,6 +34,7 @@
   "1a8f2e1b06fc12f8cbd3": "2026-12-14T11:03:49+00:00",
   "1ac5e1aed60b2188d35e": "2026-12-13T23:17:48+00:00",
   "1b158d15b38142fa254c": "2026-12-18T22:30:53+00:00",
+  "1bd8942984940c0570ec": "2026-12-19T11:33:29+00:00",
   "20aa77c94902f72f0979": "2026-12-06T23:15:24+00:00",
   "2176a8bf504f84172265": "2026-12-18T22:38:02+00:00",
   "23082e1c4743224c0c8c": "2026-12-15T15:30:51+00:00",
@@ -109,6 +110,7 @@
   "749b4d580ea7d4f6e2b8": "2026-12-07T12:46:56+00:00",
   "78bf68b96be3aa8642ec": "2026-12-13T23:26:33+00:00",
   "78f234031b74b8358999": "2026-12-14T09:57:12+00:00",
+  "7917defe1f65709cbfcd": "2026-12-19T11:33:29+00:00",
   "79ffebe850e6ae169951": "2026-12-12T14:37:13+00:00",
   "7aa831aef724cc638c7d": "2026-12-14T10:05:45+00:00",
   "7c509e49f053826f96c7": "2026-12-12T14:37:13+00:00",
@@ -201,6 +203,7 @@
   "d5db3b595210d176cfb4": "2026-12-10T18:55:42+00:00",
   "d60f5285dddcce8577af": "2026-12-05T13:19:42+00:00",
   "d64d1882afc191cbed00": "2026-12-06T23:03:55+00:00",
+  "d68572ed137edf56d6c9": "2026-12-19T11:33:29+00:00",
   "d89b8b5d046d53e954aa": "2026-12-18T22:30:53+00:00",
   "d8b62a2c6e42985d7dcb": "2026-12-14T10:05:45+00:00",
   "da03d336c5cf8f72746d": "2026-12-13T23:14:16+00:00",
@@ -45685,9 +45688,24 @@
    "adhoc": true,
    "langs": {
     "AR": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "AR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد أن بعتُ مصبغة العائلة بمليون وأربعمائة ألف دولار، أخبرتُ أبنائي الثلاثة أنني مفلسة، وعلى مائدة عيد الميلاد وضعتُ أمامهم ثلاثة أظرف غيّرت وجه ابني الأكبر",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2203,
+     "wp_media_id": 2201,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -45702,14 +45720,38 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Les dije a mis tres hijos que estaba en la ruina y que Hacienda me embargaba la casa, pero al abrir los sobres de Navidad mi hijo mayor se quedó pálido",
+     "warnings": [
+      "часть 1: 751 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2202,
+     "wp_media_id": 2201,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261219-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "J'ai dit à mes trois enfants que j'étais ruinée après avoir vendu notre pressing 1 400 000 dollars, et le jour de Noël, en ouvrant son enveloppe, mon fils aîné est devenu blême",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3288,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -45744,6 +45786,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/957389902_1703816291412399_52863796141903627_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0MG-w1O4wxsQ7kNvwGYZl3B&_nc_oc=AdqTdzBoJs_LYT4FWqsv_bG6cL7MkJKcAvRTTOew8ee1Mh0FlIcxVNR53DF2iXj0crc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8TIEKSO1ktMMDrd2fcWUkw&_nc_tpa=Q5bMBQJv1z3mIjE0e5vn5XtJcZZc0pTRJ2rNI274qINyIlE2iNfUsZboyTelxM2_fsoQv7iQkcqraUMcZw&oh=00_AQU90K7U8sB7dpwfGb1tVTPXe-B-loe2sJ4VcLdd6_jxvw&oe=6B2B7E18",
@@ -45755,7 +45798,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261219-2130-fr.jpg"
    },
    "source_key": "post:100053521322779_1703816581412370",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -46707,7 +46750,7 @@
    "origin": "manual",
    "page_id": "100053521322779",
    "slot": "2026-12-19 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1649345576887497": {
    "fingerprint": "5b003184397da3c68486",
