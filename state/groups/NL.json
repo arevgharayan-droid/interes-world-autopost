@@ -28,6 +28,7 @@
   "207f3756f5765f5e5e69": "2026-12-13T23:18:25+00:00",
   "220280a7585f64994c51": "2026-12-15T01:08:16+00:00",
   "23618b42fcbc399dc8ac": "2026-12-06T23:17:02+00:00",
+  "2379fe9aac0983a3885a": "2026-12-20T11:37:49+00:00",
   "244f5b12f2566b7cd64c": "2026-12-13T23:21:49+00:00",
   "24bbaad3e38f6c55541a": "2026-12-12T14:36:50+00:00",
   "270c3481cad4dbd885a1": "2026-12-08T22:50:09+00:00",
@@ -124,6 +125,7 @@
   "9a23e892ec1c0b18d76f": "2026-12-15T09:51:37+00:00",
   "9bcd7f7012ac823bcc13": "2026-12-15T09:51:37+00:00",
   "9d8f7c6cd82ac6951fdb": "2026-12-15T01:08:16+00:00",
+  "9f827825c672790f10e3": "2026-12-20T11:37:49+00:00",
   "9fd10ec2cbaf93e42e65": "2026-12-10T10:56:28+00:00",
   "9fe7756cf9a48d79f871": "2026-12-13T23:21:49+00:00",
   "a223d328144d97bacdbe": "2026-12-18T22:41:29+00:00",
@@ -156,6 +158,7 @@
   "da309d02a1873471aa4f": "2026-12-09T23:42:12+00:00",
   "daa7e72fe2b5d688fbd8": "2026-12-13T23:20:11+00:00",
   "db0a01a7446bdfc26551": "2026-12-10T10:56:28+00:00",
+  "db946e18db66e34fd2bc": "2026-12-20T11:37:49+00:00",
   "dc451a03605a62d8e019": "2026-12-13T23:21:49+00:00",
   "de764b1ecc4e71dafe11": "2026-12-16T14:01:34+00:00",
   "e0470a1b5fe465332d57": "2026-12-06T23:05:20+00:00",
@@ -21173,7 +21176,76 @@
   },
   "2026-12-20 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Bruder verlegte Papas Beerdigung um zwei Tage, mitten in meiner Schicht, und ich fuhr 1.500 Kilometer durch die Nacht und betrat die Kirche im roten Arbeitsoverall",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn broer verplaatste de begrafenis van onze vader zonder mij te waarschuwen, dus reed ik 1400 kilometer in één nacht en liep in mijn rode overall de kerk binnen",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu irmão adiantou o funeral do nosso pai sem me avisar, dirigi 1.400 km a noite toda e entrei na igreja de macacão vermelho, mas o que ele viu no meu rosto o fez empalidecer",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-20T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938189415_122160795687170576_7491422615779488087_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CgK6JKvWqCkQ7kNvwGI5m7v&_nc_oc=Adqd3t1TBBTJh5t_8_74EYUUyGLxN_b36f5IwMlSFbu_9-A9pkL8XK2m2NYrWC6vDjA&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VOJr85yFoE2R5ATrPqYhEg&_nc_tpa=Q5bMBQJJPX7ugW_7P4lOClrLQ8lCfiEnnsO4TCadgtITgondwP7L69bzLKdb0yvku4rJMJjwJNtj8xhw-g&oh=00_AQX_jSw6dTKSQ6JdcSTqYuTLAGvA9fQaDb7WGtz0I4ybKQ&oe=6B2DA520",

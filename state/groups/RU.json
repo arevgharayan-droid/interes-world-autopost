@@ -109,6 +109,7 @@
   "cc62d107f9981de642ba": "2026-12-07T12:46:54+00:00",
   "d1bb0474356ccc949321": "2026-12-07T17:37:40+00:00",
   "d8f54c130c7cd65778b3": "2026-12-17T22:33:44+00:00",
+  "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
   "daed552039760228f8d9": "2026-12-10T18:52:24+00:00",
   "dba90e655ec4d9440ba1": "2026-12-08T22:57:32+00:00",
   "dc25aae16edfc5000b4a": "2026-12-07T19:39:53+00:00",
@@ -124,6 +125,7 @@
   "edf238f4fa867e77360f": "2026-12-12T14:36:55+00:00",
   "f6544e7718c07bc6e1d2": "2026-12-11T01:28:54+00:00",
   "f94478f5863a89a0a64c": "2026-12-18T22:31:50+00:00",
+  "f9918d60e5a26d04d4ea": "2026-12-20T11:37:48+00:00",
   "fb4f290895415d885ada": "2026-12-13T23:13:57+00:00",
   "fbb0a8c872a207664c1c": "2026-12-07T15:40:02+00:00"
  },
@@ -26958,7 +26960,79 @@
   },
   "2026-12-20 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Сержант при двухстах солдатах приказал мне, 81-летней старушке, снять значок с пальто, но он не заметил надпись на стене у себя за спиной",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2231,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fort Campbell'deki yemekhanede çavuş beni 81 yaşımda herkesin önünde aşağıladı, ama yakamdaki küçük pirinç rozeti görünce yüzünün rengi değişti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2232,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-20T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938721703_122160896961170576_3922956504414977799_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iXwbvaBnvfIQ7kNvwF_yTlT&_nc_oc=Adq4RU2qpaTeUZQZrxaITkw9Ku11TBdt0qLXBPNWoJfdRdB3eiNLWqnBTgd5wpw97Mo&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gDEucNX0FlsziPbq3syuTA&_nc_tpa=Q5bMBQI2P7qx9fdTnSpiqJbt7NYXtpbOwxru1MDVRPMT6kiLRS67q9EVvBW4JuHxPokOrJmVh2tOF9dk5A&oh=00_AQXnkqIiTgOMHiKeLdNYnGXTdPqJxpaS_u2v9oHrJiG7zQ&oe=6B2D81D1",
@@ -26970,7 +27044,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-1830-ru.jpg"
    },
    "source_key": "post:61585117295331_122160896979170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -29001,7 +29075,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-20 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
