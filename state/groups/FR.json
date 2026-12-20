@@ -103,6 +103,7 @@
   "6d057f19a78ecf46a39c": "2026-12-11T01:29:01+00:00",
   "6fec2aca21cbd33475fb": "2026-12-15T01:08:05+00:00",
   "704a151db23c9d43ef3e": "2026-12-14T09:57:12+00:00",
+  "707a02114461131bce70": "2026-12-20T23:16:07+00:00",
   "73956bce396ab5150431": "2026-12-06T23:03:55+00:00",
   "749b4d580ea7d4f6e2b8": "2026-12-07T12:46:56+00:00",
   "77a1fe2dea3bbc5d4627": "2026-12-20T23:10:07+00:00",
@@ -144,6 +145,7 @@
   "9aa2fcad2f9695b1e19b": "2026-12-17T22:36:23+00:00",
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
   "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
+  "a043f8ca32098dfffcd9": "2026-12-20T23:16:07+00:00",
   "a0ee0c24ab4abf1df387": "2026-12-20T17:37:28+00:00",
   "a14a2117f89957cbbc17": "2026-12-18T22:30:53+00:00",
   "a2dfc9dbe340b130e826": "2026-12-17T22:46:15+00:00",
@@ -218,6 +220,7 @@
   "e7e09b2774573e32ecef": "2026-12-14T10:01:32+00:00",
   "e9d503a869ad45383ada": "2026-12-06T23:14:42+00:00",
   "ecabfeee004cdb149539": "2026-12-08T23:18:14+00:00",
+  "ed9e2ecdb8f68978232a": "2026-12-20T23:16:07+00:00",
   "f3c6b57a2a6ad7ed99e7": "2026-12-09T23:42:10+00:00",
   "f431dfb7a8a17a1dc4de": "2026-12-13T10:11:59+00:00",
   "f4c36302c13bf0ab489f": "2026-12-07T13:47:10+00:00",
@@ -44085,7 +44088,104 @@
    }
   },
   "2026-12-21 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "ظننتُ أن زوجي تزوجني من أجل مالي لأن وزني بلغ 150 كيلوغرامًا، لكن حين سلّمني أوراق الطلاق بعد أن خسرت وزني، صعقتني الحقيقة التي كانت وراء قراره",
+     "warnings": [
+      "часть 3: 390 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2297,
+     "wp_media_id": 2295,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Creía que mi marido se casó conmigo por mi dinero, pero cuando bajé 80 kilos y me entregó los papeles del divorcio, la verdad sobre mi familia me dejó helada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2296,
+     "wp_media_id": 2295,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je croyais que mon mari m'avait épousée pour mon argent, mais quand il m'a tendu les papiers du divorce après mes 80 kilos perdus, sa vraie raison m'a laissée sans voix",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3440,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928224527_1742083850643640_561139163694242196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wO2XeNmqnwsQ7kNvwEO_1iQ&_nc_oc=AdpiSdgDe2dJggTwxDcFQDSAow6m4prSeALWzSMQyemiqEHPKOGeYHb6oB9cgLD9CmY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=rguRd98L5k4CSS4S_1IvGw&_nc_tpa=Q5bMBQIwus2C1Aa7GYsORRXL1jZBMz-VgR-3vFB1dtYdMqupk0DjmC_N4svQMAuJbiUqqWuhF-UkFo15Eg&oh=00_AQWxZ9JbaBp8aHs9Tp-IT6AgBtXPQPcqAHThqzT893f0QQ&oe=6B2E1C66",
@@ -44097,7 +44197,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-2100-fr.jpg"
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44892,7 +44992,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742500927268599": {
    "fingerprint": "0a9941387f0b71e758e1",
