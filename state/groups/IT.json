@@ -3100,7 +3100,7 @@
   "1240142009184080_122134998327399398": "2026-12-19T16:08:39+00:00",
   "1240142009184080_122134998627399398": "2026-12-19T17:57:13+00:00",
   "1240142009184080_122134998987399398": "2026-12-19T20:43:33+00:00",
-  "1240142009184080_122135219637399398": "2026-12-20T11:47:33+00:00",
+  "1240142009184080_122135219637399398": "2026-12-20T13:47:23+00:00",
   "1240142009184080_122135221425399398": "2026-12-20T11:53:31+00:00",
   "1266426573217032_122132427333429703": "2026-12-06T14:46:41+00:00",
   "1266426573217032_122132457933429703": "2026-12-06T16:49:34+00:00",
@@ -26700,23 +26700,26 @@
       "1220855754440320": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122150411841392187_1175939455157645",
        "error": null,
        "last_attempt": "2026-12-20T15:47:17+04:00",
        "mode": "schedule",
        "photo_id": "122150411805392187",
        "post_id": "1220855754440320_122150411841392187",
        "publish_ts": 1797769620,
-       "status": "published"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135219637399398_1394714739281972",
        "error": null,
        "last_attempt": "2026-12-20T15:47:30+04:00",
        "mode": "schedule",
        "photo_id": "122135219607399398",
        "post_id": "1240142009184080_122135219637399398",
        "publish_ts": 1797768060,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Vzal jsem si ženu s pěti dětmi a ráno po svatbě mě opustila, po pěti letech ale zazvonila u dveří našeho nového domu s požadavkem, který mi vzal dech",
@@ -27021,7 +27024,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261220-1600-it.jpg"
    },
    "source_key": "post:100045261260562_1753847372800621",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
