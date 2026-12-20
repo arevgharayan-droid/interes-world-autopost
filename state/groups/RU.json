@@ -27296,13 +27296,15 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131017027307134_1934568827532672",
        "error": null,
        "last_attempt": "2026-12-20T17:38:24+04:00",
        "mode": "immediate",
        "photo_id": "122131016997307134",
        "post_id": "1164575726728296_122131017027307134",
        "publish_ts": 1797773904,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Kayınvalidem avukatsız girdiğim boşanma davasında bana güldü, ama hâkime anlaşmayı hiç imzalamadığımı söyleyip dosyamı açınca kocamın ailesinin yüzü bembeyaz oldu",
@@ -27329,7 +27331,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-1600-ru.jpg"
    },
    "source_key": "post:100045261260562_1753999496118742",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
