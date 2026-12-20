@@ -21560,6 +21560,8 @@
      "pages": {},
      "title": "Na véspera de Natal, meu filho disse ao próprio filho que não havia ninguém à porta, mas na manhã seguinte eu tinha vinte e cinco chamadas perdidas dele",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2274,
      "wp_media_id": 2272,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-1500-nl.jpg",
      "wp_site": {
@@ -21567,7 +21569,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -21586,6 +21589,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-21T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wb3-JRT1HssQ7kNvwF5WHTQ&_nc_oc=AdqWYOT8G2_k-cBzEMtL6uMyFT80Boe6VfF-Av-ABmrf43yzvR-b_jcfMvUVBRskZ8E&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=rMxGBorE0E0BJvCVZRiqsw&_nc_tpa=Q5bMBQJW7gbX_WApOubD4DIPFZCneca-ruJdR4B2Gn027nPNIH9Zh53RB73JYBdZynS0o5LpRAGn35CKng&oh=00_AQWILY3AtnV50s-fisrv3LbLfd0JBSQ73V0Ek83KH_E3yQ&oe=6B2E2D58",
@@ -21597,7 +21601,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-1500-nl.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23002,7 +23006,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1752238122961546": {
    "fingerprint": "f013ccfacb16389a340e",
