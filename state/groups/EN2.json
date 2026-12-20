@@ -18782,7 +18782,10 @@
      "generated": true,
      "pages": {},
      "title": "While my parents popped champagne for my sister's baby, my daughter fought for her life down the hall, until a nurse closed my door and showed me what they were hiding",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3365,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -18825,6 +18828,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-20T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938746036_122160817059170576_8714774633672187187_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HgYaQ62bVnUQ7kNvwFM-r1l&_nc_oc=AdoP-dwhEmEk1CGZTKDOYfst7gGUzvyqylghbnSCVCrp2YTev46r-PZufW1ffoYyCy4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WYL9dLpGsWFusWVSowjT-w&_nc_tpa=Q5bMBQJCj3SdF2dMEHom9ubK72JvoGVYxJF2N83E10rdqQlx6lkgZpNUjGrJ-bclPhlldwAHFutTW7Sgew&oh=00_AQWJe4h8QsWrVbpjkUC2o1kmrLM7UhIBD_v4MabT7-y5Zg&oe=6B2DE9EE",
@@ -18836,7 +18840,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261220-2200-en2.jpg"
    },
    "source_key": "post:61585117295331_122160817077170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20500,7 +20504,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-20 22:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143953849210709": {
    "fingerprint": "9c3d29c96b1e678cb01b",
