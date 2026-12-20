@@ -25,6 +25,7 @@
   "1c4eece3d28687af80e5": "2026-12-06T23:09:56+00:00",
   "1d3eb2559e066e19d8aa": "2026-12-15T09:51:34+00:00",
   "1e036d2df431e287da36": "2026-12-10T10:56:26+00:00",
+  "207fd9aff6613b0affa5": "2026-12-20T22:43:54+00:00",
   "209a8609cbe5bd890852": "2026-12-14T11:06:10+00:00",
   "20c81b33911057b2e81e": "2026-12-13T23:16:31+00:00",
   "222a1dda6aefe7bfee76": "2026-12-10T18:50:45+00:00",
@@ -122,6 +123,7 @@
   "a53fae49eb5f2f001569": "2026-12-07T13:46:31+00:00",
   "a5a74bf1ac61628d25a3": "2026-12-13T23:17:48+00:00",
   "a5bb47dec9bdc53fc40f": "2026-12-17T22:32:08+00:00",
+  "a6a8c0fcd23a5526feb3": "2026-12-20T22:43:54+00:00",
   "a6d9880b5458e6b793b1": "2026-12-11T01:28:55+00:00",
   "a8555ca7ca93e060d77b": "2026-12-13T23:18:50+00:00",
   "a8d4a99cc76109c1031d": "2026-12-17T22:34:28+00:00",
@@ -160,6 +162,7 @@
   "d8ec485411221b669a59": "2026-12-13T18:33:29+00:00",
   "d93bf0a9522379e83b5b": "2026-12-18T22:39:01+00:00",
   "d9c819e6b759026b9d15": "2026-12-14T11:06:10+00:00",
+  "da50a27d7f239d26de0c": "2026-12-20T22:43:54+00:00",
   "da9a48684144124a2c2b": "2026-12-16T14:01:44+00:00",
   "dc67c254b2849cdbf0df": "2026-12-13T18:33:29+00:00",
   "ddceaa5f7b4997360b22": "2026-12-15T16:35:56+00:00",
@@ -26721,7 +26724,76 @@
    "status": "missed"
   },
   "2026-12-21 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na svatbě švagrové mi tchyně posadila k rodinnému stolu manželovu milenku, já jen v klidu vzala svůj dárek a odešla, a o půlnoci jsem zavolala právničce",
+     "warnings": []
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Al matrimonio di mia cognata mia suocera ha fatto sedere l'amante di mio marito al tavolo di famiglia, ma io ho preso il mio regalo e me ne sono andata",
+     "warnings": []
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na weselu szwagierki teściowa posadziła kochankę mojego męża przy rodzinnym stole, a ja spokojnie zabrałam prezent i wyszłam, zanim zadzwoniłam do prawniczki",
+     "warnings": []
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-21T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939705669_1754620939389931_7339695668773931376_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3Hnz-Y6AvdMQ7kNvwEkYu9B&_nc_oc=Adqi9yE1OpXYkH94qU5cDEyHOuPIFL6vbcQbWNKWZ1TPCkVBvZn0ffuXaq38sUX0228&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=XCPVkQLhcRsd30JMa1o8Ng&_nc_tpa=Q5bMBQJx9QWk3LWrI0k5Kmvn-GUbD1Lag9cSZBxeCTp-bp2LvugLyOJUWEcLsLPtuR-GpFfSqYoW1F1LNQ&oh=00_AQVzNmBu-VIxo2BuBJ1VMlwgo7A05GNc7_EGsjQNBPO66Q&oe=6B2E153A",
