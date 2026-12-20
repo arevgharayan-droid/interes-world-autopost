@@ -20,6 +20,7 @@
   "2a3a6a6949268f3e0d12": "2026-12-07T12:46:34+00:00",
   "2ad9389338e2a0271d57": "2026-12-16T11:59:59+00:00",
   "32433edf30fb828192a4": "2026-12-14T09:54:59+00:00",
+  "35e9c4ced29ec420a13a": "2026-12-20T22:43:37+00:00",
   "39593ec8de60f8e1758e": "2026-12-12T14:36:35+00:00",
   "3bd3015e883f6a2f5e55": "2026-12-14T11:03:04+00:00",
   "3e31e3e5a0d9eebee58c": "2026-12-08T22:50:01+00:00",
@@ -14598,7 +14599,74 @@
    "status": "missed"
   },
   "2026-12-21 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My son changed the locks on my beach house and told me to book a hotel, but the next morning the buyers he recognized were standing in his driveway",
+     "warnings": [
+      "часть 1: 688 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3386,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936173532_1754899586028733_2187190964363020167_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=krAw2Op6EuQQ7kNvwGkbdiR&_nc_oc=AdpT28IPGGOW_6dk-Afa5NKhbQId9u_zNi2VcMy_cjAC9zwQjv7oLUyi7_rX9ZggRMk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YZvbpgetYWPjcLRlkflI4w&_nc_tpa=Q5bMBQIodZpWnTd2EHGmCpp-RFBmDaLBulC8hiTG079NsULixVEtMHUh5VQXsWWXD1E9CDsuhja1qFAm8w&oh=00_AQXRTNICVLn9hyRsOx_gszxshDDL5FXZifScOS1eUun2Bw&oe=6B2E0E1D",
@@ -14610,7 +14678,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1754899622695396",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -15493,7 +15561,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
