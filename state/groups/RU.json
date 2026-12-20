@@ -39,6 +39,7 @@
   "3549da1d1bf5ca14eef3": "2026-12-13T23:14:52+00:00",
   "37c7302c1c7fc2b1254f": "2026-12-10T10:56:37+00:00",
   "3a888478bd2c786d469d": "2026-12-18T22:30:54+00:00",
+  "3af4f99d45d0d1ee6a8d": "2026-12-20T23:12:01+00:00",
   "3b7161c8d9f491e68f13": "2026-12-14T11:04:37+00:00",
   "3cbdcde02d55a176086a": "2026-12-08T22:57:32+00:00",
   "3f18e712707f5df0fc6b": "2026-12-08T22:54:40+00:00",
@@ -77,6 +78,7 @@
   "91f9863d5612f0a6df84": "2026-12-18T22:40:12+00:00",
   "940a24225e47fc5ceedc": "2026-12-15T19:51:05+00:00",
   "94e5e4752b9373314e9a": "2026-12-10T18:52:24+00:00",
+  "95def886a82d2ec759ca": "2026-12-20T23:12:01+00:00",
   "97a9126c6418b42a7b26": "2026-12-07T17:37:40+00:00",
   "984ad9ac73ba863509b0": "2026-12-16T12:00:46+00:00",
   "99295752937b155f4c91": "2026-12-13T18:33:26+00:00",
@@ -27896,7 +27898,79 @@
    }
   },
   "2026-12-21 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж требовал перевести ему все мои сбережения для умирающего отца и запретил приезжать в больницу, но то, что я услышала у двери палаты, изменило всё",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2283,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam hesabımdaki tam 42.500 doları biliyordu, babası ölüyor diye parayı istedi ama hastane odasının kapısında duyduklarım beş yıllık evliliğimi başka bir yüzle gösterdi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2284,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934748319_1741478140704211_261230634200395832_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=le0ZVmydd8QQ7kNvwHZTCh5&_nc_oc=AdqGagjINJI_4C2-yGZWfnOTX2UF7hLd3V8OWnoMi_P2IbeXwnEkzAUJXL7mtSxrRZI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=uP2aQVyLjTiErSMjDP8UbQ&_nc_tpa=Q5bMBQImxBZGYXxnDjQ5QtSRN_Xu8oh_Cq5BGTLKjV-SfZWrTAdG30WBLjpn1ddmd6dwSEdrH7L9cJlpVQ&oh=00_AQXx82Uxbs3I3Zb0UKnpU5M70MHheXiVxmfuVZtK66CNNw&oe=6B2E47C2",
@@ -27908,7 +27982,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1741475870704438",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28820,7 +28894,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742083970643628": {
    "fingerprint": "66e583534db1bfd09367",
