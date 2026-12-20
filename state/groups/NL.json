@@ -21945,12 +21945,17 @@
      "pages": {},
      "title": "Vi meu marido de mãos dadas com outra mulher no shopping, e a minha sogra me sussurrou \"não reaja\" antes de fazer algo que mudou tudo",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2294,
+     "wp_media_id": 2293,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-2320-nl.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -21969,6 +21974,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-21T23:20:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939721046_1750374226481269_7760509537539624020_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1cR7pgF4stcQ7kNvwGWimqB&_nc_oc=AdoRxpRreai9QnUIyoFY01vEfnQ1M1PpSrPiLHdCmCCX9hfptlMxCobM71ANdc8Tp3k&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=2hxKsQI0Mh0q4-jq0Q8dTA&_nc_tpa=Q5bMBQKOtnu09Pzt3K3uAqs6AJTs-VOdy_TB8KflFg7exMALsgjJa2QCRvd9bOw36CEPaX9h8posAak62g&oh=00_AQXAVrt0rxy48QQ5skFuSuwKu48tuSF3OvPWyJsgHS1_Ng&oe=6B2E4590",
@@ -21980,7 +21986,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-2320-nl.jpg"
    },
    "source_key": "post:100045261260562_1750374363147922",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23372,7 +23378,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 23:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750434759808549": {
    "fingerprint": "007f8adac972e50ce0e0",
