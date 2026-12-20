@@ -95,6 +95,7 @@
   "b7156538a2e216c1c973": "2026-12-15T19:51:05+00:00",
   "b9c7de44574a89103ba8": "2026-12-09T05:38:51+00:00",
   "b9de9ea978a0aa62729b": "2026-12-13T23:14:52+00:00",
+  "bb823eb7e3b14bb60925": "2026-12-20T23:11:08+00:00",
   "bbb2cb12c671e8fefb34": "2026-12-06T23:18:53+00:00",
   "bd0b722c290af8eba8da": "2026-12-08T23:00:16+00:00",
   "bdb2dc412e7162b8d8a6": "2026-12-17T22:31:47+00:00",
@@ -124,6 +125,7 @@
   "e6de197cd12fae77b8c7": "2026-12-14T11:04:37+00:00",
   "e75e14e45804c40ee2cc": "2026-12-17T22:34:43+00:00",
   "ebeb8c31b4885e3b6c36": "2026-12-06T23:09:45+00:00",
+  "ecc9bb09f9cb4191d632": "2026-12-20T23:11:08+00:00",
   "edf238f4fa867e77360f": "2026-12-12T14:36:55+00:00",
   "f6544e7718c07bc6e1d2": "2026-12-11T01:28:54+00:00",
   "f94478f5863a89a0a64c": "2026-12-18T22:31:50+00:00",
@@ -27801,7 +27803,79 @@
    }
   },
   "2026-12-21 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж бросил меня с раком на седьмом месяце беременности, а когда через полгода пришёл в больницу, сказал: «Если хочешь знать правду, спроси свою мать",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2278,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kanser teşhisimden sonra kocam beni hamileyken terk etti, aylar sonra hastane koridorunda karşıma çıkıp \"Annene sor\" dediğinde dünyam başıma yıkıldı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2279,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935937516_1741353967383295_687791347787853510_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ZQ-neuhJk8MQ7kNvwFFdwMn&_nc_oc=AdpGGQ3Gn4-tIHUyfnqJROHhyFt-O61bAVLXEkaPOGfGwL_GVYFRSX3vx85mu4dw2mY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Wsq-7keAYkgr8In-Vvpc5A&_nc_tpa=Q5bMBQJDYZ6BbYm8Al9xhLQOycsFp7eRsw0Q8nJm5Os5zs0tlkZK2HTfG4X5OiKPeQd5pt_lwqpeAn6F9g&oh=00_AQWVJvuS-MADIBzOz7fFZ5tnZp5_STch2u38WhBiBx5X5w&oe=6B2E4383",
@@ -27813,7 +27887,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-1800-ru.jpg"
    },
    "source_key": "post:100045261260562_1741354014049957",
-   "status": "preparing",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28713,7 +28787,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741428184042540": {
    "fingerprint": "27d1daea0e91e413c277",
