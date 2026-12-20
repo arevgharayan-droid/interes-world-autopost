@@ -21755,7 +21755,23 @@
   "2026-12-21 21:00": {
    "langs": {},
    "slot_iso": "2026-12-21T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938528713_1750434636475228_3944180025498658231_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hcXf10N9B0AQ7kNvwFFcToa&_nc_oc=AdqYJFMt1OdRBiCpfcC4FqSl07HlAR3ntO0oI4JK3y9Oo6V1Tnb5vB7YgQshuBFjing&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=XvhUt-UnLHCanst5zsXN5g&_nc_tpa=Q5bMBQJXGQi7XrykiNp3hRUKQN59xviWoJ0jsfLI0Wz3DShDI6EoEBHNHO6l79GnKbfBrQbyvgOHM7_e3A&oh=00_AQVi02MNBoZy0MjWQGfJAi_84M1JLtfqIIPBuZ3kQvzReQ&oe=6B2E456F",
+    "link": "https://www.facebook.com/story.php?story_fbid=1750434759808549&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"I got married in secret without telling my 16-year-old daughter, afraid she wouldn't welcome another woman into my life—when I finally brought my new wife home to meet her, my daughter glanced at her and screamed, \"\"Dad, do you even know who this woman really is?!\"\"\n\nI'm Lane. I lost my wife five years ago, when our daughter, Tianna, was eleven.\n\nTogether, we learned to navigate life without her.\n\nI remember attempting to braid Tianna's hair before school.\n\n\"\"Dad, that's not a braid. That's a knot.\"\"\n\n\"\"A very fashionable knot.\"\"\n\nShe giggled.\n\nI'd nearly forgotten how much I cherished that sound.\n\nFriday evenings were reserved for pizza and movies. Sundays were for pancakes.\n\nEven at sixteen, Tianna always hugged me before bedtime.\n\n\"\"Love you, Dad.\"\"\n\n\"\"Love you more.\"\"\n\n\"\"Not possible.\"\"\n\nYet whenever she went upstairs, the house felt unbearably lonely.\n\nEvery time I brought up dating again, Tianna withdrew.\n\n\"\"Dad, please. I don't want another woman in our house.\"\"\n\n\"\"Sweetheart, nobody could ever replace your mom.\"\"\n\n\"\"I don't even want to talk about it.\"\"\n\nEventually, I stopped mentioning it.\n\nThen Kristen entered my life.\n\nFor the first time in years, someone seemed to understand me.\n\nWe shared the same sense of humor and talked for hours.\n\nWhenever I mentioned my late wife, Kristen listened attentively.\n\nI'd forgotten how much I missed having a companion.\n\nI hid our relationship for eight months.\n\nI worried Tianna would interpret my happiness as disloyalty to her mother.\n\nBut I loved Kristen and wanted to build a future together.\n\nRather than speaking to my daughter, I persuaded myself she'd accept Kristen after meeting her.\n\nWe married at the courthouse.\n\nNo guests. No festivities. Only us.\n\nThat evening, I took Kristen home.\n\n\"\"Sweetheart, there's something I need to tell you.\"\"\n\nTianna walked downstairs.\n\n\"\"I'd like you to meet Kristen, my wife. I'm sorry I kept this from you. I just—\"\"\n\nBut the instant Tianna spotted Kristen, she froze.\n\nAll the color drained from her face.\n\n\"\"Dad, do you even know who this woman really is?!\"\"\"",
+    "wp_media_id": 3417,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-2100-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1750434759808549",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-21 23:20": {
    "adhoc": true,
@@ -21908,6 +21924,7 @@
   "link:7684e18a999540aa90b1": {},
   "link:79bfe0a6ece020d216a8": {},
   "link:7b33ce403280c78fe1a1": {},
+  "link:7ca7fc92f45f7f3407e6": {},
   "link:7cb343c2b975b4bf5baf": {
    "link": "https://www.facebook.com/share/p/1EMn6UHAMN/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122118713858345126&id=61560353781750"
@@ -23138,6 +23155,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-16 15:59",
    "status": "used"
+  },
+  "post:100045261260562_1750434759808549": {
+   "fingerprint": "007f8adac972e50ce0e0",
+   "link": "https://www.facebook.com/story.php?story_fbid=1750434759808549&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-21 21:00",
+   "status": "reserved"
   },
   "post:100045261260562_1750634559788569": {
    "fingerprint": "f4c6a403e8acdc02c7d1",

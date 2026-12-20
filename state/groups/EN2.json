@@ -33,6 +33,7 @@
   "6aa7b8b21a2b7776ce7a": "2026-12-16T14:01:18+00:00",
   "6e79683fd029ccde1209": "2026-12-18T22:38:19+00:00",
   "758d633e7ae1bf3cbb18": "2026-12-17T22:33:49+00:00",
+  "7919fe769b557bb46d01": "2026-12-20T23:11:47+00:00",
   "7c44b17aedad3400da9d": "2026-12-06T23:01:42+00:00",
   "8819a5cd53121c1fe7e1": "2026-12-07T13:06:24+00:00",
   "8a3800b26de336f64c08": "2026-12-08T23:01:11+00:00",
@@ -19541,7 +19542,72 @@
    }
   },
   "2026-12-21 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My 43-year-old husband told me he had the right to date other women because he was younger, but the next morning he called me screaming that I had no right to do what I did",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3418,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934600995_1741428167375875_3276931572190338702_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IjFSvkLaZWUQ7kNvwEEn55O&_nc_oc=Ado0Bu-MDOmS_yR60_u73wZd1MzeRrgWMMwJ-1U2kr9cC6Vr0kXzfbnGA1vb2ZInYBw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=SLg-0NG3mLi7vwhLUmxjGA&_nc_tpa=Q5bMBQIKlqExI8MRGCe1Xjyujmmzjg_CBQneokqx9Ql-_E8O5sfvGp0M0rHIFSshFG5JkeHM13NxZp4FJg&oh=00_AQVdpxpUB40r5dgbE4XGXMC0x3wXTbE_Nivd-Kv5SIVZlg&oe=6B2E25CB",
@@ -19553,7 +19619,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-1800-en2.jpg"
    },
    "source_key": "post:100045261260562_1741428184042540",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20278,7 +20344,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741520524033306": {
    "fingerprint": "5ee3c71a03a1270c3dde",
