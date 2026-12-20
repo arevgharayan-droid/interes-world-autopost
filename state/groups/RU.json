@@ -56,6 +56,7 @@
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
   "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
+  "617ae12ff0d4e863e385": "2026-12-20T23:12:50+00:00",
   "631b5533af4fe4491efe": "2026-12-20T23:10:14+00:00",
   "6357b641c264e6595c55": "2026-12-12T14:36:55+00:00",
   "63f16555031b73bca93f": "2026-12-17T22:31:47+00:00",
@@ -108,6 +109,7 @@
   "c36799fd2bb6ed611415": "2026-12-18T22:32:49+00:00",
   "c39ebc65c570c8f9f10c": "2026-12-13T23:18:11+00:00",
   "c708fd4971ca6460d7ea": "2026-12-06T22:59:18+00:00",
+  "c7b464a9010a483d7ad4": "2026-12-20T23:12:50+00:00",
   "c83d38558a06b14f106c": "2026-12-06T23:04:15+00:00",
   "c8d00bd8ba73ff4aacbf": "2026-12-17T01:01:19+00:00",
   "ca5aeac7d9b06cce5f07": "2026-12-07T13:11:18+00:00",
@@ -27992,7 +27994,79 @@
   },
   "2026-12-21 23:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Утром в день свадьбы я нашла свою машину доверху в пене для бритья, а когда двенадцатилетний сын объяснил, зачем это сделал, я сняла помолвочное кольцо",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2291,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Düğün sabahı arabamı traş köpüğüyle dolu buldum, ama oğlum nedenini anlatınca nişan yüzüğümü parmağımdan çıkardım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2292,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T23:20:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935259139_1745911616927530_483356801330284934_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=SIF8mB6LUHQQ7kNvwHIHKsS&_nc_oc=AdrIoYYypkJAxyfoIy_m3yIrIT0zsNy2aubj5AdW-Dy4PDS0EI6RHR5ArJkNc6sTNzE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Xxg64ieXO17V4r9pUOLMIg&_nc_tpa=Q5bMBQIzAxluw3HE34zXFE2PQOvZCdPVDDfgwdpyVXFZYWirndCBdNY2AdvVMroUZF379vlbLCfXqnc9Mw&oh=00_AQXadyMC28KducWq2DbvHAC6GeDH_LGZJ1a_twx4aNA3Vw&oe=6B2E2B74",
@@ -28004,7 +28078,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-2320-ru.jpg"
    },
    "source_key": "post:100045261260562_1745911663594192",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28983,7 +29057,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 23:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1745981473587211": {
    "fingerprint": "9d88707e3cdce599c596",
