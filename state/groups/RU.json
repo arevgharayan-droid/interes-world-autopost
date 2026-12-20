@@ -27277,13 +27277,15 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131038783307134_1712693493893211",
        "error": null,
        "last_attempt": "2026-12-20T21:49:11+04:00",
        "mode": "schedule",
        "photo_id": "122131038747307134",
        "post_id": "1164575726728296_122131038783307134",
        "publish_ts": 1797790740,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Eski kocamın düğününe altı yaşındaki üçüz oğullarımla gittiğimde, aileden kimse tek kelime edemedi ve Victoria'nın elindeki kadeh yere düştü",
@@ -27310,7 +27312,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-2200-ru.jpg"
    },
    "source_key": "post:100045261260562_1753881736130518",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
