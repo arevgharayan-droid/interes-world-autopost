@@ -51,6 +51,7 @@
   "c188e16fcdb0e3ce3111": "2026-12-07T17:37:18+00:00",
   "c2787cf4c2316afdae3d": "2026-12-10T10:56:08+00:00",
   "ca37c30fad71e744012f": "2026-12-13T23:15:27+00:00",
+  "cd0f9cd69eecdcb36091": "2026-12-20T23:13:14+00:00",
   "d162fd363445a3f791bd": "2026-12-17T22:34:18+00:00",
   "d2bcb9c414d83124a1d6": "2026-12-16T14:01:18+00:00",
   "d54ee97ac07474f0f452": "2026-12-13T10:11:37+00:00",
@@ -15058,7 +15059,75 @@
    }
   },
   "2026-12-21 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My husband sent my stepdaughter to spend Christmas with his ex-wife and told me I was never her real mother, so I signed the papers, took the job in Seattle, and sent one email that destroyed them",
+     "warnings": [
+      "часть 1: 685 слов",
+      "часть 2: 546 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3432,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939721909_1749626966555995_7051247760054845588_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LzaYHRxsYZwQ7kNvwFbuHou&_nc_oc=Adpmme4CyCrkgx1Oj5PtXWu3ueM8N3vy7oL3fnHI83T-Q2JRQD3mLdwzVUpFIS5No9s&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=gSono32-PEHqJlP1vAOUYA&_nc_tpa=Q5bMBQL9itBhcIIpWb4iPi19nTrjGnBiJscDw0U3c3innQUaeoxpoz0x9dwTn0bfimpRQgcQMppM_1c8xA&oh=00_AQVFRpEt5IhO-MX78kGN8ScRNjG7vpAG4LkDeA9rvei_-A&oe=6B2E3084",
@@ -15070,7 +15139,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1749627439889281",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -15886,7 +15955,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749629796555712": {
    "error": "не удалось прочитать пост: 100045261260562_1749629796555712: FB 100/33: Unsupported get request. Object with ID '100045261260562_1749629796555712' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 1749629796555712: FB 100/33: Unsupported get request. Object with ID '1749629796555712' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 1749629796555712: FB 100/33: Unsupported get request. Object with ID '1749629796555712' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
