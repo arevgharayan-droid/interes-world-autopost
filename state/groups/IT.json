@@ -26735,7 +26735,10 @@
      "generated": true,
      "pages": {},
      "title": "Na svatbě švagrové mi tchyně posadila k rodinnému stolu manželovu milenku, já jen v klidu vzala svůj dárek a odešla, a o půlnoci jsem zavolala právničce",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3392,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -26800,6 +26803,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-21T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939705669_1754620939389931_7339695668773931376_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3Hnz-Y6AvdMQ7kNvwEkYu9B&_nc_oc=Adqi9yE1OpXYkH94qU5cDEyHOuPIFL6vbcQbWNKWZ1TPCkVBvZn0ffuXaq38sUX0228&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=XCPVkQLhcRsd30JMa1o8Ng&_nc_tpa=Q5bMBQJx9QWk3LWrI0k5Kmvn-GUbD1Lag9cSZBxeCTp-bp2LvugLyOJUWEcLsLPtuR-GpFfSqYoW1F1LNQ&oh=00_AQVzNmBu-VIxo2BuBJ1VMlwgo7A05GNc7_EGsjQNBPO66Q&oe=6B2E153A",
@@ -26811,7 +26815,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1754621369389888",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27820,7 +27824,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
