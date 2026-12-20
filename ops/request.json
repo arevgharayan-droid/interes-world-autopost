@@ -1,1 +1,5 @@
-{"id":"page-posts-1912d","cmd":"page-posts-stats","args":{"from":"2026-11-10","to":"2026-12-18","top":800,"hours_from":"2026-11-23"}}
+{"id":"slots-2012-a","cmd":"batch","args":{"steps":[
+ {"cmd":"skip-slot","args":{"slot":"2026-12-20 15:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2026-12-20 18:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-20 16:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-20 18:30"}}]}}
