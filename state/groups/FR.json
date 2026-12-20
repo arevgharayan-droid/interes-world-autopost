@@ -158,6 +158,7 @@
   "aefa554ee4592e7ccbc0": "2026-12-08T23:26:25+00:00",
   "afd178e6d12d2eb0657d": "2026-12-07T12:46:56+00:00",
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
+  "b06aabc9d1ff59bda286": "2026-12-20T22:43:49+00:00",
   "b193e297365f525b6662": "2026-12-13T23:26:33+00:00",
   "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
   "b27c7ab146a3da14f2c2": "2026-12-19T11:30:10+00:00",
@@ -175,6 +176,7 @@
   "c49a8c9f1f3654d10b37": "2026-12-09T23:42:10+00:00",
   "c4abcf1ac399d93f4ac6": "2026-12-08T23:26:25+00:00",
   "c5e6985dacd0f9ee5917": "2026-12-17T22:46:15+00:00",
+  "c68d15aa583247d0699a": "2026-12-20T22:43:49+00:00",
   "c715da19e576f7a8c439": "2026-12-10T18:52:32+00:00",
   "c848775fccf39ef6f520": "2026-12-13T23:21:29+00:00",
   "c9031e05369cc6bb061d": "2026-12-14T09:56:01+00:00",
@@ -189,6 +191,7 @@
   "d68572ed137edf56d6c9": "2026-12-19T11:33:29+00:00",
   "d6d3695fab471a7391e2": "2026-12-20T11:36:53+00:00",
   "d73709e94d3cff938ce8": "2026-12-20T17:37:28+00:00",
+  "d748b2052f0d99cba238": "2026-12-20T22:43:49+00:00",
   "d89b8b5d046d53e954aa": "2026-12-18T22:30:53+00:00",
   "d8b62a2c6e42985d7dcb": "2026-12-14T10:05:45+00:00",
   "da03d336c5cf8f72746d": "2026-12-13T23:14:16+00:00",
@@ -43035,7 +43038,96 @@
    "status": "missed"
   },
   "2026-12-21 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أمام مئات المدعوين في افتتاح مستشفاي الذي كلّفني أحد عشر عامًا، قالت أمي في الميكروفون إنها تتمنى لو لم أولد، لكن محاميّ فتح حقيبته فتغيّر وجه أبي",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi madre gritó ante cientos de invitados que desearía que yo nunca hubiera nacido en la inauguración de mi hospital, pero cuando mi abogado abrió su maletín, mi padre palideció",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2264,
+     "wp_media_id": 2262,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma mère a hurlé qu'elle regrettait que je sois née devant des centaines d'invités à l'ouverture de mon hôpital, mais quand mon avocat a ouvert sa mallette, le visage de mon père a changé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3388,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-21T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/936173297_1754961242689234_5295461900454305153_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=poKEDicvtdIQ7kNvwFCPjlZ&_nc_oc=Adota3A4wdKVVery983Ulq58xXclggt4agAe0w38_U1WaoFqLyLx3_lEwkjTrQAZnFY&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=__naYopdlKVI2q0hh2wcZg&_nc_tpa=Q5bMBQIRKaKRP3QECnHM3fBk-TdOlRtN85aasc-EG_-IAB7hJNZejil3TYybyRykGkeQxL7BWHROwKk0EA&oh=00_AQVYZ3Z6Jssor5jfqb_Zvh191G3xesCpzweoVwvYHj3mZg&oe=6B2E37F7",
