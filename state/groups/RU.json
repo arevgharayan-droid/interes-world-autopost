@@ -50,6 +50,7 @@
   "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
   "546051d2e91d45d3e52b": "2026-12-14T09:53:25+00:00",
   "56ac526cf201659c147d": "2026-12-17T22:35:33+00:00",
+  "58542e464ef1602673c5": "2026-12-20T17:37:38+00:00",
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
   "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
@@ -96,6 +97,7 @@
   "bdb2dc412e7162b8d8a6": "2026-12-17T22:31:47+00:00",
   "c045324f6ad0b3c6ec2c": "2026-12-13T23:16:06+00:00",
   "c0a7ef12265e6d532619": "2026-12-14T09:54:19+00:00",
+  "c16b30e70c1d3947ea8b": "2026-12-20T17:37:38+00:00",
   "c1f41dfc7c161d24429f": "2026-12-13T23:19:19+00:00",
   "c36799fd2bb6ed611415": "2026-12-18T22:32:49+00:00",
   "c39ebc65c570c8f9f10c": "2026-12-13T23:18:11+00:00",
@@ -26886,7 +26888,79 @@
   },
   "2026-12-20 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Семья бывшего муженька посадила меня за стол у кухни на его свадьбе, но когда из чёрного внедорожника вышли мои шестилетние тройняшки, на лице его матери застыл ужас",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2252,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eski kocamın düğününe altı yaşındaki üçüz oğullarımla gittiğimde, aileden kimse tek kelime edemedi ve Victoria'nın elindeki kadeh yere düştü",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2253,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-20T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937175736_1753881699463855_6482532992543095011_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wz62papQFdQQ7kNvwE0siZ5&_nc_oc=AdqvgdL7J6r_fm3H4ihRyvYESZCIZUKGJOfHuLRPbM1EXALT6SdVy1Yh0G-NtbmrYCQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RM6cGVPLCJ1RhNz5jZNBwQ&_nc_tpa=Q5bMBQKvijlS5Osb5P7GWEsd2ylvpnCxMSSymg9s2VSzfu5vXxulbSWhngbt1cY-QKTyN2AzLlhlB3vxYA&oh=00_AQXkrD1eYBAIVz3_2aOXcZAu9ifJCn4YIRZqJHO_Do41Iw&oe=6B2DD105",
@@ -26898,7 +26972,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-2200-ru.jpg"
    },
    "source_key": "post:100045261260562_1753881736130518",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27996,7 +28070,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-20 22:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1753999496118742": {
    "fingerprint": "8316711b6c375cc81139",
