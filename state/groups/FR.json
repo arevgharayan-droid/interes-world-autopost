@@ -5494,7 +5494,7 @@
   "1373965575792725_122144320839471071": "2026-12-19T13:51:38+00:00",
   "1373965575792725_122144322015471071": "2026-12-19T15:39:10+00:00",
   "1373965575792725_122144323029471071": "2026-12-19T17:36:40+00:00",
-  "1373965575792725_122144563875471071": "2026-12-20T11:58:32+00:00",
+  "1373965575792725_122144563875471071": "2026-12-20T15:09:23+00:00",
   "1373965575792725_122144582919471071": "2026-12-20T13:47:49+00:00",
   "989839860875864": "2026-12-06T14:51:24+00:00",
   "989956360864214": "2026-12-06T16:53:34+00:00",
@@ -43100,6 +43100,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2237,
+     "wp_live": true,
      "wp_media_id": 2235,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-1830-fr.jpg",
      "wp_site": {
@@ -43434,23 +43435,26 @@
       "1343822765471049": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122137353711420861_1501661708760347",
        "error": null,
        "last_attempt": "2026-12-20T15:58:46+04:00",
        "mode": "schedule",
        "photo_id": "122137353681420861",
        "post_id": "1343822765471049_122137353711420861",
        "publish_ts": 1797777900,
-       "status": "published"
+       "status": "done"
       },
       "1373965575792725": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144563875471071_1488680746021266",
        "error": null,
        "last_attempt": "2026-12-20T15:58:29+04:00",
        "mode": "schedule",
        "photo_id": "122144563845471071",
        "post_id": "1373965575792725_122144563875471071",
        "publish_ts": 1797777420,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Volví dos semanas antes de mi misión para sorprender a mi madre en Navidad y la encontré viviendo en la caravana de mi padre, hasta que abrí un sobre que alguien ya había abierto",
