@@ -27246,9 +27246,12 @@
      "generated": true,
      "pages": {
       "1164575726728296": {
-       "attempts": 0,
+       "attempts": 1,
        "error": "не удалось скачать изображение: ConnectionError",
-       "status": "failed"
+       "last_attempt": "2026-12-20T17:38:24+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797773904,
+       "status": "sending"
       }
      },
      "title": "Kayınvalidem avukatsız girdiğim boşanma davasında bana güldü, ama hâkime anlaşmayı hiç imzalamadığımı söyleyip dosyamı açınca kocamın ailesinin yüzü bembeyaz oldu",
