@@ -45,6 +45,7 @@
   "9f4b74ec69d241f71531": "2026-12-08T23:04:11+00:00",
   "a1912d14f689955f10a2": "2026-12-08T23:14:39+00:00",
   "a29f4c51d71318ceb5a7": "2026-12-17T22:38:07+00:00",
+  "a6de6e9083f3dae1f674": "2026-12-20T23:15:30+00:00",
   "a90f861d830e9726c6bf": "2026-12-15T16:35:45+00:00",
   "aab917ca120941501c03": "2026-12-20T11:38:21+00:00",
   "bc5dc105ee0deb3e2adb": "2026-12-17T01:00:59+00:00",
@@ -15198,7 +15199,72 @@
   },
   "2026-12-21 23:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I dressed like a broke retiree to meet my son's wealthy girlfriend's family, and after they humiliated us I named the eighteen million dollars they were desperate for",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3439,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T23:20:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/941147857_1486134496980751_1473766966341643859_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NsCm1H5dTVoQ7kNvwHxhCyp&_nc_oc=Adr5pJv3MMIxPw-Bwi0dveBY5EsUZvZg0AVhKgTteEMnVMfx5Z5amKPKSQqWpUGnekE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=l2JJUyR9hcw-gahq6nwG2w&_nc_tpa=Q5bMBQL-utC-2x0KMhPZ0TSgwBypj4jigBZC9mV0auJjdjovIiYPotH1D0g38o-8HqAn3N0pIpASJUL6Tg&oh=00_AQUBA4UD_FNQDRfqepPLwgBBRHeGQGDZbpV0Ncpu9aD_cA&oe=6B2E39B9",
@@ -15210,7 +15276,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-2320-en.jpg"
    },
    "source_key": "post:100067526447776_1486136520313882",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -16538,7 +16604,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-21 23:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1486222313638636": {
    "fingerprint": "041d612323a62c482780",
