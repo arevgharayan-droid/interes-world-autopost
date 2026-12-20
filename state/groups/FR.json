@@ -57,6 +57,7 @@
   "36dc7a38d7511f8eb68f": "2026-12-17T22:33:26+00:00",
   "38d3c447b50e4fae8ac0": "2026-12-10T19:30:37+00:00",
   "394cca8df8e6aa31c387": "2026-12-08T23:30:15+00:00",
+  "39ca6d6df77ef887df9e": "2026-12-20T23:10:07+00:00",
   "3a7e3c88dde5bc68adbc": "2026-12-15T16:37:26+00:00",
   "3ce74e4487060a446b15": "2026-12-13T23:17:48+00:00",
   "3e7ee6dd326a3cce9f21": "2026-12-09T23:42:10+00:00",
@@ -102,6 +103,7 @@
   "704a151db23c9d43ef3e": "2026-12-14T09:57:12+00:00",
   "73956bce396ab5150431": "2026-12-06T23:03:55+00:00",
   "749b4d580ea7d4f6e2b8": "2026-12-07T12:46:56+00:00",
+  "77a1fe2dea3bbc5d4627": "2026-12-20T23:10:07+00:00",
   "77b5044cca5e67135604": "2026-12-20T11:40:27+00:00",
   "78bf68b96be3aa8642ec": "2026-12-13T23:26:33+00:00",
   "78f234031b74b8358999": "2026-12-14T09:57:12+00:00",
@@ -205,6 +207,7 @@
   "e2b203ca327df364ffe9": "2026-12-13T23:30:49+00:00",
   "e3897d167421d4265420": "2026-12-19T11:30:10+00:00",
   "e394c654024deac35986": "2026-12-13T10:11:59+00:00",
+  "e3cec75b37fb2082c9a6": "2026-12-20T23:10:07+00:00",
   "e465bcc68f72c76b63b9": "2026-12-07T19:39:59+00:00",
   "e46fbad17c5ede7c310f": "2026-12-16T14:17:46+00:00",
   "e5ca155273a896588092": "2026-12-16T14:02:49+00:00",
@@ -43673,7 +43676,102 @@
    }
   },
   "2026-12-21 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "اقتحمت الشرطة بيتي في الواحدة وسبع وأربعين دقيقة فجرًا بتهمة سرقة ميراث جدتي، وأختي تبث اعتقالي لمليون مشاهد، لكن ضابطًا في المخفر وقف مؤدبًا حين رأى ملفي",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2273,
+     "wp_media_id": 2270,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-1500-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi familia me hizo arrestar a la 1:47 de la madrugada mientras mi hermana lo transmitía en vivo, pero el policía que abrió mi expediente se puso firme y todo cambió",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2271,
+     "wp_media_id": 2270,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261221-1500-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "À 1 h 47 du matin, la police a défoncé ma porte pour m'arrêter pour fraude à l'héritage devant ma famille souriante, mais quand le chef de police m'a saluée, tout a basculé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3403,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-21T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939674365_1751420963043262_8884280015978589859_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CFvWpKp1jWYQ7kNvwEnl-Nq&_nc_oc=AdoEl1IdDfT9Tbm6W0uh9PZVAO0vkx3CGUV-bv9ifar-5WRpUKHTMDUdEEl7u_4WUAM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RRJ6Gslwg0arUQRs8lNjXA&_nc_tpa=Q5bMBQIAOOL3RlIkqKDQc_lmuF4uLHf_2Ks4HEJDnKoeCMfHP1PqvnCt4XKPEQNSNX93viYPt1xCn-i8kQ&oh=00_AQVK4u7DdVo_niXe7InkXzY6q4MCkuWmLnK4rkhamhMAIA&oe=6B2E336F",
@@ -43685,7 +43783,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-1500-fr.jpg"
    },
    "source_key": "post:100045261260562_1751420999709925",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44616,7 +44714,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-21 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751655376353154": {
    "fingerprint": "a3e0ee65cedb33e17464",
