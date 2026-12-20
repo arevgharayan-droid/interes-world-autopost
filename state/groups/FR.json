@@ -42709,8 +42709,11 @@
        "status": "done"
       },
       "1298438873352338": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-20T17:48:52+04:00",
+       "mode": "immediate",
+       "publish_ts": 1797774532,
+       "status": "sending"
       },
       "1331724433353003": {
        "attempts": 1,
