@@ -89,6 +89,7 @@
   "5d3f8a7787654b73c5ea": "2026-12-18T22:38:02+00:00",
   "5fb7939684cb38ff77d2": "2026-12-10T10:56:32+00:00",
   "605894aa1ddc43e3ef74": "2026-12-06T22:54:06+00:00",
+  "6187e50b511cf9c7efdb": "2026-12-20T17:37:28+00:00",
   "619284082ee3fa1a465f": "2026-12-13T23:34:04+00:00",
   "66315e53bbed97efa6da": "2026-12-14T11:10:51+00:00",
   "66e6954705e60ca42625": "2026-12-13T23:17:48+00:00",
@@ -139,6 +140,7 @@
   "9aa2fcad2f9695b1e19b": "2026-12-17T22:36:23+00:00",
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
   "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
+  "a0ee0c24ab4abf1df387": "2026-12-20T17:37:28+00:00",
   "a14a2117f89957cbbc17": "2026-12-18T22:30:53+00:00",
   "a2dfc9dbe340b130e826": "2026-12-17T22:46:15+00:00",
   "a36c67c774fbec816dc7": "2026-12-13T23:30:49+00:00",
@@ -186,6 +188,7 @@
   "d64d1882afc191cbed00": "2026-12-06T23:03:55+00:00",
   "d68572ed137edf56d6c9": "2026-12-19T11:33:29+00:00",
   "d6d3695fab471a7391e2": "2026-12-20T11:36:53+00:00",
+  "d73709e94d3cff938ce8": "2026-12-20T17:37:28+00:00",
   "d89b8b5d046d53e954aa": "2026-12-18T22:30:53+00:00",
   "d8b62a2c6e42985d7dcb": "2026-12-14T10:05:45+00:00",
   "da03d336c5cf8f72746d": "2026-12-13T23:14:16+00:00",
@@ -42306,7 +42309,104 @@
   },
   "2026-12-20 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد وفاة زوجي جاءت حماتي لتعيش معنا، لكن في حفل عيد الميلاد أمسك ابني ذو التسع سنوات الميكروفون وقال إن جدته تخفي عني سرًا منذ يوم رحيل أبيه",
+     "warnings": [
+      "часть 3: 410 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2251,
+     "wp_media_id": 2249,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-2200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo de nueve años tomó el micrófono en el concierto de Navidad y dijo que su abuela me ocultaba algo desde la muerte de su padre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2250,
+     "wp_media_id": 2249,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-2200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Depuis la mort de mon mari, sa mère vivait chez nous, mais en plein concert de Noël, mon fils de 9 ans a pris le micro et m'a révélé ce qu'elle me cachait",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3369,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-20T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936173499_1754800559371969_7580069205711071683_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-qQBz_GuwgQQ7kNvwGnQCMb&_nc_oc=AdqipfbFifn_SYoF4F1zzSrlQFfew-tril85vRkP095GSJLrq7xqgtg238_z9WP29QQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9-PM1tup60TQhkS3XtMMVw&_nc_tpa=Q5bMBQLhL9yztC6_n0TpaK-H-EbJpoxAGDKcejJzV0oNBtY1PfeghiovJLWkg0s0MMdZZj2RH2P2u3IEYw&oh=00_AQUbGIyWbJ0RqsKmGWXGJEFY5Sy2HaFGzZhveM1qqjoKSw&oe=6B2DDFFA",
@@ -42318,7 +42418,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261220-2200-fr.jpg"
    },
    "source_key": "post:100045261260562_1754800612705297",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -43275,7 +43375,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-20 22:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
