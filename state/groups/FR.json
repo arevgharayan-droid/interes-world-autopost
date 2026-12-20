@@ -22,6 +22,7 @@
   "0f30cc06634424537f14": "2026-12-15T01:08:05+00:00",
   "0fca07b8b039b565bd71": "2026-12-06T23:24:41+00:00",
   "12a18e6dcd6ec5b56ccf": "2026-12-11T01:29:01+00:00",
+  "12f673f1b0169defaf3d": "2026-12-20T11:40:27+00:00",
   "15837d92d0556a6d66d1": "2026-12-14T10:05:45+00:00",
   "171a3d8beeeeef00de7e": "2026-12-10T18:52:32+00:00",
   "17c7b833022f802e0877": "2026-12-17T22:30:48+00:00",
@@ -102,6 +103,7 @@
   "72295d8b497afcfdd5ea": "2026-12-06T16:38:52+00:00",
   "73956bce396ab5150431": "2026-12-06T23:03:55+00:00",
   "749b4d580ea7d4f6e2b8": "2026-12-07T12:46:56+00:00",
+  "77b5044cca5e67135604": "2026-12-20T11:40:27+00:00",
   "78bf68b96be3aa8642ec": "2026-12-13T23:26:33+00:00",
   "78f234031b74b8358999": "2026-12-14T09:57:12+00:00",
   "7917defe1f65709cbfcd": "2026-12-19T11:33:29+00:00",
@@ -136,6 +138,7 @@
   "98964505566e18324982": "2026-12-17T01:01:53+00:00",
   "98dd88b27817161de2fb": "2026-12-14T10:01:32+00:00",
   "9998febb250ba4cb3c61": "2026-12-06T22:54:06+00:00",
+  "9a249e02986438092125": "2026-12-20T11:40:27+00:00",
   "9aa2fcad2f9695b1e19b": "2026-12-17T22:36:23+00:00",
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
   "9d74ed5419b93dbb97d2": "2026-12-06T23:15:24+00:00",
@@ -42464,7 +42467,108 @@
   },
   "2026-12-20 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عدت من الخدمة قبل العيد بأسبوعين لأفاجئ أمي، فوجدتها تعيش في مقطورة أبي في البرد وأختي تقول إن البيت لم يعد بيتها، ثم سلمتني أمي ظرفاً فتحه أحدهم قبلي",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2237,
+     "wp_media_id": 2235,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-1830-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Volví dos semanas antes de mi misión para sorprender a mi madre en Navidad y la encontré viviendo en la caravana de mi padre, hasta que abrí un sobre que alguien ya había abierto",
+     "warnings": [
+      "часть 1: 722 слов",
+      "часть 2: 572 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2236,
+     "wp_media_id": 2235,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261220-1830-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis rentré de mission deux semaines plus tôt pour Noël, et j'ai trouvé ma mère de soixante et onze ans dans le camping-car de mon père, par moins deux degrés, avec une enveloppe déjà ouverte à mon nom",
+     "warnings": [
+      "часть 1: 782 слов",
+      "часть 2: 614 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3341,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-20T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938435031_122160824901170576_2031612600331667554_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nlXgYUfPvaUQ7kNvwGmFhqY&_nc_oc=Adri-JNsQ0OY9_9LI5FWtSJFKmO_WomiG_XwOAlCAV936laLcbtgu7L-X7jochd2tIY&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RM5VzA2CHae-kXrR3oHH2g&_nc_tpa=Q5bMBQJSAh5YuvpGPklbOw34XnEuteFy3uwRDTyCE1f7hFoStQz2CcZki0rIa6Z0YTlyUcUhxLCMGDAwJQ&oh=00_AQVXsduN1y17YbniRAsIJTcnU3CiO1auIcFCFTjXLI2eqg&oe=6B2D72EA",
@@ -42476,7 +42580,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261220-1830-fr.jpg"
    },
    "source_key": "post:61585117295331_122160824919170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44488,7 +44592,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-20 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586759032853_122141835273225301": {
    "fingerprint": "c5d2f7be97c376b3095e",
