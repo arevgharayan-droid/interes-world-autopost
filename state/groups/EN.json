@@ -14363,13 +14363,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122152401453209718_1489702286606205",
        "error": null,
        "last_attempt": "2026-12-21T02:45:42+04:00",
        "mode": "schedule",
        "photo_id": "122152401423209718",
        "post_id": "914823471720372_122152401453209718",
        "publish_ts": 1797840900,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "My son changed the locks on my beach house and told me to book a hotel, but the next morning the buyers he recognized were standing in his driveway",
@@ -14434,7 +14436,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1754899622695396",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
