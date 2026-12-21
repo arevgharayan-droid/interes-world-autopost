@@ -2939,7 +2939,7 @@
   "1240142009184080_122135221425399398": "2026-12-20T15:06:50+00:00",
   "1240142009184080_122135336163399398": "2026-12-20T19:41:51+00:00",
   "1240142009184080_122135403219399398": "2026-12-21T09:48:50+00:00",
-  "1240142009184080_122135405043399398": "2026-12-20T23:23:59+00:00",
+  "1240142009184080_122135405043399398": "2026-12-21T12:48:09+00:00",
   "1240142009184080_122135405907399398": "2026-12-20T23:32:20+00:00",
   "1240142009184080_122135406507399398": "2026-12-20T23:39:19+00:00",
   "1240142009184080_122135408223399398": "2026-12-21T00:00:07+00:00",
@@ -25972,23 +25972,27 @@
       },
       "1220855754440320": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150496837392187_1156583693891306",
        "error": null,
        "last_attempt": "2026-12-21T03:23:38+04:00",
        "mode": "schedule",
        "photo_id": "122150496777392187",
        "post_id": "1220855754440320_122150496837392187",
        "publish_ts": 1797852540,
-       "status": "published"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135405043399398_1151966974299564",
        "error": null,
        "last_attempt": "2026-12-21T03:23:56+04:00",
        "mode": "schedule",
        "photo_id": "122135404983399398",
        "post_id": "1240142009184080_122135405043399398",
        "publish_ts": 1797852120,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Tchyně mi o půlnoci tajně nastrčila něco do příručního zavazadla a nařídila oznámit mě na letišti, jenže já nespala a všechno jsem natočila",
@@ -26295,7 +26299,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-1500-it.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
