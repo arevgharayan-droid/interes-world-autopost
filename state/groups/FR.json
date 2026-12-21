@@ -691,7 +691,6 @@
   "1091526457386175_122128721685298778": "2026-12-21T14:45:26+00:00",
   "1091526457386175_122128722063298778": "2026-12-21T17:44:39+00:00",
   "1091526457386175_122128722573298778": "2026-12-21T00:16:16+00:00",
-  "1103884436136482_122106205184536887": "2026-12-07T16:38:32+00:00",
   "1103884436136482_122106228254536887": "2026-12-07T17:40:08+00:00",
   "1103884436136482_122106283136536887": "2026-12-08T19:38:22+00:00",
   "1103884436136482_122106286910536887": "2026-12-09T09:37:52+00:00",
@@ -1320,7 +1319,7 @@
   "1169531609587518_122132480805422845": "2026-12-21T09:40:11+00:00",
   "1169531609587518_122132482503422845": "2026-12-21T12:40:17+00:00",
   "1169531609587518_122132482887422845": "2026-12-21T14:37:45+00:00",
-  "1169531609587518_122132483361422845": "2026-12-20T23:18:13+00:00",
+  "1169531609587518_122132483361422845": "2026-12-21T17:51:07+00:00",
   "1169531609587518_122132483691422845": "2026-12-20T23:22:14+00:00",
   "1176150818923548_122124616479408530": "2026-12-07T17:36:20+00:00",
   "1176150818923548_122124617013408530": "2026-12-07T20:37:15+00:00",
@@ -1438,7 +1437,6 @@
   "1177965172074691_122140825389399095": "2026-12-21T14:40:33+00:00",
   "1177965172074691_122140826091399095": "2026-12-21T17:40:19+00:00",
   "1177965172074691_122140826919399095": "2026-12-21T00:15:31+00:00",
-  "1180769448457946_122126298525405002": "2026-12-07T16:38:36+00:00",
   "1180769448457946_122126299629405002": "2026-12-07T18:01:17+00:00",
   "1180769448457946_122126402709405002": "2026-12-07T17:42:51+00:00",
   "1180769448457946_122126547495405002": "2026-12-08T19:38:37+00:00",
@@ -3456,7 +3454,6 @@
   "122137028463414326": "2026-12-19T00:34:56+00:00",
   "122137029975414326": "2026-12-19T00:52:48+00:00",
   "122137052085420861": "2026-12-18T07:41:42+00:00",
-  "1221370521061169_122128483131416241": "2026-12-07T16:40:00+00:00",
   "1221370521061169_122128524639416241": "2026-12-07T18:04:36+00:00",
   "1221370521061169_122128525251416241": "2026-12-07T20:49:07+00:00",
   "1221370521061169_122128552659416241": "2026-12-08T08:48:30+00:00",
@@ -4166,7 +4163,6 @@
   "122159871693386419": "2026-12-21T00:04:30+00:00",
   "122159872863386419": "2026-12-21T00:12:48+00:00",
   "122159873883386419": "2026-12-21T00:18:59+00:00",
-  "1233750359822280_122154018783421347": "2026-12-07T16:40:03+00:00",
   "1233750359822280_122154019773421347": "2026-12-07T18:04:42+00:00",
   "1233750359822280_122154020439421347": "2026-12-07T20:49:13+00:00",
   "1233750359822280_122154049977421347": "2026-12-08T08:48:43+00:00",
@@ -4476,7 +4472,6 @@
   "1261706237023863_122132778159419013": "2026-12-21T14:48:40+00:00",
   "1261706237023863_122132778819419013": "2026-12-21T17:48:13+00:00",
   "1261706237023863_122132779551419013": "2026-12-21T00:19:47+00:00",
-  "1263459716855777_122141758419466852": "2026-12-07T16:38:42+00:00",
   "1263459716855777_122141758965466852": "2026-12-07T18:01:33+00:00",
   "1263459716855777_122141931093466852": "2026-12-07T17:44:30+00:00",
   "1263459716855777_122142198351466852": "2026-12-08T19:40:00+00:00",
@@ -4748,7 +4743,6 @@
   "1280413955154689_122134927041425731": "2026-12-21T14:42:27+00:00",
   "1280413955154689_122134929561425731": "2026-12-21T17:41:56+00:00",
   "1280413955154689_122134930791425731": "2026-12-21T00:14:46+00:00",
-  "1285042228018768_122131643421425687": "2026-12-07T16:38:48+00:00",
   "1285042228018768_122131644327425687": "2026-12-07T18:01:39+00:00",
   "1285042228018768_122131644861425687": "2026-12-07T20:39:55+00:00",
   "1285042228018768_122131750509425687": "2026-12-08T08:39:05+00:00",
@@ -5217,696 +5211,6 @@
   "999888413204342": "2026-12-15T17:01:49+00:00"
  },
  "slots": {
-  "2026-12-07 21:00": {
-   "langs": {},
-   "note": "пропущен по просьбе",
-   "slot_iso": "2026-12-07T21:00:00+04:00",
-   "status": "cancelled"
-  },
-  "2026-12-07 21:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1085853177948572": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      },
-      "1145996375255489": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135235579310364_1414896835048754",
-       "error": null,
-       "last_attempt": "2026-12-07T13:06:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122135235549310364",
-       "post_id": "1145996375255489_122135235579310364",
-       "publish_ts": 1796664900,
-       "status": "done"
-      }
-     },
-     "title": "قبل زفافها بأسبوعين اتهمها أبوها بأن لديها طفلًا سريًا، فوضعت أمامه ظرفًا كشف ما أخفاه عن الجميع",
-     "warnings": [
-      "длина текста FB 421 слов (исходник 636, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 1514,
-     "wp_live": true,
-     "wp_media_id": 1511,
-     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg",
-     "wp_site": {
-      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-      "key_secret": "WP_API_KEY",
-      "url": "https://peakproductions.co",
-      "wp_auth": "make_connector"
-     },
-     "wp_status": "future"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "104192002184660": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1147144851251886_1520028763347112",
-       "error": null,
-       "last_attempt": "2026-12-07T13:03:11+04:00",
-       "mode": "schedule",
-       "photo_id": "1147144824585222",
-       "post_id": "104192002184660_1147144851251886",
-       "publish_ts": 1796664960,
-       "status": "done"
-      },
-      "1065418833325273": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      },
-      "108179625709617": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "990242160835634_1472846638333233",
-       "error": null,
-       "last_attempt": "2026-12-07T03:30:27+04:00",
-       "mode": "schedule",
-       "photo_id": "990242127502304",
-       "post_id": "108179625709617_990242160835634",
-       "publish_ts": 1796665200,
-       "status": "done"
-      },
-      "1091526457386175": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      },
-      "1140011449205671": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128731321414883_1673080014354451",
-       "error": null,
-       "last_attempt": "2026-12-07T03:29:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122128731291414883",
-       "post_id": "1140011449205671_122128731321414883",
-       "publish_ts": 1796664960,
-       "status": "done"
-      },
-      "116178644305635": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1140851671922066_1705679424331665",
-       "error": null,
-       "last_attempt": "2026-12-07T13:03:55+04:00",
-       "mode": "schedule",
-       "photo_id": "1140851655255401",
-       "post_id": "116178644305635_1140851671922066",
-       "publish_ts": 1796666280,
-       "status": "done"
-      },
-      "1164564340084301": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      },
-      "1167098496495843": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134896357414326_1739614064571304",
-       "error": null,
-       "last_attempt": "2026-12-07T13:03:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122134896327414326",
-       "post_id": "1167098496495843_122134896357414326",
-       "publish_ts": 1796666040,
-       "status": "done"
-      },
-      "1167814833089350": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133766797421806_1876093513587698",
-       "error": null,
-       "last_attempt": "2026-12-07T03:30:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122133766767421806",
-       "post_id": "1167814833089350_122133766797421806",
-       "publish_ts": 1796666400,
-       "status": "done"
-      },
-      "1169531609587518": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130446223422845_1162326090031804",
-       "error": null,
-       "last_attempt": "2026-12-07T03:28:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122130446193422845",
-       "post_id": "1169531609587518_122130446223422845",
-       "publish_ts": 1796666100,
-       "status": "done"
-      },
-      "1180769448457946": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126299629405002_2056574124947844",
-       "error": null,
-       "last_attempt": "2026-12-07T03:28:55+04:00",
-       "mode": "schedule",
-       "photo_id": "122126299593405002",
-       "post_id": "1180769448457946_122126299629405002",
-       "publish_ts": 1796665020,
-       "status": "done"
-      },
-      "1183000514902787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130559509415711_1511653374215304",
-       "error": null,
-       "last_attempt": "2026-12-07T13:04:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122130559473415711",
-       "post_id": "1183000514902787_122130559509415711",
-       "publish_ts": 1796665500,
-       "status": "done"
-      },
-      "1189173560952218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122123361543411249_1165081093159639",
-       "error": null,
-       "last_attempt": "2026-12-07T13:04:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122123361507411249",
-       "post_id": "1189173560952218_122123361543411249",
-       "publish_ts": 1796665620,
-       "status": "done"
-      },
-      "1212899855244235": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122156379585386419_931973009909538",
-       "error": null,
-       "last_attempt": "2026-12-07T13:04:28+04:00",
-       "mode": "schedule",
-       "photo_id": "122156379543386419",
-       "post_id": "1212899855244235_122156379585386419",
-       "publish_ts": 1796664840,
-       "status": "done"
-      },
-      "1214112938461360": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135827467479426_2221209918460659",
-       "error": null,
-       "last_attempt": "2026-12-07T13:04:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122135827437479426",
-       "post_id": "1214112938461360_122135827467479426",
-       "publish_ts": 1796665740,
-       "status": "done"
-      },
-      "1221370521061169": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128524639416241_2018930015734029",
-       "error": null,
-       "last_attempt": "2026-12-07T13:02:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122128524609416241",
-       "post_id": "1221370521061169_122128524639416241",
-       "publish_ts": 1796665980,
-       "status": "done"
-      },
-      "1233750359822280": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122154019773421347_2228609991030596",
-       "error": null,
-       "last_attempt": "2026-12-07T13:05:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122154019743421347",
-       "post_id": "1233750359822280_122154019773421347",
-       "publish_ts": 1796665740,
-       "status": "done"
-      },
-      "1234716479729330": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130433089292274_2580117202500094",
-       "error": null,
-       "last_attempt": "2026-12-07T13:03:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122130433059292274",
-       "post_id": "1234716479729330_122130433089292274",
-       "publish_ts": 1796666220,
-       "status": "done"
-      },
-      "1236104599583009": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122147811867387067_1550744986885916",
-       "error": null,
-       "last_attempt": "2026-12-07T03:29:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122147811825387067",
-       "post_id": "1236104599583009_122147811867387067",
-       "publish_ts": 1796665080,
-       "status": "done"
-      },
-      "1261706237023863": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129645841419013_4453366498141404",
-       "error": null,
-       "last_attempt": "2026-12-07T13:05:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122129645811419013",
-       "post_id": "1261706237023863_122129645841419013",
-       "publish_ts": 1796665500,
-       "status": "done"
-      },
-      "1263459716855777": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141758965466852_2436843113786682",
-       "error": null,
-       "last_attempt": "2026-12-07T03:29:28+04:00",
-       "mode": "schedule",
-       "photo_id": "122141758935466852",
-       "post_id": "1263459716855777_122141758965466852",
-       "publish_ts": 1796665500,
-       "status": "done"
-      },
-      "1274568742402473": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      },
-      "1277107925482426": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129104605420354_1131058066364511",
-       "error": null,
-       "last_attempt": "2026-12-07T13:04:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122129104575420354",
-       "post_id": "1277107925482426_122129104605420354",
-       "publish_ts": 1796665800,
-       "status": "done"
-      },
-      "1285042228018768": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131644327425687_1947918639524282",
-       "error": null,
-       "last_attempt": "2026-12-07T03:28:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122131644297425687",
-       "post_id": "1285042228018768_122131644327425687",
-       "publish_ts": 1796665620,
-       "status": "done"
-      },
-      "1298438873352338": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137500237455281_1655730319903221",
-       "error": null,
-       "last_attempt": "2026-12-07T13:05:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122137500207455281",
-       "post_id": "1298438873352338_122137500237455281",
-       "publish_ts": 1796665500,
-       "status": "done"
-      },
-      "1331724433353003": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122147239431472559_2137156173591392",
-       "error": null,
-       "last_attempt": "2026-12-07T03:29:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122147239401472559",
-       "post_id": "1331724433353003_122147239431472559",
-       "publish_ts": 1796665620,
-       "status": "done"
-      },
-      "1334176279776969": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-07T03:29:17+04:00",
-       "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 07.12 23:54",
-       "photo_id": "122141738739470472",
-       "post_id": "1334176279776969_122141738769470472",
-       "prev_status": "scheduled",
-       "publish_ts": 1796665980,
-       "status": "skipped"
-      },
-      "1343822765471049": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135485605420861_1767727424325487",
-       "error": null,
-       "last_attempt": "2026-12-07T13:04:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122135485575420861",
-       "post_id": "1343822765471049_122135485605420861",
-       "publish_ts": 1796666280,
-       "status": "done"
-      },
-      "1373965575792725": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141217747471071_1578948897594922",
-       "error": null,
-       "last_attempt": "2026-12-07T03:30:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122141217717471071",
-       "post_id": "1373965575792725_122141217747471071",
-       "publish_ts": 1796664720,
-       "status": "done"
-      }
-     },
-     "title": "Dos semanas antes de mi boda, mi padre usó la foto de un niño huérfano para destruirme, pero no imaginaba lo que yo tenía guardado en un sobre",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 1512,
-     "wp_live": true,
-     "wp_media_id": 1511,
-     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg",
-     "wp_site": {
-      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-      "key_secret": "WP_API_KEY",
-      "url": "https://peakproductions.co",
-      "wp_auth": "make_connector"
-     },
-     "wp_status": "future"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1032441206625600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119058498633539_1157495753857737",
-       "error": null,
-       "last_attempt": "2026-12-07T03:26:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122119058468633539",
-       "post_id": "1032441206625600_122119058498633539",
-       "publish_ts": 1796665380,
-       "status": "done"
-      },
-      "1041497042386258": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122146576928738075_1727856712401347",
-       "error": null,
-       "last_attempt": "2026-12-07T13:00:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122146576898738075",
-       "post_id": "1041497042386258_122146576928738075",
-       "publish_ts": 1796665560,
-       "status": "done"
-      },
-      "1058598924006917": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122110232618457428_1839371347323861",
-       "error": null,
-       "last_attempt": "2026-12-07T13:02:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122110232588457428",
-       "post_id": "1058598924006917_122110232618457428",
-       "publish_ts": 1796665980,
-       "status": "done"
-      },
-      "1079295351933311": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125090197299008_4537244376549761",
-       "error": null,
-       "last_attempt": "2026-12-07T03:25:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122125090167299008",
-       "post_id": "1079295351933311_122125090197299008",
-       "publish_ts": 1796665800,
-       "status": "done"
-      },
-      "1103884436136482": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-07T03:26:47+04:00",
-       "mode": "schedule",
-       "note": "комментарий не добавляется по просьбе 07.12 23:54",
-       "photo_id": "122106205598536887",
-       "post_id": "1103884436136482_122106205628536887",
-       "prev_status": "scheduled",
-       "publish_ts": 1796666160,
-       "status": "skipped"
-      },
-      "1145306638657445": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128719591303172_1132641412977642",
-       "error": null,
-       "last_attempt": "2026-12-07T12:59:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122128719561303172",
-       "post_id": "1145306638657445_122128719591303172",
-       "publish_ts": 1796665560,
-       "status": "done"
-      },
-      "1176150818923548": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124616479408530_1198956219332742",
-       "error": null,
-       "last_attempt": "2026-12-07T03:27:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122124616443408530",
-       "post_id": "1176150818923548_122124616479408530",
-       "publish_ts": 1796664660,
-       "status": "done"
-      },
-      "1177965172074691": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      },
-      "1202025962997153": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124485655409328_1878566603141037",
-       "error": null,
-       "last_attempt": "2026-12-07T12:59:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122124485625409328",
-       "post_id": "1202025962997153_122124485655409328",
-       "publish_ts": 1796665140,
-       "status": "done"
-      },
-      "1209115882290937": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133678609402388_2531045844086083",
-       "error": null,
-       "last_attempt": "2026-12-07T13:00:35+04:00",
-       "mode": "schedule",
-       "photo_id": "122133678579402388",
-       "post_id": "1209115882290937_122133678609402388",
-       "publish_ts": 1796665740,
-       "status": "done"
-      },
-      "1250374694822508": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126852697415639_2257632008496663",
-       "error": null,
-       "last_attempt": "2026-12-07T03:25:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122126852667415639",
-       "post_id": "1250374694822508_122126852697415639",
-       "publish_ts": 1796665080,
-       "status": "done"
-      },
-      "1260826840455724": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133364491441679_2716155625467386",
-       "error": null,
-       "last_attempt": "2026-12-07T12:59:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122133364461441679",
-       "post_id": "1260826840455724_122133364491441679",
-       "publish_ts": 1796665860,
-       "status": "done"
-      },
-      "1273732202484347": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119700577408219_1908595763927238",
-       "error": null,
-       "last_attempt": "2026-12-07T03:27:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122119700547408219",
-       "post_id": "1273732202484347_122119700577408219",
-       "publish_ts": 1796664660,
-       "status": "done"
-      },
-      "1280413955154689": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      },
-      "1294138050440994": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130865197441481_29442315308723418",
-       "error": null,
-       "last_attempt": "2026-12-07T13:01:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122130865167441481",
-       "post_id": "1294138050440994_122130865197441481",
-       "publish_ts": 1796665860,
-       "status": "done"
-      },
-      "1333347143189157": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140822977395535_1665367295284874",
-       "error": null,
-       "last_attempt": "2026-12-07T13:01:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122140822947395535",
-       "post_id": "1333347143189157_122140822977395535",
-       "publish_ts": 1796665320,
-       "status": "done"
-      }
-     },
-     "title": "Deux semaines avant mon mariage, mon père a brandi la photo d'un orphelin pour me détruire, sans se douter de ce que je gardais dans une enveloppe",
-     "warnings": [
-      "длина текста FB 754 слов (исходник 636, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 2248,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1017413568132885": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127763881301832_29275768218750969",
-       "error": null,
-       "last_attempt": "2026-12-07T13:05:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122127763851301832",
-       "post_id": "1017413568132885_122127763881301832",
-       "publish_ts": 1796664900,
-       "status": "done"
-      },
-      "1150924154761110": {
-       "attempts": 0,
-       "note": "пропущена по просьбе 07.12 22:14",
-       "prev_status": "new",
-       "status": "skipped"
-      }
-     },
-     "title": "Cu două săptămâni înainte de nuntă, tatăl meu i-a spus logodnicului meu că am un copil secret. Nu se aștepta la ce avea să urmeze",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 1513,
-     "wp_live": true,
-     "wp_media_id": 1511,
-     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg",
-     "wp_site": {
-      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
-      "key_secret": "WP_API_KEY",
-      "url": "https://peakproductions.co",
-      "wp_auth": "make_connector"
-     },
-     "wp_status": "future"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-07T21:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931315694_1737906887728003_4451355451027900044_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ppRRrd0e75EQ7kNvwHP36_3&_nc_oc=AdopfCwzMldg2WRfbuOe1HSuL7wUUiOI84xheJyREyGJrTx83E2bbtygmuSYweYJZto&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Pbq1bgDtJvNFxUIUWdSZ5g&_nc_tpa=Q5bMBQInqeejDnO2s3tW-JUiFcjSFoqieh330p3sSP4zHbLu2EAQH5wfvofakrkxR_KuolyaFfJTnRRE1g&oh=00_AQUQ0zmOzJPGLVNAjC0jG6wtF3_p7sZTM95lFYsuq4KY1A&oe=6B1BAD30",
-    "link": "https://www.facebook.com/story.php?story_fbid=1737906924394666&id=100045261260562",
-    "origin": "manual",
-    "page_id": "100045261260562",
-    "text": "\"“She’s a liar. Always has been,” Dad told my fiancé two weeks before our wedding. “She has a secret child.” Mom warned, “Don’t let her trap you too.” I stayed quiet until my fiancé showed them a picture. “You mean this orphan she’s been supporting for five years?” My parents went still. Then he added, “Interesting, because I also discovered where her missing charity money went.” I smiled, set an envelope on the table, and said, “Now, shall we discuss your little secret?”\n\nTwo weeks before my wedding, my father attempted to ruin my relationship using a photograph of an eight-year-old orphan.\n\nHe never imagined that the child he tried to exploit would ultimately threaten everything he'd built.\n\nMy name is Emily Bennett. For thirty-one years, I'd been considered the family disappointment despite growing up in a wealthy household in Greenwich, Connecticut.\n\nMy father, Richard, ran a construction business. My mother, Patricia, cared deeply about appearances and social standing.\n\nMy younger sister, Vanessa, shared their sense of entitlement.\n\nI, however, had inherited my grandmother's kindness.\n\nWhen Grandma passed away, she left me a considerable sum of money.\n\nRather than spend it on expensive cars or extravagant possessions, I used the inheritance to create a foundation helping children from disadvantaged backgrounds.\n\nMy parents dismissed it as a foolish pastime.\n\nFive years earlier, I'd met Noah, a frightened three-year-old boy who had lost both parents in a car accident.\n\nThrough an approved foster care program, I covered his schooling, medical treatment, and counseling.\n\nOver time, he became an important part of my life.\n\nMy fiancé, Daniel Mitchell, knew everything about him.\n\nWe visited Noah together, celebrated his birthdays, and had even discussed welcoming him permanently into our family.\n\nBut when my parents found photographs of us with the boy, they twisted the innocent relationship into something shameful.\n\nThat Sunday evening, Dad invited Daniel to our family home for dinner.\n\nBefore dessert was served, he made his accusation.\n\n“She’s a liar. Always has been,” he announced before dessert. “She has a secret child.”\n\nMom leaned toward Daniel with a look of false concern.\n\n“Don't let her trap you too.”\n\nVanessa covered her mouth, pretending to be shocked.\n\n“Emily, how could you?”\n\nI said nothing.\n\nDaniel calmly lowered his wineglass, took out his phone, and brought up a photograph.\n\n“Is this the child?”\n\nDad smiled with satisfaction.\n\n“Exactly!”\n\n“You mean Noah? The orphan Emily has supported for five years?”\n\nThe dining room fell completely silent.\n\nDaniel continued without raising his voice.\n\n“Interesting, because I also discovered where her missing charity money went.”\n\nMy father's confident expression vanished.\n\nMom gripped her napkin more tightly.\n\nI quietly placed a sealed envelope beside Dad's dinner plate.\n\n“Now, shall we discuss your little secret?”\n\nHe immediately pushed it away.\n\n“I don't know what you're talking about.”\n\n“Then opening it shouldn't frighten you.”\n\nVanessa suddenly rose from her seat.\n\n“This dinner is becoming ridiculous.”\n\nDaniel looked at her.\n\n“No,” Daniel replied. “It's becoming educational.”\n\nDad snatched the envelope, ripped it open, and began reading the first page.\n\nHis face turned ashen.\n\nThe document was a financial report showing questionable transactions amounting to $786,000.\n\nThose payments had been approved through a charity administration company controlled by my parents.\n\n“You investigated us?” he whispered.\n\nI gave him a slight smile.\n\n“You investigated an innocent child to ruin my marriage. I investigated missing money to protect hundreds of children.”\n\nDad slammed the paperwork onto the table.\n\n“You have absolutely no idea who you're threatening!”\n\nBut I knew exactly what kind of man my father was.\n\nAnd the documents he'd just opened were only the beginning of what I had uncovered...\n\n**To be continued in C0mments 👇**\"",
-    "wp_media_id": 2247,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261207-2130-fr.jpg"
-   },
-   "source_key": "post:100045261260562_1737906924394666",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-08 00:00": {
    "langs": {
     "AR": {
@@ -41973,13 +41277,15 @@
       },
       "1169531609587518": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132483361422845_1751897342933928",
        "error": null,
        "last_attempt": "2026-12-21T03:18:10+04:00",
        "mode": "schedule",
        "photo_id": "122132483331422845",
        "post_id": "1169531609587518_122132483361422845",
        "publish_ts": 1797874020,
-       "status": "scheduled"
+       "status": "done"
       },
       "1180769448457946": {
        "attempts": 1,
@@ -42427,7 +41733,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261221-2100-fr.jpg"
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
