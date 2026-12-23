@@ -46,6 +46,7 @@
   "c5c53aaaffdee026faa7": "2026-12-13T23:16:00+00:00",
   "c81c5a96c0ddf1efe79c": "2026-12-10T18:50:31+00:00",
   "c8d0906c632b4de6b7e2": "2026-12-23T10:21:56+00:00",
+  "cc405b0a173f8d232941": "2026-12-23T23:21:28+00:00",
   "ce4c0e088ebdca26611f": "2026-12-13T23:26:58+00:00",
   "d05784b8536c6a967ae9": "2026-12-17T22:38:42+00:00",
   "d0d59df39d9c2aab4d10": "2026-12-16T12:00:01+00:00",
@@ -17504,7 +17505,72 @@
   },
   "2026-12-24 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My son uninvited me from the cruise I helped pay for, so while they sailed away I sold the family home they thought was theirs",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3678,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/980759117_122161310415170576_975019775857654027_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=70ey-QHips4Q7kNvwF_N9JV&_nc_oc=AdrAbRifQ4nEQfhFz97h3ewBZ9RPfl14J3XPDUvBv4g4f9BD4LTS8xOjZ0FOrvkzOZI&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=KjqvFz5SM7Wl68NW54igOw&_nc_tpa=Q5bMBQI5SXIoo67fAVWo969rrT48L_8Ps2k3Ax3wzbs0sShdfHr7NdfOaOdYLO-eEOVUe_wM1oC1jlUVPw&oh=00_AQUHF7Kgh8Ap8ICjTJtwQdIKLUDAci4vd8AeR9eiF1fcAQ&oe=6B321A24",
@@ -17516,7 +17582,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-2130-en2.jpg"
    },
    "source_key": "post:61585117295331_122161310433170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19303,7 +19369,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-24 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143953849210709": {
    "fingerprint": "9c3d29c96b1e678cb01b",
