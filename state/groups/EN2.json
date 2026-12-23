@@ -57,6 +57,7 @@
   "e3f1e65d25f23aa54155": "2026-12-13T18:33:10+00:00",
   "e6d93d3f9ed3ac80e362": "2026-12-14T09:57:01+00:00",
   "e82e3644a78627a4fed1": "2026-12-18T22:30:30+00:00",
+  "ef0dd65145d3f6c331d3": "2026-12-23T23:17:56+00:00",
   "ef665dcdd5b0325c16a6": "2026-12-23T10:12:12+00:00",
   "f0305c74d6b8315945c0": "2026-12-18T22:40:21+00:00",
   "f387b9b19f8a2811fef3": "2026-12-17T22:35:59+00:00",
@@ -17337,7 +17338,72 @@
   },
   "2026-12-24 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The receptionist told me to take my sleeping daughter to a cheap motel because I didn't look like I belonged in the hotel I owned, and by morning he knew how wrong he was",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3671,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939720878_1750663866452305_4453816679487798960_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_jHj5i1o5dMQ7kNvwGp9duu&_nc_oc=AdrqUzV5x5N04smryNSdzHYAXLfOK57CjtaFcETdS43nlykRFYEyk-pwlu01dbZxBxk&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=T52nXjOdOleAax6PKjYB-w&_nc_tpa=Q5bMBQLeVa5oTKpKUdVqe2BN_2ELC6PdctmJ1hEOFENBwxDQ3Vx7fBmX_PskMixmPrN9xtCxi_Mk7DyZIw&oh=00_AQXIh0JBi43bSnZjoPf-QA7_3nI4Xk8GMZt_stuhjUi6Kg&oe=6B323562",
@@ -17349,7 +17415,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1930-en2.jpg"
    },
    "source_key": "post:100045261260562_1750664113118947",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18246,7 +18312,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751247096393982": {
    "fingerprint": "a83507b3e59b179c9024",

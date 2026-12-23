@@ -73,6 +73,7 @@
   "66315e53bbed97efa6da": "2026-12-14T11:10:51+00:00",
   "66e6954705e60ca42625": "2026-12-13T23:17:48+00:00",
   "677218d3216bcd23aab2": "2026-12-15T15:30:51+00:00",
+  "6ad4ae5ca77bda84e181": "2026-12-23T23:17:56+00:00",
   "6b3a00fad59a8d179e12": "2026-12-20T23:12:39+00:00",
   "6cda1beb53906380073a": "2026-12-10T18:55:42+00:00",
   "6d057f19a78ecf46a39c": "2026-12-11T01:29:01+00:00",
@@ -80,6 +81,7 @@
   "704a151db23c9d43ef3e": "2026-12-14T09:57:12+00:00",
   "707a02114461131bce70": "2026-12-20T23:16:07+00:00",
   "70d883776c9bb7a8388e": "2026-12-23T10:12:29+00:00",
+  "711c6f7f8dcf1ba0d542": "2026-12-23T23:17:56+00:00",
   "77a1fe2dea3bbc5d4627": "2026-12-20T23:10:07+00:00",
   "77b5044cca5e67135604": "2026-12-20T11:40:27+00:00",
   "78bf68b96be3aa8642ec": "2026-12-13T23:26:33+00:00",
@@ -168,6 +170,7 @@
   "de353d075ab42f918099": "2026-12-23T10:18:32+00:00",
   "deffb4419716e73b167b": "2026-12-10T18:55:42+00:00",
   "e095b55db3e682ad93f2": "2026-12-19T11:30:10+00:00",
+  "e2109435c96d491fb069": "2026-12-23T23:17:56+00:00",
   "e2b203ca327df364ffe9": "2026-12-13T23:30:49+00:00",
   "e3897d167421d4265420": "2026-12-19T11:30:10+00:00",
   "e394c654024deac35986": "2026-12-13T10:11:59+00:00",
@@ -37302,7 +37305,106 @@
   },
   "2026-12-24 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "استيقظتُ صباح زفاف ابني بلا شعر وبجانبي ورقة من عروسه تسخر مني، لكنها لم تعلم أن 120 مليون دولار ستُلغى قبل أن أرفع كأس التهنئة",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2438,
+     "wp_media_id": 2436,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me desperté el día de la boda de mi hijo sin un solo cabello y con una nota de mi nuera, pero cuando me levanté a brindar, la humillada ya no era yo",
+     "warnings": [
+      "часть 1: 736 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2437,
+     "wp_media_id": 2436,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le matin du mariage de mon fils, je me suis réveillée le crâne rasé avec un mot de ma future belle-fille, mais au moment de porter mon toast, ce n'était plus moi qu'on allait humilier",
+     "warnings": [
+      "часть 1: 908 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3672,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939739852_1739246164260742_5864262264839077966_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Fwk1que5ToQQ7kNvwGoHokV&_nc_oc=AdpPzuy2uHpXoUyklva12ktqvcs36AcdyYUxxkxkepOzoYEkD5dmEoZVOWXPnKty34Y&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=da1ayahc2FBWzKRhuXtqcA&_nc_tpa=Q5bMBQLfmXpW4VAzC-402XHvVUEOk-AqNd7PAGHlEZdgWWeCXcFH7Pba82svOfuIcajx2jK_l_Qi0h4-rg&oh=00_AQUQdRjl6mw6hCRzGJC25KEKiVytA_g0wyC68Ltnw12KjQ&oe=6B322F9E",
@@ -37314,7 +37416,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1700-fr.jpg"
    },
    "source_key": "post:100045261260562_1739418950910130",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -38096,7 +38198,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739856967532995": {
    "fingerprint": "20a581b6bf2bad45f948",
