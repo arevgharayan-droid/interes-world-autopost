@@ -7,6 +7,7 @@
   "02cf12e26de97757c2b4": "2026-12-23T23:15:52+00:00",
   "03b6577a339b15544dd9": "2026-12-17T22:32:42+00:00",
   "06acbe20966835af8089": "2026-12-16T19:29:17+00:00",
+  "06f27070c3972a31f0c9": "2026-12-23T23:16:45+00:00",
   "07911cc671f4c890d237": "2026-12-17T22:30:41+00:00",
   "092685c00f50d8358cf9": "2026-12-14T09:52:47+00:00",
   "0b7589e98cacaeea26ea": "2026-12-15T15:30:33+00:00",
@@ -60,6 +61,7 @@
   "661c3d5d21b022a8177b": "2026-12-23T23:12:17+00:00",
   "66ad587f875b0100156a": "2026-12-13T18:33:26+00:00",
   "6a9e465acf86e7e019f1": "2026-12-13T23:13:57+00:00",
+  "6b7884925583a4f2532d": "2026-12-23T23:16:45+00:00",
   "6c09fec68aa74d1f8d3b": "2026-12-23T10:12:40+00:00",
   "6f517ed16b0e81d4fe56": "2026-12-14T11:03:51+00:00",
   "70ac5ce473fbe8647020": "2026-12-23T10:14:19+00:00",
@@ -23611,7 +23613,79 @@
   },
   "2026-12-24 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я увидела мужа с другой женщиной в торговом центре, свекровь шепнула «Не реагируй», а вечером я нашла в его выписках то, о чём он даже не догадывался",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2432,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınvalidemle alışveriş yaparken kocamı başka bir kadınla el ele gördüm, ama Margaret'in fısıldadığı tek cümle her şeyi değiştirdi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2433,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939721046_1750374226481269_7760509537539624020_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Lyjpli4E_IwQ7kNvwFDa-4k&_nc_oc=AdocUAZZA6XxhL-kGEoNHi2V3gwtCGv3-wpHPHDLkek1uXtMCl662DsPpK7RBpv4um0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Nfll4NHje3I_hq5IQLM9IA&_nc_tpa=Q5bMBQIZtBWLlpYKpyEcxSJWxRWyQXZ3A5QtDfgXHMlYLSb66n4255M9FFx5DgklrnUpOE6Gr_IHqkSxmQ&oh=00_AQWGRA50vChP1XKcIQ52usQ-FImk-5771Q86B-3LuDydXg&oe=6B323A10",
@@ -23623,7 +23697,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-2130-ru.jpg"
    },
    "source_key": "post:100045261260562_1750374363147922",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24725,7 +24799,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750434759808549": {
    "fingerprint": "007f8adac972e50ce0e0",
