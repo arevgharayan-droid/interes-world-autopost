@@ -29,6 +29,7 @@
   "2c446924db1fc2762edf": "2026-12-13T23:16:06+00:00",
   "2fc7c24a6903e1854ec3": "2026-12-20T11:36:46+00:00",
   "300654f76928f0da750d": "2026-12-18T22:38:02+00:00",
+  "3333b6733abcd3b6bc4f": "2026-12-23T10:15:16+00:00",
   "34da67b818ef3ab5267c": "2026-12-13T10:11:54+00:00",
   "3549da1d1bf5ca14eef3": "2026-12-13T23:14:52+00:00",
   "37c7302c1c7fc2b1254f": "2026-12-10T10:56:37+00:00",
@@ -74,6 +75,7 @@
   "9a154c1c2462fcce46b0": "2026-12-14T11:02:46+00:00",
   "9e2d4277ad14f2daba6f": "2026-12-10T10:03:58+00:00",
   "a1be330ebd021c6366cc": "2026-12-17T22:32:42+00:00",
+  "a38e2e48ca9dc916f275": "2026-12-23T10:15:16+00:00",
   "a4c50937690039d760bf": "2026-12-18T22:31:50+00:00",
   "a9723d8385372a5d8874": "2026-12-16T14:01:31+00:00",
   "b5bc3fc2e57e99339efd": "2026-12-23T10:12:40+00:00",
@@ -23643,7 +23645,79 @@
   },
   "2026-12-23 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Брат мужа тайно сфотографировал Тома с моими подгузниками и прислал мне с издёвкой, но не знал, что муж читает мою переписку",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2353,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınbiraderim, kocamın elinde yetişkin bezi paketiyle çektiği fotoğrafı bana alay etmek için gönderdi, ama Tom'un telefonunda benim hesabım açık olduğunu bilmiyordu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2354,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/937648844_1748859696632722_6593732352990409143_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-ZSMvyYL4vgQ7kNvwE5xaO5&_nc_oc=AdrxDlIFf-Heqqa-NjkmKC-hssbkZ25u1gkvt9wjKnDbga5kO5NR_KW_YyFz3n0bRPc&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nMjzOCtQ4utu_y50MDUsNQ&_nc_tpa=Q5bMBQI5ONG5PN00RbpkjMt72HIGEfrTfyiIOCmMPxzXb7clxwNjV5J8QgmL-4pLNGcNltUQbQkD7m6g8Q&oh=00_AQXYll1ULqtqJr01cDi4QrhHfp_7CsIjovJuJudntyZs0A&oe=6B317620",
@@ -23655,7 +23729,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-2330-ru.jpg"
    },
    "source_key": "post:100045261260562_1748859969966028",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24706,7 +24780,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749388609913164": {
    "fingerprint": "5174b68f0859909dd955",
