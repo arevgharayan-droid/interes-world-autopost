@@ -37,6 +37,7 @@
   "a90f861d830e9726c6bf": "2026-12-15T16:35:45+00:00",
   "a98c71fd3403c75d929c": "2026-12-23T10:16:20+00:00",
   "aab917ca120941501c03": "2026-12-20T11:38:21+00:00",
+  "ad33f38328bd612fa807": "2026-12-23T23:13:25+00:00",
   "b4e8c99810dc2cbb4bd9": "2026-12-23T10:18:35+00:00",
   "b524646de6df6ca3a6f5": "2026-12-23T10:13:38+00:00",
   "bc5dc105ee0deb3e2adb": "2026-12-17T01:00:59+00:00",
@@ -11113,7 +11114,72 @@
   },
   "2026-12-24 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I lost 180 pounds believing my husband only wanted my money, but the day he handed me divorce papers, one question about my brother changed everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3629,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/928224527_1742083850643640_561139163694242196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wZTWgy8JmSkQ7kNvwGKtdfl&_nc_oc=Adpt_0xeHELiyjNJv9aBVouu95UhvraYHyPNYUkO-mYP2nx4_FgTdF3dF8afntGcWiI&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=NmQW71IMrDExn0iq6OUyhA&_nc_tpa=Q5bMBQIvf2VBiJvtnu8Jw1aD_nURHkzPjqGr2OZz-adlT5KePNE7ykfDWbv4yBONCN7i5A8mIShrHEhTDw&oh=00_AQVEo4nEK2E-iNwtsQC3Vnk81ZK3yGWn4Wj2xNMgxepdMw&oe=6B3210E6",
@@ -11125,7 +11191,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1430-en.jpg"
    },
    "source_key": "post:100045261260562_1742083970643628",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -11883,7 +11949,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742671827251509": {
    "fingerprint": "4393b32c09c60a8a70a4",
