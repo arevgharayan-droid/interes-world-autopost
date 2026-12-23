@@ -21398,7 +21398,10 @@
      "generated": true,
      "pages": {},
      "title": "Když manžel po deseti letech v neděli ráno přišel domů v téže modré košili, poprvé jsem se nezeptala kde byl, a jeho tvář se změnila",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3661,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -21437,7 +21440,10 @@
      "generated": true,
      "pages": {},
      "title": "Mąż wrócił w niedzielę rano w tej samej niebieskiej koszuli, a gdy pierwszy raz od lat nie zapytałam go o nic, zrozumiał, że coś we mnie bezpowrotnie się zmieniło",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3660,
+     "wp_status": "future"
     },
     "PT": {
      "pages": {},
@@ -21460,6 +21466,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939674356_1750634289788596_6449028968833960185_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0i3DW8CARuMQ7kNvwHBla4G&_nc_oc=AdqKVA7UAtGaT6HzM6ULkKbxp6FL2e_trZpz4ZiGYTZdVBchfmxdertPc_s4Spt7XAY&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4ONzd3kBs16HFg9A39X-hw&_nc_tpa=Q5bMBQKlI1N4ZgBRd3dhvK00co-TiDga1c4f5cqFpK40r4EToQKRSwiPMu6K8SqR-WwZtjztryb7y7OeKA&oh=00_AQVYCvrQkdRZEXQ8QuccnoiywA7I-VxxS4EN8HXsxqRDyA&oe=6B322004",
@@ -21471,7 +21478,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-2130-it.jpg"
    },
    "source_key": "post:100045261260562_1750634559788569",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22447,7 +22454,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751113379740687": {
    "fingerprint": "fe4646297cff2b5ccc88",
