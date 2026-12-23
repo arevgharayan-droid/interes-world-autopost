@@ -40,9 +40,11 @@
   "39ca6d6df77ef887df9e": "2026-12-20T23:10:07+00:00",
   "3a7e3c88dde5bc68adbc": "2026-12-15T16:37:26+00:00",
   "3ce74e4487060a446b15": "2026-12-13T23:17:48+00:00",
+  "3d8849ada2397af022d5": "2026-12-23T10:15:30+00:00",
   "3e7ee6dd326a3cce9f21": "2026-12-09T23:42:10+00:00",
   "3fbd4fb5255edf117116": "2026-12-17T22:36:23+00:00",
   "420710633a7640951945": "2026-12-12T14:37:13+00:00",
+  "42e4e7fee0d5ba020a46": "2026-12-23T10:15:30+00:00",
   "4483dedc73ee8ca1aa2c": "2026-12-23T09:52:24+00:00",
   "45b6a9ae8d5b15715a7d": "2026-12-19T11:26:46+00:00",
   "461a789ee1f67361218e": "2026-12-16T12:00:15+00:00",
@@ -113,6 +115,7 @@
   "a99c2eedd27fcee5f8e8": "2026-12-17T22:36:23+00:00",
   "ae6716b3ad794b5bd769": "2026-12-10T18:55:42+00:00",
   "aec4790dc8e6ebd353bf": "2026-12-13T20:36:57+00:00",
+  "af2c1aa8339ba4b269ba": "2026-12-23T10:15:30+00:00",
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
   "b06aabc9d1ff59bda286": "2026-12-20T22:43:49+00:00",
   "b193e297365f525b6662": "2026-12-13T23:26:33+00:00",
@@ -37002,7 +37005,106 @@
   },
   "2026-12-23 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "اتصل بي زوجي في منتصف الليل يطلب مدخراتي كلها لإنقاذ والده المحتضر، لكن حين ذهبت إلى المستشفى سرًا سمعت ما جعل دمي يتجمد",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2358,
+     "wp_media_id": 2356,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1900-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo me exigió todos mis ahorros para operar a su padre moribundo, pero cuando fui al hospital a escondidas, lo que oí fuera de su habitación me heló la sangre",
+     "warnings": [
+      "часть 1: 797 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2357,
+     "wp_media_id": 2356,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1900-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari m'a ordonné de lui virer mes 42 500 dollars pour sauver son père mourant, mais derrière la porte de la chambre d'hôpital, j'ai découvert la vérité",
+     "warnings": [
+      "часть 1: 929 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3535,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/934748319_1741478140704211_261230634200395832_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1y5ob6iaLEwQ7kNvwEXmIMx&_nc_oc=AdqS6rg98VuHyWVJkLlObaL_zBEcCGW6TE-galIVbt_rFhl3TQqboK42ptiTQqbTqfM&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=PTw_qd3cKxMcvMQVjOHXPg&_nc_tpa=Q5bMBQI91b9LyKszVf-_eqGkcydPhoAOA3zXN16CZGZE701GsnT-6eDKBh5-mzBG8SZD6kS2L6uiXmJ7mg&oh=00_AQUxqhWmkm-GUsmJKrCE5Jv5t-xB-Gs2eKNcNg9t3M7x2w&oe=6B315B42",
@@ -37014,7 +37116,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-1900-fr.jpg"
    },
    "source_key": "post:100045261260562_1741475870704438",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -37837,7 +37939,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742083970643628": {
    "fingerprint": "66e583534db1bfd09367",
