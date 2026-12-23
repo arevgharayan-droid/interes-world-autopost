@@ -4,6 +4,7 @@
  "output_fps": {
   "017a7596ae19e50e03a0": "2026-12-17T22:30:41+00:00",
   "024d3790fd1fe6a4cb29": "2026-12-13T23:17:14+00:00",
+  "02cf12e26de97757c2b4": "2026-12-23T23:15:52+00:00",
   "03b6577a339b15544dd9": "2026-12-17T22:32:42+00:00",
   "06acbe20966835af8089": "2026-12-16T19:29:17+00:00",
   "07911cc671f4c890d237": "2026-12-17T22:30:41+00:00",
@@ -16,6 +17,7 @@
   "1ad29275984a50b06e5a": "2026-12-14T09:53:25+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
   "1e3039120500383faa70": "2026-12-13T23:19:19+00:00",
+  "1e807872d661fd3acf45": "2026-12-23T23:15:52+00:00",
   "2136b6d98cb6973de2b0": "2026-12-18T22:30:54+00:00",
   "21acfbad350ec9905ade": "2026-12-14T11:02:46+00:00",
   "2341d0575c521c5ab0c8": "2026-12-15T01:08:05+00:00",
@@ -23506,7 +23508,82 @@
   },
   "2026-12-24 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я решила сделать мужу сюрприз на работе, но его коллега посмотрел на меня полными слёз глазами и спросил: «Он тебе так ничего и не рассказал?",
+     "warnings": [
+      "часть 1: 288 слов",
+      "часть 1 не обрывается на «…»"
+     ],
+     "wp_error": null,
+     "wp_id": 2427,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocamı sürpriz yapmak için hastaneye gittim ama meslektaşı gözleri dolu dolu bana \"Sana hiçbir şey söylemedi, değil mi?\" dedi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2428,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939641226_1750267769825248_8667221287540395789_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=n0lGHGYpcdcQ7kNvwGh2UDp&_nc_oc=AdqM93Vh58GDijGmkRYlKUc4iCkwnFbhfTnP6KY_JCDPKZqLyb_0-wdRPtaGGd8tZk0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=knza4wb4OZRzykEenywOug&_nc_tpa=Q5bMBQLFXM-rF-yZx1aBaoiljhFYEGOBVMh-7mbWgh2ybikMips1CazoZteqd3qCiTp29BPnM-G1Hwem-Q&oh=00_AQVawC_kK6Vp6WdQAspSG6gMYJnevmvgtd4oQc7-vGV4Vw&oe=6B3236E2",
@@ -23518,7 +23595,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1750268013158557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24623,7 +24700,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750434759808549": {
    "fingerprint": "007f8adac972e50ce0e0",
