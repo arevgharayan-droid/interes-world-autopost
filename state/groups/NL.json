@@ -17816,6 +17816,8 @@
      "pages": {},
      "title": "Casei com uma mulher que tinha cinco filhos e na manhã seguinte ela me abandonou com eles, mas cinco anos depois ela tocou na campainha da nossa casa nova com um pedido absurdo",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2360,
      "wp_media_id": 2359,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-2330-nl.jpg",
      "wp_site": {
@@ -17823,7 +17825,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -17842,6 +17845,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-23T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/938590072_1753847299467295_5539625719720629269_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CMkuyRr1cfcQ7kNvwHYC3X3&_nc_oc=Ado8uUJ5vak-Kbqw8-4ShAaB1af-hBQaoyL6sbbGTRWD2KzsxOicrEOFOhEzMmm0WwY&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2HXkVwJfI6KKlrxDA4_ehA&_nc_tpa=Q5bMBQITgVrC72ihZXuQ_wMLRFk44-SQqX16A96_UhU4Ux8cdPcwE9t6cy5opPcTvqPaRz7HvtDa_u-lpA&oh=00_AQXGOC3lAJulp7bDhZ_32Ds_wNXyoeIibWOUjDMTBndmGQ&oe=6B316194",
@@ -17853,7 +17857,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-2330-nl.jpg"
    },
    "source_key": "post:100045261260562_1753847372800621",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19341,7 +19345,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754004222784936": {
    "fingerprint": "67c59302f020ff8f65a4",
