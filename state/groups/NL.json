@@ -58,6 +58,7 @@
   "594428da320bde3cf047": "2026-12-15T15:30:14+00:00",
   "5bcd69c02c04f072b52d": "2026-12-18T22:40:23+00:00",
   "5f279303904f611f81bd": "2026-12-17T22:30:30+00:00",
+  "5fa2601d2b9e1365375c": "2026-12-23T09:52:18+00:00",
   "60146346f7fa94a8c203": "2026-12-15T15:30:14+00:00",
   "6162af2410d060d1a888": "2026-12-18T22:38:01+00:00",
   "6213e95ca6379c5699df": "2026-12-18T22:38:01+00:00",
@@ -68,6 +69,7 @@
   "6f81a2fb11385b2c9968": "2026-12-18T22:32:07+00:00",
   "6fa2c46881877cd88bf3": "2026-12-20T22:43:49+00:00",
   "702fd0019281496d4958": "2026-12-16T12:00:12+00:00",
+  "739f08a3606579df8bfd": "2026-12-23T09:52:18+00:00",
   "74a178da8fe10037838f": "2026-12-13T23:17:26+00:00",
   "78540d5c747cc28abe88": "2026-12-13T20:36:48+00:00",
   "790707be1982a7a99b41": "2026-12-13T23:17:26+00:00",
@@ -97,6 +99,7 @@
   "9fd10ec2cbaf93e42e65": "2026-12-10T10:56:28+00:00",
   "9fe7756cf9a48d79f871": "2026-12-13T23:21:49+00:00",
   "a223d328144d97bacdbe": "2026-12-18T22:41:29+00:00",
+  "a4ee49442e2e1d969bf5": "2026-12-23T09:52:18+00:00",
   "a58b10601e8e3f3871e8": "2026-12-20T23:13:29+00:00",
   "a699f9ef64b405d89943": "2026-12-14T11:04:11+00:00",
   "a9562ebbfb874099240c": "2026-12-20T23:10:08+00:00",
@@ -17084,7 +17087,88 @@
   },
   "2026-12-23 14:40": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Zwillingstöchter studierten in verschiedenen Staaten und brachten angeblich zwei Freunde mit, doch an meiner Tür stand zweimal derselbe Mann",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3494,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn tweelingdochters woonden in verschillende staten en hadden allebei een vriend, maar toen ik hem twee keer ontmoette, stond ik doodsbang voor mijn eigen voordeur",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3492,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minhas filhas gêmeas namoravam em estados diferentes, mas quando abri a porta do apartamento de uma delas, vi o mesmo homem que já conhecia como namorado da outra",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-23T14:40:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939740166_1756648329187192_757727736382420341_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qOZfvbcIusQQ7kNvwHAmMr2&_nc_oc=AdrcHLJ8VbqEhi5la5uHaXc7HLa-m_FISBXHJ589M6Jx7J_vUb1BZnWNAkjoPgYFT1E&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=EItJvNIBF8MLBx-T2JR_Rg&_nc_tpa=Q5bMBQLdUvmlyfmOnK6ULRcbI_NXFpjj4DetQtAAlEzLvkZ6OERqbMQ2qSumvVeTRTsM7WeWxX0wsk3Yig&oh=00_AQXgvrCy4swdIjB_VjyfdlnRNK-On46TWkDu-XfvSaqt8g&oe=6B3183DC",
