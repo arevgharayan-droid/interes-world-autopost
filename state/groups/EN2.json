@@ -1953,7 +1953,7 @@
   "994273113779575_122144472566776189": "2026-12-23T11:38:09+00:00",
   "994273113779575_122144474516776189": "2026-12-23T13:38:26+00:00",
   "994273113779575_122144475038776189": "2026-12-23T17:11:59+00:00",
-  "994273113779575_122144475602776189": "2026-12-23T10:16:00+00:00",
+  "994273113779575_122144475602776189": "2026-12-23T17:24:27+00:00",
   "994273113779575_122144476844776189": "2026-12-23T10:18:43+00:00",
   "994273113779575_122144477666776189": "2026-12-23T10:22:23+00:00"
  },
@@ -16755,23 +16755,27 @@
       },
       "892503027289970": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146803435219808_30120473424214122",
        "error": null,
        "last_attempt": "2026-12-23T14:16:56+04:00",
        "mode": "schedule",
        "photo_id": "122146803381219808",
        "post_id": "892503027289970_122146803435219808",
        "publish_ts": 1798045560,
-       "status": "published"
+       "status": "done"
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144475602776189_1200909782627467",
        "error": null,
        "last_attempt": "2026-12-23T14:15:58+04:00",
        "mode": "schedule",
        "photo_id": "122144475530776189",
        "post_id": "994273113779575_122144475602776189",
        "publish_ts": 1798045560,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I hid behind a pillar at the airport and watched my husband greet another woman with the tulips he swore were a waste of money, and by the next evening he walked onto a ballroom stage with no idea what I had prepared",
