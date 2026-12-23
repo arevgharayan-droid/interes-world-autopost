@@ -31,6 +31,7 @@
   "290bfc692458727a4f0c": "2026-12-20T11:36:53+00:00",
   "2bbd2f41eec87aefc138": "2026-12-19T11:26:46+00:00",
   "2e235bea0779f8af2966": "2026-12-13T23:21:29+00:00",
+  "2efcd624d23235ff89f8": "2026-12-23T10:22:45+00:00",
   "317e37b3637d18a70e2b": "2026-12-13T23:21:29+00:00",
   "320df6f522c532ac0177": "2026-12-13T23:30:49+00:00",
   "32effb9c2e3b37da73db": "2026-12-15T09:51:45+00:00",
@@ -106,6 +107,7 @@
   "a14a2117f89957cbbc17": "2026-12-18T22:30:53+00:00",
   "a2dfc9dbe340b130e826": "2026-12-17T22:46:15+00:00",
   "a36c67c774fbec816dc7": "2026-12-13T23:30:49+00:00",
+  "a37029ffdeb8d4cc2cbf": "2026-12-23T10:22:45+00:00",
   "a4777ca7ecbc8de967f7": "2026-12-20T23:20:32+00:00",
   "a5737b8e26e9bb426b9a": "2026-12-17T22:40:19+00:00",
   "a57e8fac17fc48542b31": "2026-12-13T23:14:16+00:00",
@@ -119,6 +121,7 @@
   "af2c1aa8339ba4b269ba": "2026-12-23T10:15:30+00:00",
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
   "b06aabc9d1ff59bda286": "2026-12-20T22:43:49+00:00",
+  "b10bb5cc2f9572dddf57": "2026-12-23T10:22:45+00:00",
   "b193e297365f525b6662": "2026-12-13T23:26:33+00:00",
   "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
   "b27c7ab146a3da14f2c2": "2026-12-19T11:30:10+00:00",
@@ -37419,9 +37422,123 @@
   },
   "2026-12-23 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "في صباح زفافي وجدت سيارتي مغطاة بالكامل برغوة الحلاقة، وحين أخبرني ابني ذو الاثني عشر عامًا بالسبب خلعت خاتم الخطوبة",
+     "warnings": [
+      "часть 1: 329 слов",
+      "часть 3: 413 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2370,
+     "wp_media_id": 2368,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La mañana de mi boda encontré mi coche lleno de espuma de afeitar, y cuando mi hijo de 12 años me explicó por qué, me quité el anillo de compromiso",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2369,
+     "wp_media_id": 2368,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le matin de mon mariage, j'ai trouvé ma voiture remplie de mousse à raser, et quand mon fils de 12 ans m'a expliqué pourquoi, j'ai retiré ma bague de fiançailles",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3560,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T23:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/935259139_1745911616927530_483356801330284934_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=c7a6PeiAREAQ7kNvwHxDOwn&_nc_oc=AdqJdY4FxxyGuAD9aFX36fT8YPof0znYplB6nG6VMluMVIFr4bb7nllEIkaaP3dfWCc&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OfGvS5WYOfJ-bo5imQSGow&_nc_tpa=Q5bMBQI4QzgBqRD_6LpM1cQEd-O7PBf4umF8JL7Q-FLzcBMKEra0XKY2mrqD2twBqIqFd82TD2L03HECpw&oh=00_AQUcfKZ-0GTEKF2Zig0-Y0rrHO-0pmLWgcV2OVSB4VYHRg&oe=6B317734",
+    "link": "https://www.facebook.com/story.php?story_fbid=1745911663594192&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"On my wedding morning, I discovered my car packed with shaving foam—but when my 12-year-old son explained why he'd done it, I removed my engagement ring.\n\nMy husband, Michael, passed away five years ago. Ethan, our son, was seven.\n\nFor years, we only had each other. Friday dinners meant pancakes, and we'd drift off watching movies together on the couch.\n\nThen Brian entered my life. He was a barber who made me laugh in ways I'd almost forgotten.\n\nHe gave Ethan stylish haircuts, showed up at his baseball games, and even sought his approval before proposing.\n\n\"\"You've carried everything alone for too long,\"\" Brian told me. \"\"Let me carry some of it.\"\"\n\nWhen he proposed, I burst into tears.\n\nHowever, as our wedding drew closer, Ethan grew noticeably withdrawn.\n\nThe evening before the ceremony, he asked, \"\"Mom, are you absolutely sure you want to marry Brian?\"\"\n\n\"\"Of course, sweetheart. Why?\"\"\n\nHe simply shrugged.\n\nI figured he was missing his father.\n\nBrian was spending the night at a hotel in town because we'd agreed to stay apart before the wedding.\n\nOur house was forty minutes from town. My sister and bridesmaids were already there, and my hair appointment was scheduled early.\n\nAt seven that morning, I picked up my purse and headed outside.\n\nI froze on the porch.\n\nMy small Smart car was overflowing with shaving foam. Thick white masses spilled through the windows, while dozens of empty cans were scattered across the driveway.\n\nOn the foam-covered windshield, I spotted Ethan's familiar handwriting:\n\n\"\"Please, don't marry him.\"\"\n\nAnger surged through me. Rideshares weren't available in our area, everyone I could contact was already in town, and my salon appointment was in forty-five minutes.\n\nI marched into Ethan's room.\n\nHe sat on his bed, dressed in his gray wedding suit, his hands tightly clenched in his lap.\n\n\"\"Ethan! Do you realize what you've done?!\"\"\n\nHe nodded silently.\n\n\"\"Then why?!\"\"\n\n\"\"Because it was the only way to make you stop and listen to me.\"\"\n\n\"\"Listen to what?\"\"\n\nHis lower lip began trembling.\n\n\"\"Mom, I know how much you love Brian. But there's something about him you don't know.\"\"\n\nHe grabbed my hand and guided me into the storage room.\n\n\"\"Please don't be mad at me for showing you this.\"\"\n\nHe opened a large box containing Brian's barber equipment, shifted several items, and reached deep inside.\n\n\"\"Brian doesn't know I found this, Mom.\"\"\n\nAs soon as I saw what Ethan held in his hands, nausea washed over me.\n\nContinue to read in the comments 👇\"",
+    "wp_media_id": 3559,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-2330-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1745911663594192",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-24 00:00": {
    "langs": {},
@@ -37448,6 +37565,7 @@
    "link": "https://m.facebook.com/story.php?story_fbid=pfbid0uRBwVvVYLePRXVkTtyBL31bYNtrn4djUPhai821G1fnrmuRXLKE5RQocxE8K9M2gl&id=100044802900629",
    "status": "skipped"
   },
+  "link:015479d0f5f332dd6e2f": {},
   "link:0537fef7b869ae095db7": {},
   "link:07459bd7674bb9f73573": {},
   "link:08dc026d2e6b8fa1aca0": {
@@ -38284,6 +38402,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 17:00",
+   "status": "used"
+  },
+  "post:100045261260562_1745911663594192": {
+   "fingerprint": "b4939409f6d64400daa8",
+   "link": "https://www.facebook.com/story.php?story_fbid=1745911663594192&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-23 23:30",
    "status": "used"
   },
   "post:100045261260562_1746015286917163": {
