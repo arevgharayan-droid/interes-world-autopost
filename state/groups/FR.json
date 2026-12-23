@@ -36894,7 +36894,18 @@
      "generated": true,
      "pages": {},
      "title": "في عرس أخت زوجي أجلست حماتي عشيقته على طاولة العائلة، فأخذت هديتي وغادرت بصمت، وعند منتصف الليل قلت لمحاميتي: حان الوقت",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2412,
+     "wp_media_id": 2410,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -36915,12 +36926,17 @@
      "pages": {},
      "title": "Mi suegra sentó a la amante de mi marido a nuestra mesa en la boda de su hija, pero cuando recogí mi regalo y me fui, él me llamó once veces",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2411,
+     "wp_media_id": 2410,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1200-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -36966,6 +36982,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939705669_1754620939389931_7339695668773931376_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dgOD34QPWKsQ7kNvwHp-zge&_nc_oc=AdrLu6ASeaRf8S2g8C9_u6kjkCALb5_RC9YPssSi60lbLDENeCcdxx3Ty-8v2XBVtEk&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Ks2SxsU6itI3eRaU36_PQQ&_nc_tpa=Q5bMBQKiwg-88h6Xv0zayqehopNU9K3MHHNSFR7pxfRiJZiX7EkTaGYITQ0KuooMA3vumx50zIMpJTq1Vw&oh=00_AQXyKNk3A6nlmCW0KpJnhI1U4tsKqditYFn98hPjodlEsw&oe=6B3241FA",
@@ -36977,7 +36994,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1754621369389888",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -38023,7 +38040,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754800612705297": {
    "fingerprint": "f77f6418a0d7950748ce",
