@@ -31,6 +31,7 @@
   "24bbaad3e38f6c55541a": "2026-12-12T14:36:50+00:00",
   "27592f47c10a46e9593d": "2026-12-17T22:34:20+00:00",
   "27628862e3b25db34010": "2026-12-17T23:07:35+00:00",
+  "2ac48fb9219aaa6f305b": "2026-12-23T10:13:40+00:00",
   "2ca31c489095706a7c75": "2026-12-17T22:30:30+00:00",
   "2dfe07a447d99f2e3009": "2026-12-20T23:11:27+00:00",
   "2edec770b539242ec61c": "2026-12-18T22:40:23+00:00",
@@ -48,6 +49,7 @@
   "3c3fd317c53149ce5688": "2026-12-13T18:33:40+00:00",
   "3cc15539ec3a008ff28f": "2026-12-17T22:36:47+00:00",
   "40e0d6b7c6d187744c2a": "2026-12-13T23:14:06+00:00",
+  "41828d959db23fd603c9": "2026-12-23T10:13:40+00:00",
   "418770fb059299d2dc66": "2026-12-11T01:28:49+00:00",
   "44507686ade48e28f888": "2026-12-10T18:53:24+00:00",
   "4980774fe0264b2e5a2e": "2026-12-18T22:32:07+00:00",
@@ -79,6 +81,7 @@
   "7c591e2250c342db3b9d": "2026-12-20T11:36:41+00:00",
   "7de234188f68ce938f7a": "2026-12-18T22:40:23+00:00",
   "7fc233091b2d42cf6d7c": "2026-12-15T15:30:14+00:00",
+  "7fd88f850ba735e98cac": "2026-12-23T10:13:40+00:00",
   "8046cabdd638fb775408": "2026-12-10T18:53:24+00:00",
   "82aafd2a98bcb09fc6e8": "2026-12-13T23:14:06+00:00",
   "85733ba050e8ec60a1b6": "2026-12-13T23:15:49+00:00",
@@ -17504,7 +17507,96 @@
   },
   "2026-12-23 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Wenige Stunden nach der Geburt legte mein Mann mir Scheidungspapiere und fünfhundert Dollar auf die Decke, doch ich lachte und sagte ihm, er habe keine Ahnung, was er da eigentlich verkauft hatte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3516,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Terwijl ik beviel verkocht mijn man ons huis van 2,4 miljoen, en toen hij me twaalf uur later scheidingspapieren en vijfhonderd dollar op mijn deken legde, lachte ik en zei dat hij niet wist wat hij had verkocht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3515,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Horas depois de dar à luz, meu marido e a sogra largaram papéis de divórcio e quinhentos dólares na minha cama de hospital, mas eu ri e disse que ele nem imaginava o que tinha vendido",
+     "warnings": [
+      "часть 2: 546 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2347,
+     "wp_media_id": 2346,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1900-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/934328431_1752658799586145_1049729604687767309_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=U_yfV6NBdmcQ7kNvwHG30lh&_nc_oc=AdrdGdnCSJYUumJx_KePuSalcYQtUg5rq3QsozRVaWuBUuzrDEBhoFUh63khNIelyhQ&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=U_DjSuUV1javvUTUC8ADTw&_nc_tpa=Q5bMBQKUoTAY6BE6N6fG96JlA12FGIFDg9ul20DxIwQ65fqul2kAZe_muw1YKeiXYzTUV9eOnSqOH2Wy9A&oh=00_AQWFZ6WAqxJXhbWP6BD9IVyDktPlDSt7mUTRY_soqasp_g&oe=6B3170BA",
@@ -17516,7 +17608,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-1900-nl.jpg"
    },
    "source_key": "post:100045261260562_1752658836252808",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18997,7 +19089,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754004222784936": {
    "fingerprint": "67c59302f020ff8f65a4",
