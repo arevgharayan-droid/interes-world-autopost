@@ -133,6 +133,7 @@
   "baec64732c3bdf9aa7f3": "2026-12-13T23:26:33+00:00",
   "bc0b6c14514bf078f08a": "2026-12-14T11:06:32+00:00",
   "bce96be0ecbf00868c6d": "2026-12-14T09:57:12+00:00",
+  "bf187e505ea9008fa82f": "2026-12-23T23:15:05+00:00",
   "bf42d85e9e1c9e510ac8": "2026-12-16T14:02:49+00:00",
   "c1e63e248c6358672dd2": "2026-12-23T10:18:32+00:00",
   "c22d0317c51b2f995e99": "2026-12-16T19:29:26+00:00",
@@ -149,6 +150,7 @@
   "cb73e5c0ca917ea471b2": "2026-12-13T20:36:57+00:00",
   "cba0032eec6968d30c8f": "2026-12-23T10:26:43+00:00",
   "cc2631f7231325413fe7": "2026-12-09T23:42:10+00:00",
+  "cfc33176eb3b3a46bc7b": "2026-12-23T23:15:05+00:00",
   "cfe341246b6821271063": "2026-12-15T09:51:45+00:00",
   "d5db3b595210d176cfb4": "2026-12-10T18:55:42+00:00",
   "d68572ed137edf56d6c9": "2026-12-19T11:33:29+00:00",
@@ -184,7 +186,8 @@
   "fb9a221b3bb37882135d": "2026-12-20T23:20:32+00:00",
   "fbb5248e2fd6f1bb448d": "2026-12-17T22:40:19+00:00",
   "fd0b252c0e00e63f368c": "2026-12-20T11:36:53+00:00",
-  "fdad90d0efead89c8f98": "2026-12-10T18:52:32+00:00"
+  "fdad90d0efead89c8f98": "2026-12-10T18:52:32+00:00",
+  "fe0b518ec5754cdd458f": "2026-12-23T23:15:05+00:00"
  },
  "outputs": {
   "1000063223186861": "2026-12-15T20:42:01+00:00",
@@ -37090,7 +37093,90 @@
   },
   "2026-12-24 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "زوجي يعطي كل راتبه البالغ خمسة وعشرين ألف دولار لأمه ويقول إن له مئة زوجة وأمًا واحدة، فقدّمت له تلك الليلة الرامن وكشفت له من يملك البنتهاوس حقًا",
+     "warnings": []
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido le entrega a su madre sus 25.000 dólares al mes y me dijo que podía tener cien esposas, pero esa noche le serví ramen y supo de quién era el ático",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2424,
+     "wp_media_id": 2421,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari donnait ses 25 000 dollars par mois à sa mère et m'a lancé « je peux avoir cent femmes », mais ce soir-là, quand j'ai servi quatre bols de ramen, il ignorait à qui appartenait le penthouse",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3646,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-24T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939705442_1758245549027470_7558673048979986869_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YPgYh40bnP8Q7kNvwGBzK3R&_nc_oc=AdqeiqPfjtvG6Mx2wVehR8fK3PBWTwQXzrr_RT1JF4PTUQDbL8VqQLta9p3zQqmUZY8&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=diU2-O-JCPSqaOCl7nEh0A&_nc_tpa=Q5bMBQLBH18hHxcABbV-WTOq4KfsJhY2CkI8tfxTJcmmPXWl9RPvH5AG9leZ2orus_5OipmMrwENFEPjHw&oh=00_AQUGStKdQU7k3NMkF7zAh0N0zGBqVjhPvmGpdn_gmBAghg&oe=6B323D2E",
