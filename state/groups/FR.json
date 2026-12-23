@@ -24,6 +24,7 @@
   "1ac5e1aed60b2188d35e": "2026-12-13T23:17:48+00:00",
   "1b158d15b38142fa254c": "2026-12-18T22:30:53+00:00",
   "1bd8942984940c0570ec": "2026-12-19T11:33:29+00:00",
+  "1ea9d38e54a98398b1a1": "2026-12-23T10:26:43+00:00",
   "2176a8bf504f84172265": "2026-12-18T22:38:02+00:00",
   "23082e1c4743224c0c8c": "2026-12-15T15:30:51+00:00",
   "25082f0963fab6d4685c": "2026-12-23T10:12:29+00:00",
@@ -143,6 +144,7 @@
   "c9031e05369cc6bb061d": "2026-12-14T09:56:01+00:00",
   "ca158a3f2077902c9e28": "2026-12-23T10:12:29+00:00",
   "cb73e5c0ca917ea471b2": "2026-12-13T20:36:57+00:00",
+  "cba0032eec6968d30c8f": "2026-12-23T10:26:43+00:00",
   "cc2631f7231325413fe7": "2026-12-09T23:42:10+00:00",
   "cfe341246b6821271063": "2026-12-15T09:51:45+00:00",
   "d5db3b595210d176cfb4": "2026-12-10T18:55:42+00:00",
@@ -156,6 +158,7 @@
   "da2a42fc7b9062e079fe": "2026-12-15T19:51:42+00:00",
   "daaa9d75baa262f98fd3": "2026-12-15T15:30:51+00:00",
   "dbbf8d434817d684cdb4": "2026-12-13T18:33:22+00:00",
+  "dc91a04d385000563f74": "2026-12-23T10:26:43+00:00",
   "dd1c238c16d6eb019394": "2026-12-13T23:14:16+00:00",
   "de353d075ab42f918099": "2026-12-23T10:18:32+00:00",
   "deffb4419716e73b167b": "2026-12-10T18:55:42+00:00",
@@ -37634,9 +37637,120 @@
   },
   "2026-12-24 02:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أخرجت جدي من المستشفى وهمس لي: هل تريدين اختبار قلوبهم؟ فاتصلت بأهلي وقلت إنه مات، وحين ضحكوا على جثته ردّ عليهم من خلف السماعة بما أخرس البيت كله",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2373,
+     "wp_media_id": 2371,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-0200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Llevé a mi abuelo a casa del hospital, fingí ante mi familia que había muerto, y su cruel reacción lo cambió todo para siempre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2372,
+     "wp_media_id": 2371,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-0200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quand j'ai ramené mon grand-père de l'hôpital, j'ai annoncé sa mort à ma famille, et leur réaction cruelle m'a prouvé qu'il avait raison de les tester",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3562,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T02:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939720400_1757517462433612_1552582674292329064_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CiZS7vu33o0Q7kNvwGLVC8e&_nc_oc=Adp6Dn8wjyos__AVUHvVsjHsQ4N4QM3kPZ8qqYjihPQgIPMUChM8aAALVsU6upUytEU&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xMejpD659tITFNbqT6FnTw&_nc_tpa=Q5bMBQJ0fBx560ojrTf1sZy9uK-NxFFS0aNoek166dsxZUe9AN0TuPRt1fLMMHR7x5AxTHdYbKjqOns5VQ&oh=00_AQV3nSTtDm5wiwPV1dhDAEfZWMfYtSrZl9mirV8Xx3CFDg&oe=6B317D50",
+    "link": "https://www.facebook.com/story.php?story_fbid=1757518245766867&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "The day I took Grandpa home from the hospital, he whispered, “Want to test their hearts with me?” I nodded and phoned my family. “Dad… Grandpa d:ied last night.” My father responded coldly, “So the old man finally di:ed.” My brother laughed. “He left everything to me. You get nothing.” Mom chuckled—until Grandpa leaned closer to the speaker and said, “Excellent. Now I know exactly whose names to erase from my will… and whose secrets to expose.”\n\nGrandpa was supposedly dying, but as soon as we left the hospital, his eyes looked sharper than they had in years. “Want to test their hearts with me?” he whispered, and his cold smile told me someone was about to lose much more than an inheritance.\n\nI helped him into my car's passenger seat. At eighty-two, Arthur Vale still owned Vale Industrial, three apartment buildings, and enough land for my parents to treat him like a walking bank account. Neither had visited during his twelve-day hospital stay.\n\nI'd spent every night sleeping in a chair beside him.\n\nDad had called once—not to ask how Grandpa was feeling, but to demand access to his safe-deposit box. Mason sent flowers without a card before emailing Grandpa’s secretary for the shareholder agreement. Mom shared a cheerful vacation photo while doctors warned me his heart could fail.\n\nBack home, Grandpa settled into his leather armchair and gestured toward my phone. I dialed my father and activated the speaker.\n\n“Dad…” I made my voice tremble. “Grandpa died last night.”\n\nA brief silence followed. Then he sighed—not with sorrow, but relief.\n\n“So the old man finally died.”\n\nMy stomach clenched, even though I'd anticipated his cruelty. Mom's voice came from the background. “Ask about the will.”\n\nBefore Dad could respond, my younger brother, Mason, took the phone. “He left everything to me,” he said smugly. “The company, the houses, all of it. You get nothing, Claire. You wasted years playing nurse because you thought he’d reward you.”\n\nMom laughed. “You were always too sentimental. That’s why you’ll never be successful.”\n\nGrandpa raised a trembling finger. I brought the phone closer.\n\n“Excellent,” he said, his voice suddenly firm. “Now I know exactly whose names to erase from my will… and whose secrets to expose.”\n\nThe line fell silent.\n\nThen Dad yelled, “What the hell is this?”\n\nMason stammered, “Grandpa?”\n\nMom dropped something made of glass.\n\nGrandpa turned to me. “End the call.”\n\nI hung up. Within ten seconds, my phone started vibrating across the table.\n\nDad. Mom. Mason. Dad again.\n\nGrandpa disregarded every call. “You were right,” he said softly.\n\nI opened my laptop.\n\nFor six months, I'd been examining the company's financial records after Grandpa discovered missing vendor payments. My family saw me as his quiet, divorced granddaughter—the one who lacked ambition.\n\nThey'd forgotten I was a forensic accountant.\n\nAnd they had no idea I'd already tracked two million dollars through shell companies controlled by my father and brother....\n\nThe full story will be in the comments below. 👇",
+    "wp_media_id": 3561,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-0200-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1757518245766867",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-24 12:00": {
    "langs": {},
@@ -37696,6 +37810,7 @@
   },
   "link:2ef1d0140b24ca72ab90": {},
   "link:2f043bdc37dbc168f147": {},
+  "link:3086aae3623316848fea": {},
   "link:334287ce012efa64a50a": {
    "link": "https://www.facebook.com/share/p/1A8sNQX4zc/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122151177831350229&id=61590506886446"
@@ -38656,6 +38771,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 21:00",
+   "status": "used"
+  },
+  "post:100045261260562_1757518245766867": {
+   "fingerprint": "4bf3a9effe615a0f8677",
+   "link": "https://www.facebook.com/story.php?story_fbid=1757518245766867&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-24 02:00",
    "status": "used"
   },
   "post:100050386034442_1717217389967779": {
