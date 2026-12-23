@@ -37100,7 +37100,18 @@
      "generated": true,
      "pages": {},
      "title": "زوجي يعطي كل راتبه البالغ خمسة وعشرين ألف دولار لأمه ويقول إن له مئة زوجة وأمًا واحدة، فقدّمت له تلك الليلة الرامن وكشفت له من يملك البنتهاوس حقًا",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2425,
+     "wp_media_id": 2421,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -37177,6 +37188,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-24T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939705442_1758245549027470_7558673048979986869_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YPgYh40bnP8Q7kNvwGBzK3R&_nc_oc=AdqeiqPfjtvG6Mx2wVehR8fK3PBWTwQXzrr_RT1JF4PTUQDbL8VqQLta9p3zQqmUZY8&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=diU2-O-JCPSqaOCl7nEh0A&_nc_tpa=Q5bMBQLBH18hHxcABbV-WTOq4KfsJhY2CkI8tfxTJcmmPXWl9RPvH5AG9leZ2orus_5OipmMrwENFEPjHw&oh=00_AQUGStKdQU7k3NMkF7zAh0N0zGBqVjhPvmGpdn_gmBAghg&oe=6B323D2E",
@@ -37188,7 +37200,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1430-fr.jpg"
    },
    "source_key": "post:100045261260562_1758245619027463",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -38277,7 +38289,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
