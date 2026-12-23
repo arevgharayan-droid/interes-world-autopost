@@ -23481,13 +23481,15 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131349001307134_1730682278698667",
        "error": null,
        "last_attempt": "2026-12-23T14:03:21+04:00",
        "mode": "schedule",
        "photo_id": "122131348971307134",
        "post_id": "1164575726728296_122131349001307134",
        "publish_ts": 1798023360,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Kız kardeşimin kocası beni \"sadece aile\" masasından kovup herkese açık salona oturttu, ama 50 bin dolarlık çeki cebime koyup tek bir mesaj attım",
@@ -23514,7 +23516,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1440-ru.jpg"
    },
    "source_key": "post:100045261260562_1755936495925042",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
