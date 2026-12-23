@@ -53,6 +53,7 @@
   "6357b641c264e6595c55": "2026-12-12T14:36:55+00:00",
   "63f16555031b73bca93f": "2026-12-17T22:31:47+00:00",
   "652b0c8ac77f893394e6": "2026-12-18T22:38:50+00:00",
+  "661c3d5d21b022a8177b": "2026-12-23T23:12:17+00:00",
   "66ad587f875b0100156a": "2026-12-13T18:33:26+00:00",
   "6a9e465acf86e7e019f1": "2026-12-13T23:13:57+00:00",
   "6c09fec68aa74d1f8d3b": "2026-12-23T10:12:40+00:00",
@@ -103,6 +104,7 @@
   "dd7e7c0b8aa0e7aaa7f0": "2026-12-17T22:33:44+00:00",
   "de5aaeddf01ea8267394": "2026-12-18T22:32:49+00:00",
   "df983b2a0a5e2d5defeb": "2026-12-13T10:11:54+00:00",
+  "e136b5b1c6a7238c82de": "2026-12-23T23:12:17+00:00",
   "e602536e27df397e697d": "2026-12-20T11:36:46+00:00",
   "e6de197cd12fae77b8c7": "2026-12-14T11:04:37+00:00",
   "e75e14e45804c40ee2cc": "2026-12-17T22:34:43+00:00",
@@ -23204,7 +23206,81 @@
    }
   },
   "2026-12-24 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я тайно женился, боясь реакции шестнадцатилетней дочери, но когда привёл жену домой, Тианна побледнела и закричала: «Папа, ты вообще знаешь, кто эта женщина?",
+     "warnings": [
+      "часть 1: 315 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2406,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kızımdan habersiz gizlice evlendim, yeni karımı eve getirdiğimde kızım yüzüne bakıp çığlık attı: Baba, bu kadının kim olduğunu gerçekten biliyor musun?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2407,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938528713_1750434636475228_3944180025498658231_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HvGu1_5xz7AQ7kNvwHo6mHB&_nc_oc=AdrOkEv5Hjx0luNmSHdEs1e6PjbZFDbchw2nJrgBwmzh9lUdLhtJwIzwfIuXG0WHP1w&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pRSufkE3_AEjCxzQtSKCIw&_nc_tpa=Q5bMBQJBdUG8fb-Jwsa9jxi1Fvq8IbqT7EXToBqk5pjdKIEO1iXZEAu64Ae_lJHO50EJxlCK8Of1VGGcpg&oh=00_AQVjnxexbyA3vtwsxTyRwXpVq_r91N2ZqDCgWgcjIMH_rA&oe=6B3239EF",
@@ -23216,7 +23292,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1750434759808549",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24347,7 +24423,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750476366471055": {
    "fingerprint": "c7a7d3252b69f36c035f",
