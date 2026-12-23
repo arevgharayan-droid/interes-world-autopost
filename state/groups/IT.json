@@ -116,6 +116,7 @@
   "9d50c971fa08906da21e": "2026-12-20T23:12:12+00:00",
   "9e0b52b6a9896deb2de9": "2026-12-14T09:55:38+00:00",
   "a0ef0b1dea88e47e6d75": "2026-12-13T23:16:31+00:00",
+  "a2b4bf42e9def92ec0b5": "2026-12-23T23:15:42+00:00",
   "a5a74bf1ac61628d25a3": "2026-12-13T23:17:48+00:00",
   "a5bb47dec9bdc53fc40f": "2026-12-17T22:32:08+00:00",
   "a6a8c0fcd23a5526feb3": "2026-12-20T22:43:54+00:00",
@@ -135,10 +136,12 @@
   "c1d6dc52f3eadcd5a5a6": "2026-12-18T22:32:03+00:00",
   "c25f2005b37ef426f8cb": "2026-12-20T11:36:41+00:00",
   "c274295c754066d31b82": "2026-12-18T22:39:59+00:00",
+  "c2df09cdc9e105338d9b": "2026-12-23T23:15:42+00:00",
   "c3f90e7eafae5c1d63a2": "2026-12-20T11:37:51+00:00",
   "c67a2c6c268498bc40d4": "2026-12-13T23:15:30+00:00",
   "c6c50cdf4737f08c8086": "2026-12-18T22:37:56+00:00",
   "ca50dc1ae6d656faaf3e": "2026-12-18T22:32:03+00:00",
+  "cbb81f7dc331d001edcc": "2026-12-23T23:15:42+00:00",
   "ccc7cb6e16309c84cca9": "2026-12-14T09:54:28+00:00",
   "ce58e9d8617a9265baf8": "2026-12-17T22:32:08+00:00",
   "cfd537ff5cfc814f0ea6": "2026-12-20T23:13:10+00:00",
@@ -21261,7 +21264,76 @@
   },
   "2026-12-24 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Manžel o patnáct let mladší prohlásil, že má právo bavit se s jinými ženami, nehádala jsem se, ale druhý den ráno mi volal a křičel vzteky",
+     "warnings": []
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito, più giovane di quindici anni, mi disse che aveva il diritto di divertirsi con altre donne, io non urlai, ma la mattina dopo mi chiamò furioso",
+     "warnings": []
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mąż młodszy o 15 lat oświadczył, że ma prawo bawić się z innymi kobietami, więc uśmiechnęłam się i powiedziałam „baw się dobrze\", a następnego ranka dzwonił do mnie wściekły",
+     "warnings": []
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-24T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/934600995_1741428167375875_3276931572190338702_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=leUUVbPKBsQQ7kNvwFH1SLv&_nc_oc=AdpoTCoxTmIt5jRlZbu1XLoEaWRzZNMMzx-bt1p15Wd1kqqyEy4yDHOVZFilncSisiM&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=BTqHX7h3aZicXKxiN1fWJg&_nc_tpa=Q5bMBQJ2mm7q16FVnPPpoc6gMqyCCFyfO5thPuFZooxcFRG5M2avlbr8ygEnJIHlVFNqPh7wkDIVoNr4jA&oh=00_AQVspgq5jbzbFel-l6NIA-_l1vpg449yA7EjNLNfUozx7Q&oe=6B321A4B",
