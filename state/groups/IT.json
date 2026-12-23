@@ -84,9 +84,11 @@
   "726c615b31f74b11bf9b": "2026-12-23T10:17:18+00:00",
   "733a077c58ce3ac595f9": "2026-12-14T09:54:28+00:00",
   "7442520963767022e02d": "2026-12-17T22:32:08+00:00",
+  "77eb40f0bd4c20e05340": "2026-12-23T23:12:38+00:00",
   "783a369cb4da246d2a35": "2026-12-14T11:04:35+00:00",
   "783b820ff3f419701402": "2026-12-23T10:16:12+00:00",
   "7936ba2db61181dbcd75": "2026-12-23T10:13:57+00:00",
+  "7b7f792e6ad02bc1ee96": "2026-12-23T23:12:38+00:00",
   "7d64414c5a2096ae7865": "2026-12-17T22:35:41+00:00",
   "7d90954a71144f324239": "2026-12-23T10:13:57+00:00",
   "7f09c91b9f3d7f5611cd": "2026-12-13T23:15:30+00:00",
@@ -166,6 +168,7 @@
   "f00c07cf0271e4eecbec": "2026-12-17T22:30:41+00:00",
   "f46cf5c1e29cdf01fac8": "2026-12-16T19:29:06+00:00",
   "f9af96690378f28d68ba": "2026-12-09T23:42:15+00:00",
+  "faa7e51c6e55e1d2c921": "2026-12-23T23:12:38+00:00",
   "ff987eb584fb41d1d6a4": "2026-12-15T15:30:27+00:00"
  },
  "outputs": {
@@ -20895,7 +20898,89 @@
    }
   },
   "2026-12-24 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Šest dní po porodu mi manžel vzal auto na rodinnou večeři beze mě, ale po jednom telefonátu mému otci jim u stolu ztuhl úsměv",
+     "warnings": [
+      "часть 1: 755 слов",
+      "часть 2: 542 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3624,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sei giorni dopo il parto mio marito mi lasciò a casa senza auto per una cena di famiglia, ma una telefonata a mio padre gli fece cadere la forchetta di mano",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3622,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sześć dni po porodzie mąż zabrał moje auto na rodzinną kolację, a gdy zadzwoniłam do ojca, którego nie słyszałam od dwóch lat, ich śmiech ucichł",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3623,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939739159_1758150725703619_467315556847536175_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=l8tNPebRFAkQ7kNvwHzsxLe&_nc_oc=AdoGMAsYu_rfF_k1Hu5c5r-uX6WDm3gGI7pWUhArTJB1ItpLbKjt1V0R1mmOZPQJ2Lo&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bIQHNaYQOr6dGtYpTa609g&_nc_tpa=Q5bMBQK-gEfkP06HbNFjuvrI-pdLd8PyeZOr9y_n6_eMxxUHeYkvh_9eRs-M2wtnaUNmgM0ll80a03SyQg&oh=00_AQW3bgGCURruzaQ7e9BEYiQff9eBwMs2J00hDJPui2ng_A&oe=6B321270",
@@ -20907,7 +20992,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1758150879036937",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22033,7 +22118,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
