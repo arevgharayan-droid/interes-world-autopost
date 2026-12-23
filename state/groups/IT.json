@@ -21261,13 +21261,15 @@
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135775465399398_2291413178427234",
        "error": null,
        "last_attempt": "2026-12-23T14:01:45+04:00",
        "mode": "schedule",
        "photo_id": "122135775435399398",
        "post_id": "1240142009184080_122135775465399398",
        "publish_ts": 1798024200,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Na Štědrý den jsem měl v kapse jen 28 dolarů na večeři pro šest dětí, ale když mi stará pokladní naplnila celý vozík, v poslední tašce jsem našel lístek se jménem mé zesnulé ženy",
@@ -21572,7 +21574,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-1440-it.jpg"
    },
    "source_key": "post:100045261260562_1756551122530246",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
