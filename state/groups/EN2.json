@@ -30,6 +30,7 @@
   "6e79683fd029ccde1209": "2026-12-18T22:38:19+00:00",
   "758d633e7ae1bf3cbb18": "2026-12-17T22:33:49+00:00",
   "7919fe769b557bb46d01": "2026-12-20T23:11:47+00:00",
+  "7bda908e28924eb3c8be": "2026-12-23T23:13:59+00:00",
   "8fb8523ec15def37a72d": "2026-12-20T22:43:32+00:00",
   "96c04c44e8a780406c7b": "2026-12-14T10:03:29+00:00",
   "9f0b82c4b2043e894466": "2026-12-23T10:14:09+00:00",
@@ -17003,7 +17004,72 @@
   },
   "2026-12-24 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My daughter-in-law shoved her dirty dishes into my arms so her mother's wine could stay chilled, so I quietly put on my coat and walked out",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3635,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939767409_1754008889451136_2730834746871945087_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5OUOG2l7s5MQ7kNvwEv9xVm&_nc_oc=AdqRWszkreEMHYg0Byn__EUGUKXahGXGXgR5TXZWp9IzB1GuP-gjX1G6MXYBQE0t-Ew&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3g4zIsUe4oTVpnCKnjE8iw&_nc_tpa=Q5bMBQI2JdYXCN6vfnznYvkfS07Xv028dRZIgzbLGzr1u1Hdkbqs2n20ZMP37hnDd6U53c0vUBmZNn26nw&oh=00_AQXqewmk5MTYmLRgQnWADyVT-UYlTT8CbHZzNUF2U4ZolQ&oe=6B3210A6",
@@ -17015,7 +17081,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1430-en2.jpg"
    },
    "source_key": "post:100045261260562_1754009292784429",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -17966,7 +18032,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1755068922678466": {
    "fingerprint": "acbbb08a2424b01285f0",
