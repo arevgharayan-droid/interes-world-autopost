@@ -50,6 +50,7 @@
   "4493dbe64a019fbd3e00": "2026-12-14T11:03:10+00:00",
   "47340b6b93deb9c579c8": "2026-12-13T23:17:48+00:00",
   "47a3305dfda58ff4eb43": "2026-12-20T23:12:12+00:00",
+  "47ac39a99bc34c6ae11a": "2026-12-23T10:16:12+00:00",
   "48027f1fcc989b611e68": "2026-12-14T09:55:38+00:00",
   "492e98234ca9ee108320": "2026-12-20T17:37:25+00:00",
   "4add69597010cf16a7b7": "2026-12-23T10:12:36+00:00",
@@ -83,6 +84,7 @@
   "733a077c58ce3ac595f9": "2026-12-14T09:54:28+00:00",
   "7442520963767022e02d": "2026-12-17T22:32:08+00:00",
   "783a369cb4da246d2a35": "2026-12-14T11:04:35+00:00",
+  "783b820ff3f419701402": "2026-12-23T10:16:12+00:00",
   "7936ba2db61181dbcd75": "2026-12-23T10:13:57+00:00",
   "7d64414c5a2096ae7865": "2026-12-17T22:35:41+00:00",
   "7d90954a71144f324239": "2026-12-23T10:13:57+00:00",
@@ -117,6 +119,7 @@
   "a91bd1b7cd7f8c279e22": "2026-12-13T23:20:02+00:00",
   "b11bbc9697c60f244298": "2026-12-23T10:13:57+00:00",
   "b50092b12dc6ca6f0423": "2026-12-15T01:09:20+00:00",
+  "b8ca4c31ac26f04927a3": "2026-12-23T10:16:12+00:00",
   "bb12eca75d927cff8885": "2026-12-10T10:56:26+00:00",
   "bf8e9f0a8ed006ccf2c1": "2026-12-12T14:36:45+00:00",
   "bfb22d8142315b2cc925": "2026-12-13T23:15:30+00:00",
@@ -21774,7 +21777,88 @@
   },
   "2026-12-23 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Manžel mi dal rozvodové papíry a dal mi čtyřicet osm hodin na odchod, protože dům prý patří jeho milence, ale já se jen usmála, protože on zapomněl, co před osmi lety podepsal",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3543,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito mi ha dato 48 ore per lasciare casa e ha detto che era della sua amante, ma quando lei è entrata ha capito l'errore più grande della sua vita",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3540,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mąż dał mi papiery rozwodowe i 48 godzin na wyprowadzkę, bo dom miał już należeć do jego kochanki, ale on zapomniał o dokumencie, który podpisał osiem lat temu",
+     "warnings": [
+      "часть 3: 410 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3542,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/980861853_1757331205785571_3617435620449626615_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=N31FQbQqKVUQ7kNvwEkBJ5y&_nc_oc=Adr_9Z9SXJGsEEeiHY9V1HE2lSTJI3tvXXd3D3oNjP4G58bVfrc5qnx94qlWAdgR_aM&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=h-UcTTOe5Wywmhoi6mOppw&_nc_tpa=Q5bMBQK_EXiHBBn5LfLyDjvJk1QJOr5v03oHSis6g34wDKiUpCB2yCjXc_1t5Go_lwdQNOGh4gs8UH0RaA&oh=00_AQVfF1D4Y5SzWxUWVRlDaf5RL7UJ3NYFw70Cpbxu0lvyTQ&oe=6B315B92",
@@ -21786,7 +21870,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-2330-it.jpg"
    },
    "source_key": "post:100045261260562_1757331242452234",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22848,7 +22932,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1757509499101075": {
    "fingerprint": "e5828cbf21e4174645e7",
