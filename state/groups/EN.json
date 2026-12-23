@@ -54,6 +54,7 @@
   "f2aa91ef7e026d2ad436": "2026-12-17T22:33:12+00:00",
   "f45420252e396fe362ca": "2026-12-15T01:07:57+00:00",
   "f9521b03d91866cf947d": "2026-12-14T11:04:31+00:00",
+  "f9e7d341a3d1490f9bca": "2026-12-23T23:12:00+00:00",
   "fc50ff738e5921a17826": "2026-12-15T19:50:46+00:00",
   "fcf79c844d29d28a8839": "2026-12-13T23:13:51+00:00"
  },
@@ -10974,7 +10975,74 @@
    }
   },
   "2026-12-24 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My neighbor kept blaming the rain for my vanishing gravel, so I secretly mixed twenty bags of bright pink stones into the pile, and then my husband started laughing in the dark",
+     "warnings": [
+      "часть 1: 695 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3617,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/980681084_122161370121170576_7485975447997694268_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QFZJ3JEt2l8Q7kNvwG9mV8m&_nc_oc=Adptii8tV-_bzK9I-lvz-SYVrCLoTXVqGsYAI6y236VE4KKMXSnnQrb4JIH5_atAkyU&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=AstfOO1_HE4UmO15hAw6Ew&_nc_tpa=Q5bMBQKFtJB65u4SATDKRx-JkYx4Fk5r89mC5k5K-Bs9b0szjPVvYd9seM5ssJciQUKn9h-MWeC7HN7EUA&oh=00_AQW_3v_I4hEijlKa5wMetN3kRw5sMlAogWDHci8h0XOl_g&oe=6B322691",
@@ -10986,7 +11054,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1200-en.jpg"
    },
    "source_key": "post:61585117295331_122161370139170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -12807,7 +12875,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122144249169210709": {
    "fingerprint": "e5d68479642997b336d5",
