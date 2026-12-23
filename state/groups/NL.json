@@ -52,11 +52,13 @@
   "41828d959db23fd603c9": "2026-12-23T10:13:40+00:00",
   "418770fb059299d2dc66": "2026-12-11T01:28:49+00:00",
   "44507686ade48e28f888": "2026-12-10T18:53:24+00:00",
+  "45aa951d68326a8421fb": "2026-12-23T10:16:59+00:00",
   "4980774fe0264b2e5a2e": "2026-12-18T22:32:07+00:00",
   "4b98b50d2190694abf05": "2026-12-14T09:53:12+00:00",
   "4cd15be007de264c2a7f": "2026-12-09T23:42:12+00:00",
   "4e66f31b8c46bdfec9eb": "2026-12-17T22:38:29+00:00",
   "512cdb0f12ec987ccff0": "2026-12-20T23:13:29+00:00",
+  "5314dfa21a85f0f8223e": "2026-12-23T10:16:59+00:00",
   "543f040d81832a45d927": "2026-12-14T11:03:05+00:00",
   "54b620ecb1ceeb6fd788": "2026-12-10T10:56:28+00:00",
   "594428da320bde3cf047": "2026-12-15T15:30:14+00:00",
@@ -68,6 +70,7 @@
   "6213e95ca6379c5699df": "2026-12-18T22:38:01+00:00",
   "64e268a8a4e7a22e4b14": "2026-12-17T22:34:20+00:00",
   "6871853c7ea993ca1c64": "2026-12-20T22:43:49+00:00",
+  "6a8bdf83001801a3bec8": "2026-12-23T10:16:59+00:00",
   "6bcd257158b42efffb1a": "2026-12-18T22:30:46+00:00",
   "6f185d9f9cddee68b59e": "2026-12-14T09:53:12+00:00",
   "6f81a2fb11385b2c9968": "2026-12-18T22:32:07+00:00",
@@ -17886,7 +17889,102 @@
   },
   "2026-12-24 02:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich kam zurück, weil ich meinen Laptop vergessen hatte, und hörte durch die Tür, wie mein Sohn sagte, er halte das Geheimnis seines Vaters seit drei Monaten – am nächsten Tag stand ein fremder Ehemann vor meiner Tür",
+     "warnings": [
+      "часть 1: 821 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3547,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik kwam terug voor mijn vergeten laptop, maar achter de deur hoorde ik mijn veertienjarige zoon zeggen: Papa, je belooft al drie maanden dat je het mama vertelt",
+     "warnings": [
+      "часть 1: 796 слов",
+      "часть 2: 536 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3546,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei para casa por ter esquecido um pen drive e ouvi meu filho de 14 anos cobrar o pai atrás da porta, mas no dia seguinte um homem apareceu à minha porta",
+     "warnings": [
+      "часть 1: 788 слов",
+      "часть 2: 579 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2364,
+     "wp_media_id": 2363,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-0200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T02:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/939781704_1490315216562679_2513080691808563862_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-NKz2LHzrnYQ7kNvwFoJdxc&_nc_oc=AdoxEAWYXBqWDWVUU069gIT-AgjcH96pGpzlgbL_i6HewnhZSYzHRfUO0PFI5gUIN0o&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RpZHzmh3TRVnTQcpUNTqjg&_nc_tpa=Q5bMBQJMYHaKAx3uTx1FasoSr3U7vkOfoGpaAA-h8hwBs557T1vEQ-2hmnktN5RV9fhE3HuPG3fECUtAEQ&oh=00_AQU949mXGt-wp6cTyI6oFICUPmA8EndW2OfEarKXaSKJBw&oe=6B3163D8",
@@ -17898,7 +17996,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-0200-nl.jpg"
    },
    "source_key": "post:100067526447776_1490999153160952",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19873,7 +19971,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-24 02:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1463262675987813": {
    "fingerprint": "bb02176043329ab66fc7",
