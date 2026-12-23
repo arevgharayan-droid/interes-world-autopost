@@ -35,6 +35,7 @@
   "a6de6e9083f3dae1f674": "2026-12-20T23:15:30+00:00",
   "a90f861d830e9726c6bf": "2026-12-15T16:35:45+00:00",
   "aab917ca120941501c03": "2026-12-20T11:38:21+00:00",
+  "b524646de6df6ca3a6f5": "2026-12-23T10:13:38+00:00",
   "bc5dc105ee0deb3e2adb": "2026-12-17T01:00:59+00:00",
   "c2787cf4c2316afdae3d": "2026-12-10T10:56:08+00:00",
   "ca37c30fad71e744012f": "2026-12-13T23:15:27+00:00",
@@ -11622,7 +11623,72 @@
   },
   "2026-12-23 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I married a dying stranger from my hospice volunteer work to grant his last wish, but after his funeral his lawyer handed me a letter that brought me to my knees",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3514,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939605166_1756135145905177_1659593738816364027_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MP0kbbxG6HwQ7kNvwF8zZzu&_nc_oc=Adry7tnPS3XoCVrIrk2GQFzzfRcyAFx8Rwot82ZBtwALqMpP4zsmNTMHCwovHqnaYyg&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YUjC71u2XWhLdCzCIX3qTQ&_nc_tpa=Q5bMBQJfaj_lkQ9ccSFlm2HRBQRTzuXrYrECRuwdWtfzgkTXVQjP2f700OuVtOoocJGzy4ZrI6b4D2n7mA&oh=00_AQVQ4CAxNsmI_-4W7kGiwhp-CzqxSgdGm7czqToQVwDj6Q&oe=6B3185D7",
@@ -11634,7 +11700,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-1900-en.jpg"
    },
    "source_key": "post:100045261260562_1756135679238457",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -12579,7 +12645,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
