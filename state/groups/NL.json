@@ -17091,12 +17091,17 @@
      "pages": {},
      "title": "Um homem ocupou dois assentos no avião e cravou os joelhos na minha coxa a viagem inteira, até eu esconder uma surpresa sob o travesseiro dele e o rosto dele perder toda a cor",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2409,
+     "wp_media_id": 2408,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1200-nl.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -17115,6 +17120,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939721585_1742500893935269_5922430266140558222_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=U4cpQTEPH4sQ7kNvwGipZwE&_nc_oc=AdoXd_hfRRP4Y3nAkcMx2xVn4mog_yWvBXRB0MC81UONFkWNbLZMbNOZcR1aZY3KP6I&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xXtH8S7_K3ns-f6hiMT67g&_nc_tpa=Q5bMBQIe7SsggpdTWfGYnyKfj_NXugImyQTE6fxfFMAEN7A_t_UQJHuIySpPRrIHq2p22rCWkXyIQT84fQ&oh=00_AQU4sO3y5m2boazWIUab1OPqHVSBtdZV_yEzLnNDFIPWQQ&oe=6B322777",
@@ -17126,7 +17132,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1200-nl.jpg"
    },
    "source_key": "post:100045261260562_1742500927268599",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18414,7 +18420,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742534760598549": {
    "fingerprint": "bdc2b240ea3aaaa79e77",
