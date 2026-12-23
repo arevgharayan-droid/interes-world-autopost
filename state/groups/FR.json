@@ -37223,7 +37223,18 @@
      "title": "بعد سبع وعشرين سنة طلب زوجي أن أعيد له كل ما أحضره إلى بيتنا، لكن جدته ذات الثلاثة والتسعين عامًا سمعت كل شيء وطلبت مني شريطًا أحمر كبيرًا",
      "warnings": [
       "часть 3: 382 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2367,
+     "wp_media_id": 2365,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -37244,12 +37255,17 @@
      "pages": {},
      "title": "Mi esposo de 27 años me exigió devolverle todo lo valioso, hasta mi collar de oro, y quería abandonar a su abuela de 93 años, pero ella lo escuchó todo",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2366,
+     "wp_media_id": 2365,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-2100-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -37295,6 +37311,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-23T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/937150727_1757256332459725_340980198126777890_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=9O2ooWdFbi8Q7kNvwE2Hk09&_nc_oc=AdqzjiS91QHLU2Yb_ktBAE6uugUBmA2jPYRLeHwGoqCsrxSFQkTL7E9Yyxjy7STCkXE&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Bem7xURPTB5zmV2x7kiptg&_nc_tpa=Q5bMBQJndoPhrzA1ryBuruNa6M3GKi4lfifl8Ex6IVmszv85OdC4JktaHdSshVeViSEXYowNnwa_Cdxugg&oh=00_AQUary5eRsEKtSSm0xXW5bH5dbhSt2lzeDCrvBV9mwzEqw&oe=6B3170D0",
@@ -37306,7 +37323,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-2100-fr.jpg"
    },
    "source_key": "post:100045261260562_1757256479126377",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -38341,7 +38358,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
