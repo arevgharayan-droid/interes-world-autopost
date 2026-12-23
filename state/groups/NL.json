@@ -61,6 +61,7 @@
   "5314dfa21a85f0f8223e": "2026-12-23T10:16:59+00:00",
   "543f040d81832a45d927": "2026-12-14T11:03:05+00:00",
   "54b620ecb1ceeb6fd788": "2026-12-10T10:56:28+00:00",
+  "593ba35a7fc2a6869b62": "2026-12-23T23:13:20+00:00",
   "594428da320bde3cf047": "2026-12-15T15:30:14+00:00",
   "5bcd69c02c04f072b52d": "2026-12-18T22:40:23+00:00",
   "5c30b0c7fdfb557a9d60": "2026-12-23T23:12:16+00:00",
@@ -83,6 +84,7 @@
   "790707be1982a7a99b41": "2026-12-13T23:17:26+00:00",
   "7ad5bdbd57c73678532c": "2026-12-17T22:36:47+00:00",
   "7c591e2250c342db3b9d": "2026-12-20T11:36:41+00:00",
+  "7cfe815fa89ae55cb3ee": "2026-12-23T23:13:20+00:00",
   "7de234188f68ce938f7a": "2026-12-18T22:40:23+00:00",
   "7eb5edd434348fc5fe62": "2026-12-23T10:14:43+00:00",
   "7fc233091b2d42cf6d7c": "2026-12-15T15:30:14+00:00",
@@ -136,6 +138,7 @@
   "cf61eea389bc6992c38e": "2026-12-16T14:01:34+00:00",
   "d04fad4e68a2bc3b8b9e": "2026-12-17T22:36:47+00:00",
   "d0809b1761e2fe3005a0": "2026-12-13T23:17:26+00:00",
+  "d261aac7448ce9126c59": "2026-12-23T23:13:20+00:00",
   "d9890e4df2a8ce1937fe": "2026-12-20T23:11:27+00:00",
   "da309d02a1873471aa4f": "2026-12-09T23:42:12+00:00",
   "daa7e72fe2b5d688fbd8": "2026-12-13T23:20:11+00:00",
@@ -17155,7 +17158,94 @@
   },
   "2026-12-24 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Während mein Mann duschte, schrieb seine Sekretärin ihm „Ich bin schwanger\", ich antwortete von seinem Handy und lud seine Eltern ein, doch was dann auf den Tisch kam, ließ ihn erstarren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3628,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Terwijl mijn man onder de douche stond, appte zijn secretaresse hem: ik ben zwanger, dus nodigde ik zijn ouders uit om het groot nieuws te vieren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3627,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido estava no banho quando a secretária mandou \"estou grávida\"; respondi do celular dele e chamei os sogros para celebrar a grande notícia",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2414,
+     "wp_media_id": 2413,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1430-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937938742_1640473824779344_4160138926917442337_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xieVhnQpC74Q7kNvwEAcyyi&_nc_oc=AdrlP_x2ZOTHBT6pMS4HaUFSSvewC32LOck_RTcjQygPjv8xXncEksmSGb1ctq1pWeU&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=rmG0ro9cLhNsOWNZ0ihr7A&_nc_tpa=Q5bMBQIBeSLCb20Ag6Crl4lqIwfCOq2XJjhJF54eiDw0Z8Hqpmr09mFv_G_BODakOnU-2D9ccuCYGVdZbg&oh=00_AQWVvo-aYX6HQuH4fqYOODEMdAglasvCPouLyL6LagAzig&oe=6B321B36",
@@ -17167,7 +17257,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1430-nl.jpg"
    },
    "source_key": "post:100064502274900_1640474184779308",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19056,7 +19146,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-24 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064565714556_1564954182333424": {
    "fingerprint": "f8820fe1bf2fdef28260",
