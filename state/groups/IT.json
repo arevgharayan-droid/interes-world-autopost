@@ -699,7 +699,7 @@
   "1107966229066828_122145125709313481": "2026-12-23T11:44:13+00:00",
   "1107966229066828_122145127341313481": "2026-12-23T13:48:03+00:00",
   "1107966229066828_122145128085313481": "2026-12-23T17:19:43+00:00",
-  "1107966229066828_122145133149313481": "2026-12-23T11:47:42+00:00",
+  "1107966229066828_122145133149313481": "2026-12-23T17:28:59+00:00",
   "1107966229066828_122145133551313481": "2026-12-23T11:54:07+00:00",
   "1107966229066828_122145134409313481": "2026-12-23T11:59:07+00:00",
   "1114015015119414_122144554442811401": "2026-12-09T17:44:25+00:00",
@@ -21095,13 +21095,15 @@
       },
       "1304525059401414": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129365761404210_3475477132623890",
        "error": null,
        "last_attempt": "2026-12-23T14:46:46+04:00",
        "mode": "schedule",
        "photo_id": "122129365707404210",
        "post_id": "1304525059401414_122129365761404210",
        "publish_ts": 1798045980,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Nessuno credeva che il marito di mia figlia con la sindrome di Down l'amasse davvero, ma quando partorì lui sparì e sua madre mi disse una frase che mi gelò il sangue",
@@ -21132,13 +21134,15 @@
       },
       "1107966229066828": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145133149313481_1779466099815332",
        "error": null,
        "last_attempt": "2026-12-23T15:47:40+04:00",
        "mode": "schedule",
        "photo_id": "122145133119313481",
        "post_id": "1107966229066828_122145133149313481",
        "publish_ts": 1798046220,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Nikt nie wierzył, że zięć kocha moją córkę z zespołem Downa, a gdy urodziła, zniknął, i wtedy jego matka zapytała mnie: „Nadal nic nie rozumiesz?",
