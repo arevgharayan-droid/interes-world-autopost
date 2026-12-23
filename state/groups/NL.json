@@ -17636,12 +17636,17 @@
      "pages": {},
      "title": "Fingi ser um aposentado falido para conhecer a família rica da namorada do meu filho, mas quando o pai dela humilhou o Owen, fiz uma pergunta sobre dezoito milhões que o deixou pálido",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2435,
+     "wp_media_id": 2434,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-0000-nl.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -17660,6 +17665,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/941147857_1486134496980751_1473766966341643859_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0V19Wy9b_l8Q7kNvwFeJuEk&_nc_oc=AdoSfjEReaFhss6mN6Xo4bSGeTaff-6uviqO1nGqzNIAXn6y7RPg8pyiDybGKywlhgc&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3Lqc9LEBOXH8LT1QRlWZ2w&_nc_tpa=Q5bMBQLIYc5Fb6_6wCrda3Dk0ZW2KXUIaurl3-h9ODH-DZx3gOK4S09W7joFk2loBTVjwKEk0XMkthiEgg&oh=00_AQWNVWW2gnowTH3C2MHj6pzF8J4Wmv9O70jnwAGym3CWag&oe=6B322E39",
@@ -17671,7 +17677,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-0000-nl.jpg"
    },
    "source_key": "post:100067526447776_1486136520313882",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19687,7 +19693,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-25 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1490999153160952": {
    "fingerprint": "fdf17ee68947fa4803d7",
