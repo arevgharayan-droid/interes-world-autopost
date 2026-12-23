@@ -22831,13 +22831,15 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131354179307134_2406813376746119",
        "error": null,
        "last_attempt": "2026-12-23T14:40:46+04:00",
        "mode": "schedule",
        "photo_id": "122131354149307134",
        "post_id": "1164575726728296_122131354179307134",
        "publish_ts": 1798038780,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Kızlarım farklı eyaletlerde okuyordu ama ikisinin sevgilisi de aynı adamdı; kapıyı açtığımda karşımda onu iki kez görmüştüm",
@@ -22864,7 +22866,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1900-ru.jpg"
    },
    "source_key": "post:100045261260562_1756648435853848",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
