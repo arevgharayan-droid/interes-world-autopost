@@ -45,6 +45,7 @@
   "586da9a8e15b23135f6e": "2026-12-10T10:56:37+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
   "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
+  "6039fc77965df1d8a577": "2026-12-23T10:13:28+00:00",
   "617ae12ff0d4e863e385": "2026-12-20T23:12:50+00:00",
   "631b5533af4fe4491efe": "2026-12-20T23:10:14+00:00",
   "6357b641c264e6595c55": "2026-12-12T14:36:55+00:00",
@@ -88,6 +89,7 @@
   "c39ebc65c570c8f9f10c": "2026-12-13T23:18:11+00:00",
   "c7b464a9010a483d7ad4": "2026-12-20T23:12:50+00:00",
   "c8d00bd8ba73ff4aacbf": "2026-12-17T01:01:19+00:00",
+  "ca8d85dd05b3b0e163a0": "2026-12-23T10:13:28+00:00",
   "d23327454bacb5aa5b73": "2026-12-20T22:43:54+00:00",
   "d8f54c130c7cd65778b3": "2026-12-17T22:33:44+00:00",
   "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
@@ -23450,7 +23452,79 @@
   },
   "2026-12-23 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я приехала знакомиться с парнем одной дочери, а дверь открыл тот самый человек, которого вторая дочь называла своим Джейком",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2343,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kızlarım farklı eyaletlerde okuyordu ama ikisinin sevgilisi de aynı adamdı; kapıyı açtığımda karşımda onu iki kez görmüştüm",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2344,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/939740166_1756648329187192_757727736382420341_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qOZfvbcIusQQ7kNvwE9ORoK&_nc_oc=AdraPPTu7SIhRT6C-adndEcWJtpVULPkgP1RLFDDcEXMoERLhhgFjPRMYE5n_PWjy38&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=LOxFjCmqhvbqqCd1bppccw&_nc_tpa=Q5bMBQJVE_REDg4kWi0rNSmPRsn-vyV1pxwNgcSggaoV4zEaYukylWx9eaUd0S5bKnWInpkLDlyimhjxpA&oh=00_AQVgH-W-KoQj1IaFgJOuIedDTR-ZDWGaK8Xt6Ns2GCoUTA&oe=6B3183DC",
@@ -23462,7 +23536,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1900-ru.jpg"
    },
    "source_key": "post:100045261260562_1756648435853848",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24642,7 +24716,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
