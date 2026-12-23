@@ -37,6 +37,7 @@
   "b2df0849a54ee981fdad": "2026-12-12T14:36:39+00:00",
   "b3b1bb1ad334b56f7965": "2026-12-14T11:03:03+00:00",
   "b473e22c18335c0d168b": "2026-12-15T09:51:29+00:00",
+  "b5f9f0b77ba4207a2804": "2026-12-23T10:18:32+00:00",
   "b6d8d4c53ba148d930a2": "2026-12-14T09:54:21+00:00",
   "b8ef0a2285d3a165e58b": "2026-12-10T18:52:57+00:00",
   "ba16e4dc6a36ee85e38f": "2026-12-15T19:50:40+00:00",
@@ -17190,7 +17191,74 @@
   },
   "2026-12-23 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "At eighty-two I paid for Christmas dinner for forty years, until my grandson showed me the payment request my daughter had been sending the family for six years, and what I put at every plate left the table silent",
+     "warnings": [
+      "часть 1: 744 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3555,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/944783045_1491589859768548_1885323968672212030_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VIxSk2ephiMQ7kNvwGXhxxM&_nc_oc=AdoiAiGh5j5CRlSmLJGnOw4X3pyYpp6MtTeyytHqYdV9Fr9rOSCpUz2jqgt8OjajR9Y&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tNk18n5sDvTcZeZXr5nZpQ&_nc_tpa=Q5bMBQITsGbj9WruSuj4R3XJ_U6evAf18bIt0tbpM9yANQxyJuaLy-cD0PuClCw7-MA2HPwujfJCO_u6WA&oh=00_AQWcZauIDKkdaGlyHBLeE7Qn30LdDTj_yQz9Df19ttCiAQ&oe=6B316E50",
@@ -17202,7 +17270,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-2330-en2.jpg"
    },
    "source_key": "post:100067526447776_1491590009768533",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18590,7 +18658,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-23 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070118924538_1411872534493364": {
    "fingerprint": "31280654571f034aabd3",
