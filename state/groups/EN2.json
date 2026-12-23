@@ -16722,7 +16722,10 @@
      "generated": true,
      "pages": {},
      "title": "My 8-year-old made 48 snowflake cookies for the school bake sale, and the PTA president threw them all in the trash, but she forgot my daughter counts everything",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3504,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -16765,6 +16768,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-23T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/976605536_1756517665866925_7269998849431076489_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iv6dWNQ2krgQ7kNvwEz64c5&_nc_oc=AdpqXjwso18UQsEU4uYjuI8dr4GW2qSIe0W92CsRk3C___hP0h_OlpFiY1twi3WvKrA&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_Q3kgwT6TEOZNcqZcTvJMg&_nc_tpa=Q5bMBQK5JUs-MmV_xiQLF0nYJkw2vEf96CH0isxZJNGYvBXYrCedGHGHyujjkFujdt-ogDVm89DgQ6EM6Q&oh=00_AQVKDGHgohIZRyxLv2IYFwrO1dLHLuuoBjL7itaCVV5g-g&oe=6B315AF7",
@@ -16776,7 +16780,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-1730-en2.jpg"
    },
    "source_key": "post:100045261260562_1756517755866916",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -17728,7 +17732,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 17:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1756731789178846": {
    "fingerprint": "36b26951ad3102d0c38c",
