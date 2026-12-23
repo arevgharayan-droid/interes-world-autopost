@@ -52,6 +52,7 @@
   "652b0c8ac77f893394e6": "2026-12-18T22:38:50+00:00",
   "66ad587f875b0100156a": "2026-12-13T18:33:26+00:00",
   "6a9e465acf86e7e019f1": "2026-12-13T23:13:57+00:00",
+  "6c09fec68aa74d1f8d3b": "2026-12-23T10:12:40+00:00",
   "6f517ed16b0e81d4fe56": "2026-12-14T11:03:51+00:00",
   "73890dffcbd1a1d34cbd": "2026-12-10T10:03:58+00:00",
   "738b7f4fc7e8a6a3fca6": "2026-12-14T09:52:47+00:00",
@@ -72,6 +73,7 @@
   "a1be330ebd021c6366cc": "2026-12-17T22:32:42+00:00",
   "a4c50937690039d760bf": "2026-12-18T22:31:50+00:00",
   "a9723d8385372a5d8874": "2026-12-16T14:01:31+00:00",
+  "b5bc3fc2e57e99339efd": "2026-12-23T10:12:40+00:00",
   "b5d329d5ea23d40f09ea": "2026-12-18T22:38:02+00:00",
   "b7156538a2e216c1c973": "2026-12-15T19:51:05+00:00",
   "b9de9ea978a0aa62729b": "2026-12-13T23:14:52+00:00",
@@ -23348,7 +23350,79 @@
   },
   "2026-12-23 17:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Сын закрыл дверь перед моим носом в Рождество, назвав меня «ошибкой в адресе», но после моего тихого вечера за ноутбуком ему пришлось звонить мне двадцать пять раз",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2340,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Noel arifesinde oğlum kapıyı yüzüme kapatıp \"Yanlış adres\" dedi, ben de o gece on dört yıllık ödemelerin hepsini sessizce iptal ettim",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2341,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fb9QHneY9msQ7kNvwF5J1rN&_nc_oc=Adq79HFlgv2L1NLq-bghhi3mIaizw0UNo6FmxPqeeNICwHKIpz1h6PMlOOxDuAIGkpc&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QS8VHiwsm-TE8AZwNb_0ng&_nc_tpa=Q5bMBQIcSybBl-SZDAHjwIHSHTzdAreb8ClGNYlfwWAKOK6K5qODwA3nS3h67EM5cKu7legRPTNFNb-hxA&oh=00_AQXx4MLResCE_4UKyUXyn9sfILx1dLjvygquyVeJCb0NgA&oe=6B317918",
@@ -23360,7 +23434,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1730-ru.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24503,7 +24577,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 17:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1752658836252808": {
    "fingerprint": "61ff86128c5fe246c3ba",
