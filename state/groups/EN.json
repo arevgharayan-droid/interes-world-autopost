@@ -22,6 +22,7 @@
   "4192f93447e941354cb5": "2026-12-16T19:28:53+00:00",
   "433031867ac35522eb75": "2026-12-09T23:41:59+00:00",
   "47a191bb5ef7287142fd": "2026-12-13T23:19:07+00:00",
+  "56354f06cf4810c710d1": "2026-12-23T23:16:13+00:00",
   "581a1bddc563715730b7": "2026-12-23T23:14:56+00:00",
   "614f165e4e47dcd56615": "2026-12-15T09:51:21+00:00",
   "63eb03f7214d476b563f": "2026-12-20T23:11:34+00:00",
@@ -11399,7 +11400,74 @@
   },
   "2026-12-24 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My son told me to pack my bags and leave his house, certain I had nowhere to go, but when the limousine pulled up an hour later, his smile vanished",
+     "warnings": [
+      "часть 2: 536 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3657,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939742479_1758682828983742_7684621831807501978_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9UsX8ev37H0Q7kNvwGbdvzK&_nc_oc=AdqH254WEJOQDckzM2Q_Op0ZigUX-uxxdBc9K7J-SHjfzDaQEQE-8z1giWD9TArTsSQ&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=txVQn3RcqY2-SiS3U1HXzA&_nc_tpa=Q5bMBQIa1G7EsLGTqv-0jGUpnA87hz0qRQybisP3O4NdBNqog3yjngPdUyhdHMHTCSUmMcfDDxsl8bPEXw&oh=00_AQUe0wwgcOwX8q1bqB3sRfJmUPJ4HBSGaaS5q1XAgmmSdA&oe=6B323CC2",
@@ -11411,7 +11479,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1930-en.jpg"
    },
    "source_key": "post:100045261260562_1758683002317058",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -12392,7 +12460,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714382830251235": {
    "fingerprint": "0c124da3304c244bc06b",
