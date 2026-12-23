@@ -1536,6 +1536,7 @@
   "122129362107404210": "2026-12-23T10:00:08+00:00",
   "122129363847404210": "2026-12-23T10:25:30+00:00",
   "122129364525404210": "2026-12-23T10:35:17+00:00",
+  "122129365707404210": "2026-12-23T10:46:48+00:00",
   "122129434965405175": "2026-12-12T14:44:05+00:00",
   "122129453763301482": "2026-12-20T11:45:33+00:00",
   "122129454207301482": "2026-12-20T11:51:16+00:00",
@@ -2439,6 +2440,7 @@
   "1304525059401414_122129362137404210": "2026-12-23T10:00:08+00:00",
   "1304525059401414_122129363901404210": "2026-12-23T10:25:30+00:00",
   "1304525059401414_122129364579404210": "2026-12-23T10:35:17+00:00",
+  "1304525059401414_122129365761404210": "2026-12-23T10:46:48+00:00",
   "997772916762884_122114437784437662": "2026-12-12T14:38:03+00:00"
  },
  "slots": {
@@ -22191,7 +22193,20 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1106793902521611": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1220855754440320": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1240142009184080": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Nikdo nevěřil, že si moji dceru s Downovým syndromem vzal z lásky, a když porodila, zeť beze stopy zmizel a jeho matka mi řekla, že je čas poznat pravdu",
      "warnings": [],
      "wp_error": null,
@@ -22365,10 +22380,13 @@
       },
       "1304525059401414": {
        "attempts": 1,
+       "error": null,
        "last_attempt": "2026-12-23T14:46:46+04:00",
        "mode": "schedule",
+       "photo_id": "122129365707404210",
+       "post_id": "1304525059401414_122129365761404210",
        "publish_ts": 1798045980,
-       "status": "sending"
+       "status": "scheduled"
       }
      },
      "title": "Nessuno credeva che il marito di mia figlia con la sindrome di Down l'amasse davvero, ma quando partorì lui sparì e sua madre mi disse una frase che mi gelò il sangue",
@@ -22385,7 +22403,16 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1083785318156771": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1107966229066828": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Nikt nie wierzył, że zięć kocha moją córkę z zespołem Downa, a gdy urodziła, zniknął, i wtedy jego matka zapytała mnie: „Nadal nic nie rozumiesz?",
      "warnings": [],
      "wp_error": null,
