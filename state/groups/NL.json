@@ -59,6 +59,7 @@
   "4e66f31b8c46bdfec9eb": "2026-12-17T22:38:29+00:00",
   "512cdb0f12ec987ccff0": "2026-12-20T23:13:29+00:00",
   "5314dfa21a85f0f8223e": "2026-12-23T10:16:59+00:00",
+  "53f71d9513b2f57bfe95": "2026-12-23T23:14:31+00:00",
   "543f040d81832a45d927": "2026-12-14T11:03:05+00:00",
   "54b620ecb1ceeb6fd788": "2026-12-10T10:56:28+00:00",
   "593ba35a7fc2a6869b62": "2026-12-23T23:13:20+00:00",
@@ -70,6 +71,7 @@
   "60146346f7fa94a8c203": "2026-12-15T15:30:14+00:00",
   "6162af2410d060d1a888": "2026-12-18T22:38:01+00:00",
   "6213e95ca6379c5699df": "2026-12-18T22:38:01+00:00",
+  "63dc3dd1d27eff733b38": "2026-12-23T23:14:31+00:00",
   "64e268a8a4e7a22e4b14": "2026-12-17T22:34:20+00:00",
   "6871853c7ea993ca1c64": "2026-12-20T22:43:49+00:00",
   "6a8bdf83001801a3bec8": "2026-12-23T10:16:59+00:00",
@@ -123,6 +125,7 @@
   "adf7cf85f997b790cb0c": "2026-12-14T09:53:12+00:00",
   "adfd230a63c8616b7daf": "2026-12-13T10:11:43+00:00",
   "b179a6e2c856bf9f37e7": "2026-12-13T23:20:11+00:00",
+  "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
   "b599f8a0cec40cd927a5": "2026-12-17T22:35:33+00:00",
   "b85d883b1c6448346466": "2026-12-20T11:36:41+00:00",
   "bce559551c7885d1b4ae": "2026-12-12T14:36:50+00:00",
@@ -17286,7 +17289,100 @@
   },
   "2026-12-24 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich hörte zufällig das Telefonat meines Schwiegersohns, packte still meine Sachen und ging – doch was meine Tochter ein Jahr zuvor um 14:14 Uhr getan hatte, änderte alles",
+     "warnings": [
+      "часть 1: 761 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3640,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik hoorde mijn schoonzoon aan de telefoon zeggen dat ik te eenzaam was om nee te zeggen, dus pakte ik stilletjes mijn spullen en liet alleen een briefje achter",
+     "warnings": [
+      "часть 1: 722 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3639,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ouvi o marido da minha filha ao telefone, arrumei as malas em silêncio e fui embora, mas o que ele escondia dependia de onde ela esteve às 14h14 daquele dia",
+     "warnings": [
+      "часть 1: 812 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2420,
+     "wp_media_id": 2419,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1700-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939739840_1757954125723279_5962705485390985256_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KaNavbr8Aw4Q7kNvwHkNUJC&_nc_oc=AdpYVmbAN4Dq6o1_NdXzM1E3FBqbJJEtxD80Wl3NHF-uZQj_3dJyZZ7dLjDyJO8_V6w&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=_wm-WOMsLTi-T4aI3CpTdA&_nc_tpa=Q5bMBQKzT1e537Tzfz4FE2Yb0HVEYVjFQuysCQu4dcBk6-7qA8Q9ftNRMpWomOUHG5tjMOcgxwZEwqAlNA&oh=00_AQWZkRnh2CkRUQJy4twYQ13x19OI_oVUCNrm5oUpna1F2g&oe=6B322018",
@@ -17298,7 +17394,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1700-nl.jpg"
    },
    "source_key": "post:100045261260562_1757954395723252",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18858,7 +18954,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
