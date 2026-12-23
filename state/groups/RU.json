@@ -63,6 +63,7 @@
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
   "7cc0bd844d74192988ca": "2026-12-13T23:17:14+00:00",
   "81f19c6505524ed6174e": "2026-12-15T01:08:05+00:00",
+  "86a7ed637dce4ce41c34": "2026-12-23T10:16:16+00:00",
   "887ec0ecb0c97fd3c978": "2026-12-10T18:50:55+00:00",
   "8ed7593bf5a4d4428456": "2026-12-16T14:01:31+00:00",
   "91f9863d5612f0a6df84": "2026-12-18T22:40:12+00:00",
@@ -91,6 +92,7 @@
   "c2de9ec253c2fd3ac23d": "2026-12-23T09:52:23+00:00",
   "c36799fd2bb6ed611415": "2026-12-18T22:32:49+00:00",
   "c39ebc65c570c8f9f10c": "2026-12-13T23:18:11+00:00",
+  "c41417bf7b485530f844": "2026-12-23T10:16:16+00:00",
   "c7b464a9010a483d7ad4": "2026-12-20T23:12:50+00:00",
   "c8d00bd8ba73ff4aacbf": "2026-12-17T01:01:19+00:00",
   "ca8d85dd05b3b0e163a0": "2026-12-23T10:13:28+00:00",
@@ -23745,7 +23747,79 @@
   },
   "2026-12-24 02:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я принесла торт вдове лучшего друга мужа, а дверь мне открыл сам Джулиан, который должен был быть в командировке, и тут я услышала голос его матери",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2361,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam iş seyahatinde sanırken, en yakın arkadaşının dul eşine pasta götürdüm ama kapıyı açan kişi evliliğimin en büyük yalanını yüzüme vurdu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2362,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T02:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939721276_1757511385767553_4706097219014133114_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uAs2O7u9umwQ7kNvwHf0qGU&_nc_oc=Adok53-l_7l1tbLF-FSI9woos0YYjQ_uzEUjz8P2tLu9vGIoQgHUUzWyrUByRioDumk&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=lWLbyFg8Jt_6cNhRMln5_w&_nc_tpa=Q5bMBQJCI4loCGneVAd2026jlZlO213aroqNJtFN-9_5ohUJGrE5-mM3hu6t8A0uWZ9-Ux6GpMZBGkRg0g&oh=00_AQVoUGcMuql2MbVGMyvJAtk_6UlnaMyK-q8t9P0yIT_mvw&oe=6B3178A7",
@@ -23757,7 +23831,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-0200-ru.jpg"
    },
    "source_key": "post:100045261260562_1757511605767531",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24941,7 +25015,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 02:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
