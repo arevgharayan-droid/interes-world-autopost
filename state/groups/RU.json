@@ -23009,7 +23009,10 @@
      "generated": true,
      "pages": {},
      "title": "Муж сестры отправил меня за столик для посторонних на её выпускном, но через двадцать минут к моему столу подошёл председатель правления и назвал меня по фамилии",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2329,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -23017,13 +23020,17 @@
      "generated": true,
      "pages": {},
      "title": "Kız kardeşimin kocası beni \"sadece aile\" masasından kovup herkese açık salona oturttu, ama 50 bin dolarlık çeki cebime koyup tek bir mesaj attım",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2330,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-23T14:40:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935987727_1755936462591712_6558323830898019651_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D-YudTyKi70Q7kNvwHB-xBV&_nc_oc=Adqdiw63mgrmHNibpPbdNJolAu2Ky60ZOBy_CO3Gldj1IjGrq7VBKRMq9ZXje2hPeOQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=CaQIclPpjczLYjqk9IHg4A&_nc_tpa=Q5bMBQLCH6dlGzhhesRh5_ehuv4CIfAEpnqOO-PAxM6oOvqcw7EpwmY22q5Pu3x2soKTg4WPw_JXODrA9A&oh=00_AQVWiDz99X15lTCZOH1eC_QrBKk6BN6N9-5eUZLtlxXrlA&oe=6B318347",
@@ -23035,7 +23042,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-1440-ru.jpg"
    },
    "source_key": "post:100045261260562_1755936495925042",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24195,7 +24202,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 14:40",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
