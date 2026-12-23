@@ -21696,7 +21696,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-23T14:15:18+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798045200,
+       "status": "sending"
+      }
+     },
      "title": "Nessuno credeva che il marito di mia figlia con la sindrome di Down l'amasse davvero, ma quando partorì lui sparì e sua madre mi disse una frase che mi gelò il sangue",
      "warnings": [],
      "wp_error": null,
