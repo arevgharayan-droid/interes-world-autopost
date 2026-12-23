@@ -80,7 +80,9 @@
   "733a077c58ce3ac595f9": "2026-12-14T09:54:28+00:00",
   "7442520963767022e02d": "2026-12-17T22:32:08+00:00",
   "783a369cb4da246d2a35": "2026-12-14T11:04:35+00:00",
+  "7936ba2db61181dbcd75": "2026-12-23T10:13:57+00:00",
   "7d64414c5a2096ae7865": "2026-12-17T22:35:41+00:00",
+  "7d90954a71144f324239": "2026-12-23T10:13:57+00:00",
   "7f09c91b9f3d7f5611cd": "2026-12-13T23:15:30+00:00",
   "8192c4f2a8e699e99d07": "2026-12-15T16:35:56+00:00",
   "8215e42ec93b5b268e83": "2026-12-09T23:42:15+00:00",
@@ -110,6 +112,7 @@
   "a8d4a99cc76109c1031d": "2026-12-17T22:34:28+00:00",
   "a8e4e425508358c3ae73": "2026-12-15T19:51:06+00:00",
   "a91bd1b7cd7f8c279e22": "2026-12-13T23:20:02+00:00",
+  "b11bbc9697c60f244298": "2026-12-23T10:13:57+00:00",
   "b50092b12dc6ca6f0423": "2026-12-15T01:09:20+00:00",
   "bb12eca75d927cff8885": "2026-12-10T10:56:26+00:00",
   "bf8e9f0a8ed006ccf2c1": "2026-12-12T14:36:45+00:00",
@@ -21539,7 +21542,88 @@
   },
   "2026-12-23 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na svatbu mi bratr potopil do jezera auto za 150 tisíc dolarů a otec se smál, ale po mé klidné otázce na kufr jim oběma zmizel úsměv z tváře",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3520,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il giorno del mio matrimonio mio fratello ha affondato in un lago la mia auto da 150.000 dollari, ma alla mia domanda sul bagagliaio il suo sorriso è sparito",
+     "warnings": [
+      "часть 1: 934 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3518,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "W dniu mojego ślubu brat utopił w jeziorze samochód wart 150 tysięcy dolarów i się śmiał, ale gdy spytałem go o bagażnik, jego uśmiech zniknął",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3519,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939704963_1757926215726070_8013034320921925191_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eDxyNFvNWrQQ7kNvwFy2jxG&_nc_oc=AdrHgXJdkZTkXj5VkItwIShQU-SnQoqQU-OFUpH3ZGn1qwCowOcG_yrdM2K0CXvt8YE&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=fZuQMUEX0WHhf0zdz3bVtA&_nc_tpa=Q5bMBQJVrDejaWwBmQp23tsjT5S4mX73IGJc8q3oIxdgTLqq21Mt_O1n3_Vuh0J0BvhARZtGbu97pU_P2w&oh=00_AQUfyu3_XMGkJ5-kTv5DFEFBTl7gpK1rsNSVgyaQmcV1dg&oe=6B317634",
@@ -21551,7 +21635,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-1900-it.jpg"
    },
    "source_key": "post:100045261260562_1757926349059390",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22630,7 +22714,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
