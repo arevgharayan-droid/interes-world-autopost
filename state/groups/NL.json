@@ -100,6 +100,7 @@
   "86b7106443399c6e7e19": "2026-12-20T22:43:49+00:00",
   "8c16dfcd2e2cd775927f": "2026-12-13T23:18:25+00:00",
   "8edda4f57660fbaca76b": "2026-12-15T19:51:25+00:00",
+  "8f99bb1403d6ab82a530": "2026-12-23T23:16:07+00:00",
   "908364aa4e95a82c3c38": "2026-12-15T09:51:37+00:00",
   "91ad35bcfdd6a33b26ec": "2026-12-15T16:35:51+00:00",
   "94286a77a1c261a98739": "2026-12-15T01:08:16+00:00",
@@ -127,6 +128,7 @@
   "b179a6e2c856bf9f37e7": "2026-12-13T23:20:11+00:00",
   "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
   "b599f8a0cec40cd927a5": "2026-12-17T22:35:33+00:00",
+  "b5c3595c1c606689a900": "2026-12-23T23:16:07+00:00",
   "b85d883b1c6448346466": "2026-12-20T11:36:41+00:00",
   "bce559551c7885d1b4ae": "2026-12-12T14:36:50+00:00",
   "bf9fbf99a2cafa5dd6a1": "2026-12-20T11:36:41+00:00",
@@ -161,6 +163,7 @@
   "eb9d23a97102cc446dfb": "2026-12-10T18:50:44+00:00",
   "eca7a5fadcf0ef586677": "2026-12-20T23:13:29+00:00",
   "eccc89f7400d705cbd09": "2026-12-10T18:50:44+00:00",
+  "f06219e83e37fbb331af": "2026-12-23T23:16:07+00:00",
   "f2bf1eed87e5b6efc5d1": "2026-12-15T16:35:51+00:00",
   "f3d89e41ff90d5024553": "2026-12-17T22:35:33+00:00",
   "f58b6b2559479faafb81": "2026-12-14T11:03:05+00:00",
@@ -17449,7 +17452,96 @@
   },
   "2026-12-24 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nach einer 12-Stunden-Schicht auf der Intensivstation entdeckte ich eine Gruppe namens „Family Reality Check“ und erfuhr, dass meine Familie mich drei Jahre lang als Schmarotzerin verspottet hatte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3656,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Om 3.12 uur 's nachts ontdekte ik per ongeluk een familiegroepsapp waarin mijn hele familie mij al drie jaar uitlachte, en wat ik daarna vóór zonsopgang terugstuurde, vergeten ze nooit meer",
+     "warnings": [
+      "часть 2: 547 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3655,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Descobri por engano um grupo secreto da família onde me chamavam de parasita do Natal, e antes do amanhecer decidi mandar uma mensagem que eles jamais esqueceriam",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2431,
+     "wp_media_id": 2430,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-2130-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939673366_1751113269740698_7224148385830434049_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7sbItAI3d3EQ7kNvwGYav5Q&_nc_oc=AdpsOTJhqr8WPcm-keop_0CGLnfPd-iy0h1nOP_dhXrZSkJd6kHDwhoHpzIivCPNGfM&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=iV4X8ibLL-vlfMFnysBDWw&_nc_tpa=Q5bMBQLlLWEaWuMdSxJILRJ6Nrs1Sc0YhyFry32G2QPEYGAmb9OAygAJFK_JmXN3daxEXth7hX93TFLizQ&oh=00_AQX0PyDg0Ek8WihWmQy2IxQLdYLq6Un5D-n6PpNXKYJXtQ&oe=6B322B1A",
@@ -17461,7 +17553,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-2130-nl.jpg"
    },
    "source_key": "post:100045261260562_1751113379740687",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18903,7 +18995,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751420999709925": {
    "fingerprint": "97fadf5eaea0e6a7505c",
