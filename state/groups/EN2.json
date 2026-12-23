@@ -46,6 +46,7 @@
   "d05784b8536c6a967ae9": "2026-12-17T22:38:42+00:00",
   "d0d59df39d9c2aab4d10": "2026-12-16T12:00:01+00:00",
   "d27356159471b23f3e19": "2026-12-15T15:30:29+00:00",
+  "d73a9d729c237f5542a4": "2026-12-23T10:15:48+00:00",
   "d793a9e0efb1563a339b": "2026-12-13T10:11:42+00:00",
   "dd6b6f863586a56c126e": "2026-12-18T22:42:09+00:00",
   "e3f1e65d25f23aa54155": "2026-12-13T18:33:10+00:00",
@@ -17029,7 +17030,72 @@
    }
   },
   "2026-12-23 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I hid behind a pillar at the airport and watched my husband greet another woman with the tulips he swore were a waste of money, and by the next evening he walked onto a ballroom stage with no idea what I had prepared",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3538,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939767531_1757503735768318_8875617517007520364_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yqAoV5cXQf8Q7kNvwEXsnQa&_nc_oc=AdrZE56_5hD7TSwXGVD9CqcmJKD9ZFuAsfZrkBO42kYv4LViELFbQka2-bnk5Id-3l8&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RfBkCuyxoSXk2cxOEEyK3A&_nc_tpa=Q5bMBQLvtt9T_NffVzxjkQ6oxESiMJYnbK76RZgrGopgqCdewXDBd9LSxJ5WZ_1LOMXjotiXborUpn5Rrw&oh=00_AQX2y54xqGAbqYmSnarrHfUTWKODgWPphQ-tbFwU6QPTUQ&oe=6B315708",
@@ -17041,7 +17107,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261223-2100-en2.jpg"
    },
    "source_key": "post:100045261260562_1757504022434956",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18002,7 +18068,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
