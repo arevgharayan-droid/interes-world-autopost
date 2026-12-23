@@ -25,6 +25,7 @@
   "1ac5e1aed60b2188d35e": "2026-12-13T23:17:48+00:00",
   "1b158d15b38142fa254c": "2026-12-18T22:30:53+00:00",
   "1bd8942984940c0570ec": "2026-12-19T11:33:29+00:00",
+  "1d820c27e8609a222cd4": "2026-12-23T23:26:29+00:00",
   "1ea9d38e54a98398b1a1": "2026-12-23T10:26:43+00:00",
   "1ebadf9e4bcb0321c12f": "2026-12-23T23:12:19+00:00",
   "2176a8bf504f84172265": "2026-12-18T22:38:02+00:00",
@@ -35,6 +36,7 @@
   "2bbd2f41eec87aefc138": "2026-12-19T11:26:46+00:00",
   "2e235bea0779f8af2966": "2026-12-13T23:21:29+00:00",
   "2efcd624d23235ff89f8": "2026-12-23T10:22:45+00:00",
+  "2fa6be5863865178a341": "2026-12-23T23:26:29+00:00",
   "317e37b3637d18a70e2b": "2026-12-13T23:21:29+00:00",
   "320df6f522c532ac0177": "2026-12-13T23:30:49+00:00",
   "32effb9c2e3b37da73db": "2026-12-15T09:51:45+00:00",
@@ -109,6 +111,7 @@
   "9a249e02986438092125": "2026-12-20T11:40:27+00:00",
   "9aa2fcad2f9695b1e19b": "2026-12-17T22:36:23+00:00",
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
+  "9f93ebaa0c36de2066fd": "2026-12-23T23:26:29+00:00",
   "a043f8ca32098dfffcd9": "2026-12-20T23:16:07+00:00",
   "a0ee0c24ab4abf1df387": "2026-12-20T17:37:28+00:00",
   "a14a2117f89957cbbc17": "2026-12-18T22:30:53+00:00",
@@ -37730,9 +37733,124 @@
   },
   "2026-12-24 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "وجدتُ توأمين رضيعين أمام بابي بعد أسبوع من فقدان توأميّ، وبعد ثماني عشرة سنة قالا لي: \"أمي، هناك شيء عن ولادتنا يجب أن تعرفيه",
+     "warnings": [
+      "часть 1: 281 слов",
+      "часть 2: 252 слов",
+      "часть 3: 415 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2444,
+     "wp_media_id": 2442,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Encontré a dos bebés recién nacidos en mi porche una semana después de perder a los míos, y 18 años después me dijeron: \"Mamá, tenemos que contarte algo sobre nuestro nacimiento",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2443,
+     "wp_media_id": 2442,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-2130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Une semaine après avoir perdu mes jumeaux, j'ai trouvé deux nouveau-nés sur mon perron, et dix-huit ans plus tard, ils m'ont dit : « Maman, il faut qu'on te parle de notre naissance",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3683,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932619939_1745981413587217_6214170102725108901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-udwFI2-plYQ7kNvwHxXHjD&_nc_oc=AdolR2CbywTJhWULF7rndj2jYdd-m0XgQXlSyTRORm2Tw9QHBtLgey0vZ7JlSUVfASc&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=eXuFIco1TAfn3K-Vu4TcXg&_nc_tpa=Q5bMBQLsPiHhh9BoE0uKTagrsJFmlcxmIu7InDXyd9zV0xRBzi_3SVFVmLS6VXvH0EyPsbi4E5skvLH-kg&oh=00_AQWJQBPCAbAJp2f3PwXiT4Kn2xAfc2QQTSeWil9KB1i4Zg&oe=6B324301",
+    "link": "https://www.facebook.com/story.php?story_fbid=1745981473587211&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"I discovered newborn twins on my doorstep just a week after losing my own — 18 years later, they said, \"\"Mom, there's something about our birth you need to know.\"\"\n\nI'd barely returned from the hospital when an unfamiliar noise came from outside my front door.\n\nA large laundry basket had been abandoned on my porch. Inside lay two newborn babies, a boy and a girl, bundled in faded blue blankets.\n\nI could hardly believe my eyes.\n\nTwo weeks before, at thirty-four weeks pregnant, my husband had admitted he was in love with another woman.\n\nAs I pleaded with him to stay and consider our babies, he kept packing his belongings.\n\nAfter his departure, I hardly ate or slept. Several days later, severe abdominal pain sent me rushing to the hospital.\n\nMy twins were born prematurely. Neither survived.\n\nI'd spent six years trying to conceive. Within days, I'd lost the family I'd always dreamed of having.\n\nFinding those two newborns on my porch seemed like a miracle. Tears streamed down my face.\n\n\"\"Oh, my God. What on earth?\"\" I gasped, gazing at them in astonishment.\n\nI brought them inside and notified the authorities. No one stepped forward to claim them.\n\nFollowing months of interviews and paperwork, I became their foster mother before eventually adopting them.\n\nBeing a single mother to Nora and Eli was challenging.\n\nI took extra shifts, kept the same winter coat for eleven years, and occasionally survived on toast at dinner so they could have second helpings.\n\nYet I'd never felt happier.\n\nOn my fortieth birthday, the twins combined their allowance savings to purchase a necklace with four small birthstones — one representing each of my children.\n\nEvery year, we marked the anniversary of their arrival with what we called their second birthday. I'd make an apple pie, light two candles, and recount how they'd entered my life.\n\nBut this year, not long after their eighteenth birthday, both left their pie untouched.\n\nNora repeatedly glanced toward Eli, seemingly waiting for him to speak.\n\n\"\"What's going on, sweetheart? Is something wrong?\"\"\n\nRead full story in 1st comment 👇\"",
+    "wp_media_id": 3682,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-2130-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1745981473587211",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 00:00": {
    "langs": {},
@@ -37750,6 +37868,7 @@
   "link:015479d0f5f332dd6e2f": {},
   "link:04e7a24b990eaa88cc90": {},
   "link:0537fef7b869ae095db7": {},
+  "link:070554703b2f9440de91": {},
   "link:07459bd7674bb9f73573": {},
   "link:08dc026d2e6b8fa1aca0": {
    "link": "https://www.facebook.com/share/1HqbGUgGhL/",
@@ -38605,6 +38724,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 23:30",
+   "status": "used"
+  },
+  "post:100045261260562_1745981473587211": {
+   "fingerprint": "9d88707e3cdce599c596",
+   "link": "https://www.facebook.com/story.php?story_fbid=1745981473587211&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-24 21:30",
    "status": "used"
   },
   "post:100045261260562_1746015286917163": {
