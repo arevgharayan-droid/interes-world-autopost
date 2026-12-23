@@ -1779,7 +1779,7 @@
   "1448441201677530_122130383277505599": "2026-12-21T17:42:42+00:00",
   "1448441201677530_122130384015505599": "2026-12-21T19:40:36+00:00",
   "1448441201677530_122130938271505599": "2026-12-23T11:43:28+00:00",
-  "1448441201677530_122130943383505599": "2026-12-23T10:24:06+00:00",
+  "1448441201677530_122130943383505599": "2026-12-23T13:44:31+00:00",
   "1448441201677530_122130944697505599": "2026-12-23T10:30:27+00:00",
   "1448441201677530_122130945897505599": "2026-12-23T10:37:56+00:00",
   "1448441201677530_122130947451505599": "2026-12-23T10:45:16+00:00",
@@ -16934,13 +16934,15 @@
       },
       "1247269808471997": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136684909430469_1713705900145597",
        "error": null,
        "last_attempt": "2026-12-23T14:20:50+04:00",
        "mode": "schedule",
        "photo_id": "122136684879430469",
        "post_id": "1247269808471997_122136684909430469",
        "publish_ts": 1798032720,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Op kerstavond had ik maar 28 dollar voor zes kinderen, tot een oude kassière ons een volle kar gaf en ik thuis een briefje vond met de naam van mijn overleden vrouw",
@@ -16987,7 +16989,7 @@
        "photo_id": "122130943347505599",
        "post_id": "1448441201677530_122130943383505599",
        "publish_ts": 1798033020,
-       "status": "scheduled"
+       "status": "published"
       }
      },
      "title": "Na véspera de Natal entrei no mercado com apenas 28 dólares para sustentar seis filhos órfãos de mãe, mas um bilhete escrito à mão no fundo da sacola me fez ligar para um número desconhecido",
