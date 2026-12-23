@@ -1,7 +1,8 @@
-{"id":"slots-2312-evening","cmd":"batch","args":{"steps":[
- {"cmd":"skip-slot","args":{"slot":"2026-12-23 18:00"}},
- {"cmd":"skip-slot","args":{"slot":"2026-12-24 00:00"}},
- {"cmd":"start-now","args":{"at":"2026-12-23 17:30"}},
- {"cmd":"start-now","args":{"at":"2026-12-23 19:00"}},
- {"cmd":"start-now","args":{"at":"2026-12-23 23:30"}},
- {"cmd":"start-now","args":{"at":"2026-12-24 02:00"}}]}}
+{"id":"slots-2412","cmd":"batch","args":{"steps":[
+ {"cmd":"skip-slot","args":{"slot":"2026-12-24 15:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2026-12-24 18:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2026-12-24 21:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-24 14:30"}},
+ {"cmd":"start-now","args":{"at":"2026-12-24 17:00"}},
+ {"cmd":"start-now","args":{"at":"2026-12-24 19:30"}},
+ {"cmd":"start-now","args":{"at":"2026-12-24 21:30"}}]}}
