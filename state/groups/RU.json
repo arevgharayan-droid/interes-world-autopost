@@ -14,6 +14,7 @@
   "1299c665c41106a3169c": "2026-12-15T16:35:21+00:00",
   "17c026b98b0a7bd86470": "2026-12-15T15:30:33+00:00",
   "1ad29275984a50b06e5a": "2026-12-14T09:53:25+00:00",
+  "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
   "1e3039120500383faa70": "2026-12-13T23:19:19+00:00",
   "2136b6d98cb6973de2b0": "2026-12-18T22:30:54+00:00",
   "21acfbad350ec9905ade": "2026-12-14T11:02:46+00:00",
@@ -55,6 +56,7 @@
   "6a9e465acf86e7e019f1": "2026-12-13T23:13:57+00:00",
   "6c09fec68aa74d1f8d3b": "2026-12-23T10:12:40+00:00",
   "6f517ed16b0e81d4fe56": "2026-12-14T11:03:51+00:00",
+  "70ac5ce473fbe8647020": "2026-12-23T10:14:19+00:00",
   "73890dffcbd1a1d34cbd": "2026-12-10T10:03:58+00:00",
   "738b7f4fc7e8a6a3fca6": "2026-12-14T09:52:47+00:00",
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
@@ -23545,7 +23547,81 @@
    }
   },
   "2026-12-23 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Среди ночи свекровь подбросила что-то в мой чемодан и шепотом велела мужу вызвать охрану аэропорта, но она не знала, что я всё видела и уже набирала номер детектива",
+     "warnings": [
+      "часть 3: 409 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2348,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınvalidem gece yarısı valizime gizlice bir şey koyup havalimanı güvenliğine ihbar edilmemi planladı, ama kapımı kapatırken onun bilmediği bir kamera hâlâ kayıttaydı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2349,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-23T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939738608_1754003989451626_3710640276950200937_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BNv0CbrwlssQ7kNvwEglJmP&_nc_oc=AdqwYarh3pPF_SWr5H7-iYoOJhL2gdbDFaf5_DL5LB5s_6lebgqDyBBK6ZopF1XrA9A&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=NaMkIfd9rRRPRbR0FPcpzA&_nc_tpa=Q5bMBQI4dDuvZ3PgwiV8qlDBNVwEDwop-YWbpt5f1drpeZ1TJBTaTISR_8MTQ952CVTV20MuqRoas5ETcQ&oh=00_AQUcAGX9cv7AxoXVtpksqHIYj3NVhhwZ3JUoQV-ybekyqQ&oe=6B315AA6",
@@ -23557,7 +23633,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261223-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24717,7 +24793,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-23 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754828812702477": {
    "fingerprint": "d708d78ba298a30f72d5",
