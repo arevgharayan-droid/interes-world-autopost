@@ -1432,7 +1432,7 @@
   "1164575726728296_122131364487307134": "2026-12-23T22:26:39+00:00",
   "1164575726728296_122131459761307134": "2026-12-24T08:46:27+00:00",
   "1164575726728296_122131460355307134": "2026-12-24T10:52:28+00:00",
-  "1164575726728296_122131473843307134": "2026-12-24T02:38:11+00:00",
+  "1164575726728296_122131473843307134": "2026-12-24T13:49:03+00:00",
   "1164575726728296_122131474611307134": "2026-12-24T02:48:06+00:00",
   "1164575726728296_122131475433307134": "2026-12-24T02:56:17+00:00",
   "1167733113080371_122132657601307779": "2026-12-10T19:01:18+00:00",
@@ -23337,13 +23337,15 @@
       },
       "988042774402200": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140261616733774_4565203343793176",
        "error": null,
        "last_attempt": "2026-12-24T03:43:59+04:00",
        "mode": "schedule",
        "photo_id": "122140261586733774",
        "post_id": "988042774402200_122140261616733774",
        "publish_ts": 1798117320,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Муж умер в постели любовницы, а свекровь привела её в ритуальный зал и заставила меня платить за похороны, но когда мою карту отклонили, она побледнела",
@@ -23360,19 +23362,22 @@
      "pages": {
       "1164575726728296": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131473843307134_1740098334164788",
        "error": null,
        "last_attempt": "2026-12-24T06:38:08+04:00",
        "mode": "schedule",
        "photo_id": "122131473813307134",
        "post_id": "1164575726728296_122131473843307134",
        "publish_ts": 1798118520,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Kocam metresinin evinde ölünce kayınvalidem o kadını cenaze evine getirip 26 bin dolarlık cenazeyi bana ödetmeye kalktı, ama kartım reddedilince yüzü bembeyaz oldu",
      "warnings": [],
      "wp_error": null,
      "wp_id": 2423,
+     "wp_live": true,
      "wp_status": "future"
     },
     "UK": {
@@ -23392,7 +23397,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1700-ru.jpg"
    },
    "source_key": "post:100045261260562_1758378985680793",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
