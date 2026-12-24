@@ -2003,7 +2003,7 @@
   "994273113779575_122144547044776189": "2026-12-24T13:40:29+00:00",
   "994273113779575_122144547272776189": "2026-12-24T16:01:13+00:00",
   "994273113779575_122144547638776189": "2026-12-24T17:48:52+00:00",
-  "994273113779575_122144548076776189": "2026-12-23T23:25:32+00:00"
+  "994273113779575_122144548076776189": "2026-12-24T21:26:51+00:00"
  },
  "slots": {
   "2026-12-11 12:00": {
@@ -17416,23 +17416,27 @@
       },
       "892503027289970": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146860693219808_4566852793581645",
        "error": null,
        "last_attempt": "2026-12-24T03:26:50+04:00",
        "mode": "schedule",
        "photo_id": "122146860663219808",
        "post_id": "892503027289970_122146860693219808",
        "publish_ts": 1798142460,
-       "status": "published"
+       "status": "done"
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144548076776189_1597871052377648",
        "error": null,
        "last_attempt": "2026-12-24T03:25:30+04:00",
        "mode": "schedule",
        "photo_id": "122144548046776189",
        "post_id": "994273113779575_122144548076776189",
        "publish_ts": 1798143960,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My 12-year-old son spent his bike savings building a ramp for our disabled neighbor, but a woman smashed it with a metal bar, and the next morning three black SUVs pulled up to her door",
