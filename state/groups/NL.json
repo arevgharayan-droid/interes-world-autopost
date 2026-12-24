@@ -17664,6 +17664,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 3656,
+     "wp_live": true,
      "wp_status": "future"
     },
     "EN": {
@@ -17754,6 +17755,7 @@
      ],
      "wp_error": null,
      "wp_id": 3655,
+     "wp_live": true,
      "wp_status": "future"
     },
     "PL": {
@@ -18112,6 +18114,11 @@
   "2026-12-25 18:00": {
    "langs": {},
    "slot_iso": "2026-12-25T18:00:00+04:00",
+   "status": "no_source"
+  },
+  "2026-12-25 21:00": {
+   "langs": {},
+   "slot_iso": "2026-12-25T21:00:00+04:00",
    "status": "no_source"
   }
  },
