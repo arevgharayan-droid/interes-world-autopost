@@ -13,6 +13,7 @@
   "0ac5ad952785f433cf9d": "2026-12-16T12:00:12+00:00",
   "0f9b828bfaf2fbeccc12": "2026-12-17T22:38:29+00:00",
   "12b273c4a5b2a12f9624": "2026-12-18T22:39:11+00:00",
+  "1336f52b624e35621e6f": "2026-12-24T02:29:54+00:00",
   "15675c5272f5e0e0591f": "2026-12-17T01:01:15+00:00",
   "15ffe21ec6fd312276db": "2026-12-13T10:11:43+00:00",
   "16869c107b00681287c1": "2026-12-18T22:38:01+00:00",
@@ -64,6 +65,7 @@
   "54b620ecb1ceeb6fd788": "2026-12-10T10:56:28+00:00",
   "593ba35a7fc2a6869b62": "2026-12-23T23:13:20+00:00",
   "594428da320bde3cf047": "2026-12-15T15:30:14+00:00",
+  "59840a2a635624a1d783": "2026-12-24T02:29:54+00:00",
   "5bcd69c02c04f072b52d": "2026-12-18T22:40:23+00:00",
   "5c30b0c7fdfb557a9d60": "2026-12-23T23:12:16+00:00",
   "5f279303904f611f81bd": "2026-12-17T22:30:30+00:00",
@@ -136,6 +138,7 @@
   "bce559551c7885d1b4ae": "2026-12-12T14:36:50+00:00",
   "bf9fbf99a2cafa5dd6a1": "2026-12-20T11:36:41+00:00",
   "c063d6c02ba57e9107bf": "2026-12-13T23:14:06+00:00",
+  "c1fce11adb9106a72c81": "2026-12-24T02:29:54+00:00",
   "c2bb937a15ce1f63bf12": "2026-12-13T18:33:40+00:00",
   "c698e9d7a762d57425ff": "2026-12-14T11:03:05+00:00",
   "c8f661a07a6d55e9165b": "2026-12-23T10:15:47+00:00",
@@ -17935,7 +17938,94 @@
   },
   "2026-12-24 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein neuer Mann wusste nicht, dass unsere Türklingel auch Ton aufnimmt, und als ich hörte, was er meinem zwölfjährigen Sohn sagte, kamen mir die Tränen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3688,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn nieuwe man wist niet dat onze deurbel ook geluid opnam, maar toen ik hoorde wat hij tegen mijn zoon zei, kon ik mijn tranen niet bedwingen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3687,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido novo não sabia que a campainha também gravava som, e quando ouvi o que ele disse ao meu filho na varanda, não consegui segurar o choro",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2449,
+     "wp_media_id": 2448,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261224-1930-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937399981_1740230137495678_3830453133563751635_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=O5aJg6-6srIQ7kNvwG5R-3T&_nc_oc=AdoCn4OiUA0_DKiJz-TOsyByM66mGUOq_WRld3-p7rGJdxD3c9YzZCa_vtRwxiOt7RE&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ANk-cMpz0IhyNpS8RMwTFg&_nc_tpa=Q5bMBQIAHgVuq-YzjK9Lm_su4M_oYWRNOpPXUQTG0AvJFPvpnBh7X_4LpfirD-VyuYUt8J5v9KtowOlh5Q&oh=00_AQWEBPd8G7XQN8gI4qeSd9_UaWpvQFL-CANwLY4bPSNTjQ&oe=6B32394B",
@@ -17947,7 +18037,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1930-nl.jpg"
    },
    "source_key": "post:100045261260562_1740230204162338",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19568,7 +19658,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740612630790762": {
    "fingerprint": "2d79f4c71c72055a25d9",
