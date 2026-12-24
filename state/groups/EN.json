@@ -1104,7 +1104,7 @@
   "914823471720372_122152683453209718": "2026-12-23T17:14:16+00:00",
   "914823471720372_122152684059209718": "2026-12-23T20:36:09+00:00",
   "914823471720372_122152684431209718": "2026-12-23T22:19:08+00:00",
-  "914823471720372_122152748721209718": "2026-12-23T23:23:16+00:00",
+  "914823471720372_122152748721209718": "2026-12-24T08:39:25+00:00",
   "914823471720372_122152749231209718": "2026-12-23T23:25:38+00:00",
   "914823471720372_122152749543209718": "2026-12-23T23:28:18+00:00",
   "914823471720372_122152749765209718": "2026-12-23T23:29:57+00:00",
@@ -11110,13 +11110,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122350691486237583_3437316933137837",
        "error": null,
        "last_attempt": "2026-12-24T03:23:59+04:00",
        "mode": "schedule",
        "photo_id": "122350691456237583",
        "post_id": "220697507802568_122350691486237583",
        "publish_ts": 1798100040,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -11156,13 +11158,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122152748721209718_3015399725499193",
        "error": null,
        "last_attempt": "2026-12-24T03:23:14+04:00",
        "mode": "schedule",
        "photo_id": "122152748691209718",
        "post_id": "914823471720372_122152748721209718",
        "publish_ts": 1798100640,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My neighbor kept blaming the rain for my vanishing gravel, so I secretly mixed twenty bags of bright pink stones into the pile, and then my husband started laughing in the dark",
@@ -11227,7 +11231,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261224-1200-en.jpg"
    },
    "source_key": "post:61585117295331_122161370139170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
