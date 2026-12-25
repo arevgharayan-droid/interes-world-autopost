@@ -18045,7 +18045,10 @@
      "generated": true,
      "pages": {},
      "title": "On my wedding morning I found my car buried in shaving foam and my son's note begging me not to marry Brian, and then I saw what he had hidden in the storage room",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3789,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -18088,6 +18091,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-26T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935259139_1745911616927530_483356801330284934_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jo8OMfxn0v0Q7kNvwFSbEik&_nc_oc=AdqI3-UonxG5jbN-fZFj9fL5423ikB_9h3HeDcwyQu_w9EGOVxrHALC2FxOqMNPahyE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=IJPEQGFwRamtVcQRW4fYIw&_nc_tpa=Q5bMBQIRjOcdOnOsy0sXovo1Hrq9_GQPeCRJETSziGjAgNMeilrSgfgtSF2aDvZSVH3fnj58iv_0B7cn2w&oh=00_AQUxeWUmfXqdCT0VPGjTQD3jlZteDtg6df4dkpzM4OBwSQ&oe=6B348AB4",
@@ -18099,7 +18103,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-0030-en2.jpg"
    },
    "source_key": "post:100045261260562_1745911663594192",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18941,7 +18945,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746128513572507": {
    "fingerprint": "31370655e2d52ff60661",
