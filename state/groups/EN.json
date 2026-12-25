@@ -31,6 +31,7 @@
   "6d6707173b52a33fe5b6": "2026-12-14T09:56:56+00:00",
   "740f94a636e7d63936a3": "2026-12-20T11:36:33+00:00",
   "79d3dc463e5f20d38724": "2026-12-13T20:36:31+00:00",
+  "81fd6ddfb865f6c96a7a": "2026-12-25T18:49:40+00:00",
   "8c0e01f4275a0bfca30a": "2026-12-18T22:39:17+00:00",
   "9bb69b6d925679c6c698": "2026-12-17T22:31:50+00:00",
   "a1ebacc8f2fea8640394": "2026-12-23T10:12:11+00:00",
@@ -11132,7 +11133,74 @@
   },
   "2026-12-26 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My husband demanded my $42,500 savings for his dying father and told me not to come, but what I overheard outside that hospital room changed everything",
+     "warnings": [
+      "часть 1: 771 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3788,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/934748319_1741478140704211_261230634200395832_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1y5ob6iaLEwQ7kNvwFNfRja&_nc_oc=AdoVnyRC47TGgPMSp47PRHsWmm-gg79BJK_nlGCUmxQol_I7Cz3J13kYHRm5N59NTO8&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=87ScwTVDr_N278ZzwHmy4w&_nc_tpa=Q5bMBQI7bO7uVUTjCf3BksoHhXOQWgS8T0kUww5kuD-wwvU-1s2zbBc727z7bHS81-2PoI7pulfwCk9hNg&oh=00_AQUh5FYAxlzNt8wJQrc8_m3eze3J3U8zsYW1yT8LDXgbtg&oe=6B34A702",
@@ -11144,7 +11212,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-0030-en.jpg"
    },
    "source_key": "post:100045261260562_1741475870704438",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -11905,7 +11973,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742083970643628": {
    "fingerprint": "66e583534db1bfd09367",
