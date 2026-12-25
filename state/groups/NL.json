@@ -1866,7 +1866,7 @@
   "1448441201677530_122131485231505599": "2026-12-25T09:27:46+00:00",
   "1448441201677530_122131487271505599": "2026-12-25T11:43:56+00:00",
   "1448441201677530_122131632429505599": "2026-12-25T18:59:25+00:00",
-  "1448441201677530_122131634055505599": "2026-12-25T19:05:08+00:00",
+  "1448441201677530_122131634055505599": "2026-12-25T21:06:32+00:00",
   "633031599904551_122227195838930012": "2026-12-12T14:37:18+00:00",
   "633031599904551_122227368608930012": "2026-12-13T18:34:31+00:00",
   "715935674934966_122206267430922316": "2026-12-12T14:37:46+00:00",
@@ -18202,13 +18202,16 @@
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131634055505599_1689443579331778",
+       "comment_variant": "только «ЧАСТЬ 3» и ссылка",
        "error": null,
        "last_attempt": "2026-12-25T23:05:05+04:00",
        "mode": "schedule",
        "photo_id": "122131634001505599",
        "post_id": "1448441201677530_122131634055505599",
        "publish_ts": 1798232340,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Meu marido me mandou cancelar uma consulta urgente para pagar as compras da sogra, mas deixei os dois escolherem tudo e o cartão ficou na minha bolsa",
@@ -18257,7 +18260,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-0030-nl.jpg"
    },
    "source_key": "post:100045261260562_1757509499101075",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
