@@ -1804,7 +1804,7 @@
   "1448441201677530_122131118715505599": "2026-12-24T15:47:08+00:00",
   "1448441201677530_122131121043505599": "2026-12-24T21:30:32+00:00",
   "1448441201677530_122131485231505599": "2026-12-25T09:27:46+00:00",
-  "1448441201677530_122131487271505599": "2026-12-25T09:35:39+00:00",
+  "1448441201677530_122131487271505599": "2026-12-25T11:43:56+00:00",
   "633031599904551_122227195838930012": "2026-12-12T14:37:18+00:00",
   "633031599904551_122227368608930012": "2026-12-13T18:34:31+00:00",
   "715935674934966_122206267430922316": "2026-12-12T14:37:46+00:00",
@@ -17558,23 +17558,27 @@
       },
       "1384241228111675": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133292551498229_1620756853154759",
        "error": null,
        "last_attempt": "2026-12-25T13:36:00+04:00",
        "mode": "schedule",
        "photo_id": "122133292497498229",
        "post_id": "1384241228111675_122133292551498229",
        "publish_ts": 1798197780,
-       "status": "published"
+       "status": "done"
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131487271505599_4428039327506799",
        "error": null,
        "last_attempt": "2026-12-25T13:35:36+04:00",
        "mode": "schedule",
        "photo_id": "122131487217505599",
        "post_id": "1448441201677530_122131487271505599",
        "publish_ts": 1798197420,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Meu filho de seis anos deu todas as economias para a vizinha idosa pagar a luz, e na manhã seguinte havia dezenas de cofrinhos no meu quintal e viaturas na rua",
@@ -17621,7 +17625,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-1500-nl.jpg"
    },
    "source_key": "post:100045261260562_1759150355603656",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
