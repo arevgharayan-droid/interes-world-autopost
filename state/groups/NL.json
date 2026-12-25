@@ -10,6 +10,7 @@
   "06ed04fc78993460dbc8": "2026-12-15T16:35:51+00:00",
   "074470273d0cd4d46953": "2026-12-13T23:15:49+00:00",
   "0ac5ad952785f433cf9d": "2026-12-16T12:00:12+00:00",
+  "0d6b969c5f072c9e07e1": "2026-12-25T18:50:08+00:00",
   "0f9b828bfaf2fbeccc12": "2026-12-17T22:38:29+00:00",
   "12b273c4a5b2a12f9624": "2026-12-18T22:39:11+00:00",
   "1336f52b624e35621e6f": "2026-12-24T02:29:54+00:00",
@@ -62,6 +63,7 @@
   "593ba35a7fc2a6869b62": "2026-12-23T23:13:20+00:00",
   "594428da320bde3cf047": "2026-12-15T15:30:14+00:00",
   "59840a2a635624a1d783": "2026-12-24T02:29:54+00:00",
+  "5a95d326f698a9ca0e37": "2026-12-25T18:50:08+00:00",
   "5bcd69c02c04f072b52d": "2026-12-18T22:40:23+00:00",
   "5c30b0c7fdfb557a9d60": "2026-12-23T23:12:16+00:00",
   "5f279303904f611f81bd": "2026-12-17T22:30:30+00:00",
@@ -113,6 +115,7 @@
   "9d8f7c6cd82ac6951fdb": "2026-12-15T01:08:16+00:00",
   "9f23393ea9e27fea339b": "2026-12-20T23:10:08+00:00",
   "9f827825c672790f10e3": "2026-12-20T11:37:49+00:00",
+  "9fda6b21297e33d4bc7e": "2026-12-25T18:50:08+00:00",
   "9fe7756cf9a48d79f871": "2026-12-13T23:21:49+00:00",
   "a223d328144d97bacdbe": "2026-12-18T22:41:29+00:00",
   "a4ee49442e2e1d969bf5": "2026-12-23T09:52:18+00:00",
@@ -17630,7 +17633,98 @@
   },
   "2026-12-25 22:47": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Tag meiner Hochzeit versenkte mein Bruder den Oldtimer meines Großvaters im See und mein Vater lachte, doch nach meiner ruhigen Frage zum Kofferraum erstarrte sein Lächeln",
+     "warnings": [
+      "часть 1: 895 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3791,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn trouwdag liet mijn broer mijn klassieker van 150.000 dollar in een meer zinken en lachte mijn vader erom, maar na mijn rustige vraag over de kofferbak verdween zijn grijns",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3790,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "No dia do meu casamento, meu irmão afundou num lago o carro de 150 mil dólares do meu avô, mas, quando perguntei sobre o porta-malas, o sorriso dele desapareceu",
+     "warnings": [
+      "часть 1: 800 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2509,
+     "wp_media_id": 2508,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-2247-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T22:47:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939704963_1757926215726070_8013034320921925191_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eDxyNFvNWrQQ7kNvwHULAhw&_nc_oc=AdplWYSl8CSfRnH9gim9i_qJKq07LFoecsZv0_yMPzTe0MrlRHTKuxoBwAN0TuQcAAA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=otCXqgqRoWgj9lqHP3951w&_nc_tpa=Q5bMBQKOcPo0eoIn1yvBPipar61apfizVH78E96p-HyOiA2Puaf7wzGX4N7hJ6M1mrovMJIDV34Y7oJ4Ww&oh=00_AQXYCWLzIyDhabIVBO512-3gwkvD-_zUyMwPsOoex8iLAg&oe=6B3489B4",
@@ -17642,7 +17736,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-2247-nl.jpg"
    },
    "source_key": "post:100045261260562_1757926349059390",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19227,7 +19321,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 22:47",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1757954395723252": {
    "fingerprint": "ad70b3d7344c75959203",
