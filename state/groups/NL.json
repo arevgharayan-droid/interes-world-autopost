@@ -41,6 +41,7 @@
   "30e7659cd356c1a2e301": "2026-12-17T22:33:29+00:00",
   "3210d2afae136938a88e": "2026-12-14T11:04:11+00:00",
   "32ca6b81a9afe35d31b2": "2026-12-23T10:12:24+00:00",
+  "32cb9795146119afc43e": "2026-12-25T18:51:38+00:00",
   "3498e7e382277542d5cd": "2026-12-17T22:34:20+00:00",
   "35e27cea16209d0b9838": "2026-12-20T23:12:23+00:00",
   "3760c69a4e632a176cd3": "2026-12-20T17:37:37+00:00",
@@ -102,6 +103,7 @@
   "8edda4f57660fbaca76b": "2026-12-15T19:51:25+00:00",
   "8f99bb1403d6ab82a530": "2026-12-23T23:16:07+00:00",
   "908364aa4e95a82c3c38": "2026-12-15T09:51:37+00:00",
+  "910786f46543f56cd95c": "2026-12-25T18:51:38+00:00",
   "91ad35bcfdd6a33b26ec": "2026-12-15T16:35:51+00:00",
   "91ba71427eb5ac341e50": "2026-12-25T09:20:25+00:00",
   "94286a77a1c261a98739": "2026-12-15T01:08:16+00:00",
@@ -113,6 +115,7 @@
   "9bcd7f7012ac823bcc13": "2026-12-15T09:51:37+00:00",
   "9d0950dc85cb8c4012b6": "2026-12-23T23:12:16+00:00",
   "9d8f7c6cd82ac6951fdb": "2026-12-15T01:08:16+00:00",
+  "9eea4fb76fa07ffba403": "2026-12-25T18:51:38+00:00",
   "9f23393ea9e27fea339b": "2026-12-20T23:10:08+00:00",
   "9f827825c672790f10e3": "2026-12-20T11:37:49+00:00",
   "9fda6b21297e33d4bc7e": "2026-12-25T18:50:08+00:00",
@@ -17766,7 +17769,98 @@
   },
   "2026-12-26 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann zwang mich, einen dringenden Arzttermin abzusagen, um seine Mutter beim Designer-Sale zu bezahlen, doch ich ließ sie dreißig Minuten lang einkaufen, was sie wollten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3796,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man eiste dat ik mijn dringende doktersafspraak afzegde voor een shopdag met zijn moeder, maar toen ze met dozen bij de kassa stonden, bleef mijn creditcard in mijn tas",
+     "warnings": [
+      "часть 1: 708 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3795,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido me mandou cancelar uma consulta urgente para pagar as compras da sogra, mas deixei os dois escolherem tudo e o cartão ficou na minha bolsa",
+     "warnings": [
+      "часть 2: 583 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2514,
+     "wp_media_id": 2513,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-0030-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939722109_1757509002434458_6916071138589171572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ao5DeljNpJgQ7kNvwHFaqtl&_nc_oc=Adoa0QmKjMLdiDeO68zZWjhlGll5HR9-A_qwovJYlFb-7_sY3keK1bZ1uSPKICNG9Yg&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=oc9z81Yg2gOdYqKEoRT1-A&_nc_tpa=Q5bMBQJ17C6sHsLhmQ70l_NcayaVvpN1l6RMRpsxTj6OPqZTLjYGngfHWr5R9wvCr3ZESMs4f7iWFGK5Og&oh=00_AQXYO32vAUufsfln9rUrAFZw-JehlwqPjDGadRpMBgGvRw&oe=6B349FA7",
@@ -17778,7 +17872,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-0030-nl.jpg"
    },
    "source_key": "post:100045261260562_1757509499101075",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19352,7 +19446,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1757926349059390": {
    "fingerprint": "9fee57f437e2200d7dcd",
