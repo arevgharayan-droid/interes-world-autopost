@@ -74,6 +74,7 @@
   "95def886a82d2ec759ca": "2026-12-20T23:12:01+00:00",
   "984ad9ac73ba863509b0": "2026-12-16T12:00:46+00:00",
   "99295752937b155f4c91": "2026-12-13T18:33:26+00:00",
+  "99687cf9b19890cbefeb": "2026-12-25T18:48:25+00:00",
   "997704ea2d27127f0f46": "2026-12-20T22:43:54+00:00",
   "9a154c1c2462fcce46b0": "2026-12-14T11:02:46+00:00",
   "9aad417100d7e90abcda": "2026-12-25T09:18:20+00:00",
@@ -101,6 +102,7 @@
   "ca8d85dd05b3b0e163a0": "2026-12-23T10:13:28+00:00",
   "d23327454bacb5aa5b73": "2026-12-20T22:43:54+00:00",
   "d8f54c130c7cd65778b3": "2026-12-17T22:33:44+00:00",
+  "d981068bc477da12b439": "2026-12-25T18:48:25+00:00",
   "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
   "dd7e7c0b8aa0e7aaa7f0": "2026-12-17T22:33:44+00:00",
   "de5aaeddf01ea8267394": "2026-12-18T22:32:49+00:00",
@@ -23319,7 +23321,75 @@
   },
   "2026-12-25 22:47": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "В рождественский сочельник у меня было всего 28 долларов на шестерых детей, но кассирша без бейджика подкатила целую тележку продуктов, а на дне пакета я нашёл записку с именем моей покойной жены",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2500,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Noel arifesinde cebimde sadece 28 dolarla altı çocuğumu markete götürdüm, kasiyer bize bir sepet dolusu alışveriş verdi ama son poşetin dibindeki not telefona sarılmama neden oldu",
+     "warnings": []
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-25T22:47:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939719796_1756550872530271_7766688412633073877_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oOOwJITSeN4Q7kNvwF8XCFo&_nc_oc=AdrdUbZRs2eKhkZfuoozVcC6L3-sUwNkL5lllRj3tt2RW6FRSxxEWB1wLE7OoDs-Ya4&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ehpJkFY7zGEVr02cRWTRrA&_nc_tpa=Q5bMBQJVuwH-q5VaCmcb-j1IP4iMBIpiCaxRtCI_UOM1YqoOeVlnsk_EaDIOdH9N7r79GQE1VwCMzTyuGw&oh=00_AQUFEcvsLs5bTqw2MM4_3P2SAKz-xLs5ZGAmcRMW6XLUEA&oe=6B349C08",
