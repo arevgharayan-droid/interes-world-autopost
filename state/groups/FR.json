@@ -38849,7 +38849,18 @@
      "generated": true,
      "pages": {},
      "title": "في ليلة عيد الميلاد أغلق ابني الباب في وجهي وقال لابنته إن لا أحد هناك، لكن بعد أن ألغيت كل شيء في صمت اتصل بي خمسا وعشرين مرة",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2505,
+     "wp_media_id": 2502,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-2247-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "CS": {
      "pages": {},
@@ -38869,7 +38880,18 @@
      "generated": true,
      "pages": {},
      "title": "Mi hijo me cerró la puerta en Nochebuena diciendo que no era nadie, pero cuando cancelé todos los pagos esa misma noche, su voz cambió por completo",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2504,
+     "wp_media_id": 2502,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-2247-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
     },
     "FR": {
      "backend": "subscription",
@@ -38877,7 +38899,10 @@
      "generated": true,
      "pages": {},
      "title": "Mon fils m'a fermé la porte le soir de Noël en disant que personne n'était là, mais après un seul geste de ma part, il m'a appelée vingt-cinq fois",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3781,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -38912,6 +38937,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T22:47:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fb9QHneY9msQ7kNvwEhWawx&_nc_oc=Adp1T08jqbXuu-SjukigOV4Z1PxioU0ng8Ut3IB8Te-5QQqCsXQIQG-DXbeVm__ZScM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=a0uw92yXJojOGVo6XIrbZg&_nc_tpa=Q5bMBQIXYoADUC4QZ4hlN1yy79WFMmAsQGMxvM-MPgvJeRliHj3ZdPQugRAOvtgoEsio3FTwOtZNE7FOWg&oh=00_AQUNVbr2p5549dqYdCZGhzFBmM5Mci8kPb7yRrQacCTBQg&oe=6B348C98",
@@ -38923,7 +38949,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-2247-fr.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -39978,7 +40004,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 22:47",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1753996302785728": {
    "fingerprint": "c8b8e63fd3e286876968",
