@@ -8,6 +8,7 @@
   "0584d261cd840b90d9e7": "2026-12-17T22:40:19+00:00",
   "07418ecddcd50d34b043": "2026-12-15T19:51:42+00:00",
   "0a011d332f516dcd7fe5": "2026-12-13T20:36:57+00:00",
+  "0a9935ab0772aa9cb77e": "2026-12-25T18:48:30+00:00",
   "0c2a9afd27d198c828b7": "2026-12-13T23:34:04+00:00",
   "0c60ca9374a7107db08c": "2026-12-17T01:01:53+00:00",
   "0cadff6af3765885affe": "2026-12-25T09:22:42+00:00",
@@ -71,6 +72,7 @@
   "619284082ee3fa1a465f": "2026-12-13T23:34:04+00:00",
   "66315e53bbed97efa6da": "2026-12-14T11:10:51+00:00",
   "66e6954705e60ca42625": "2026-12-13T23:17:48+00:00",
+  "66ee04975ed538fb0bb4": "2026-12-25T18:48:30+00:00",
   "677218d3216bcd23aab2": "2026-12-15T15:30:51+00:00",
   "6ad4ae5ca77bda84e181": "2026-12-23T23:17:56+00:00",
   "6b3a00fad59a8d179e12": "2026-12-20T23:12:39+00:00",
@@ -181,6 +183,7 @@
   "f63bce640d835296de23": "2026-12-17T22:46:15+00:00",
   "f7400d7225f426eea55a": "2026-12-16T19:29:26+00:00",
   "f7f7d8f87d7b23951ae5": "2026-12-15T16:37:26+00:00",
+  "f8df7b80b2079ca2c26e": "2026-12-25T18:48:30+00:00",
   "fb9a221b3bb37882135d": "2026-12-20T23:20:32+00:00",
   "fbb5248e2fd6f1bb448d": "2026-12-17T22:40:19+00:00",
   "fd0b252c0e00e63f368c": "2026-12-20T11:36:53+00:00",
@@ -38839,7 +38842,76 @@
   },
   "2026-12-25 22:47": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "في ليلة عيد الميلاد أغلق ابني الباب في وجهي وقال لابنته إن لا أحد هناك، لكن بعد أن ألغيت كل شيء في صمت اتصل بي خمسا وعشرين مرة",
+     "warnings": []
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo me cerró la puerta en Nochebuena diciendo que no era nadie, pero cuando cancelé todos los pagos esa misma noche, su voz cambió por completo",
+     "warnings": []
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils m'a fermé la porte le soir de Noël en disant que personne n'était là, mais après un seul geste de ma part, il m'a appelée vingt-cinq fois",
+     "warnings": []
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-25T22:47:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fb9QHneY9msQ7kNvwEhWawx&_nc_oc=Adp1T08jqbXuu-SjukigOV4Z1PxioU0ng8Ut3IB8Te-5QQqCsXQIQG-DXbeVm__ZScM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=a0uw92yXJojOGVo6XIrbZg&_nc_tpa=Q5bMBQIXYoADUC4QZ4hlN1yy79WFMmAsQGMxvM-MPgvJeRliHj3ZdPQugRAOvtgoEsio3FTwOtZNE7FOWg&oh=00_AQUNVbr2p5549dqYdCZGhzFBmM5Mci8kPb7yRrQacCTBQg&oe=6B348C98",
