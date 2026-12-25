@@ -15,6 +15,7 @@
   "11ac02dec705da7f05ae": "2026-12-17T22:35:33+00:00",
   "1299c665c41106a3169c": "2026-12-15T16:35:21+00:00",
   "17c026b98b0a7bd86470": "2026-12-15T15:30:33+00:00",
+  "180e93c17bbefcfef55d": "2026-12-25T18:49:27+00:00",
   "1ad29275984a50b06e5a": "2026-12-14T09:53:25+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
   "1e3039120500383faa70": "2026-12-13T23:19:19+00:00",
@@ -101,6 +102,7 @@
   "c8d00bd8ba73ff4aacbf": "2026-12-17T01:01:19+00:00",
   "ca8d85dd05b3b0e163a0": "2026-12-23T10:13:28+00:00",
   "d23327454bacb5aa5b73": "2026-12-20T22:43:54+00:00",
+  "d51f115d84f81a98492c": "2026-12-25T18:49:27+00:00",
   "d8f54c130c7cd65778b3": "2026-12-17T22:33:44+00:00",
   "d981068bc477da12b439": "2026-12-25T18:48:25+00:00",
   "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
@@ -23421,7 +23423,81 @@
   },
   "2026-12-26 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ночью полиция выломала мою дверь, а сестра вела прямой эфир моего ареста, но в участке начальник отдал мне честь, и семья побледнела",
+     "warnings": [
+      "часть 3: 407 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2506,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gece 1.47'de kapımı kırıp beni miras dolandırıcılığından tutukladılar, ailem gülerken kardeşim canlı yayındaydı, ama karakolda komiser beni görünce dikkat duruşuna geçti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2507,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939674365_1751420963043262_8884280015978589859_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=n9j5k02yWFgQ7kNvwHLezGf&_nc_oc=AdqDhgHHNVN_BjQZixJGAqbGE98xhGA0L__dnCfHWDZMAJ7tgCNvsDkqPV_UrxRn4uY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=07aVssIhc78VHpA8Q85kvA&_nc_tpa=Q5bMBQKZzg-Jii2P-7Q2URl0mGy8v2ydGHfUYLmB-jNLJjS9vIOGZ6AGIeiIXzDuXw9a2LftldAWFkabjw&oh=00_AQXvbCrYM3LWhqfCJ7MJrQ1LIEdLOEng-a7VVFKV1kqsVA&oe=6B3492AF",
@@ -23433,7 +23509,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-0030-ru.jpg"
    },
    "source_key": "post:100045261260562_1751420999709925",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24594,7 +24670,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751831919668833": {
    "fingerprint": "b0a9401982e1093da9f8",
