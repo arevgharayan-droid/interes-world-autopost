@@ -17080,6 +17080,8 @@
      "pages": {},
      "title": "Uma jovem jogou o carrinho de compras contra o carro da minha falecida esposa e me chamou de vovô, mas no dia seguinte, no caixa, o rosto dela ficou pálido",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2486,
      "wp_media_id": 2484,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1317-nl.jpg",
      "wp_site": {
@@ -17087,7 +17089,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "publish"
     },
     "RO": {
      "pages": {},
@@ -17106,6 +17109,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T13:17:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939741203_1759523128899712_2685300428670873887_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-JxNCbVin5gQ7kNvwEwqBa2&_nc_oc=AdoELy-CMquyjLagDGlffdrx5nb4Yb9AFYPmPPsAhzB_wSX0C3AUKcqymZGAiyqO1og&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=JByosClSgDUjPabxg86GFQ&_nc_tpa=Q5bMBQJe39tL5pSpRekrA8MbzHStqWYAD4bvqE8NlydtYCP7_MX8i_gF6AjrEP3mZSUEIHvYd298S2qMSg&oh=00_AQWU_t_6_uCHfaKOHgH7j5GHYDk41TjlLhsoVPwP6xO2Ow&oe=6B33FF0B",
@@ -17117,7 +17121,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-1317-nl.jpg"
    },
    "source_key": "post:100045261260562_1759523182233040",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18701,7 +18705,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
