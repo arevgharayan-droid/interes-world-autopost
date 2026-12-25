@@ -74,6 +74,7 @@
   "99295752937b155f4c91": "2026-12-13T18:33:26+00:00",
   "997704ea2d27127f0f46": "2026-12-20T22:43:54+00:00",
   "9a154c1c2462fcce46b0": "2026-12-14T11:02:46+00:00",
+  "9aad417100d7e90abcda": "2026-12-25T09:18:20+00:00",
   "9fdd02233ddb6b2d6476": "2026-12-23T23:14:15+00:00",
   "a1be330ebd021c6366cc": "2026-12-17T22:32:42+00:00",
   "a38e2e48ca9dc916f275": "2026-12-23T10:15:16+00:00",
@@ -102,6 +103,7 @@
   "dd7e7c0b8aa0e7aaa7f0": "2026-12-17T22:33:44+00:00",
   "de5aaeddf01ea8267394": "2026-12-18T22:32:49+00:00",
   "df983b2a0a5e2d5defeb": "2026-12-13T10:11:54+00:00",
+  "dfaa92c5d90b4989bf93": "2026-12-25T09:18:20+00:00",
   "e136b5b1c6a7238c82de": "2026-12-23T23:12:17+00:00",
   "e602536e27df397e697d": "2026-12-20T11:36:46+00:00",
   "e6de197cd12fae77b8c7": "2026-12-14T11:04:37+00:00",
@@ -22479,7 +22481,79 @@
   },
   "2026-12-25 13:17": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я полгода ухаживал за одинокой старушкой ради обещанного наследства, но после её смерти в завещании меня не оказалось, а наутро адвокат принёс мне старую жестяную коробку",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2479,
+     "wp_status": "publish"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "85 yaşındaki komşuma bakarsam bana her şeyini bırakacaktı, ama vasiyeti okunduğunda elim boş kaldı; ertesi sabah avukatı kapıma ezik bir yemek kutusuyla geldi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2480,
+     "wp_status": "publish"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T13:17:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939768228_1759151945603497_9175037477051614648_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VzcxVcK5qxwQ7kNvwFr-oVH&_nc_oc=AdpotFUjPi9za3ZBPKmkXLPPos7SIGwNvEdRHLyAnwbssh65ns-gEbBQ2hPLutWZ7wM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=HRUecBEcvvVtLKVi2KzdFQ&_nc_tpa=Q5bMBQKV1dl4-9eOnwINbDimSFne3DYaQ80LNrQwXZFsp4T8tkfGGXl0ONZfPQLrPQEJTxVxEQEtXF657A&oh=00_AQVAhrQumd_NJGuoIOu0CPEnh_-Si7HhixtS6c00Kx8NaQ&oe=6B34081E",
@@ -22491,7 +22565,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1317-ru.jpg"
    },
    "source_key": "post:100045261260562_1759152068936818",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23750,7 +23824,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
