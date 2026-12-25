@@ -48,6 +48,7 @@
   "3b5291fe342d53dd4f7a": "2026-12-14T09:54:32+00:00",
   "3c3fd317c53149ce5688": "2026-12-13T18:33:40+00:00",
   "3cc15539ec3a008ff28f": "2026-12-17T22:36:47+00:00",
+  "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
   "40e0d6b7c6d187744c2a": "2026-12-13T23:14:06+00:00",
   "41828d959db23fd603c9": "2026-12-23T10:13:40+00:00",
   "45aa951d68326a8421fb": "2026-12-23T10:16:59+00:00",
@@ -100,6 +101,7 @@
   "8f99bb1403d6ab82a530": "2026-12-23T23:16:07+00:00",
   "908364aa4e95a82c3c38": "2026-12-15T09:51:37+00:00",
   "91ad35bcfdd6a33b26ec": "2026-12-15T16:35:51+00:00",
+  "91ba71427eb5ac341e50": "2026-12-25T09:20:25+00:00",
   "94286a77a1c261a98739": "2026-12-15T01:08:16+00:00",
   "96b2be985e654d4b045f": "2026-12-17T22:35:33+00:00",
   "97b0f3ce058fcc0c6c4c": "2026-12-16T19:29:11+00:00",
@@ -137,6 +139,7 @@
   "c91d6911e6afae0baff7": "2026-12-23T10:15:47+00:00",
   "c9544a1f3ffd56b4270b": "2026-12-15T19:51:25+00:00",
   "ca898d76c24df6053645": "2026-12-18T22:39:11+00:00",
+  "ca9e103e71a2b3fc2a0c": "2026-12-25T09:20:25+00:00",
   "cc46b5b4c1d00215551a": "2026-12-13T23:20:11+00:00",
   "cf61eea389bc6992c38e": "2026-12-16T14:01:34+00:00",
   "d04fad4e68a2bc3b8b9e": "2026-12-17T22:36:47+00:00",
@@ -17144,7 +17147,94 @@
    }
   },
   "2026-12-25 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein sechsjähriger Sohn schenkte der alten Nachbarin seine ganzen Ersparnisse, doch am nächsten Morgen standen Dutzende Sparschweine in unserem Garten und die Polizei sperrte die Straße",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3760,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zesjarige zoon gaf al zijn spaargeld aan onze oude buurvrouw, maar de volgende ochtend stond mijn tuin vol spaarvarkens en blokkeerde de politie onze straat",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3759,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu filho de seis anos deu todas as economias para a vizinha idosa pagar a luz, e na manhã seguinte havia dezenas de cofrinhos no meu quintal e viaturas na rua",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2490,
+     "wp_media_id": 2489,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1500-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939767214_1759150212270337_2283849531157355174_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RRLsYxWjmWIQ7kNvwHIQBDI&_nc_oc=AdqsJ97aSaD7lz0phFDro19uNJvlBgKZCZ4GKw-O-9n6U6q__xQ2z_5vLuv5s3b_h6U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ycE3k2PO5xqYTcBHPR1zkw&_nc_tpa=Q5bMBQKjcE7qbVyAUo19vmir0wC81Hd-r5wYx1SQeVtOvXcraZMtiFUTzdpGaDlXR4KpoL2mgUTSaJ8T7w&oh=00_AQWvonxLVrarCFZSjYF60FxVtaJj3wrlCHnCaOaEt1WAGg&oe=6B341130",
@@ -17156,7 +17246,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-1500-nl.jpg"
    },
    "source_key": "post:100045261260562_1759150355603656",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18736,7 +18826,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1759523182233040": {
    "fingerprint": "c56af042b51191846395",
