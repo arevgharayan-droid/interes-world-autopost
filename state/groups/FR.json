@@ -44,6 +44,7 @@
   "36dc7a38d7511f8eb68f": "2026-12-17T22:33:26+00:00",
   "39ca6d6df77ef887df9e": "2026-12-20T23:10:07+00:00",
   "3a7e3c88dde5bc68adbc": "2026-12-15T16:37:26+00:00",
+  "3b76480354d949edf102": "2026-12-25T18:51:19+00:00",
   "3ce74e4487060a446b15": "2026-12-13T23:17:48+00:00",
   "3d8849ada2397af022d5": "2026-12-23T10:15:30+00:00",
   "3fbd4fb5255edf117116": "2026-12-17T22:36:23+00:00",
@@ -59,6 +60,7 @@
   "496175f3ea0610fb9a6c": "2026-12-16T12:00:15+00:00",
   "4ae38f037c4ceb91adbe": "2026-12-13T23:30:49+00:00",
   "4b0923fc3b0c34c8d19a": "2026-12-17T22:45:22+00:00",
+  "4b45fca9222d9ead0dfa": "2026-12-25T18:51:19+00:00",
   "4bcf500805290fe320eb": "2026-12-13T23:34:04+00:00",
   "4c3822ca717c16adf49d": "2026-12-18T22:38:02+00:00",
   "4ce120b785b39c384796": "2026-12-13T18:33:22+00:00",
@@ -187,6 +189,7 @@
   "fb9a221b3bb37882135d": "2026-12-20T23:20:32+00:00",
   "fbb5248e2fd6f1bb448d": "2026-12-17T22:40:19+00:00",
   "fd0b252c0e00e63f368c": "2026-12-20T11:36:53+00:00",
+  "fda8e0ced3c50f631143": "2026-12-25T18:51:19+00:00",
   "fe0b518ec5754cdd458f": "2026-12-23T23:15:05+00:00",
   "fef1fc3e8ca3f4391cd5": "2026-12-23T23:30:32+00:00"
  },
@@ -39053,7 +39056,104 @@
   },
   "2026-12-26 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تزوجت امرأة لديها خمسة أطفال، وفي الصباح التالي تركتنا وهربت، وبعد خمس سنوات وقفت أمام بابنا الجديد بطلب لم أتخيله أبدًا",
+     "warnings": [
+      "часть 3: 403 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2512,
+     "wp_media_id": 2510,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-0030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me casé con una mujer con cinco hijos y a la mañana siguiente nos abandonó, pero cinco años después llamó a la puerta de nuestra casa nueva con una exigencia que me dejó helado",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2511,
+     "wp_media_id": 2510,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-0030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le lendemain de notre mariage, ma femme a posé son alliance et m'a laissé ses cinq enfants, mais cinq ans plus tard, elle a sonné à ma nouvelle porte avec une exigence indécente",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3794,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938590072_1753847299467295_5539625719720629269_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CMkuyRr1cfcQ7kNvwGiIM4R&_nc_oc=AdqgouD-UTVBFyvI6ID5ngt7Yewhr6p4CZQkoEavdHt6VlBPJOXn1BRFxtj8g4f3w_E&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3NFiKLxVOkomURaFmonTUw&_nc_tpa=Q5bMBQKrfiV77oevzlC9DCoSg9l9YhPt-YZqKZDgyhLpiW2bJ5hGE9eQi94gjgjbrwBz0kxFU5OUTTclYw&oh=00_AQVk-fyM_SV605B7Wm1DlCwTsk3EKs-_Edzrxy94SJhDog&oe=6B347514",
@@ -39065,7 +39165,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-0030-fr.jpg"
    },
    "source_key": "post:100045261260562_1753847372800621",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -40117,7 +40217,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1753996302785728": {
    "fingerprint": "c8b8e63fd3e286876968",
