@@ -17146,7 +17146,15 @@
   "2026-12-25 15:00": {
    "langs": {},
    "slot_iso": "2026-12-25T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939767214_1759150212270337_2283849531157355174_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RRLsYxWjmWIQ7kNvwHIQBDI&_nc_oc=AdqsJ97aSaD7lz0phFDro19uNJvlBgKZCZ4GKw-O-9n6U6q__xQ2z_5vLuv5s3b_h6U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ycE3k2PO5xqYTcBHPR1zkw&_nc_tpa=Q5bMBQKjcE7qbVyAUo19vmir0wC81Hd-r5wYx1SQeVtOvXcraZMtiFUTzdpGaDlXR4KpoL2mgUTSaJ8T7w&oh=00_AQWvonxLVrarCFZSjYF60FxVtaJj3wrlCHnCaOaEt1WAGg&oe=6B341130",
+    "link": "https://www.facebook.com/story.php?story_fbid=1759150355603656&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My six-year-old son donated all his savings to help our elderly neighbor restore her electricity. The following morning, I opened our front door and discovered dozens of piggy banks covering our yard—with police cars blocking the street.\n\nMy son Oliver is six, and he never does anything halfheartedly. When he loves something, he gives it his whole heart. When something seems wrong, he won't rest until it's fixed.\n\nSo when he noticed Mrs. Adele’s house had been dark for three nights—no porch light, television glow, or even a kitchen lamp—he didn't come to me with questions.\n\nHe approached me carrying his piggy bank.\n\n“She doesn’t have enough money for her lights, Mom,” he said. “She’s cold. And she’s by herself.”\n\nMrs. Adele is eighty-one and lives in the small yellow house across the street. She has no immediate family nearby. She sometimes gives Oliver butterscotch candies over the fence, and he's convinced she's a magical grandmother.\n\nHe emptied his piggy bank, containing an entire year's savings and birthday money, and we crossed the street together.\n\nWhen Mrs. Adele answered the door, she was wearing her winter coat indoors. The house behind her was completely dark.\n\nOliver extended both hands, filled with wrinkled bills and coins.\n\n“This is for your lights,” he said. “You need it more than I do.”\n\nHer eyes immediately filled with tears.\n\n“Oh, sweetheart, I can’t take this.”\n\n“Yes, you can,” Oliver said firmly.\n\nHer hands shook as she accepted the money.\n\nBefore we left, Mrs. Adele gently held Oliver’s face and whispered something in his ear. I couldn't hear her. When I questioned him later, he simply shook his head.\n\n“It’s a secret.”\n\nI assumed that was the end of it.\n\nI was mistaken.\n\nThe next morning, someone knocked at our door. I opened it and froze.\n\nPiggy banks covered our porch.\n\nDozens of them.\n\nPink ones. Blue ones. Plastic ones. Ceramic ones. They stood in orderly rows along the steps, walkway, and lawn.\n\nThere was no note.\n\nNo explanation.\n\nAt the end of our driveway, two police cars waited with their engines running.\n\nAn officer was already approaching me.\n\n“Ma’am,” he said, extending one of the piggy banks, “we need you to break this open right now.”\n\nI looked at him in confusion.\n\n“Why? What’s inside?”\n\nHis face grew serious.\n\n“That,” he said quietly, “is what we need you to confirm.”\n\nMy hands trembled as I accepted it. I struck it against the porch step, breaking it open.\n\nBut not a single coin fell out.\n\nWhat spilled across the wooden porch made every officer step backward—and it had absolutely nothing to do with money.\n\nFull story in 1st comment ⬇️"
+   },
+   "source_key": "post:100045261260562_1759150355603656",
+   "status": "preparing"
   },
   "2026-12-25 18:00": {
    "langs": {},
@@ -17493,6 +17501,7 @@
    "resolved": "https://www.facebook.com/story.php?story_fbid=122145763221348565&id=61590456964686"
   },
   "link:fda33b00235c98d2f907": {},
+  "link:fedfe68c798e5eb6940e": {},
   "link:ff46fc266cbca79d8793": {},
   "post:100044599086455_1643319187164702": {
    "fingerprint": "203b7aaf74ab3b5910cf",
@@ -18712,6 +18721,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 17:00",
    "status": "used"
+  },
+  "post:100045261260562_1759150355603656": {
+   "fingerprint": "8a26076e640e24c5d531",
+   "link": "https://www.facebook.com/story.php?story_fbid=1759150355603656&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 15:00",
+   "status": "reserved"
   },
   "post:100045261260562_1759523182233040": {
    "fingerprint": "c56af042b51191846395",

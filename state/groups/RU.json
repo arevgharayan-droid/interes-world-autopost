@@ -62,10 +62,12 @@
   "6f517ed16b0e81d4fe56": "2026-12-14T11:03:51+00:00",
   "70ac5ce473fbe8647020": "2026-12-23T10:14:19+00:00",
   "738b7f4fc7e8a6a3fca6": "2026-12-14T09:52:47+00:00",
+  "7988bff0772970427dfb": "2026-12-25T09:19:06+00:00",
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
   "7cc0bd844d74192988ca": "2026-12-13T23:17:14+00:00",
   "81f19c6505524ed6174e": "2026-12-15T01:08:05+00:00",
   "86a7ed637dce4ce41c34": "2026-12-23T10:16:16+00:00",
+  "8e5d0d7ddb3ce01aa5bd": "2026-12-25T09:19:06+00:00",
   "8ed7593bf5a4d4428456": "2026-12-16T14:01:31+00:00",
   "91f9863d5612f0a6df84": "2026-12-18T22:40:12+00:00",
   "940a24225e47fc5ceedc": "2026-12-15T19:51:05+00:00",
@@ -22574,7 +22576,82 @@
    }
   },
   "2026-12-25 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Когда мне исполнилось 18, отец стал брать с меня 250 долларов в месяц за комнату, а после его похорон лучший друг отца протянул мне коробку, и я рухнул на отцовский стул",
+     "warnings": [
+      "часть 1: 298 слов",
+      "часть 3: 419 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2487,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Babam on sekiz yaşıma basınca odam için benden ayda 250 dolar kira istedi, cenazesinden sonra en yakın arkadaşı elime bir kutu verince yere yığılıp hüngür hüngür ağladım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2488,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939705480_1754595292725829_8538701910143868274_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oNxRJqKIn18Q7kNvwEb9RXw&_nc_oc=Ado2XCyjGXDkROh1kRiumCHNiIgEDyjb4p4LUGtJEoa9UUIZqF7YlVSjqv3xZ6Pq2Eo&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=z6TzDHL3k55w6V0b7FeHHA&_nc_tpa=Q5bMBQLGpstmkhMFEzH9a9lfLWYtdf9sqqsiNL1u0Gd7ug5wXgSoufS2kY1ERod67ChQVLdnOVU97LivSQ&oh=00_AQVM56k2gpbrx8ooTZafOks_Odfc_H3uk8P_1Rsghvz-Xw&oe=6B33F58B",
@@ -22586,7 +22663,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1500-ru.jpg"
    },
    "source_key": "post:100045261260562_1754595469392478",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23801,7 +23878,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754828812702477": {
    "fingerprint": "d708d78ba298a30f72d5",
