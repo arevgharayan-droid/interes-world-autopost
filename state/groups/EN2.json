@@ -31,6 +31,7 @@
   "8fb8523ec15def37a72d": "2026-12-20T22:43:32+00:00",
   "96c04c44e8a780406c7b": "2026-12-14T10:03:29+00:00",
   "9f0b82c4b2043e894466": "2026-12-23T10:14:09+00:00",
+  "a26f0dc9acf48c622ba2": "2026-12-25T09:18:08+00:00",
   "a7d19b174a657f927255": "2026-12-23T23:25:04+00:00",
   "a8bff39d0afff3084bec": "2026-12-23T09:52:02+00:00",
   "ac550056342ac143eff8": "2026-12-13T20:36:33+00:00",
@@ -17216,7 +17217,74 @@
   },
   "2026-12-25 13:17": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My sister used a secret key to dump her two kids on my couch while I showered before my career-defining flight, but my security footage changed everything",
+     "warnings": [
+      "часть 1: 724 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3743,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T13:17:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/967998946_1759068838945141_6027676198082469940_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mq31kyvQoEAQ7kNvwHYnTz_&_nc_oc=AdprSxdv6DG_EmoCppkAVUlQ8L3fbVDIJNHpIcU41NYWnZCTTbBKM28DKesC2vhJV6g&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=1JVf8UBbHhQm-EU6JgX2uw&_nc_tpa=Q5bMBQKeXuhBatPYxlAGmLBP7xbAY1BY-JGvXA_AbE1wxzCOuMnhzC8eZ_GDAIuS5mGWLHuY5DelkIBMcA&oh=00_AQVMsyTYAdc1hNxx-5GBqTbCTT6uZaE4Vo0FZIbjxZyGsA&oe=6B33EDDF",
@@ -17228,7 +17296,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-1317-en2.jpg"
    },
    "source_key": "post:100045261260562_1759069128945112",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -18256,7 +18324,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
