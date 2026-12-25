@@ -10,6 +10,7 @@
   "0a011d332f516dcd7fe5": "2026-12-13T20:36:57+00:00",
   "0c2a9afd27d198c828b7": "2026-12-13T23:34:04+00:00",
   "0c60ca9374a7107db08c": "2026-12-17T01:01:53+00:00",
+  "0cadff6af3765885affe": "2026-12-25T09:22:42+00:00",
   "0cccd48d6600f186f67a": "2026-12-23T09:52:24+00:00",
   "0d20931e4e93428c0c3c": "2026-12-14T11:10:51+00:00",
   "0e4dcd13298a0323368d": "2026-12-15T01:08:05+00:00",
@@ -62,6 +63,7 @@
   "4ce120b785b39c384796": "2026-12-13T18:33:22+00:00",
   "4de64d39fe010fdea2c3": "2026-12-23T23:30:32+00:00",
   "4fe5d9072e24c49a0d2d": "2026-12-17T22:33:26+00:00",
+  "517468f990e15d84d14c": "2026-12-25T09:22:42+00:00",
   "5506d47cffb3133d19c5": "2026-12-14T11:10:51+00:00",
   "5a418c26c8cd60225365": "2026-12-15T09:51:45+00:00",
   "5d3f8a7787654b73c5ea": "2026-12-18T22:38:02+00:00",
@@ -95,6 +97,7 @@
   "8ce4acf700cff7a64ae1": "2026-12-18T10:43:48+00:00",
   "8cf1370cf57eb7a1599f": "2026-12-17T22:45:22+00:00",
   "8feca694ea43de8fcf97": "2026-12-13T23:26:33+00:00",
+  "90b19329bc81bea0dae6": "2026-12-25T09:22:42+00:00",
   "923bc8804a77527c4d12": "2026-12-12T14:37:13+00:00",
   "939f8b5147995e652e6f": "2026-12-13T23:14:16+00:00",
   "964ea7f8ef3745380b74": "2026-12-14T11:06:32+00:00",
@@ -37632,9 +37635,122 @@
    }
   },
   "2026-12-25 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "خمس سنوات سخرت مني عائلة زوجي الإيطالية بلغتها وهي تظن أنني لا أفهم، وحين أعلنت حملي همست حماتي بما لم يكن يجب أن أسمعه، فأجبتها بإيطالية سليمة",
+     "warnings": [
+      "часть 3: 389 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2493,
+     "wp_media_id": 2491,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1500-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante cinco años mis suegros italianos se burlaron de mí creyendo que no los entendía, hasta que anuncié mi embarazo y respondí en italiano perfecto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2492,
+     "wp_media_id": 2491,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1500-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pendant cinq ans, ma belle-famille italienne s'est moquée de moi en pensant que je ne comprenais rien, mais le jour de l'annonce de ma grossesse, j'ai répondu dans un italien parfait",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3762,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939740152_1759153795603312_7170681394070830066_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=h2HjsF2m5l4Q7kNvwFAMDO9&_nc_oc=Adqnd-MqFoNDQK8nCLEtbh-Ogt9Gjll8MQkYL-RadEQi9gwyBFFwyDuH7JkBAA6maeE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=UT-cJV7EsiaOZ0bmInxAqw&_nc_tpa=Q5bMBQJaBkz12ViOpbwTv-OY55_lEjCu9zYHDhJJZlbw7d9E-JhmTQMpyTogKcIP2zS4oKbtxKNadH3yWQ&oh=00_AQX1ahrEqXh4OgbOKWiM0BWrzrYzrsqfYRqnpGUnm7y0Yg&oe=6B340982",
+    "link": "https://www.facebook.com/story.php?story_fbid=1759153925603299&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "For five years, my Italian in-laws mocked me in their native language, convinced I was too foolish to understand. I smiled, served dinner, and remembered every insult. But when I announced my pregnancy, my mother-in-law whispered, “Now we can secure the inheritance.” Resting my hand on my belly, I replied in flawless Italian, “Please continue. I want to hear everything.”\n\nThey mistook my smile for stupidity. For five years, my Italian in-laws humiliated me at family dinners in a language they assumed I couldn't understand.\n\nThe first incident occurred three months after I married Matteo.\n\nHis mother, Bianca, filled my glass with red wine and said sweetly in English, “You are too thin, Elena. Eat.”\n\nThen she turned to her daughters and whispered in Italian, “At least her face is pleasant. Shame about the empty head.”\n\nLaughter rippled around the table.\n\nI looked down and continued cutting my lasagna.\n\nMatteo squeezed my knee beneath the table. It wasn't reassurance. It was a warning.\n\n“Don’t be sensitive,” he whispered in the car afterward, although I hadn't said a word.\n\nI remained silent because my grandmother had taught me Italian before she passed away. Because silence has its advantages. Because I wanted to discover who they really were when they thought nobody understood.\n\nFor five years, I absorbed everything.\n\nBianca ridiculed my accent, clothes, family, and career. Matteo’s brother Luca called me “the obedient foreign doll.” His wife Serena claimed I was fortunate Matteo married me before “someone better noticed him.” At birthdays, baptisms, and anniversaries, they smiled at me in English while tearing me apart in Italian.\n\nMatteo never stood up for me.\n\nEven worse, he participated.\n\n“She signs anything,” he once said, swirling his whiskey after Christmas dinner. “I handle the money. She trusts me completely.”\n\nBianca laughed. “Good. A wife should not ask questions.”\n\nI glanced up from the napkins I was folding and smiled.\n\nMatteo interpreted my smile as devotion.\n\nHe didn't know I was a forensic accountant. He didn't realize I'd stopped trusting him after noticing discrepancies in our first joint tax filing. He had no idea I'd copied financial statements, legally recorded conversations, and hired a discreet attorney named Ruth who wore gray suits and never blinked.\n\nThen came our pregnancy announcement.\n\nBianca insisted everyone gather at her villa outside Florence, with its marble floors, lemon trees, and portraits of deceased men whose expressions seemed permanently disapproving.\n\nI stood beside Matteo beneath a dazzling chandelier.\n\n“We have news,” he announced, slipping his arm around my waist.\n\nI rested a hand on my belly.\n\n“We’re having a baby.”\n\nFor a brief moment, the atmosphere softened.\n\nThen Bianca kissed my cheeks and murmured in Italian, “Finally. Now we secure the inheritance.”\n\nMy blood ran cold.\n\nLuca lifted his glass. “To the child. And to transferring Nonno’s property before she realizes what she married into.”\n\nThey laughed.\n\nOnce again, I smiled.\n\nBut this time, Matteo noticed my body stiffen.\n\n“Elena?” he asked.\n\nI looked at him, then turned toward his family.\n\nAnd in flawless Italian, I replied, “Please continue. I’d love to hear the rest.”\n\n—To be continued in C0mments 👇",
+    "wp_media_id": 3761,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-1500-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1759153925603299",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 18:00": {
    "langs": {},
@@ -37713,6 +37829,7 @@
   "link:2ef1d0140b24ca72ab90": {},
   "link:2f043bdc37dbc168f147": {},
   "link:3086aae3623316848fea": {},
+  "link:3168b4db7ed91577d1a0": {},
   "link:334287ce012efa64a50a": {
    "link": "https://www.facebook.com/share/p/1A8sNQX4zc/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122151177831350229&id=61590506886446"
@@ -38733,6 +38850,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 19:30",
+   "status": "used"
+  },
+  "post:100045261260562_1759153925603299": {
+   "fingerprint": "9404bcf6987829b90288",
+   "link": "https://www.facebook.com/story.php?story_fbid=1759153925603299&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 15:00",
    "status": "used"
   },
   "post:100045261260562_1759449925573699": {
