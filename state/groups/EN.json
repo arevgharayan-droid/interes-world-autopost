@@ -11078,13 +11078,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122351041880237583_2405591620229201",
        "error": null,
        "last_attempt": "2026-12-25T22:52:07+04:00",
        "mode": "immediate",
        "photo_id": "122351041850237583",
        "post_id": "220697507802568_122351041880237583",
        "publish_ts": 1798224727,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -11124,13 +11126,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122152963791209718_29764363699862568",
        "error": null,
        "last_attempt": "2026-12-25T22:51:39+04:00",
        "mode": "immediate",
        "photo_id": "122152963767209718",
        "post_id": "914823471720372_122152963791209718",
        "publish_ts": 1798224699,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "My husband walked out when I was seven months pregnant and sick with cancer, and when he showed up at the hospital after my last treatment, he told me to ask my own mother why he left",
@@ -11193,7 +11197,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-2247-en.jpg"
    },
    "source_key": "post:100045261260562_1741354014049957",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
