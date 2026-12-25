@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:14:30+04:00",
  "output_fps": {
+  "01b8d9fb5cce63a15e71": "2026-12-25T09:18:33+00:00",
   "02060db47f560ff18308": "2026-12-13T10:11:59+00:00",
   "04aa5a852f7bb332a85f": "2026-12-17T22:30:48+00:00",
   "0584d261cd840b90d9e7": "2026-12-17T22:40:19+00:00",
@@ -127,6 +128,7 @@
   "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
   "b27c7ab146a3da14f2c2": "2026-12-19T11:30:10+00:00",
   "b5ce009dcca02a1f7713": "2026-12-13T23:17:48+00:00",
+  "b84c20858c854fe193a9": "2026-12-25T09:18:33+00:00",
   "baec64732c3bdf9aa7f3": "2026-12-13T23:26:33+00:00",
   "bc0b6c14514bf078f08a": "2026-12-14T11:06:32+00:00",
   "bce96be0ecbf00868c6d": "2026-12-14T09:57:12+00:00",
@@ -157,6 +159,7 @@
   "daaa9d75baa262f98fd3": "2026-12-15T15:30:51+00:00",
   "dbbf8d434817d684cdb4": "2026-12-13T18:33:22+00:00",
   "dc91a04d385000563f74": "2026-12-23T10:26:43+00:00",
+  "dce4c3df9c5bce337377": "2026-12-25T09:18:33+00:00",
   "dd1c238c16d6eb019394": "2026-12-13T23:14:16+00:00",
   "de353d075ab42f918099": "2026-12-23T10:18:32+00:00",
   "e095b55db3e682ad93f2": "2026-12-19T11:30:10+00:00",
@@ -37423,7 +37426,104 @@
   },
   "2026-12-25 13:17": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد تشخيصي بالسرطان في مرحلته الأخيرة توقف ابني عن الكلام معي أسبوعين، وفي ليلة عيد الميلاد جمع العائلة حول المائدة وأمسك يدي وقال إنه خائف من قول شيء",
+     "warnings": [
+      "часть 1: 325 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2485,
+     "wp_media_id": 2482,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1317-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo de diecisiete años dejó de hablarme tras mi diagnóstico de cáncer, pero en Nochebuena bajó con el móvil grabando y me dijo algo que nadie esperaba",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2483,
+     "wp_media_id": 2482,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1317-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "publish"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deux semaines après mon diagnostic, mon fils de dix-sept ans ne m'adressait plus la parole, mais le soir de Noël, il a posé son téléphone en train de filmer et m'a pris les mains",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3747,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T13:17:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939738975_1759449848907040_1275533672495190232_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fZO6M8mXsHgQ7kNvwFUCXjh&_nc_oc=AdoST563I4jWTrAiNlz7SKiaRh6XuPR3SNeasDUje1u2cOaG5EBc-nxvZtq5xDpQZmI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=u_ekIV2e-QtVQx6Oc3witQ&_nc_tpa=Q5bMBQKBp1OurFk5hPpObMnYbfyoaAHkvOxn23VoeWZlWcfp6jpwUeS2mA4xr9slQ8HZStHol91jZcAZYg&oh=00_AQXS67zhjpOC_jGC-V5KFl9wcOQsvTZvVOS0IUpcBnt7zQ&oe=6B340FA6",
@@ -37435,7 +37535,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261225-1317-fr.jpg"
    },
    "source_key": "post:100045261260562_1759449925573699",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -38553,7 +38653,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",

@@ -22576,7 +22576,23 @@
   "2026-12-25 15:00": {
    "langs": {},
    "slot_iso": "2026-12-25T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939705480_1754595292725829_8538701910143868274_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oNxRJqKIn18Q7kNvwEb9RXw&_nc_oc=Ado2XCyjGXDkROh1kRiumCHNiIgEDyjb4p4LUGtJEoa9UUIZqF7YlVSjqv3xZ6Pq2Eo&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=z6TzDHL3k55w6V0b7FeHHA&_nc_tpa=Q5bMBQLGpstmkhMFEzH9a9lfLWYtdf9sqqsiNL1u0Gd7ug5wXgSoufS2kY1ERod67ChQVLdnOVU97LivSQ&oh=00_AQVM56k2gpbrx8ooTZafOks_Odfc_H3uk8P_1Rsghvz-Xw&oe=6B33F58B",
+    "link": "https://www.facebook.com/story.php?story_fbid=1754595469392478&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "When I turned 18, my father began charging me $250 a month for my bedroom — five years later, following his funeral, his closest friend gave me a box and said, \"He wanted you to open this only after he was gone.\"\n\nMom d:ied when I was nine. Dad worked long hours, stocked the fridge, and signed my school paperwork. But he rarely showed any interest in how my day went.\n\n\"Can I get new shoes? These let water in,\" I remember asking him once.\n\n\"Put on another pair of socks,\" he said.\n\nI had a father, but he barely tried to act like a dad.\n\nOn my eighteenth birthday, he pushed a slip of paper across the kitchen table.\n\n\"Pay me $250 for your room. On the first of every month.\"\n\n\"You’re charging your own son rent?\" I asked in disbelief.\n\n\"You’re an adult now.\"\n\nI expected him to laugh.\n\nBut Dad was serious about collecting that $250 each month.\n\nI stocked shelves, contributed toward groceries, and struggled to save enough to leave.\n\nThen my car needed fixing, or my working hours were reduced.\n\nAnother month meant another $250.\n\nDad brought home beer or new fishing equipment while I glued my worn-out work shoes back together.\n\nSometimes an entire week passed without us speaking, crossing paths in the hallway like strangers.\n\nFive years later, Dad passed away unexpectedly.\n\nI'd spent years imagining how peaceful life would be without him.\n\nYet after his funeral, I stared at his work boots beside the door, unable to bring myself to move them.\n\nThat evening, his best friend, Frank, arrived carrying a cardboard box secured with packing tape.\n\n\"Your dad left this with me.\"\n\nHe placed it on the kitchen table.\n\n\"He asked me to give it to you only after he was gone.\"\n\nI laughed bitterly.\n\n\"What, did he save every dollar of rent I paid him?\"\n\nFrank remained serious.\n\n\"I wouldn’t make any guesses until you see what’s inside.\"\n\nI struggled to remove the tape.\n\nThen I opened the box.\n\nInitially, I thought Frank had given me the wrong one.\n\nBut when I examined its contents more closely, I collapsed into Dad’s chair, crying so uncontrollably that Frank had to support me.\n\nREAD THE REST OF THE STORY IN THE 1st COMMENT",
+    "wp_media_id": 2481,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261225-1500-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1754595469392478",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 18:00": {
    "langs": {},
@@ -22804,6 +22820,7 @@
    "resolved": "https://www.facebook.com/story.php?story_fbid=122123630805447073&id=61593412202747"
   },
   "link:943f81601ef5e0311863": {},
+  "link:9445b30d9ff87c09ec1f": {},
   "link:96048f20d82016597a61": {},
   "link:964a2d59268afcd0cd51": {
    "link": "https://www.facebook.com/share/p/19zdcunGJz/",
@@ -23777,6 +23794,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-23 21:00",
    "status": "used"
+  },
+  "post:100045261260562_1754595469392478": {
+   "fingerprint": "c9f989db55226102dfe8",
+   "link": "https://www.facebook.com/story.php?story_fbid=1754595469392478&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 15:00",
+   "status": "reserved"
   },
   "post:100045261260562_1754828812702477": {
    "fingerprint": "d708d78ba298a30f72d5",
