@@ -2666,7 +2666,7 @@
   "1240142009184080_122136122493399398": "2026-12-25T20:39:59+00:00",
   "1240142009184080_122136211131399398": "2026-12-26T12:28:23+00:00",
   "1240142009184080_122136212067399398": "2026-12-26T15:02:30+00:00",
-  "1240142009184080_122136212997399398": "2026-12-26T12:07:51+00:00",
+  "1240142009184080_122136212997399398": "2026-12-26T17:45:48+00:00",
   "1240142009184080_122136214935399398": "2026-12-26T12:17:05+00:00",
   "1240142009184080_122136215511399398": "2026-12-26T12:23:08+00:00",
   "1266426573217032_122133974187429703": "2026-12-14T15:40:15+00:00",
@@ -22910,23 +22910,27 @@
       },
       "1220855754440320": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151492777392187_1163425583247733",
        "error": null,
        "last_attempt": "2026-12-26T16:07:31+04:00",
        "mode": "schedule",
        "photo_id": "122151492723392187",
        "post_id": "1220855754440320_122151492777392187",
        "publish_ts": 1798305360,
-       "status": "published"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136212997399398_1483629400022703",
        "error": null,
        "last_attempt": "2026-12-26T16:07:49+04:00",
        "mode": "schedule",
        "photo_id": "122136212943399398",
        "post_id": "1240142009184080_122136212997399398",
        "publish_ts": 1798305780,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Našel jsem vdovu po synovi na letišti JFK s vnukem v náručí a jednosměrnou letenkou, o kterou nikdy nežádala, a když jsme dorazili na panství, sestra zbledla",
@@ -23231,7 +23235,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2100-it.jpg"
    },
    "source_key": "post:100045261260562_1759786235540068",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
