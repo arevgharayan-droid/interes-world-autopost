@@ -18852,7 +18852,15 @@
   "2026-12-26 21:00": {
    "langs": {},
    "slot_iso": "2026-12-26T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936173448_1754856702699688_471304571852365161_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_-PVuIXqe44Q7kNvwFoHHX8&_nc_oc=Ado7ZaRDiyrXEozisL5fUGg_eJ4j8wS1cWGgkC8WlddXOhIVSKGjq1Jli0vH1fh1qBQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FT5dKTv1hzZHgBx8OtGkAA&_nc_tpa=Q5bMBQJ-yddb8YOf2tosESuUnbNjucg7BThUwg3xnUluJB8kN4wecbWhRlgxzCHmk-f7O02axsWqdzbJrw&oh=00_AQWljGUeXKBdhvB9i0_n1wmC1ItMpvsoyoB3xCqv7QrgiA&oe=6B3567EF",
+    "link": "https://www.facebook.com/story.php?story_fbid=1754856772699681&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My son discovered something shiny beneath our bed — the instant I recognized it, I realized my husband had been keeping a terrible secret from me.\n\nMy husband, Matt, and I have very little. Our bedroom furniture is secondhand, our car makes a strange noise whenever we turn left, and most of our son's clothes are hand-me-downs.\n\nYet I'd never been happier. After years of sorrow and heartbreak, I finally had the family I'd always wanted.\n\nOur eighteen-month-old son, Oliver, loves crawling into places he shouldn't.\n\nLast Saturday, while I was folding laundry, he slipped beneath our bed.\n\n\"\"Finding treasures again, buddy?\"\"\n\nHe emerged with a grin, holding something shiny between his tiny fingers.\n\nBefore I could see it clearly, he put it in his mouth.\n\nPanicking, I hurried over and made him spit it out.\n\nBut when I recognized the object, my heart nearly stopped.\n\nI knew the setting, the delicate band, and even the little scratch beside one of the diamonds.\n\nMy hands shook as I turned it over and read the inscription:\n\n\"\"Always, my Emma.\"\"\n\nSix years earlier, my fiancé, Daniel, had proposed with that very ring. We'd reserved our wedding venue, mailed invitations, and even chosen names for our future children.\n\nTwenty-three days before our wedding, Daniel lost his life in a car accident.\n\nDuring the funeral, a white cloth covered his face because of his extensive injuries.\n\nI removed my engagement ring and placed it in his hand.\n\n\"\"I won't need this without you. You were supposed to be my always,\"\" I whispered.\n\nI watched as they closed his casket.\n\nI met Matt three years after Daniel's death. He hadn't even lived in our town when the accident occurred.\n\nThe comfort I felt around him seemed strangely familiar. I believed life had simply given me another chance with a good man.\n\nYet now, the ring I'd buried with Daniel rested in my palm, covered in my son's saliva.\n\nWhen Matt returned from work, I set it on the kitchen table.\n\n\"\"Oliver found this under our bed.\"\"\n\nThe color drained from Matt's face.\n\nHis lunchbox fell from his hand.\n\n\"\"Emma...\"\"\n\n\"\"How did it get here? I buried this ring with Daniel!\"\"\n\nHe pulled out a chair and sank into it.\n\n\"\"Oh, God. I'm so sorry.\"\"\n\n\"\"Sorry for what?\"\"\n\nHe glanced at our son before looking back at me.\n\n\"\"I've been terrified of this moment since the day I met you. It's time you knew the whole truth.\"\"\n\nFULL STORY BELOW 👇\""
+   },
+   "source_key": "post:100045261260562_1754856772699681",
+   "status": "preparing"
   },
   "2026-12-26 23:30": {
    "adhoc": true,
@@ -19159,6 +19167,7 @@
   "link:c15e238fa9a9a5003750": {},
   "link:c2eb88c0585087877459": {},
   "link:c556b9e27da7753d71aa": {},
+  "link:cb47074f624506b02217": {},
   "link:cd3cb139a8a68248be61": {},
   "link:cdb04f64c2056753c44d": {},
   "link:d0e47e55203919166e4e": {},
@@ -19830,6 +19839,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 14:30",
    "status": "used"
+  },
+  "post:100045261260562_1754856772699681": {
+   "fingerprint": "417f20b202a0f03a495d",
+   "link": "https://www.facebook.com/story.php?story_fbid=1754856772699681&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-26 21:00",
+   "status": "reserved"
   },
   "post:100045261260562_1755068922678466": {
    "fingerprint": "acbbb08a2424b01285f0",

@@ -18541,7 +18541,23 @@
   "2026-12-26 21:00": {
    "langs": {},
    "slot_iso": "2026-12-26T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767194_1760932672092091_9039156391135932111_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=A7MAfXB7O-oQ7kNvwHbZSRr&_nc_oc=Adrc2cr4QsypCrodLvgRElvgERro0M5eHuGabkQdKWt3rKHvyx96oRumj9r3X2_6zOo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0nizduKeEEg4Uphi2562YA&_nc_tpa=Q5bMBQJuI8w0NDidgz9fHemEFwLfqNqe95laxE_SVJnSU5Ge3dNSULHhqXA57xBF14FBh83RVkJCFqzz4w&oh=00_AQWAoKVMchmdjW325CliMEL04gD8gUqegO3mAvG0Ud6Q4Q&oe=6B358565",
+    "link": "https://www.facebook.com/story.php?story_fbid=1760933275425364&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "During Thanksgiving dinner, my parents insisted I spend $82K on my sister’s dream wedding or be de:ad to the family. Now Dad is crying through 52 voicemails while my family calls me 200 times a day...\n\nMy parents delivered their ultimatum between the turkey and pumpkin pie.\n\nNot in private.\n\nNot with kindness.\n\nBefore thirty-six relatives, my father announced, “Nathan, your sister needs your answer tonight.”\n\nMy sister Brooke sat next to her fiancé, tears already glistening in her eyes, perfectly rehearsed. My mother rested a hand on Brooke’s shoulder as though shielding an injured princess.\n\nI put down my fork. “Answer to what?”\n\nMom rose.\n\nAll conversations stopped.\n\n“Pay for your sister’s dream wedding,” she said, “or you’re dead to this family.”\n\nSomeone gasped.\n\nNo one protested.\n\nDad pushed a folder toward me. It contained vendor estimates, a venue agreement, floral arrangements, and a figure circled in red.\n\n$82,000.\n\nThe outrageous amount nearly made me laugh.\n\nBrooke wanted a vineyard wedding, a designer gown, imported flowers, a live string quartet, and a reception menu costing more per person than my monthly groceries when I first lived independently.\n\n“You’re serious,” I said.\n\nMy mother’s expression hardened. “You make more than enough.”\n\nI earned a comfortable income. After a decade of seventy-hour workweeks, sleeping in rental cars on sales trips, and expanding a single-truck logistics business into a regional company, I could finally buy gas without checking my bank balance.\n\nMy family considered it luck.\n\nThey described Brooke’s extravagant spending as “having standards.”\n\nDad leaned toward me. “Your sister supported you.”\n\nI turned to Brooke. “When?”\n\nShe lowered her eyes.\n\nMom snapped, “Emotionally. She believed in you.”\n\nBrooke had once complained to her college friends that my thrift-store suits embarrassed her when I attended client meetings. Since nineteen, she'd requested money every Christmas, calling it a loan. She'd never repaid a dollar.\n\nI surveyed the table. Aunts. Uncles. Cousins. People who'd enjoyed meals I'd funded, borrowed money I'd never brought up, and smiled whenever Mom accused me of selfishness for not spoiling Brooke enough.\n\nThen Mom spoke louder.\n\n“Every person at this table agrees. You owe her this.”\n\nNobody responded.\n\nTheir silence was their vote.\n\nMy wife, Claire, squeezed my hand beneath the table. Our two children sat motionless, old enough to recognize rejection but too young to understand how adults could disguise it as tradition.\n\nI got up.\n\nBrooke cried even harder. “So you’re ruining my wedding?”\n\n“No,” I said. “I’m refusing to buy your fantasy.”\n\nDad’s face went purple. “Then get out.”\n\nI nodded, helped my children into their coats, and walked out without raising my voice.\n\nBefore midnight, I'd made a single phone call.\n\nBy dawn, the first notices had been sent.\n\nNow they phone me two hundred times daily.\n\nDad has left fifty-two tearful voicemails.\n\nBecause they'd overlooked one simple fact.\n\nI wasn't merely their family wallet.\n\nI was the reason they still had a roof over their heads.\n\nTo be continued in C0mments 👇",
+    "wp_media_id": 3838,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2100-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1760933275425364",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-26 23:30": {
    "adhoc": true,
@@ -18803,6 +18819,7 @@
   "link:a5f9c15fa4bf1ef5e7df": {},
   "link:a790460ab3edcad96bcc": {},
   "link:a960db26d2bb17fe2dbe": {},
+  "link:a9da30d5542aa51dcefb": {},
   "link:ac74943a87b34a96b5c3": {},
   "link:af9cd8a10247e0df48fe": {},
   "link:b0bc6178c26384523788": {
@@ -20163,6 +20180,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
    "status": "used"
+  },
+  "post:100045261260562_1760933275425364": {
+   "fingerprint": "ba4bc1a1c7c9697b2a60",
+   "link": "https://www.facebook.com/story.php?story_fbid=1760933275425364&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-26 21:00",
+   "status": "reserved"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
