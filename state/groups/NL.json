@@ -5,6 +5,7 @@
   "0008b934991d55bf3b45": "2026-12-18T22:30:46+00:00",
   "013266d2c72ff5b11aa7": "2026-12-15T19:51:25+00:00",
   "0253e1282bc30a4de08f": "2026-12-13T20:36:48+00:00",
+  "0341d9566cf3b215aaf1": "2026-12-26T11:39:00+00:00",
   "04be18cd7977d963caa7": "2026-12-12T14:36:50+00:00",
   "061154b89eee4f34d119": "2026-12-16T19:29:11+00:00",
   "06ed04fc78993460dbc8": "2026-12-15T16:35:51+00:00",
@@ -70,6 +71,7 @@
   "5bcd69c02c04f072b52d": "2026-12-18T22:40:23+00:00",
   "5c30b0c7fdfb557a9d60": "2026-12-23T23:12:16+00:00",
   "5f279303904f611f81bd": "2026-12-17T22:30:30+00:00",
+  "5f6a1440eb33068eecbc": "2026-12-26T11:39:00+00:00",
   "5fa2601d2b9e1365375c": "2026-12-23T09:52:18+00:00",
   "60146346f7fa94a8c203": "2026-12-15T15:30:14+00:00",
   "6162af2410d060d1a888": "2026-12-18T22:38:01+00:00",
@@ -146,6 +148,7 @@
   "c1fce11adb9106a72c81": "2026-12-24T02:29:54+00:00",
   "c2bb937a15ce1f63bf12": "2026-12-13T18:33:40+00:00",
   "c698e9d7a762d57425ff": "2026-12-14T11:03:05+00:00",
+  "c7fbbf4bcc8d8301cbe4": "2026-12-26T11:39:00+00:00",
   "c8f661a07a6d55e9165b": "2026-12-23T10:15:47+00:00",
   "c91d6911e6afae0baff7": "2026-12-23T10:15:47+00:00",
   "c9544a1f3ffd56b4270b": "2026-12-15T19:51:25+00:00",
@@ -18664,7 +18667,96 @@
   },
   "2026-12-26 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann warf mich für seine heimliche zweite Frau raus und dachte, ich nähme nur drei Koffer mit, doch am nächsten Morgen rief er panisch an",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3854,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man zette me op straat voor zijn heimelijke tweede vrouw, maar de volgende ochtend belde hij in paniek omdat ik had meegenomen wat hij nooit had willen zien",
+     "warnings": [
+      "часть 1 не обрывается на «…»"
+     ],
+     "wp_error": null,
+     "wp_id": 3853,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido me expulsou de casa para ficar com a nova esposa, mas na manhã seguinte ele ligou em pânico ao descobrir o que eu levei comigo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2542,
+     "wp_media_id": 2541,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-2330-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939722254_1750658933119465_2613177189797671314_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OYDErghJOLAQ7kNvwHvIUcb&_nc_oc=AdpB43HH3748Uh0eq7Xm288MtLZsorfxTvBNB_IOwjwY7rGixcKjbJET39gs99gZUoQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=70ySEw_seOGm3YIOw3Zh8Q&_nc_tpa=Q5bMBQKMBA9Mr9UD8PVMBhuSGwqJsu5kQyi-dZuP11VtvB8d7SzY79UxXnWf4HEmbysUXSQ8-hQv6O7vug&oh=00_AQXaI_OcbqErlWkFAHKI7zBP7NT02oS0MZQRkDZrj8tGjQ&oe=6B356F47",
@@ -18676,7 +18768,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2330-nl.jpg"
    },
    "source_key": "post:100045261260562_1750659363119422",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20139,7 +20231,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751113379740687": {
    "fingerprint": "fe4646297cff2b5ccc88",
