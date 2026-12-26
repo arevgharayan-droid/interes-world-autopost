@@ -39,6 +39,7 @@
   "3a888478bd2c786d469d": "2026-12-18T22:30:54+00:00",
   "3af4f99d45d0d1ee6a8d": "2026-12-20T23:12:01+00:00",
   "3b7161c8d9f491e68f13": "2026-12-14T11:04:37+00:00",
+  "43461a3531492035d50a": "2026-12-26T11:34:16+00:00",
   "448928106bbcd18f0262": "2026-12-23T23:14:15+00:00",
   "45ae82b1615493d86b0d": "2026-12-15T09:51:54+00:00",
   "5059e1a0cd40902c1b43": "2026-12-17T01:01:19+00:00",
@@ -54,6 +55,7 @@
   "631b5533af4fe4491efe": "2026-12-20T23:10:14+00:00",
   "6357b641c264e6595c55": "2026-12-12T14:36:55+00:00",
   "63f16555031b73bca93f": "2026-12-17T22:31:47+00:00",
+  "647ff486677f4b21bfd0": "2026-12-26T11:34:16+00:00",
   "652b0c8ac77f893394e6": "2026-12-18T22:38:50+00:00",
   "661c3d5d21b022a8177b": "2026-12-23T23:12:17+00:00",
   "66ad587f875b0100156a": "2026-12-13T18:33:26+00:00",
@@ -24200,7 +24202,79 @@
   },
   "2026-12-26 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я вышла замуж за лучшего друга и думала, что у нас идеальная жизнь, но когда я сообщила о беременности его матери, она побледнела и спросила, неужели он мне ничего не рассказал",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2521,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hamile olduğumu müjdelediğimde kayınvalidemin yüzü bembeyaz oldu ve \"Eyvah, sana hiçbir şey söylemedi mi?\" dedi, en yakın arkadaşımla evliliğim bir anda sarsıldı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2522,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939739906_1758472415671450_4043722085314094787_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Wn41-xNkm-MQ7kNvwE30HXo&_nc_oc=AdqOEt9yiqp7TapUS7P6BSvTTFnU9-RNLeMtKKvbS2uPBhhJf4RAdCViB8xB88ClN6c&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=XdQdG9BFsNOb2q0H21s-Uw&_nc_tpa=Q5bMBQKag1DGnGBphqpwxBiSII3AfOR02Mw0JqctpcEnjKr-0vSQl4iExmkJRLCMkmtSSd1YLnVgV4RHKQ&oh=00_AQX24wvQgXjxejZLyeAf4e20gbsgEb_S-8lU36FtkJgt-A&oe=6B358B40",
@@ -24212,7 +24286,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-1600-ru.jpg"
    },
    "source_key": "post:100045261260562_1758472475671444",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25508,7 +25582,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1759152068936818": {
    "fingerprint": "4a1df2725e3ad0b30b3b",
