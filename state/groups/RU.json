@@ -51,6 +51,7 @@
   "58542e464ef1602673c5": "2026-12-20T17:37:38+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
   "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
+  "5bb6381d9d0097820c79": "2026-12-26T11:36:48+00:00",
   "6039fc77965df1d8a577": "2026-12-23T10:13:28+00:00",
   "617ae12ff0d4e863e385": "2026-12-20T23:12:50+00:00",
   "631b5533af4fe4491efe": "2026-12-20T23:10:14+00:00",
@@ -70,6 +71,7 @@
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
   "7cc0bd844d74192988ca": "2026-12-13T23:17:14+00:00",
   "81f19c6505524ed6174e": "2026-12-15T01:08:05+00:00",
+  "85eaa6794e39a2cce853": "2026-12-26T11:36:48+00:00",
   "86a7ed637dce4ce41c34": "2026-12-23T10:16:16+00:00",
   "8e5d0d7ddb3ce01aa5bd": "2026-12-25T09:19:06+00:00",
   "8ed7593bf5a4d4428456": "2026-12-16T14:01:31+00:00",
@@ -24397,7 +24399,79 @@
   },
   "2026-12-26 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через шесть дней после кесарева я просила родителей о помощи, а мать выложила фото с круиза, и когда отец полез в мой счёт, я открыла ноутбук",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2534,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Doğumumdan altı gün sonra babam kartımdan para çekmeye çalışırken annem gemiden tatil fotoğrafı paylaşıyordu, ama onların hiç hesaba katmadığı bir dosyam vardı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2535,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740980_1756132752572083_3120085173343036845_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FKZiQTKRCeAQ7kNvwFxXPqA&_nc_oc=AdogpDiMfbsg3csWaEPfkYmGzIS2-SHdg0UBlQH7lWAejXLqJwP-6UUspDq6KzoS54A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6fmGblpW49_Hgzo7qpQ--w&_nc_tpa=Q5bMBQIE4zVxQP_ALlsaT7pzg3QzY01lpcMHnWFGSG1v5FVOhoWOgGuk69vA0-Kh077d4seZqaQ00Ck4xw&oh=00_AQWpF-4JJDkgQjamveF8C1uh8g9jwr4EMl8fazF6giI5jA&oe=6B3574FB",
@@ -24409,7 +24483,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-2330-ru.jpg"
    },
    "source_key": "post:100045261260562_1756133059238719",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25658,7 +25732,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1756551122530246": {
    "fingerprint": "5935abcefad0f2d8b54a",
