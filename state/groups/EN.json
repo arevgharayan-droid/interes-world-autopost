@@ -33,6 +33,7 @@
   "740f94a636e7d63936a3": "2026-12-20T11:36:33+00:00",
   "79d3dc463e5f20d38724": "2026-12-13T20:36:31+00:00",
   "81fd6ddfb865f6c96a7a": "2026-12-25T18:49:40+00:00",
+  "87780c138652afb6f301": "2026-12-26T11:38:41+00:00",
   "8c0e01f4275a0bfca30a": "2026-12-18T22:39:17+00:00",
   "9bb69b6d925679c6c698": "2026-12-17T22:31:50+00:00",
   "a1ebacc8f2fea8640394": "2026-12-23T10:12:11+00:00",
@@ -11817,7 +11818,72 @@
   },
   "2026-12-26 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My brother-in-law sent me to the \"public dining\" table at my sister's graduation dinner, but twenty minutes later the chairman walked over and called me by name",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3849,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935987727_1755936462591712_6558323830898019651_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tbKDQ_ClrFAQ7kNvwEjvxeM&_nc_oc=AdqfTanN2GOHJDciTVvsjCEz30uLvT_se33SgiSzqmJsix_U5zcafYnf-fzc1CxKFUI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7Jn86a7qCOp7SWlv0Q3XPQ&_nc_tpa=Q5bMBQKycOc2A4z43sBN_mt0EH2IhPmdBjPI2ZwJyFvHMewiC0FnFkPs88n2Xce8kq-Z22ISZNMUfYosOw&oh=00_AQWW-eASn00ZZRmQz_QKY5D4l3Dfjp8XYIIDg7uxw8uzlw&oe=6B3577C7",
@@ -11829,7 +11895,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2330-en.jpg"
    },
    "source_key": "post:100045261260562_1755936495925042",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -12820,7 +12886,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1756123649239660": {
    "fingerprint": "63c9d573b12b90b706ca",
