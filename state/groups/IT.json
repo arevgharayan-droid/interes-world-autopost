@@ -23608,8 +23608,11 @@
      "generated": true,
      "pages": {
       "1106793902521611": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-26T16:16:00+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798313820,
+       "status": "sending"
       },
       "1220855754440320": {
        "attempts": 0,
