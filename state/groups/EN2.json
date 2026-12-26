@@ -12,6 +12,7 @@
   "17f8e24f686b6c9ed95a": "2026-12-18T22:32:30+00:00",
   "1bf11df9bb34d0b23640": "2026-12-25T18:48:02+00:00",
   "1d7f801d2c452b665528": "2026-12-13T23:13:53+00:00",
+  "2e8a32b518f04a0a5fa7": "2026-12-26T11:34:03+00:00",
   "35391da0fd1e5020e8db": "2026-12-23T23:11:58+00:00",
   "365cced6cf514748fe04": "2026-12-20T17:37:16+00:00",
   "40af6def1e2dc99f4910": "2026-12-13T23:18:06+00:00",
@@ -18520,7 +18521,72 @@
   },
   "2026-12-26 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My wife cooked 38 dishes for 75 guests through two sleepless nights, and when my daughter-in-law moved the party to a restaurant, I made one quiet decision",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3811,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939768764_1759797045538987_6077812745704819253_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cDQiPzo-IFcQ7kNvwGReJNV&_nc_oc=AdrFTwmo8HcTQ5npMpnB4B-sOYjyIQ_IO7UNfc2OYpr_qbQMoZ44I5Nerkfql5pBzcQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RcIgE1UpirBx9rTQRxYCnw&_nc_tpa=Q5bMBQIOZH9negxn-wljy3HGS1S7cm_LvlOSZZ7LBt9B3BhETqv-QYDvXXEX_ZohYvjtBOaU0l90N75PtA&oh=00_AQX49nLF4IY1tI5QAXliuz03FNGuiH9MSji3N-BPg0Ry8w&oe=6B356D98",
@@ -18532,7 +18598,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-1600-en2.jpg"
    },
    "source_key": "post:100045261260562_1759797535538938",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19611,7 +19677,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
