@@ -24365,13 +24365,17 @@
      "generated": true,
      "pages": {},
      "title": "Aylardır tek başıma baktığım yatalak kaynanamı kocamın metresiyle yaşadığı eve götürüp bıraktım ve son sözümden sonra ikisinin de yüzü bembeyaz oldu",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2530,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-26T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741029_1760641392121219_5519051321473086352_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IQHAf6Tq8wAQ7kNvwHv_fV6&_nc_oc=AdrMfOd3vWcIvJmcnCTgkMNX_bjIlnoliaSmiXXvtKEIJHxddGqL3MfvziqCSz_qXyI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=r5VGQcwZ-zFtRd57PCWqxg&_nc_tpa=Q5bMBQIADR9kvtr4LgxLu2CSgY_H7JeU5w7pm46obHytDC-Sez4fXrTd1ruycsf8QgwHUuvjqWq20ZKEag&oh=00_AQUcJk6qO-rLKB3vKeS08Uh1vCbTDuZUySNS0DXuhGwV8Q&oe=6B3564A0",
@@ -24383,7 +24387,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1760641418787883",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25685,7 +25689,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
