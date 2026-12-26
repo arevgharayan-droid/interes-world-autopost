@@ -18802,6 +18802,7 @@
       },
       "1262322626965582": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-26T16:14:11+04:00",
        "mode": "immediate",
@@ -18858,23 +18859,27 @@
       },
       "673710079162922": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122249883056895613_1485324270440967",
        "error": null,
        "last_attempt": "2026-12-26T16:11:58+04:00",
        "mode": "immediate",
        "photo_id": "122249883032895613",
        "post_id": "673710079162922_122249883056895613",
        "publish_ts": 1798287118,
-       "status": "published"
+       "status": "done"
       },
       "714226118434052": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122211984764902657_1721700922689022",
        "error": null,
        "last_attempt": "2026-12-26T16:12:03+04:00",
        "mode": "immediate",
        "photo_id": "122211984740902657",
        "post_id": "714226118434052_122211984764902657",
        "publish_ts": 1798287123,
-       "status": "published"
+       "status": "done"
       },
       "892503027289970": {
        "attempts": 1,
