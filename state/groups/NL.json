@@ -137,6 +137,7 @@
   "b5c3595c1c606689a900": "2026-12-23T23:16:07+00:00",
   "b85d883b1c6448346466": "2026-12-20T11:36:41+00:00",
   "b9dcfe390a805546edcd": "2026-12-23T23:17:26+00:00",
+  "bcd297d37fd9d737b7c4": "2026-12-26T11:36:40+00:00",
   "bce559551c7885d1b4ae": "2026-12-12T14:36:50+00:00",
   "bf9fbf99a2cafa5dd6a1": "2026-12-20T11:36:41+00:00",
   "c063d6c02ba57e9107bf": "2026-12-13T23:14:06+00:00",
@@ -161,9 +162,11 @@
   "dd2e83371e73f9a0f098": "2026-12-20T23:10:08+00:00",
   "dd5370d1101372b25c45": "2026-12-23T10:15:47+00:00",
   "de764b1ecc4e71dafe11": "2026-12-16T14:01:34+00:00",
+  "deb958ca669c4be54b4d": "2026-12-26T11:36:40+00:00",
   "e04c55abdd3c0a8f0b6a": "2026-12-13T10:11:43+00:00",
   "e1d5d6ea22cb823b4768": "2026-12-13T20:36:48+00:00",
   "e379718a66f783b67b64": "2026-12-16T12:00:12+00:00",
+  "e396599cf8a30c5c5cd0": "2026-12-26T11:36:40+00:00",
   "e643a0607d498193187f": "2026-12-18T22:32:07+00:00",
   "e773c87df0d6fe44371b": "2026-12-23T10:14:43+00:00",
   "e7bc737bdb683b974319": "2026-12-16T14:01:34+00:00",
@@ -18415,7 +18418,88 @@
   },
   "2026-12-26 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mamas jüngerer Freund verschwand bei jedem Familienessen vor dem Nachtisch, bis meine Tochter ihm folgte und weinend mit seiner Aktentasche zurückkam",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3832,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn moeders verjaardag vertrok haar jongere vriend weer vóór het toetje, maar toen mijn dochter huilend zijn aktetas op tafel zette, begreep ik waar hij elke avond heen ging",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3830,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Todo domingo o namorado mais novo da minha mãe sumia antes da sobremesa, até que minha filha o seguiu e voltou chorando com a pasta dele nos braços",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-26T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939705943_1758208569031168_6519830893408076024_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=W76_JIUk_dAQ7kNvwG5H1jJ&_nc_oc=AdqQQ46HVeabckdVzlnbqbzuhog4Tr_2KHgMDm58FYlSC-oaLO-RBSZJ6O5CetgUsPk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=0UDbUwAo58vwk8HulStSwQ&_nc_tpa=Q5bMBQKCh9jjdH7NB2PvRlsJR_0M-7KrXQ-2BZg8wfrTZIE4X9EBo9WLiHz4YsVHJN1fxlMPr2I-SSma6g&oh=00_AQVw0kzizUVywl2k4KMwahv-EZhRAbZNbOEqTSnINY-7mw&oe=6B3587F6",
