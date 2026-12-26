@@ -70,6 +70,7 @@
   "4de64d39fe010fdea2c3": "2026-12-23T23:30:32+00:00",
   "4fe5d9072e24c49a0d2d": "2026-12-17T22:33:26+00:00",
   "517468f990e15d84d14c": "2026-12-25T09:22:42+00:00",
+  "52a3fd30216c8cdd22ad": "2026-12-26T11:44:47+00:00",
   "5506d47cffb3133d19c5": "2026-12-14T11:10:51+00:00",
   "5a418c26c8cd60225365": "2026-12-15T09:51:45+00:00",
   "5d3f8a7787654b73c5ea": "2026-12-18T22:38:02+00:00",
@@ -138,10 +139,12 @@
   "b05797e18e4fede92885": "2026-12-13T10:11:59+00:00",
   "b06aabc9d1ff59bda286": "2026-12-20T22:43:49+00:00",
   "b10bb5cc2f9572dddf57": "2026-12-23T10:22:45+00:00",
+  "b1895e871d44cc22dffe": "2026-12-26T11:44:47+00:00",
   "b193e297365f525b6662": "2026-12-13T23:26:33+00:00",
   "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
   "b27c7ab146a3da14f2c2": "2026-12-19T11:30:10+00:00",
   "b5ce009dcca02a1f7713": "2026-12-13T23:17:48+00:00",
+  "b75964a97db1d0824b37": "2026-12-26T11:44:47+00:00",
   "b84c20858c854fe193a9": "2026-12-25T09:18:33+00:00",
   "baec64732c3bdf9aa7f3": "2026-12-13T23:26:33+00:00",
   "bc0b6c14514bf078f08a": "2026-12-14T11:06:32+00:00",
@@ -40931,9 +40934,122 @@
   },
   "2026-12-26 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عدتُ من سنغافورة قبل موعدي بيومين فوجدت زوجتي الحامل في شهرها الثامن تغسل قدمَي أمي على الرخام، وبعد أن حزمتُ حقيبتين وفتحتُ كشوف الحساب عرفتُ من كان يسرق أموالنا",
+     "warnings": [
+      "часть 3: 419 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2550,
+     "wp_media_id": 2548,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Volví de Singapur dos días antes y encontré a mi esposa embarazada de ocho meses de rodillas lavando los pies de mi madre, pero lo que descubrí en mis cuentas lo cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2549,
+     "wp_media_id": 2548,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis rentré de Singapour deux jours plus tôt et j'ai trouvé ma femme enceinte de huit mois à genoux devant ma mère, mais ce que j'ai découvert dans mes relevés bancaires a tout changé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3867,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T23:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741976_1760446178807407_7312536126027845378_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VdS0E9yI2YkQ7kNvwF64YOY&_nc_oc=AdrUXVXmz8XoK3TeH1uQpSAml8Ck1kfbzwJfTGaOqmI7bylfOy8Q-GHiTv59nFzOhvM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7z5KkXwZglgMbSCb6o5S2w&_nc_tpa=Q5bMBQIet47x_MKt774c-etPiN7Y2xlfzoYAQu7B0OhtkxmMj5csZm3Y4MgHgpQpQHsHntr_IR5HDALP-A&oh=00_AQW-j6vFtc7PktYrAVevLWSo1pekUke4qjiz-XQliZm_Aw&oe=6B358266",
+    "link": "https://www.facebook.com/story.php?story_fbid=1760446398807385&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I returned home unexpectedly and discovered my eight-month-pregnant wife kneeling on the marble floor, sobbing as my mother demanded she wash her feet. “This house belongs to my children, not you,” she said. I remained silent, packed two suitcases, examined the bank statements, and uncovered who had been draining our finances for months.\n\nThe first thing I noticed was my wife’s swollen hands immersed in a silver basin. Then I saw my mother’s bare foot resting on Elena’s shoulder, treating my eight-month-pregnant wife like furniture.\n\nI'd returned from Singapore two days ahead of schedule. My plane landed at dawn, and I'd planned to surprise Elena with breakfast. Instead, I stepped through our glass front doors and heard sobs echoing through the marble foyer.\n\n“Scrub harder,” my mother said. “This house belongs to my children, not you.”\n\nElena was kneeling in a damp maternity dress, her tears dripping into the basin. My younger brother, Lucas, stood against the staircase, recording everything on his phone.\n\n“Mom’s teaching her gratitude,” he said when he spotted me. “Don’t ruin it.”\n\nMy mother slowly turned around, her smile unchanged.\n\n“Daniel. You’re home.”\n\nElena stared at me with fear rather than relief. That hurt the most. This clearly wasn't the first time. She'd learned not to expect anyone to save her.\n\nThe basin bore our family crest, a wedding present from my mother. Elena had once decorated it with white roses for our anniversary. Now filthy water spilled over its silver rim as my mother watched her struggle to breathe. Even from the doorway, I could see my unborn son kicking beneath her dress.\n\nI crossed the foyer, removed my mother’s foot from Elena’s shoulder, and helped my wife to her feet.\n\n“Pack a bag,” I said quietly.\n\nMy mother laughed. “For her?”\n\n“For us.”\n\nLucas lowered his phone. “You’re choosing her over family?”\n\nI glanced at Elena’s shaking knees and the red marks on her wrists. “I’m choosing my family.”\n\nMy mother’s expression hardened. “You own nothing without me. The company, the house, the accounts—everything came from your father.”\n\nAt least, that's what she thought.\n\nI carried Elena upstairs, contacted her doctor, and packed two suitcases. Hers and mine. I didn't raise my voice or make threats. I refused to give my mother the confrontation she wanted.\n\nAs Elena changed clothes, I unlocked my study drawer and retrieved six months of bank statements.\n\nThere they were again: recurring transfers from our household reserve to shell companies with innocent-sounding names—Lark Consulting, Northbridge Interiors, Meridian Wellness.\n\nTotal missing: $684,000.\n\nMy mother appeared at the door.\n\n“You’ve been careless,” she said. “Elena spends too much.”\n\nI flipped a page and discovered Lucas’s signature on a transfer authorization he believed had been erased.\n\nThen I checked the receiving account.\n\nIt wasn't Elena’s.\n\nIt belonged to my mother.\n\nI shut the folder.\n\n“You’re right,” I said. “Someone in this house has been careless.”\n\nShe smiled, convinced I'd given in.\n\nI grabbed the suitcases, held Elena’s hand, and left without looking back....\n\nThe full story will be in the comments below. 👇",
+    "wp_media_id": 3866,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2330-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1760446398807385",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 00:00": {
    "langs": {},
@@ -41255,6 +41371,7 @@
    "resolved": "https://www.facebook.com/story.php?story_fbid=122124154641444459&id=61593333781016"
   },
   "link:de27e456813f741530ba": {},
+  "link:dea188a3b81cd7a28496": {},
   "link:e0567956e7586836197a": {},
   "link:e20958b9f0b04b65f140": {},
   "link:e22265b73e0da4eb906e": {},
@@ -42091,6 +42208,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 18:30",
+   "status": "used"
+  },
+  "post:100045261260562_1760446398807385": {
+   "fingerprint": "31e55c825b26a25812ae",
+   "link": "https://www.facebook.com/story.php?story_fbid=1760446398807385&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-26 23:30",
    "status": "used"
   },
   "post:100050386034442_1717217389967779": {
