@@ -85,6 +85,7 @@
   "739f08a3606579df8bfd": "2026-12-23T09:52:18+00:00",
   "74a178da8fe10037838f": "2026-12-13T23:17:26+00:00",
   "78540d5c747cc28abe88": "2026-12-13T20:36:48+00:00",
+  "78fdd5fdd95ab999360d": "2026-12-26T11:35:08+00:00",
   "790707be1982a7a99b41": "2026-12-13T23:17:26+00:00",
   "7ad5bdbd57c73678532c": "2026-12-17T22:36:47+00:00",
   "7c591e2250c342db3b9d": "2026-12-20T11:36:41+00:00",
@@ -96,6 +97,7 @@
   "82aafd2a98bcb09fc6e8": "2026-12-13T23:14:06+00:00",
   "82cda8e0d0e2f5182a7a": "2026-12-23T23:12:16+00:00",
   "84204cea3142be0653e4": "2026-12-23T10:14:43+00:00",
+  "850c3c19861d26fad808": "2026-12-26T11:35:08+00:00",
   "85733ba050e8ec60a1b6": "2026-12-13T23:15:49+00:00",
   "85f7f12b81cc8813df12": "2026-12-13T23:15:49+00:00",
   "86b7106443399c6e7e19": "2026-12-20T22:43:49+00:00",
@@ -151,6 +153,7 @@
   "d04fad4e68a2bc3b8b9e": "2026-12-17T22:36:47+00:00",
   "d0809b1761e2fe3005a0": "2026-12-13T23:17:26+00:00",
   "d261aac7448ce9126c59": "2026-12-23T23:13:20+00:00",
+  "d712a9600e4d2540942e": "2026-12-26T11:35:08+00:00",
   "d9890e4df2a8ce1937fe": "2026-12-20T23:11:27+00:00",
   "daa7e72fe2b5d688fbd8": "2026-12-13T23:20:11+00:00",
   "db946e18db66e34fd2bc": "2026-12-20T11:37:49+00:00",
@@ -18276,7 +18279,102 @@
   },
   "2026-12-26 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sechs Tage nach der Geburt nahm mein Mann mein Auto zum Familienessen und ließ mich allein, doch als mein Vater einen Wagen schickte, verstummte seine ganze Familie",
+     "warnings": [
+      "часть 1: 864 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3819,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Zes dagen na de bevalling nam mijn man mijn auto mee naar een familiediner zonder ons, maar toen ik mijn vader belde, stond het hele gezelschap plotseling stil",
+     "warnings": [
+      "часть 1: 743 слов",
+      "часть 2: 546 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3818,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Seis dias depois do parto, meu marido levou meu carro para um jantar sem nós, mas bastou uma ligação ao pai que eu evitava para o riso na mesa acabar",
+     "warnings": [
+      "часть 1: 826 слов",
+      "часть 2: 544 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2528,
+     "wp_media_id": 2527,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-1600-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939739159_1758150725703619_467315556847536175_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Re2b5UU3hDgQ7kNvwG3hWVx&_nc_oc=AdqctLEbsZejcsbuYmB4a_Iccy0ooDR1y58w_dMxE_LFRxtCKQbipjpnXOs3WexbaV0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=zvwfaqothpUaLKAJVpYuxg&_nc_tpa=Q5bMBQIq0bLqvxp8ZxSVPYNBoI_v4jSlLGjL_Axa3yqgKPcn6KHLcgOS3Y9nw5cemo9wXbNHNVA9mAi1Gw&oh=00_AQW73XohyZKo9JDWdNGTsKKdK2BoORUhkgdRD5KFUo4Efw&oe=6B355E30",
@@ -18288,7 +18386,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-1600-nl.jpg"
    },
    "source_key": "post:100045261260562_1758150879036937",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -19907,7 +20005,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1759150355603656": {
    "fingerprint": "8a26076e640e24c5d531",

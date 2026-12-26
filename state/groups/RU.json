@@ -42,6 +42,7 @@
   "43461a3531492035d50a": "2026-12-26T11:34:16+00:00",
   "448928106bbcd18f0262": "2026-12-23T23:14:15+00:00",
   "45ae82b1615493d86b0d": "2026-12-15T09:51:54+00:00",
+  "4806cb87700990c2df25": "2026-12-26T11:35:11+00:00",
   "5059e1a0cd40902c1b43": "2026-12-17T01:01:19+00:00",
   "5175b12e4ead2bb9e86b": "2026-12-15T16:35:21+00:00",
   "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
@@ -75,6 +76,7 @@
   "91f9863d5612f0a6df84": "2026-12-18T22:40:12+00:00",
   "940a24225e47fc5ceedc": "2026-12-15T19:51:05+00:00",
   "95def886a82d2ec759ca": "2026-12-20T23:12:01+00:00",
+  "961b8e4239b90caf5bc6": "2026-12-26T11:35:11+00:00",
   "984ad9ac73ba863509b0": "2026-12-16T12:00:46+00:00",
   "99295752937b155f4c91": "2026-12-13T18:33:26+00:00",
   "99687cf9b19890cbefeb": "2026-12-25T18:48:25+00:00",
@@ -24301,7 +24303,75 @@
    "status": "cancelled"
   },
   "2026-12-26 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я молча привезла в инвалидном кресле свою лежачую свекровь к любовнице мужа и сказала всего одну фразу, от которой они оба побледнели",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2529,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Aylardır tek başıma baktığım yatalak kaynanamı kocamın metresiyle yaşadığı eve götürüp bıraktım ve son sözümden sonra ikisinin de yüzü bembeyaz oldu",
+     "warnings": []
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-26T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741029_1760641392121219_5519051321473086352_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IQHAf6Tq8wAQ7kNvwHv_fV6&_nc_oc=AdrMfOd3vWcIvJmcnCTgkMNX_bjIlnoliaSmiXXvtKEIJHxddGqL3MfvziqCSz_qXyI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=r5VGQcwZ-zFtRd57PCWqxg&_nc_tpa=Q5bMBQIADR9kvtr4LgxLu2CSgY_H7JeU5w7pm46obHytDC-Sez4fXrTd1ruycsf8QgwHUuvjqWq20ZKEag&oh=00_AQUcJk6qO-rLKB3vKeS08Uh1vCbTDuZUySNS0DXuhGwV8Q&oe=6B3564A0",
