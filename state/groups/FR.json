@@ -52,6 +52,7 @@
   "3d8849ada2397af022d5": "2026-12-23T10:15:30+00:00",
   "3fbd4fb5255edf117116": "2026-12-17T22:36:23+00:00",
   "40b88c05f507b6b05cb9": "2026-12-23T10:18:32+00:00",
+  "41a8211ee55305fadc38": "2026-12-26T11:49:12+00:00",
   "420710633a7640951945": "2026-12-12T14:37:13+00:00",
   "42e4e7fee0d5ba020a46": "2026-12-23T10:15:30+00:00",
   "4483dedc73ee8ca1aa2c": "2026-12-23T09:52:24+00:00",
@@ -117,6 +118,7 @@
   "98964505566e18324982": "2026-12-17T01:01:53+00:00",
   "98dd88b27817161de2fb": "2026-12-14T10:01:32+00:00",
   "9a249e02986438092125": "2026-12-20T11:40:27+00:00",
+  "9a6f465e0569da4613c5": "2026-12-26T11:49:12+00:00",
   "9aa2fcad2f9695b1e19b": "2026-12-17T22:36:23+00:00",
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
   "9f93ebaa0c36de2066fd": "2026-12-23T23:26:29+00:00",
@@ -143,6 +145,7 @@
   "b193e297365f525b6662": "2026-12-13T23:26:33+00:00",
   "b244fbd47e668e362c4b": "2026-12-13T18:33:22+00:00",
   "b27c7ab146a3da14f2c2": "2026-12-19T11:30:10+00:00",
+  "b29f46c877aaeca818cb": "2026-12-26T11:49:12+00:00",
   "b5ce009dcca02a1f7713": "2026-12-13T23:17:48+00:00",
   "b75964a97db1d0824b37": "2026-12-26T11:44:47+00:00",
   "b84c20858c854fe193a9": "2026-12-25T09:18:33+00:00",
@@ -41145,7 +41148,104 @@
   },
   "2026-12-27 01:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تجاهلت عائلتي كلها حفل تخرجي من هارفارد وذهبت إلى حفلة شواء أخي، وبعد ثلاثة أيام اتصل بي أبي سبع عشرة مرة يتوسل مساعدتي",
+     "warnings": [
+      "часть 3: 408 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2553,
+     "wp_media_id": 2551,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-0130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ninguno de mi familia vino a mi graduación de Harvard por una barbacoa de mi hermano, pero tres días después mi padre me llamó suplicando ayuda",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2552,
+     "wp_media_id": 2551,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-0130-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Toute ma famille a séché ma remise de diplôme à Harvard pour le barbecue de mon frère, mais trois jours plus tard, mon père m'a appelée en pleurant",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3869,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T01:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939720283_1754507109401314_6180936753492289464_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Xm5ffjzVB1MQ7kNvwGUFl41&_nc_oc=Adonrf8fi7pZSTQpUTie9Y5FUqQm9LIbJKVUizmmQPEpwkNE_-TsDx6iPMn3e6AfM5Y&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mqed5h_g2NtlYtrh_Hn7jg&_nc_tpa=Q5bMBQJucKalLXhBkcq8qUEwxAzp0kFczaEyF2GgdUU3ZQiuI4wlCsnkGwBNrQHEhq0dm1NpUf4SfqUyTw&oh=00_AQUZXkDJd9vOtHIQLMIFI_Stxl_oVbGTy2pnPmWwt1DvNw&oe=6B356E46",
@@ -41157,7 +41257,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-0130-fr.jpg"
    },
    "source_key": "post:100045261260562_1754507346067957",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -42231,7 +42331,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-27 01:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754621369389888": {
    "fingerprint": "25fb9f9a9fc02b9251c0",
