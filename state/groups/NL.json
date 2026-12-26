@@ -45,6 +45,7 @@
   "3498e7e382277542d5cd": "2026-12-17T22:34:20+00:00",
   "35e27cea16209d0b9838": "2026-12-20T23:12:23+00:00",
   "3760c69a4e632a176cd3": "2026-12-20T17:37:37+00:00",
+  "37ab19c4fb6a527aa304": "2026-12-26T11:37:46+00:00",
   "38f69015a2eba85aad67": "2026-12-20T23:12:23+00:00",
   "39c74e16033c5f0a7cd4": "2026-12-14T11:04:11+00:00",
   "3b5291fe342d53dd4f7a": "2026-12-14T09:54:32+00:00",
@@ -61,6 +62,7 @@
   "5314dfa21a85f0f8223e": "2026-12-23T10:16:59+00:00",
   "53f71d9513b2f57bfe95": "2026-12-23T23:14:31+00:00",
   "543f040d81832a45d927": "2026-12-14T11:03:05+00:00",
+  "57a102416aaa06d38cbd": "2026-12-26T11:37:46+00:00",
   "593ba35a7fc2a6869b62": "2026-12-23T23:13:20+00:00",
   "594428da320bde3cf047": "2026-12-15T15:30:14+00:00",
   "59840a2a635624a1d783": "2026-12-24T02:29:54+00:00",
@@ -150,6 +152,7 @@
   "ca898d76c24df6053645": "2026-12-18T22:39:11+00:00",
   "ca9e103e71a2b3fc2a0c": "2026-12-25T09:20:25+00:00",
   "cc46b5b4c1d00215551a": "2026-12-13T23:20:11+00:00",
+  "ccc2da28ea8ca60dbc44": "2026-12-26T11:37:46+00:00",
   "cf61eea389bc6992c38e": "2026-12-16T14:01:34+00:00",
   "d04fad4e68a2bc3b8b9e": "2026-12-17T22:36:47+00:00",
   "d0809b1761e2fe3005a0": "2026-12-13T23:17:26+00:00",
@@ -18539,7 +18542,94 @@
    }
   },
   "2026-12-26 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Beim Thanksgiving-Essen drohte meine Mutter vor 36 Verwandten, mich aus der Familie zu verstoßen, wenn ich nicht 82.000 Dollar für die Traumhochzeit meiner Schwester zahle – doch sie hatten vergessen, wem sie ihr Dach über dem Kopf verdankten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3845,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tijdens het Thanksgiving-diner eisten mijn ouders dat ik 82.000 dollar neertelde voor de droombruiloft van mijn zus, anders was ik dood voor de familie, maar na één telefoontje van mij belt mijn vader huilend in",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3844,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na ceia de Ação de Graças, meus pais me deram um ultimato de 82 mil dólares para o casamento da minha irmã, mas uma única ligação mudou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2540,
+     "wp_media_id": 2539,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-2100-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767194_1760932672092091_9039156391135932111_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=A7MAfXB7O-oQ7kNvwHbZSRr&_nc_oc=Adrc2cr4QsypCrodLvgRElvgERro0M5eHuGabkQdKWt3rKHvyx96oRumj9r3X2_6zOo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0nizduKeEEg4Uphi2562YA&_nc_tpa=Q5bMBQJuI8w0NDidgz9fHemEFwLfqNqe95laxE_SVJnSU5Ge3dNSULHhqXA57xBF14FBh83RVkJCFqzz4w&oh=00_AQWAoKVMchmdjW325CliMEL04gD8gUqegO3mAvG0Ud6Q4Q&oe=6B358565",
@@ -18551,7 +18641,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2100-nl.jpg"
    },
    "source_key": "post:100045261260562_1760933275425364",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20187,7 +20277,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
