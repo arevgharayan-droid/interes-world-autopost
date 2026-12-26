@@ -9,6 +9,7 @@
   "0985fc01c27cbfe61811": "2026-12-13T23:17:33+00:00",
   "102924898869b0622378": "2026-12-18T22:30:29+00:00",
   "118afb92a3b856cfaeb2": "2026-12-13T18:33:23+00:00",
+  "15ef3bf96482e78838fc": "2026-12-26T11:36:55+00:00",
   "1805369df666c6b5f917": "2026-12-15T15:30:09+00:00",
   "183f32abc8b8d5069261": "2026-12-18T22:31:59+00:00",
   "1998c39c451b2eb514b5": "2026-12-25T18:48:04+00:00",
@@ -11680,7 +11681,72 @@
    }
   },
   "2026-12-26 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "At the altar my groom whispered that I belonged to him and should know my place, but when I asked him to meet his witness, the side doors opened",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3836,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740015_1759783605540331_2533918257252799109_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4SvHFt_5Tv8Q7kNvwEaHfHl&_nc_oc=Adq4zgojATBW22lhYbvO_c4HycNabr0xaFbbCMo_ESlv_tVanJVjjOqu-7S9jiXtuUY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0Jmp3nZ2tej30E7fSUGK3g&_nc_tpa=Q5bMBQKI-96LwTdhsib_pzQ9HJSLeUQpLr2nD65HbgotKoF-cnwbYc-Zj3f3sEvVlOl_lRlR6R_WebfPMA&oh=00_AQXYNO3I5vID5vPUxHV_SjkSP3KO3jWNThmG21da2ovIfg&oe=6B359094",
@@ -11692,7 +11758,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1759783725540319",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -12752,7 +12818,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1760426838809341": {
    "fingerprint": "be6216c1524a4900acb7",
