@@ -40316,7 +40316,18 @@
      "title": "في منتصف الليل رأيت حماتي تدسّ شيئًا في حقيبتي وتأمر زوجي بالإبلاغ عني في المطار، لكنني ابتسمتُ لأن كاميرتي كانت تسجّل كل شيء",
      "warnings": [
       "часть 3: 385 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2525,
+     "wp_media_id": 2523,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-1600-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -40337,12 +40348,17 @@
      "pages": {},
      "title": "Mi suegra escondió algo en mi maleta de mano a medianoche y ordenó avisar a seguridad del aeropuerto a las seis, pero ella no sabía que yo lo estaba grabando todo",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2524,
+     "wp_media_id": 2523,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-1600-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -40388,6 +40404,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-26T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939738608_1754003989451626_3710640276950200937_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9guxu8Mkj30Q7kNvwGLrQrj&_nc_oc=AdpzqvreHNtuaDMeZTxWN-l202CgPLgHIFshTpF3alXcjk30fiDi9gw46udPteUBd5M&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mVRcfSewCs8gx1V1p6U8Mw&_nc_tpa=Q5bMBQLdRFcn3UQY1QK0xwBKytuJZmG7HLFf_uUOb0ae0Mfu6yHaTg7xl1lvDKst3q8oG8wZ-nF3k1QRlA&oh=00_AQVH1-YELQ4bqUNDs0m4qw4jgRofERy1SkLnbJbMju1URg&oe=6B358766",
@@ -40399,7 +40416,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-1600-fr.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -41488,7 +41505,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754621369389888": {
    "fingerprint": "25fb9f9a9fc02b9251c0",

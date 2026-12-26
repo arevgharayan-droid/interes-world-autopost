@@ -24303,7 +24303,15 @@
   "2026-12-26 21:00": {
    "langs": {},
    "slot_iso": "2026-12-26T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741029_1760641392121219_5519051321473086352_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IQHAf6Tq8wAQ7kNvwHv_fV6&_nc_oc=AdrMfOd3vWcIvJmcnCTgkMNX_bjIlnoliaSmiXXvtKEIJHxddGqL3MfvziqCSz_qXyI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=r5VGQcwZ-zFtRd57PCWqxg&_nc_tpa=Q5bMBQIADR9kvtr4LgxLu2CSgY_H7JeU5w7pm46obHytDC-Sez4fXrTd1ruycsf8QgwHUuvjqWq20ZKEag&oh=00_AQUcJk6qO-rLKB3vKeS08Uh1vCbTDuZUySNS0DXuhGwV8Q&oe=6B3564A0",
+    "link": "https://www.facebook.com/story.php?story_fbid=1760641418787883&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My husband had gone to live with his mistress. Without a word, I wheeled my bedridden mother-in-law into his new home and left her in his care. Before walking away, I said something that made both their faces turn pale…\n\nMiguel and I had been married for seven years. Our marriage was far from perfect, but I dedicated myself to raising our son and caring for the home I'd chosen. Since our wedding day, I'd agreed to live with my mother-in-law, who had suffered a stroke, was partially paralyzed, and required constant assistance with eating, sleeping, and moving.\n\nInitially, I thought it was simple: she was my mother-in-law, I was her daughter-in-law, and looking after her was my duty. But I never imagined how long that responsibility would last or how exhausting it would become to shoulder it almost entirely alone while my husband turned a blind eye.\n\nHe worked during the day and spent his evenings staring at his phone. I handled everything for his mother—from feeding her and giving her water to managing her medications. He always said,\\\n“You’re better at caring for Mom than I am. If I try, she’ll suffer more.”\n\nI didn't blame him. I accepted that wives managed the household while husbands worked. But eventually, I discovered that work wasn't the only thing keeping him occupied—there was another woman.\n\nEverything became clear when I accidentally saw a message on his phone:\\\n“I’ll come over tonight again. Being with you is a thousand times better than being at home.”\n\nI didn't shout, cry, or cause a scene. Instead, I calmly asked,\\\n“What are you going to do about your mother, the one you’ve ignored all these years?”\n\nHe said nothing. The following day, he moved out. I knew he'd gone to live with his mistress. He ignored my calls and messages. His bedridden mother, unaware of everything, still believed her son was working and would soon come home.\n\nI looked at the woman who had once criticized everything I ate, every moment I rested, and called me “unworthy of being her daughter-in-law.” My throat tightened. I wanted to abandon everything and leave, but I reminded myself that dignity mattered.\n\nA week later, I called him. “Are you free? I’ll bring your mother so you can care for her.”\n\nSeveral seconds of silence followed before the call disconnected.\n\nThat afternoon, I washed my mother-in-law, dressed her in clean clothes, folded her bedding, and packed her medications, hospital documents, and old medical notebook into a cloth bag.\n\nThat evening, I helped her into her wheelchair and whispered, “Mom, I’m taking you to Miguel’s for a few days so you can get a change of scenery. Staying in the same spot all the time is dull.”\n\nShe nodded softly, her eyes lighting up like a child's. She had no idea I was taking her back to the son who had chosen to abandon her.\n\nWhen we reached a small apartment, I rang the doorbell. Miguel answered. Behind him stood his mistress, dressed in a silk nightgown and wearing red lipstick. Both stood frozen as I wheeled my mother-in-law into the living room, her face beaming with happiness.\n\nI positioned her wheelchair, arranged the blankets and pillows, and set her medication bag on the table. The apartment smelled heavily of perfume, yet an icy silence filled the room.\n\nMiguel stammered, “What… what are you doing?”\n\nFull story in 1st comment 👇\""
+   },
+   "source_key": "post:100045261260562_1760641418787883",
+   "status": "preparing"
   },
   "2026-12-26 23:30": {
    "adhoc": true,
@@ -24466,6 +24474,7 @@
   "link:622e6b7d6447eb93f843": {},
   "link:62bb0e9ce6dfe2340330": {},
   "link:6332065a4ec65a768bc8": {},
+  "link:63b7412e0321233e22a9": {},
   "link:64777c315700d016dc8a": {},
   "link:64d303cd8c4cd71ca47f": {
    "link": "https://www.facebook.com/share/p/1JESAHNtzp/",
@@ -25591,6 +25600,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
    "status": "used"
+  },
+  "post:100045261260562_1760641418787883": {
+   "fingerprint": "5e80d33fe492345c68ea",
+   "link": "https://www.facebook.com/story.php?story_fbid=1760641418787883&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-26 21:00",
+   "status": "reserved"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
