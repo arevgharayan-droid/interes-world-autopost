@@ -40716,6 +40716,7 @@
       },
       "1221370521061169": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-26T16:16:34+04:00",
        "mode": "immediate",
@@ -40913,23 +40914,27 @@
       },
       "1176150818923548": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126951925408530_2213042002430176",
        "error": null,
        "last_attempt": "2026-12-26T16:14:51+04:00",
        "mode": "immediate",
        "photo_id": "122126951901408530",
        "post_id": "1176150818923548_122126951925408530",
        "publish_ts": 1798287291,
-       "status": "published"
+       "status": "done"
       },
       "1177965172074691": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141724651399095_1900187371042044",
        "error": null,
        "last_attempt": "2026-12-26T16:15:32+04:00",
        "mode": "immediate",
        "photo_id": "122141724627399095",
        "post_id": "1177965172074691_122141724651399095",
        "publish_ts": 1798287332,
-       "status": "published"
+       "status": "done"
       },
       "1202025962997153": {
        "attempts": 1,
@@ -41003,13 +41008,15 @@
       },
       "1333347143189157": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144616681395535_1860221045197942",
        "error": null,
        "last_attempt": "2026-12-26T16:15:20+04:00",
        "mode": "immediate",
        "photo_id": "122144616657395535",
        "post_id": "1333347143189157_122144616681395535",
        "publish_ts": 1798287320,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Après minuit, ma belle-mère a glissé quelque chose dans mon bagage en chuchotant au téléphone, mais ce qu'elle ignorait, c'est que je l'avais filmée",
