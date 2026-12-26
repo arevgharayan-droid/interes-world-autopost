@@ -2721,7 +2721,7 @@
   "1240142009184080_122136061599399398": "2026-12-25T11:46:14+00:00",
   "1240142009184080_122136121119399398": "2026-12-25T19:00:15+00:00",
   "1240142009184080_122136122493399398": "2026-12-25T20:39:59+00:00",
-  "1240142009184080_122136211131399398": "2026-12-26T11:49:11+00:00",
+  "1240142009184080_122136211131399398": "2026-12-26T12:28:23+00:00",
   "1240142009184080_122136212067399398": "2026-12-26T12:00:06+00:00",
   "1240142009184080_122136212997399398": "2026-12-26T12:07:51+00:00",
   "1240142009184080_122136214935399398": "2026-12-26T12:17:05+00:00",
@@ -22719,13 +22719,15 @@
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136211131399398_1173733395454296",
        "error": null,
        "last_attempt": "2026-12-26T15:49:08+04:00",
        "mode": "schedule",
        "photo_id": "122136211101399398",
        "post_id": "1240142009184080_122136211131399398",
        "publish_ts": 1798287180,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Syn mi o Vánocích skončil v nemocnici a jeho spolužák, který u nás každou noc spal, se mi u kuchyňského stolu zeptal: Opravdu nevíte, proč tu jsem?",
@@ -22928,13 +22930,15 @@
       },
       "1304525059401414": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129725521404210_30550095391344517",
        "error": null,
        "last_attempt": "2026-12-26T15:46:27+04:00",
        "mode": "schedule",
        "photo_id": "122129725491404210",
        "post_id": "1304525059401414_122129725521404210",
        "publish_ts": 1798286880,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio figlio di 16 anni portava a casa un compagno di classe ogni sera, ma quando finì in ospedale prima di Natale, il ragazzo mi chiese: non sa davvero perché sono qui?",
