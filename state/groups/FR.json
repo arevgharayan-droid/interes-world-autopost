@@ -5133,7 +5133,7 @@
   "1331724433353003_122153047041472559": "2026-12-25T11:38:16+00:00",
   "1331724433353003_122153179473472559": "2026-12-25T18:49:44+00:00",
   "1331724433353003_122153180193472559": "2026-12-25T20:58:12+00:00",
-  "1331724433353003_122153352765472559": "2026-12-26T11:35:39+00:00",
+  "1331724433353003_122153352765472559": "2026-12-26T12:09:34+00:00",
   "1331724433353003_122153353347472559": "2026-12-26T11:38:50+00:00",
   "1331724433353003_122153354367472559": "2026-12-26T11:43:17+00:00",
   "1331724433353003_122153355201472559": "2026-12-26T11:47:21+00:00",
@@ -40513,19 +40513,21 @@
       },
       "1331724433353003": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-26T15:35:36+04:00",
        "mode": "schedule",
        "photo_id": "122153352711472559",
        "post_id": "1331724433353003_122153352765472559",
        "publish_ts": 1798286400,
-       "status": "scheduled"
+       "status": "published"
       }
      },
      "title": "Mi suegra escondió algo en mi maleta de mano a medianoche y ordenó avisar a seguridad del aeropuerto a las seis, pero ella no sabía que yo lo estaba grabando todo",
      "warnings": [],
      "wp_error": null,
      "wp_id": 2524,
+     "wp_live": true,
      "wp_media_id": 2523,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-1600-fr.jpg",
      "wp_site": {
