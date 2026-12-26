@@ -23774,8 +23774,11 @@
        "status": "new"
       },
       "1266426573217032": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-26T16:15:14+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798314420,
+       "status": "sending"
       },
       "1304525059401414": {
        "attempts": 0,
