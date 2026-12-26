@@ -41741,8 +41741,11 @@
      "generated": true,
      "pages": {
       "104192002184660": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-26T16:32:20+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798305960,
+       "status": "sending"
       },
       "1065418833325273": {
        "attempts": 1,
