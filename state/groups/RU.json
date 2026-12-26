@@ -25071,6 +25071,14 @@
        "publish_ts": 1798313940,
        "status": "scheduled"
       },
+      "1018759874664543": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1036597159544783": {
+       "attempts": 0,
+       "status": "new"
+      },
       "1038143956055997": {
        "attempts": 1,
        "error": null,
@@ -25100,6 +25108,17 @@
        "post_id": "1066862079844179_122113853618596942",
        "publish_ts": 1798313460,
        "status": "scheduled"
+      },
+      "1069814529551887": {
+       "attempts": 1,
+       "last_attempt": "2026-12-26T16:08:36+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798314120,
+       "status": "sending"
+      },
+      "1075346445663696": {
+       "attempts": 0,
+       "status": "new"
       },
       "1075712068960532": {
        "attempts": 1,
@@ -25190,6 +25209,10 @@
        "post_id": "1125676667286378_122146162112737651",
        "publish_ts": 1798313640,
        "status": "scheduled"
+      },
+      "1128028420386002": {
+       "attempts": 0,
+       "status": "new"
       },
       "1146158698570676": {
        "attempts": 1,
