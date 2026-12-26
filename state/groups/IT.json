@@ -22483,7 +22483,10 @@
      "title": "Syn mi o Vánocích skončil v nemocnici a jeho spolužák, který u nás každou noc spal, se mi u kuchyňského stolu zeptal: Opravdu nevíte, proč tu jsem?",
      "warnings": [
       "часть 1: 325 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 3815,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -22524,7 +22527,10 @@
      "title": "Mój szesnastoletni syn co wieczór przyprowadzał do domu kolegę, ale gdy trafił do szpitala tuż przed świętami, chłopak powiedział mi coś, co zmieniło wszystko",
      "warnings": [
       "часть 1: 314 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 3814,
+     "wp_status": "future"
     },
     "PT": {
      "pages": {},
@@ -22547,6 +22553,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-26T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939741038_1760219482163410_3563507216296203400_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HCzySORpZhoQ7kNvwFpzF7B&_nc_oc=AdqRlISTyQvLPzgXqLvtZpQRunVxwAjPt9P5-oEKFZ0Zthi6LBzVMyV1kj0WZjPXBG4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=XWaU6wyXHdZ-oaBbll_i3w&_nc_tpa=Q5bMBQJXxHqOx_MaI5q8zggzsOaGOPW2td8VD0HoWZSpkjlnem0OBkKPfrlnjG7qG6NFQy5PC-F_lsqn7Q&oh=00_AQV0hCN1X1Mwe3KCwdn1qLlddcS5osE2Ux9YeHFP5DjM-Q&oe=6B356536",
@@ -22558,7 +22565,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-1600-it.jpg"
    },
    "source_key": "post:100045261260562_1760219818830043",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23767,7 +23774,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
