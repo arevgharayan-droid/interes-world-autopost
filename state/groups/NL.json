@@ -19525,8 +19525,11 @@
        "status": "new"
       },
       "1205543595981082": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-26T16:10:53+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798321020,
+       "status": "sending"
       },
       "1210451145474950": {
        "attempts": 1,
