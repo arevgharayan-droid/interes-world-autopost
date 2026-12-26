@@ -24399,7 +24399,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-26T23:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740980_1756132752572083_3120085173343036845_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FKZiQTKRCeAQ7kNvwFxXPqA&_nc_oc=AdogpDiMfbsg3csWaEPfkYmGzIS2-SHdg0UBlQH7lWAejXLqJwP-6UUspDq6KzoS54A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6fmGblpW49_Hgzo7qpQ--w&_nc_tpa=Q5bMBQIE4zVxQP_ALlsaT7pzg3QzY01lpcMHnWFGSG1v5FVOhoWOgGuk69vA0-Kh077d4seZqaQ00Ck4xw&oh=00_AQWpF-4JJDkgQjamveF8C1uh8g9jwr4EMl8fazF6giI5jA&oe=6B3574FB",
+    "link": "https://www.facebook.com/story.php?story_fbid=1756133059238719&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "Six days after I gave birth, my father attempted to take money from my bank account while my mother shared vacation pictures instead of coming to help me.\n\nHolding my newborn after a C-section, I messaged my parents, “Please, can someone come help me?” My mother read the message without replying. Thirty minutes later, she posted a cheerful photo from the deck of a luxury anniversary cruise, her arm around my sister, Vanessa, the golden child. I stared at the picture from my hospital bed as my son slept against my chest, his tiny fist beneath his chin. Every breath made my incision burn. My milk hadn't fully come in. The nurse had warned me against lifting anything heavier than my baby, which seemed almost ironic because nobody was there to lift anything else.\n\nMy husband, James, was deployed overseas. My best friend was out of state. So I'd swallowed my pride and asked my parents for help. My mother, Patricia, responded the following morning with a single sentence: “You’re a mother now, Rachel. Figure it out.” Two minutes later, Vanessa sent a picture of herself wearing a white swimsuit beside a champagne bucket: “Don’t be dramatic, Rachel. Mom and Dad deserve joy too.”\n\nI didn't respond. With trembling hands, I changed my son's diaper, signed my discharge papers alone, and paid for transportation home because my father, Robert, had “forgotten” I was being discharged that day. By day six, I'd learned to get out of bed without crying out. I'd learned to warm bottles one-handed. I'd also discovered what loneliness sounded like: the quiet buzzing of an unanswered phone.\n\nThen my banking app flashed red. Attempted withdrawal: $2,300. Location: Caribbean Sea ATM. Cardholder: Robert Mitchell. My father. I stared at the screen for several seconds. Another notification appeared. Security question failed. Second attempt pending. My son whimpered in his bassinet. I bent down, kissed his forehead, and whispered, “Not this time.”\n\nMy parents believed I was still the daughter who apologized after they stole from her college fund. The girl who remained silent when Vanessa opened store cards in her name. They assumed giving birth had weakened me. They'd forgotten my profession. I was a fraud compliance analyst at Atlantic National Bank. For seven years, I'd investigated stolen identities, forged signatures, fraudulent hardship claims, and families who smiled publicly while financially exploiting one another. Three months before my son's birth, I'd copied every document they assumed I'd never understand.\n\nI didn't phone my father, yell at my mother, or send Vanessa an angry message she could screenshot to portray me as unstable. Still moving carefully after surgery, I opened my laptop at the kitchen table and began assembling a file. First: The attempted withdrawal, timestamp, terminal ID, failure code, and location. Second: The card my father had no legal right to hold. Third: Vanessa's old emails from when she'd pretended to “help” with family taxes. Hidden among them were scanned copies of my driver's license, Social Security card, and blank authorization forms bearing my signature. My parents called it “family paperwork.” I called it evidence.\n\nAt noon, Mom finally messaged me: “Your father said your card declined. Why are you embarrassing us on vacation?” I responded, “Why was Dad using my card?” Vanessa answered instead: “Because you owe them. They raised you. Don’t act rich just because you married a soldier and got a bank job.” Then Dad called. I let it go to voicemail. His voice was loud and annoyed. “Rachel, unlock the account. We need the upgrade today. Don’t start your nonsense while your mother is trying to enjoy herself. You have money sitting there. We only need twenty-three hundred.” He hesitated before adding the sentence that sealed his fate. “And don’t forget, I still have access to the trust documents. If you make trouble, you’ll never see a dime of your grandmother’s house.”\n\nPART 2 and FULL ENDING in the comment. Thank you ❤️👇👇",
+    "wp_media_id": 2531,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261226-2330-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1756133059238719",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 00:00": {
    "langs": {},
@@ -24526,6 +24542,7 @@
   "link:4f6232c94bd593241c72": {},
   "link:4f8b5e368552b92ff303": {},
   "link:4fbffc65d93c3757c419": {},
+  "link:5087759d6134384515e2": {},
   "link:540395dac74223cd748c": {
    "link": "https://www.facebook.com/share/p/19khzY3N2d/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122130758852893096&id=61576792898556"
@@ -25635,6 +25652,14 @@
    "slot": "2026-12-23 14:40",
    "status": "used"
   },
+  "post:100045261260562_1756133059238719": {
+   "fingerprint": "eca24f7fc7c553ed02fd",
+   "link": "https://www.facebook.com/story.php?story_fbid=1756133059238719&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-26 23:30",
+   "status": "reserved"
+  },
   "post:100045261260562_1756551122530246": {
    "fingerprint": "5935abcefad0f2d8b54a",
    "link": "https://www.facebook.com/story.php?story_fbid=1756551122530246&id=100045261260562",
@@ -26613,6 +26638,11 @@
    "page_id": "61585117295331",
    "slot": "2026-12-16 18:30",
    "status": "used"
+  },
+  "post:61585117295331_122160524967170576": {
+   "error": "не удалось прочитать пост: 61585117295331_122160524967170576: FB 100/33: Unsupported get request. Object with ID '61585117295331_122160524967170576' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 122160524967170576: FB 100/33: Unsupported get request. Object with ID '122160524967170576' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 122160524967170576: FB 100/33: Unsupported get request. Object with ID '122160524967170576' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+   "link": "https://www.facebook.com/story.php?story_fbid=122160524967170576&id=61585117295331",
+   "status": "failed"
   },
   "post:61585117295331_122160556977170576": {
    "fingerprint": "c3eab042f06add704098",
