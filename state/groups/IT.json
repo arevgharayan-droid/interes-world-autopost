@@ -24182,8 +24182,11 @@
      "generated": true,
      "pages": {
       "1083785318156771": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-26T16:21:39+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798321920,
+       "status": "sending"
       },
       "1107966229066828": {
        "attempts": 0,
