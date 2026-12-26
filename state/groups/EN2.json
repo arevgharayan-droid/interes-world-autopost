@@ -4,6 +4,7 @@
  "output_fps": {
   "03aadea126e7a96bbda9": "2026-12-14T11:05:12+00:00",
   "07bd4db06aaa686241f4": "2026-12-17T22:32:27+00:00",
+  "0e9338f9472a9594477e": "2026-12-26T11:40:33+00:00",
   "0e9431f149bfbc2d5888": "2026-12-15T16:36:09+00:00",
   "0f3a09ca779140b11fab": "2026-12-15T01:07:45+00:00",
   "12b20461be4223ee70b2": "2026-12-14T09:59:49+00:00",
@@ -19011,7 +19012,72 @@
   },
   "2026-12-26 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "On Christmas Eve my husband gave my first-class seat to his young coworker and told me to stay home, but one tap on my phone changed his whole vacation",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3861,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740192_1759601108891914_5368896016015311600_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uPaw86ibrN4Q7kNvwEdWO13&_nc_oc=AdqFRnNmHQMiPFqgCnH9Lq2-WKTjArI_DUjAugURGTdX2-WUDZwAYK70SRsGaAWZ8zM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CcluW86uKhRF7zkrwHkuEw&_nc_tpa=Q5bMBQK60vTYuhzpdx8-efEwp_4JbuAd5JPzAuMYiL0iJlUZ4QKVT7PawDgJmgBu7_CclDJU6elANXGCkw&oh=00_AQXzbvG2lSiEqL5IQYMc3HlYUtkNmAjfkKQAAc8uhyl-xg&oe=6B356BA9",
@@ -19023,7 +19089,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261226-2330-en2.jpg"
    },
    "source_key": "post:100045261260562_1759601135558578",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20090,7 +20156,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-26 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1759797535538938": {
    "fingerprint": "371614b27f798a71d60a",
