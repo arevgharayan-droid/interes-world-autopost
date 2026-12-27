@@ -35,6 +35,7 @@
   "89caab3b22e92fe9e5a7": "2026-12-26T11:37:32+00:00",
   "8fb8523ec15def37a72d": "2026-12-20T22:43:32+00:00",
   "96c04c44e8a780406c7b": "2026-12-14T10:03:29+00:00",
+  "97b6331d0360bbde7d9b": "2026-12-27T11:38:45+00:00",
   "9c9a9be1a8602be9883f": "2026-12-27T11:37:03+00:00",
   "9f0b82c4b2043e894466": "2026-12-23T10:14:09+00:00",
   "a26f0dc9acf48c622ba2": "2026-12-25T09:18:08+00:00",
@@ -19839,7 +19840,74 @@
   },
   "2026-12-27 20:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I woke up on my son's wedding day with my head shaved and a cruel note from his bride, but when I stood to give my toast, she was the one who couldn't breathe",
+     "warnings": [
+      "часть 1: 777 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3951,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T20:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939739852_1739246164260742_5864262264839077966_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=e8UvmnUNfC4Q7kNvwHdfOde&_nc_oc=AdpA6iH_Ej2FSruvyHj7l5GPcQQAaqZSEtsSanu5qncALt-O9DWWTq9iDtswge5uJlE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3fLyKZ3veQ40ZT5Boqp6Yg&_nc_tpa=Q5bMBQL04n10SMUz48MiiuWvZ35HOtsLyGwKp8gqUqqakOZdlFBud5K5IaflRWtSvbFWEUduhfYqvCpS0g&oh=00_AQZrZihviz-VgkJ1jZCnMrJRjYtmS1QWaltRUf97oYTTnQ&oe=6B36CCDE",
@@ -19851,7 +19919,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-2030-en2.jpg"
    },
    "source_key": "post:100045261260562_1739418950910130",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20596,7 +20664,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-27 20:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739456010906424": {
    "fingerprint": "bed4fcd43c5e69d91548",
