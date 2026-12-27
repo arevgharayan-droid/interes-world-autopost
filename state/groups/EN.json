@@ -31,6 +31,7 @@
   "6d6707173b52a33fe5b6": "2026-12-14T09:56:56+00:00",
   "70838805b6e1a1b34163": "2026-12-26T11:40:56+00:00",
   "740f94a636e7d63936a3": "2026-12-20T11:36:33+00:00",
+  "746660207edde1bce34c": "2026-12-27T11:35:10+00:00",
   "79d3dc463e5f20d38724": "2026-12-13T20:36:31+00:00",
   "81fd6ddfb865f6c96a7a": "2026-12-25T18:49:40+00:00",
   "87780c138652afb6f301": "2026-12-26T11:38:41+00:00",
@@ -11771,7 +11772,75 @@
   },
   "2026-12-27 16:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I signed away everything in divorce court and flew to Geneva with my $50 million secret, and when my husband strutted into the delivery room, the doctor said something that wiped the smile off his face",
+     "warnings": [
+      "часть 1: 717 слов",
+      "часть 2: 556 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3916,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T16:10:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939741343_1647541480739245_5623021855261629830_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Sqhbd4hVyhwQ7kNvwFkY82w&_nc_oc=AdpF19a6JdQygQ53yzbKMx4o03lLVf-9djklUWF2vS2FHa_yoYXC6_cV7DLLdjGeNeY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0Gl2ZpkkndK5rX2Jx5T5nQ&_nc_tpa=Q5bMBQIo61vl6vfJ7bv3N43p2bqlAQV_DbxwAwtW1UoIMDF2H9KH6ov-iHclX4Rm2m2HtSAH422jfoEpQQ&oh=00_AQa8Zn2bpbslRrvEsGI_zJFiyLCRhOb-xvPN2Krubejdvw&oe=6B36C292",
@@ -11783,7 +11852,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-1610-en.jpg"
    },
    "source_key": "post:100064502274900_1647542837405776",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13196,7 +13265,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-27 16:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1458965616337776": {
    "fingerprint": "10c994645baddcf5d072",
