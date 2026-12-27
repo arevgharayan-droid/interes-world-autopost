@@ -23767,13 +23767,15 @@
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136350337399398_1737940081275747",
        "error": null,
        "last_attempt": "2026-12-27T15:52:45+04:00",
        "mode": "schedule",
        "photo_id": "122136350283399398",
        "post_id": "1240142009184080_122136350337399398",
        "publish_ts": 1798375200,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Tři minuty po rozvodu jsem odjela s dcerami, zatímco osm příbuzných slavilo v porodnici, ale pak z dveří vyběhl lékař a můj bývalý muž se zhroutil",
@@ -24082,7 +24084,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-1610-it.jpg"
    },
    "source_key": "post:100045261260562_1761913525327339",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
