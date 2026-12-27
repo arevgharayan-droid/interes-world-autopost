@@ -3,6 +3,7 @@
  "fb_block_until": "2026-11-14T14:14:30+04:00",
  "output_fps": {
   "00e791a2f3b50ec418ce": "2026-12-27T11:35:26+00:00",
+  "019469e9ff5bfd0b739a": "2026-12-27T11:48:34+00:00",
   "01b8d9fb5cce63a15e71": "2026-12-25T09:18:33+00:00",
   "04aa5a852f7bb332a85f": "2026-12-17T22:30:48+00:00",
   "0584d261cd840b90d9e7": "2026-12-17T22:40:19+00:00",
@@ -73,6 +74,7 @@
   "4fe5d9072e24c49a0d2d": "2026-12-17T22:33:26+00:00",
   "517468f990e15d84d14c": "2026-12-25T09:22:42+00:00",
   "52a3fd30216c8cdd22ad": "2026-12-26T11:44:47+00:00",
+  "54b4f749f74c958dc60e": "2026-12-27T11:48:34+00:00",
   "5506d47cffb3133d19c5": "2026-12-14T11:10:51+00:00",
   "5a418c26c8cd60225365": "2026-12-15T09:51:45+00:00",
   "5b1e789fd1544ece8f39": "2026-12-27T11:37:58+00:00",
@@ -89,6 +91,7 @@
   "6c5f1ae8f7b69bab0c2b": "2026-12-26T11:34:17+00:00",
   "6d816685e732d9a4d109": "2026-12-27T11:35:26+00:00",
   "6fec2aca21cbd33475fb": "2026-12-15T01:08:05+00:00",
+  "70344fd766c52e9f7d1a": "2026-12-27T11:48:34+00:00",
   "704a151db23c9d43ef3e": "2026-12-14T09:57:12+00:00",
   "707a02114461131bce70": "2026-12-20T23:16:07+00:00",
   "70af82a1fc4c1910cf7e": "2026-12-27T11:35:26+00:00",
@@ -43244,7 +43247,104 @@
   },
   "2026-12-28 00:50": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "دخلت المتجر ليلة عيد الميلاد ومعي 28 دولاراً فقط لإطعام أولادي الستة، وحين أعطتني عجوز عربة مليئة بالطعام وجدت في آخر كيس ورقة تحمل اسم زوجتي الراحلة",
+     "warnings": [
+      "часть 3: 396 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2619,
+     "wp_media_id": 2617,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-0050-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "En Nochebuena entré al supermercado con solo 28 dólares para mis seis hijos, y cuando la cajera me regaló un carrito lleno encontré una nota con el nombre de mi difunta esposa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2618,
+     "wp_media_id": 2617,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-0050-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La veille de Noël, avec seulement 28 dollars pour nourrir mes six enfants, une caissière m'a offert un chariot entier, mais au fond du dernier sac, un mot écrit à la main portait le prénom de ma femme décédée",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3985,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T00:50:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939719796_1756550872530271_7766688412633073877_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oOOwJITSeN4Q7kNvwFqn44-&_nc_oc=AdptbNG0hXEol3Nc97ybiDye4_w6T0yarn5fAPIkwh8ib6jYxw84_n_O7Q7bdxQuMVo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ai6vT4cA9wQd2cbP_uMxkA&_nc_tpa=Q5bMBQJoj7RadDTMbcE9RTk1hqzLaVvoqHvlo6eMTkJjbRywthVDBRVKY71vVjGtponYjtaJymtcLdzG5A&oh=00_AQbXiEc04O1TUABTZxa86Z3C910Cq8EOHLMQzn_U5fOUHA&oe=6B36CE88",
@@ -43256,7 +43356,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-0050-fr.jpg"
    },
    "source_key": "post:100045261260562_1756551122530246",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44389,7 +44489,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 00:50",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1757256479126377": {
    "fingerprint": "1785ef8efcf970cd74a6",
