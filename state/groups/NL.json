@@ -9,6 +9,7 @@
   "061154b89eee4f34d119": "2026-12-16T19:29:11+00:00",
   "06ed04fc78993460dbc8": "2026-12-15T16:35:51+00:00",
   "074470273d0cd4d46953": "2026-12-13T23:15:49+00:00",
+  "082de3fbb9645dc8901f": "2026-12-27T11:37:27+00:00",
   "0ac5ad952785f433cf9d": "2026-12-16T12:00:12+00:00",
   "0d6b969c5f072c9e07e1": "2026-12-25T18:50:08+00:00",
   "0d7b152e3aaecb196928": "2026-12-27T11:35:26+00:00",
@@ -137,6 +138,7 @@
   "a9562ebbfb874099240c": "2026-12-20T23:10:08+00:00",
   "a9cf1b3abfe9b14e60bd": "2026-12-27T11:36:24+00:00",
   "aaee9d041f07890e6b64": "2026-12-17T22:33:29+00:00",
+  "ad56054f5475d678d3fe": "2026-12-27T11:37:27+00:00",
   "adf7cf85f997b790cb0c": "2026-12-14T09:53:12+00:00",
   "b179a6e2c856bf9f37e7": "2026-12-13T23:20:11+00:00",
   "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
@@ -150,6 +152,7 @@
   "c1fce11adb9106a72c81": "2026-12-24T02:29:54+00:00",
   "c2bb937a15ce1f63bf12": "2026-12-13T18:33:40+00:00",
   "c698e9d7a762d57425ff": "2026-12-14T11:03:05+00:00",
+  "c7067422bfe8162baeac": "2026-12-27T11:37:27+00:00",
   "c7fbbf4bcc8d8301cbe4": "2026-12-26T11:39:00+00:00",
   "c8f661a07a6d55e9165b": "2026-12-23T10:15:47+00:00",
   "c91d6911e6afae0baff7": "2026-12-23T10:15:47+00:00",
@@ -19318,7 +19321,94 @@
   },
   "2026-12-27 20:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Sohn nannte seine Frau die einzige Familie, die er braucht, und seine Schwiegereltern lachten, doch als ich um getrennte Rechnungen bat, wurde es still am Tisch",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3938,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tijdens ons jubileumdiner liet mijn schoondochter me publiekelijk wegsturen, maar na mijn rustige verzoek om aparte rekeningen werd het muisstil aan tafel",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3937,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Em pleno jantar de aniversário, meu filho brindou à esposa dizendo que ela era sua única família, e ela me mandou embora com uma frase cruel, mas eu pedi apenas contas separadas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2593,
+     "wp_media_id": 2592,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-2030-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T20:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939739002_1761261522059206_3235393191737043752_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nrQbgSC8bsYQ7kNvwHuhk_2&_nc_oc=AdrTEzQSUgR5PiMBM3-PBAQuc8SQeFoQrnW3HDY1jLAt5fAHaJGLjGOchpEOjtDtoe0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=KJipq0Is45MOJAb320lnPQ&_nc_tpa=Q5bMBQJ4USIqjY9xUN3mYNC-9KKYtNAfdTc1IEVhQfLjlaTsxH2bfEFscelD8KMBh8xk7XHFwP6iUTdUgQ&oh=00_AQan-j7XWioz1d1Xyi5DhRLfa895dayZEXpNnZ6ANfwAPQ&oe=6B36B225",
@@ -19330,7 +19420,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-2030-nl.jpg"
    },
    "source_key": "post:100045261260562_1761261648725860",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21007,7 +21097,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-27 20:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1761901308661894": {
    "fingerprint": "546c3ff9d0b54b6157f6",
