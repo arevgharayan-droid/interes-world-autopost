@@ -2861,7 +2861,7 @@
   "1240142009184080_122136350337399398": "2026-12-27T13:39:56+00:00",
   "1240142009184080_122136351981399398": "2026-12-27T14:47:47+00:00",
   "1240142009184080_122136353691399398": "2026-12-27T16:55:07+00:00",
-  "1240142009184080_122136354675399398": "2026-12-27T12:22:02+00:00",
+  "1240142009184080_122136354675399398": "2026-12-27T19:48:09+00:00",
   "1240142009184080_122136355827399398": "2026-12-27T12:32:19+00:00",
   "1240142009184080_122136356583399398": "2026-12-27T12:38:04+00:00",
   "1266426573217032_122133974187429703": "2026-12-14T15:40:15+00:00",
@@ -24472,23 +24472,27 @@
       },
       "1220855754440320": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151665127392187_2120469512004506",
        "error": null,
        "last_attempt": "2026-12-27T16:21:43+04:00",
        "mode": "schedule",
        "photo_id": "122151665097392187",
        "post_id": "1220855754440320_122151665127392187",
        "publish_ts": 1798398480,
-       "status": "published"
+       "status": "done"
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136354675399398_5098003570526357",
        "error": null,
        "last_attempt": "2026-12-27T16:22:00+04:00",
        "mode": "schedule",
        "photo_id": "122136354645399398",
        "post_id": "1240142009184080_122136354675399398",
        "publish_ts": 1798397520,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Dcera mi nechala vzkaz, že na jezero letos nemám jezdit, a já jsem mlčky podepsala papíry, dokud mi Lorraine nezavolala, že před domem stojí cizí auto",
@@ -24796,7 +24800,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-2240-it.jpg"
    },
    "source_key": "post:100045261260562_1761329122052446",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
