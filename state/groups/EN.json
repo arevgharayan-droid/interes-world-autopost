@@ -50,6 +50,7 @@
   "bebddd3e292d66ac3e8c": "2026-12-23T23:18:08+00:00",
   "ca37c30fad71e744012f": "2026-12-13T23:15:27+00:00",
   "cd0f9cd69eecdcb36091": "2026-12-20T23:13:14+00:00",
+  "cf0cdb27878f7b6accdf": "2026-12-27T11:36:40+00:00",
   "d162fd363445a3f791bd": "2026-12-17T22:34:18+00:00",
   "d2bcb9c414d83124a1d6": "2026-12-16T14:01:18+00:00",
   "d6c04c9e47aba5056606": "2026-12-26T11:34:00+00:00",
@@ -11917,7 +11918,72 @@
   },
   "2026-12-27 18:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My CEO husband hid our marriage for six years, then kicked me and our son out for his secretary, but when my boy said \"Good morning, Mr. Vance,\" I had already booked two tickets",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3929,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T18:20:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939722003_1709694963867251_5864145265826224877_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3PMuhGYj7SAQ7kNvwGgD7GD&_nc_oc=Adq-9ghtb1cO8F2AtQGp1t1I860aX2_YGJHvfpWUSF6QXxQwBk_EDYP_aDkPDD1fX_U&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FCtEYEZqAJi4Ss3VYFZFZQ&_nc_tpa=Q5bMBQKMsWoF5MVw9gkED8XV3RFXqE6dJfajt_lOvw94qbi75QcqBunQ8N-FlrmbuaBNiLuDAjuo6fcASQ&oh=00_AQYqeL-LpMecmhj7x1Qpn6u2O_JfrQwrjuOW6tBQAffsYg&oe=6B36B27B",
@@ -11929,7 +11995,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-1820-en.jpg"
    },
    "source_key": "post:100044802900629_1715192999984114",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -12445,7 +12511,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-27 18:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1265458214972875": {
    "fingerprint": "4446b48f10bd4217b706",
