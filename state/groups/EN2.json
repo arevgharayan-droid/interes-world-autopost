@@ -35,6 +35,7 @@
   "89caab3b22e92fe9e5a7": "2026-12-26T11:37:32+00:00",
   "8fb8523ec15def37a72d": "2026-12-20T22:43:32+00:00",
   "96c04c44e8a780406c7b": "2026-12-14T10:03:29+00:00",
+  "9c9a9be1a8602be9883f": "2026-12-27T11:37:03+00:00",
   "9f0b82c4b2043e894466": "2026-12-23T10:14:09+00:00",
   "a26f0dc9acf48c622ba2": "2026-12-25T09:18:08+00:00",
   "a29ce3adc3d7e26aaab3": "2026-12-25T18:49:50+00:00",
@@ -19678,7 +19679,72 @@
   },
   "2026-12-27 18:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "After fifteen years of silence my mother showed up with a casserole to \"forgive\" me, but when I said one name in the church hall, my father's hand froze on his cane",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3934,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T18:20:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939767982_1709689597201121_7809926028492911032_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WttPSUUcqk8Q7kNvwECIAhH&_nc_oc=AdqpNSbbxwcdEJ6GBRis7r3gGCOtCYpMA1sm47-icjVap0f38334VAKQ-P0uibroBGw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qBYkKh8FRtW3n5wYGp-StA&_nc_tpa=Q5bMBQLoVO6i7eua_8SCHpSCnSqPrX2RvEi7R17l1ETeQPPR_IDWxaFiEbPwdOUrvJ14YlIssl-iqUVRgw&oh=00_AQaT4wDok8Y0qbVkft-FZ9XVeELlnrJXsaeY9LQDJNnMpA&oe=6B36BDDD",
@@ -19690,7 +19756,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-1820-en2.jpg"
    },
    "source_key": "post:100044802900629_1714708170032597",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20240,7 +20306,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-27 18:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1510385177146843": {
    "fingerprint": "4fdf948820c4215e587f",
