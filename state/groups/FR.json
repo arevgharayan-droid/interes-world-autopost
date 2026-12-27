@@ -5,6 +5,7 @@
   "00e791a2f3b50ec418ce": "2026-12-27T11:35:26+00:00",
   "019469e9ff5bfd0b739a": "2026-12-27T11:48:34+00:00",
   "01b8d9fb5cce63a15e71": "2026-12-25T09:18:33+00:00",
+  "03339ba70aa67d600e81": "2026-12-27T11:52:51+00:00",
   "04aa5a852f7bb332a85f": "2026-12-17T22:30:48+00:00",
   "0584d261cd840b90d9e7": "2026-12-17T22:40:19+00:00",
   "07418ecddcd50d34b043": "2026-12-15T19:51:42+00:00",
@@ -21,6 +22,7 @@
   "12f673f1b0169defaf3d": "2026-12-20T11:40:27+00:00",
   "14390897ed4feac776f6": "2026-12-23T23:22:10+00:00",
   "15837d92d0556a6d66d1": "2026-12-14T10:05:45+00:00",
+  "16c249e88d8ff494cca2": "2026-12-27T11:52:51+00:00",
   "17c7b833022f802e0877": "2026-12-17T22:30:48+00:00",
   "17f581ac677a7964adc1": "2026-12-17T22:30:48+00:00",
   "1a8f2e1b06fc12f8cbd3": "2026-12-14T11:03:49+00:00",
@@ -74,6 +76,7 @@
   "4fe5d9072e24c49a0d2d": "2026-12-17T22:33:26+00:00",
   "517468f990e15d84d14c": "2026-12-25T09:22:42+00:00",
   "52a3fd30216c8cdd22ad": "2026-12-26T11:44:47+00:00",
+  "52a46ad5703c451c7af1": "2026-12-27T11:52:51+00:00",
   "54b4f749f74c958dc60e": "2026-12-27T11:48:34+00:00",
   "5506d47cffb3133d19c5": "2026-12-14T11:10:51+00:00",
   "5a418c26c8cd60225365": "2026-12-15T09:51:45+00:00",
@@ -43452,7 +43455,104 @@
   },
   "2026-12-28 02:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "رأيت زوجي يمسك يد امرأة أخرى في مركز تسوق بشيكاغو، وحماتي همست لي: لا تتحركي، راقبيني، ثم قلبت الموقف كله في دقائق",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2622,
+     "wp_media_id": 2620,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-0200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vi a mi marido de la mano de otra mujer en un centro comercial de Chicago, pero mi suegra me susurró \"no reacciones\" y lo que hizo después lo cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2621,
+     "wp_media_id": 2620,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-0200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Au centre commercial de Chicago, j'ai vu mon mari main dans la main avec une autre, mais c'est ma belle-mère qui a murmuré « Regarde-moi faire",
+     "warnings": [
+      "часть 2: 666 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3987,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T02:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939721046_1750374226481269_7760509537539624020_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=I0AXE6uknssQ7kNvwFB46nH&_nc_oc=AdoaYXnp15XPzCQ2nRb0XdX5HP_q-1za62s8Xpbd_RvGhou_dyjMESGwrOtnwMZQF4I&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=osQ7DXQiYuVRByqmhRU-Bg&_nc_tpa=Q5bMBQLjln_qjAqQ3jBtGrF0ENvNJ0feUozBa-639-jD_N4V0JdTd3_aZQ9lcKxg65WL6q-NgTHZDH8WDQ&oh=00_AQacRBJJFyUfDBLehc-kp2F9NCClltyQThO1NB0Qgs-EWA&oe=6B36D750",
@@ -43464,7 +43564,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-0200-fr.jpg"
    },
    "source_key": "post:100045261260562_1750374363147922",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44472,7 +44572,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 02:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750434759808549": {
    "fingerprint": "007f8adac972e50ce0e0",
