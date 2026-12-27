@@ -869,6 +869,7 @@
   "1152171097987054_122137950315401125": "2026-12-27T11:36:05+00:00",
   "1152171097987054_122137950687401125": "2026-12-27T11:37:12+00:00",
   "1152171097987054_122137950921401125": "2026-12-27T11:38:05+00:00",
+  "1152171097987054_122137951347401125": "2026-12-27T11:39:33+00:00",
   "1159996950522974_122125206339318395": "2026-12-13T18:39:09+00:00",
   "1159996950522974_122125220937318395": "2026-12-14T09:57:31+00:00",
   "1159996950522974_122125221633318395": "2026-12-13T23:33:53+00:00",
@@ -2272,6 +2273,7 @@
   "122137950261401125": "2026-12-27T11:36:05+00:00",
   "122137950627401125": "2026-12-27T11:37:12+00:00",
   "122137950891401125": "2026-12-27T11:38:05+00:00",
+  "122137951281401125": "2026-12-27T11:39:33+00:00",
   "122138002023308548": "2026-12-15T01:13:13+00:00",
   "122138089755308548": "2026-12-15T09:55:46+00:00",
   "122138123895308548": "2026-12-15T15:34:25+00:00",
@@ -23883,7 +23885,18 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-27T15:39:30+04:00",
+       "mode": "schedule",
+       "photo_id": "122137951281401125",
+       "post_id": "1152171097987054_122137951347401125",
+       "publish_ts": 1798398180,
+       "status": "scheduled"
+      }
+     },
      "title": "Mia figlia mi ha lasciato un messaggio in segreteria per dirmi di non venire alla casa sul lago che avevo pagato io, ma quando Lorraine mi ha chiamata in preda al panico per un'auto sconosciuta nel vialetto, ho risposto soltanto: ho fatto spazio",
      "warnings": [],
      "wp_error": null,
@@ -23938,7 +23951,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-2240-it.jpg"
    },
    "source_key": "post:100045261260562_1761329122052446",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",

@@ -141,6 +141,7 @@
   "aaee9d041f07890e6b64": "2026-12-17T22:33:29+00:00",
   "ad56054f5475d678d3fe": "2026-12-27T11:37:27+00:00",
   "adf7cf85f997b790cb0c": "2026-12-14T09:53:12+00:00",
+  "ae3e4fd6f85b323d6154": "2026-12-27T11:39:27+00:00",
   "b179a6e2c856bf9f37e7": "2026-12-13T23:20:11+00:00",
   "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
   "b599f8a0cec40cd927a5": "2026-12-17T22:35:33+00:00",
@@ -176,6 +177,7 @@
   "dd2e83371e73f9a0f098": "2026-12-20T23:10:08+00:00",
   "dd5370d1101372b25c45": "2026-12-23T10:15:47+00:00",
   "de764b1ecc4e71dafe11": "2026-12-16T14:01:34+00:00",
+  "de8e533a29d11f93722a": "2026-12-27T11:39:27+00:00",
   "deb958ca669c4be54b4d": "2026-12-26T11:36:40+00:00",
   "e1d5d6ea22cb823b4768": "2026-12-13T20:36:48+00:00",
   "e379718a66f783b67b64": "2026-12-16T12:00:12+00:00",
@@ -183,6 +185,7 @@
   "e643a0607d498193187f": "2026-12-18T22:32:07+00:00",
   "e773c87df0d6fe44371b": "2026-12-23T10:14:43+00:00",
   "e7bc737bdb683b974319": "2026-12-16T14:01:34+00:00",
+  "e8a1e6936aa6225d86c4": "2026-12-27T11:39:27+00:00",
   "eabe8c19d8a14fe5e0a3": "2026-12-20T23:11:27+00:00",
   "eca7a5fadcf0ef586677": "2026-12-20T23:13:29+00:00",
   "f06219e83e37fbb331af": "2026-12-23T23:16:07+00:00",
@@ -19580,7 +19583,94 @@
   },
   "2026-12-28 00:50": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich versprach einem alten Mann, kurz auf seinen Hund zu achten, doch dann setzte das Flugzeug zur Notlandung an, und sein Anwalt sagte: „Er hatte alles geplant",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3957,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een oude man vertrouwde mij op kerstavond zijn hondje toe voordat hij naar het toilet ging, maar vijftien minuten later maakte ons vliegtuig zich klaar voor een noodlanding",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3956,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Aceitámos tomar conta da cadelinha de um idoso durante o voo de Natal, mas quinze minutos depois o avião se preparava para aterrar de emergência",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2606,
+     "wp_media_id": 2605,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-0050-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T00:50:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936230218_1752697286248963_4221850415639467740_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=odbg3jpfi5MQ7kNvwFkqTq2&_nc_oc=AdpP8UHmpRGakhdlRazEjniDkfyxTFGSujBCP1fpBan5hcgEe4JX6R7cI1jg3xWZdSs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MKC6XZdmVIAq4QXlm-exjQ&_nc_tpa=Q5bMBQIZPrcPZHPXBSLPY64w35lkwSshz5zqAZ1ouKIBvFfl0ID5N_CcolxxPEdLVidm0VITW_gw0V280w&oh=00_AQZ0oI3g3Ljpe8tjRkCMqiL0yTSep5HXxaGiK-8tNNKGBA&oe=6B36C76B",
@@ -19592,7 +19682,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-0050-nl.jpg"
    },
    "source_key": "post:100045261260562_1752697339582291",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21135,7 +21225,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 00:50",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1753847372800621": {
    "fingerprint": "6b8a32324407c06ccd4c",
