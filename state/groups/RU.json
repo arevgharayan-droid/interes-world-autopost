@@ -8,6 +8,7 @@
   "03b6577a339b15544dd9": "2026-12-17T22:32:42+00:00",
   "06acbe20966835af8089": "2026-12-16T19:29:17+00:00",
   "06f27070c3972a31f0c9": "2026-12-23T23:16:45+00:00",
+  "0724ea777822b5da705c": "2026-12-27T11:39:03+00:00",
   "07911cc671f4c890d237": "2026-12-17T22:30:41+00:00",
   "092685c00f50d8358cf9": "2026-12-14T09:52:47+00:00",
   "0b7589e98cacaeea26ea": "2026-12-15T15:30:33+00:00",
@@ -63,6 +64,7 @@
   "6a9e465acf86e7e019f1": "2026-12-13T23:13:57+00:00",
   "6b7884925583a4f2532d": "2026-12-23T23:16:45+00:00",
   "6c09fec68aa74d1f8d3b": "2026-12-23T10:12:40+00:00",
+  "6d7879e746087f32b317": "2026-12-27T11:39:03+00:00",
   "6f517ed16b0e81d4fe56": "2026-12-14T11:03:51+00:00",
   "70ac5ce473fbe8647020": "2026-12-23T10:14:19+00:00",
   "738b7f4fc7e8a6a3fca6": "2026-12-14T09:52:47+00:00",
@@ -24754,7 +24756,79 @@
   },
   "2026-12-28 00:50": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Сосед каждую весну двигал мой забор на мой участок, и тогда я закопала под угловым столбом розовый унитаз своей бабушки",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2602,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Komşum çiti her bahar bir adım daha içeri çekiyordu, ben de çitin dibine ninemin pembe klozetini gömdüm ve ertesi bahar herkesin önünde kazmaya başladığımda Reed'in yüzü bembeyaz oldu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2603,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T00:50:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981384976_122161657293170576_147341517954855959_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5aMJ2FWdSSYQ7kNvwGOYDCs&_nc_oc=AdqoPVlm2KTMRS6Y59RXsVwDwEfqNxklkUTf8eLDr3-a_nvUG90lRUISTiWHcEE0KlM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=th7qt7qS5siOsmBbkaBdbw&_nc_tpa=Q5bMBQL2sSdHYhWUyaN4VTpQhVdmLMTN8BQRAZVZnXRHns4u9pDtjRAIxTL5C1hee9XtFF0S5QQZqNrngw&oh=00_AQYqfyEQNWXryuusgMNGs3A8EIAoGzH8gN2Lf0olP362tA&oe=6B36C8A1",
@@ -24766,7 +24840,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-0050-ru.jpg"
    },
    "source_key": "post:61585117295331_122161657311170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27060,7 +27134,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-28 00:50",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
