@@ -23632,7 +23632,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-27T15:37:09+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798381260,
+       "status": "sending"
+      }
+     },
      "title": "Il giorno del mio matrimonio con un uomo di quarant'anni più grande, un'anziana mi sussurrò di aprire il cassetto in basso della sua scrivania, e quello che trovai mi tolse il fiato",
      "warnings": [],
      "wp_error": null,

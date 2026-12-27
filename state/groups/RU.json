@@ -78,6 +78,7 @@
   "8f15c7105065f853a786": "2026-12-27T11:36:21+00:00",
   "91f9863d5612f0a6df84": "2026-12-18T22:40:12+00:00",
   "940a24225e47fc5ceedc": "2026-12-15T19:51:05+00:00",
+  "950a6f1570c746d4b75d": "2026-12-27T11:37:08+00:00",
   "95def886a82d2ec759ca": "2026-12-20T23:12:01+00:00",
   "961b8e4239b90caf5bc6": "2026-12-26T11:35:11+00:00",
   "984ad9ac73ba863509b0": "2026-12-16T12:00:46+00:00",
@@ -113,6 +114,7 @@
   "d8f54c130c7cd65778b3": "2026-12-17T22:33:44+00:00",
   "d981068bc477da12b439": "2026-12-25T18:48:25+00:00",
   "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
+  "dc233abc357df211a7fa": "2026-12-27T11:37:08+00:00",
   "dd7e7c0b8aa0e7aaa7f0": "2026-12-17T22:33:44+00:00",
   "de5aaeddf01ea8267394": "2026-12-18T22:32:49+00:00",
   "dfaa92c5d90b4989bf93": "2026-12-25T09:18:20+00:00",
@@ -24548,7 +24550,81 @@
   },
   "2026-12-27 20:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Мой 16-летний сын сказал, что одноклассник просто ночует у нас, но когда Оуэн попал в больницу перед Рождеством, Майлз спросил, правда ли я не знаю, зачем он здесь",
+     "warnings": [
+      "часть 1: 328 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2589,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Oğlum hastaneye kaldırıldığında her akşam evimize gelen sınıf arkadaşı mutfakta oturmuş bana \"Gerçekten neden burada olduğumu bilmiyor musunuz?\" dedi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2590,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T20:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939741038_1760219482163410_3563507216296203400_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HCzySORpZhoQ7kNvwGBDRMU&_nc_oc=AdohiLmNdfmkx48GesK6zwSqwUOGCvSR0ERPLEiKWp74OwPwSPmrhXslsLfpH-T7ytM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=qISdXThF7M877CzNgw2VSg&_nc_tpa=Q5bMBQKd5e7wnYzN7cDMFwAsj4OMuCFDO2luxbVmUKn4rkOayWCAOpRtivV2PxtLFrluLNa9iV_NGlOTGg&oh=00_AQZiTW1BZB7aWiDxni15zV1tk1pry5rjDEcqpVBbrkaegg&oe=6B36B6B6",
@@ -24560,7 +24636,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-2030-ru.jpg"
    },
    "source_key": "post:100045261260562_1760219818830043",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25887,7 +25963,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-27 20:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1760641418787883": {
    "fingerprint": "5e80d33fe492345c68ea",
