@@ -20563,8 +20563,11 @@
      "generated": true,
      "pages": {
       "1144269682096701": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-27T16:19:01+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798409100,
+       "status": "sending"
       },
       "1180417388497186": {
        "attempts": 0,
