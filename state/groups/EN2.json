@@ -2242,7 +2242,7 @@
   "994273113779575_122144927120776189": "2026-12-26T14:57:07+00:00",
   "994273113779575_122144927702776189": "2026-12-26T17:37:52+00:00",
   "994273113779575_122144928194776189": "2026-12-26T19:44:24+00:00",
-  "994273113779575_122144928758776189": "2026-12-26T11:44:24+00:00"
+  "994273113779575_122144928758776189": "2026-12-27T00:39:44+00:00"
  },
  "slots": {
   "2026-12-13 12:00": {
@@ -19710,23 +19710,27 @@
       },
       "892503027289970": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147062845219808_2443851373055263",
        "error": null,
        "last_attempt": "2026-12-26T15:45:40+04:00",
        "mode": "schedule",
        "photo_id": "122147062791219808",
        "post_id": "892503027289970_122147062845219808",
        "publish_ts": 1798322220,
-       "status": "published"
+       "status": "done"
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144928758776189_2362536991261401",
        "error": null,
        "last_attempt": "2026-12-26T15:44:21+04:00",
        "mode": "schedule",
        "photo_id": "122144928704776189",
        "post_id": "994273113779575_122144928758776189",
        "publish_ts": 1798322340,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "At the airport my husband swore he'd forgotten his passport, but when my mother opened his bedside drawer she begged me not to board the plane",
