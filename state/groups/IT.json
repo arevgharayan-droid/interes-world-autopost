@@ -25366,8 +25366,11 @@
        "status": "scheduled"
       },
       "1240142009184080": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-27T16:38:01+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798409760,
+       "status": "sending"
       }
      },
      "title": "Můj 78letý šéf mě vzal do parku a řekl, že od dneška už pro něj nepracuju, ale pak mi nabídl, že mě u sebe nechá jen za jedné podmínky",
