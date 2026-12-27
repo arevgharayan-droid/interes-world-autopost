@@ -24550,7 +24550,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-27T20:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939741038_1760219482163410_3563507216296203400_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HCzySORpZhoQ7kNvwGBDRMU&_nc_oc=AdohiLmNdfmkx48GesK6zwSqwUOGCvSR0ERPLEiKWp74OwPwSPmrhXslsLfpH-T7ytM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=qISdXThF7M877CzNgw2VSg&_nc_tpa=Q5bMBQKd5e7wnYzN7cDMFwAsj4OMuCFDO2luxbVmUKn4rkOayWCAOpRtivV2PxtLFrluLNa9iV_NGlOTGg&oh=00_AQZiTW1BZB7aWiDxni15zV1tk1pry5rjDEcqpVBbrkaegg&oe=6B36B6B6",
+    "link": "https://www.facebook.com/story.php?story_fbid=1760219818830043&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My 16-year-old son regularly brought his classmate home for sleepovers — but when my son was hospitalized shortly before Christmas, the boy asked, \"You really don’t know why I’m here?\"\n\n\"Mom, Miles is staying over again tonight. Is that okay?\"\n\nRecently, I'd been hearing those words almost every evening.\n\nI'd raised my son, Owen, by myself. My husband left before Owen was born.\n\nOwen grew up to be a thoughtful, compassionate boy.\n\nSo when he began bringing his best friend, Miles, home from school two months earlier, I thought nothing of it.\n\nIt started with dinner.\n\nThen came the sleepovers.\n\nBefore long, Miles had his own toothbrush in our bathroom.\n\n\"Miles, aren't your parents worried about you?\"\n\nHe froze with his plate in his hands.\n\n\"It's okay, ma'am.\"\n\nLater, I took Owen aside.\n\n\"Honey, where's his family? Why is he here every night?\"\n\n\"Mom, they treat him terribly at home. Sometimes he has nowhere to go. Please don't make him leave.\"\n\nI watched Miles quietly doing the dishes and asked no further questions.\n\nHe was a lovely boy. He helped carry groceries, repaired small things around the house, and thanked me after every meal.\n\nBut shortly before Christmas, everything changed.\n\nOwen's school called me.\n\n\"Your son was in an accident. They're taking him to the hospital.\"\n\nI hardly remember driving there.\n\nOnly Owen's white sneakers beside his hospital bed and the doctor's words: \"He hasn't regained consciousness yet.\"\n\nI cried as I held his hand.\n\nLate that evening, I returned home to collect some documents and fresh clothes.\n\nThe kitchen light was still on.\n\nMiles was sitting at the table, his jacket still on. The spare key Owen had given him lay before him.\n\n\"Miles... sweetheart, I can't have anyone staying here right now. Owen's in the hospital. You really should go home.\"\n\n\"I know. But I'm not going anywhere.\"\n\n\"What are you talking about?\"\n\nHe clutched the table's edge until his knuckles went white.\n\n\"I made Owen a promise. He wanted to tell you himself. We were going to do it at Christmas.\"\n\nMy heart sank.\n\n\"What promise, sweetheart?\"\n\nMiles raised his head, tears gathering in his eyes.\n\n\"So he really never told you why I’m here? Why he keeps bringing me to your house?\"\n\nI shook my head.\n\nHe slowly rose from his chair, his voice shaking.\n\n\"Ma'am... I think you'd better sit down. It's about Owen, but it's not at all what you think.\"",
+    "wp_media_id": 2586,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-2030-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1760219818830043",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 21:00": {
    "langs": {},
@@ -24854,6 +24870,7 @@
    "link": "https://www.facebook.com/share/1KMSZSzAvj/",
    "resolved": "https://www.facebook.com/100044802900629/posts/1670901047746643/?rdid=MpXFZYZ3wowFFtdr&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1KMSZSzAvj%2F"
   },
+  "link:c7977e9bf7134e14963a": {},
   "link:c79f46a860cd01466150": {},
   "link:c86e7322b2699eec430c": {
    "link": "https://www.facebook.com/share/p/1A367CdjjT/",
@@ -25863,6 +25880,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
    "status": "used"
+  },
+  "post:100045261260562_1760219818830043": {
+   "fingerprint": "7bb0713b36ba50950dc3",
+   "link": "https://www.facebook.com/story.php?story_fbid=1760219818830043&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-27 20:30",
+   "status": "reserved"
   },
   "post:100045261260562_1760641418787883": {
    "fingerprint": "5e80d33fe492345c68ea",
