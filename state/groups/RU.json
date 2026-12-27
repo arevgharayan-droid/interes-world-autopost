@@ -25378,8 +25378,11 @@
        "status": "scheduled"
       },
       "1128028420386002": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-27T16:12:45+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798390140,
+       "status": "sending"
       },
       "1146158698570676": {
        "attempts": 1,
