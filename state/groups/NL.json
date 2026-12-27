@@ -20343,8 +20343,11 @@
        "status": "scheduled"
       },
       "1247269808471997": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-27T16:14:19+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798405320,
+       "status": "sending"
       }
      },
      "title": "Een oude man vertrouwde mij op kerstavond zijn hondje toe voordat hij naar het toilet ging, maar vijftien minuten later maakte ons vliegtuig zich klaar voor een noodlanding",
