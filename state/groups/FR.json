@@ -27,6 +27,7 @@
   "1b158d15b38142fa254c": "2026-12-18T22:30:53+00:00",
   "1bd8942984940c0570ec": "2026-12-19T11:33:29+00:00",
   "1d820c27e8609a222cd4": "2026-12-23T23:26:29+00:00",
+  "1e6b16967442ad8b2286": "2026-12-27T11:40:26+00:00",
   "1ea9d38e54a98398b1a1": "2026-12-23T10:26:43+00:00",
   "1ebadf9e4bcb0321c12f": "2026-12-23T23:12:19+00:00",
   "2176a8bf504f84172265": "2026-12-18T22:38:02+00:00",
@@ -155,6 +156,7 @@
   "bf90eeb158fb54a16d1c": "2026-12-26T11:40:38+00:00",
   "c1e63e248c6358672dd2": "2026-12-23T10:18:32+00:00",
   "c22d0317c51b2f995e99": "2026-12-16T19:29:26+00:00",
+  "c3fa928586fd16e1d3ca": "2026-12-27T11:40:26+00:00",
   "c47bae71c69343bcb752": "2026-12-16T19:29:26+00:00",
   "c5e6985dacd0f9ee5917": "2026-12-17T22:46:15+00:00",
   "c68d15aa583247d0699a": "2026-12-20T22:43:49+00:00",
@@ -201,6 +203,7 @@
   "f8df7b80b2079ca2c26e": "2026-12-25T18:48:30+00:00",
   "fb9a221b3bb37882135d": "2026-12-20T23:20:32+00:00",
   "fbb5248e2fd6f1bb448d": "2026-12-17T22:40:19+00:00",
+  "fc3b05dbb1ae030daf4b": "2026-12-27T11:40:26+00:00",
   "fd0b252c0e00e63f368c": "2026-12-20T11:36:53+00:00",
   "fda8e0ced3c50f631143": "2026-12-25T18:51:19+00:00",
   "fe0b518ec5754cdd458f": "2026-12-23T23:15:05+00:00",
@@ -42817,7 +42820,105 @@
   },
   "2026-12-27 20:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "طردوا أخي بتهمة سرقة مئتي دولار من زوج أمي، وبعد عشر سنوات عاد إلى حفل زواجهما وألقى كلمة جعلت القاعة كلها تصمت",
+     "warnings": [
+      "часть 2: 234 слов",
+      "часть 3: 355 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2611,
+     "wp_media_id": 2609,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-2030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mis padres echaron a mi hermano de casa por acusarlo de robar 200 dólares, pero diez años después volvió a su aniversario y su brindis dejó a todos en silencio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2610,
+     "wp_media_id": 2609,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-2030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mes parents ont chassé mon frère en l'accusant d'avoir volé 200 dollars, mais dix ans plus tard, son toast à leur fête d'anniversaire a plongé toute la salle dans le silence",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3965,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T20:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740110_1761611555357536_6053464341130974789_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GcML_Q81GTcQ7kNvwGR2cQB&_nc_oc=AdqroZ9phCafSHYdjv0i-IDoBxDVQfwNNzUqb_9A8U_KklUwKnWPCnmNzibJgL1HaRw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=KnqVwtT0poP3rdcN0DOXDw&_nc_tpa=Q5bMBQLg5IPsrXPUa8hToCz_4NeROKKdMob7CAzQD_lxpAcoI7iQ64KFpsxEn1-ckW4PnyxxjkeX1jsqFA&oh=00_AQbiohEKmbo4-Wqd5RVdL9XlmC8DO2nDjR1jGs9IxVI4WQ&oe=6B36E6B5",
@@ -42829,7 +42930,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261227-2030-fr.jpg"
    },
    "source_key": "post:100045261260562_1761611625357529",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44048,7 +44149,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-27 20:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
