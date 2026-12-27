@@ -7,6 +7,7 @@
   "0303244d777a38fbb135": "2026-12-14T09:58:38+00:00",
   "0910b49ee68ed15a0b60": "2026-12-13T23:23:38+00:00",
   "0985fc01c27cbfe61811": "2026-12-13T23:17:33+00:00",
+  "0da23ae529d919915529": "2026-12-27T11:41:30+00:00",
   "102924898869b0622378": "2026-12-18T22:30:29+00:00",
   "118afb92a3b856cfaeb2": "2026-12-13T18:33:23+00:00",
   "15ef3bf96482e78838fc": "2026-12-26T11:36:55+00:00",
@@ -12340,7 +12341,75 @@
   },
   "2026-12-28 00:50": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My fiancée-to-be mocked an old taxi driver and bragged she was only marrying into money, but when I showed up at her engagement dinner, her fiancé said five words that turned her pale",
+     "warnings": [
+      "часть 1: 811 слов",
+      "часть 2: 609 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3975,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T00:50:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939650992_1755074799344545_8482023409649539044_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_-EckMpKkXoQ7kNvwFc26Vb&_nc_oc=AdoiUbCjJVooBly91MJrSwJVLY22Lxv3c4tD56zrLHCfDU13Xpv2oIvGBhsMSDw5vYk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=s6QI7Glvp0JQIjX9b2Rrsw&_nc_tpa=Q5bMBQJYmA0msCdClKA0HimSr8PO18VUg3gXmPDoTDUfDmZcvkwMnp5xwfAgtRN3OHuKUiRepb4IDAmSVg&oh=00_AQbuYXLEe5iG6FQ-WspUz2iF4HH-Q5wCTogVzQ3m6oqibA&oe=6B36B933",
@@ -12352,7 +12421,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-0050-en.jpg"
    },
    "source_key": "post:100045261260562_1755075029344522",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13367,7 +13436,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 00:50",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1755936495925042": {
    "fingerprint": "c48dda6473fad87d3be9",
