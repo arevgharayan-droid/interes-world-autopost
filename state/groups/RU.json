@@ -38,6 +38,7 @@
   "3a888478bd2c786d469d": "2026-12-18T22:30:54+00:00",
   "3af4f99d45d0d1ee6a8d": "2026-12-20T23:12:01+00:00",
   "3b7161c8d9f491e68f13": "2026-12-14T11:04:37+00:00",
+  "422e9f6a44b10d8bf46f": "2026-12-27T11:35:28+00:00",
   "43461a3531492035d50a": "2026-12-26T11:34:16+00:00",
   "448928106bbcd18f0262": "2026-12-23T23:14:15+00:00",
   "45ae82b1615493d86b0d": "2026-12-15T09:51:54+00:00",
@@ -68,6 +69,7 @@
   "7988bff0772970427dfb": "2026-12-25T09:19:06+00:00",
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
   "7cc0bd844d74192988ca": "2026-12-13T23:17:14+00:00",
+  "80f2ebc747584ee13b95": "2026-12-27T11:35:28+00:00",
   "81f19c6505524ed6174e": "2026-12-15T01:08:05+00:00",
   "85eaa6794e39a2cce853": "2026-12-26T11:36:48+00:00",
   "86a7ed637dce4ce41c34": "2026-12-23T10:16:16+00:00",
@@ -24350,7 +24352,79 @@
   },
   "2026-12-27 16:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Пока муж был в душе, его секретарша написала: «Я беременна», и я ответила с его телефона, а потом позвала свекров отметить новость",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2577,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam duştayken sekreteri ona \"Hamileyim\" diye yazdı, ben de telefonundan cevap verip kayınvalidemle kayınpederimi o geceye davet ettim",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2580,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T16:10:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937938742_1640473824779344_4160138926917442337_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8JHCsaRBIRsQ7kNvwFbpo2A&_nc_oc=AdrygRLjicD9pfSzxhS_ENdTCcpj8G7ilS7SjnvY7VGb3zi7jdgtcUXlzhPyA9Zr9HI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=uI2bis4fyfFzA_K_Rxvsug&_nc_tpa=Q5bMBQLR-eddV6B8g1DUzw-pKozqAmmKHmDYUBVjz0-RYWjKumofPIrZrLUTDM4M_pC_c8VKWAe1tGfZHg&oh=00_AQZTsX6arx0lZaxmYFx-y50qgekH0W1q9dos9DllnKSRPA&oe=6B36B876",
@@ -24362,7 +24436,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261227-1610-ru.jpg"
    },
    "source_key": "post:100064502274900_1640474184779308",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25995,7 +26069,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-27 16:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066526927953_1230477055846514": {
    "fingerprint": "3ffb836f972ddd299f2a",
