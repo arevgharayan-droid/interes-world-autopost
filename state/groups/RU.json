@@ -26016,8 +26016,11 @@
        "status": "scheduled"
       },
       "1018759874664543": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-27T16:35:48+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798406100,
+       "status": "sending"
       },
       "1036597159544783": {
        "attempts": 1,
