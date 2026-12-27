@@ -49,6 +49,7 @@
   "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
   "546051d2e91d45d3e52b": "2026-12-14T09:53:25+00:00",
   "56ac526cf201659c147d": "2026-12-17T22:35:33+00:00",
+  "57427b4a425935c673b5": "2026-12-27T11:40:00+00:00",
   "58542e464ef1602673c5": "2026-12-20T17:37:38+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
   "5b28670b07ee87afdc75": "2026-12-13T23:18:11+00:00",
@@ -129,6 +130,7 @@
   "eb36df6baff6f4d9fa99": "2026-12-27T11:36:21+00:00",
   "ecc9bb09f9cb4191d632": "2026-12-20T23:11:08+00:00",
   "f2b5064af208c0ac3d89": "2026-12-23T23:15:07+00:00",
+  "f332c73b9bef7103b474": "2026-12-27T11:40:00+00:00",
   "f94478f5863a89a0a64c": "2026-12-18T22:31:50+00:00",
   "f9918d60e5a26d04d4ea": "2026-12-20T11:37:48+00:00",
   "fb4f290895415d885ada": "2026-12-13T23:13:57+00:00"
@@ -24850,7 +24852,79 @@
   },
   "2026-12-28 02:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Среди ночи я случайно попала в семейный чат, где три года называли меня «праздничным паразитом», и тогда собрала чеки на 60 тысяч долларов, чтобы они запомнили это Рождество навсегда",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2607,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gece 3'te yanlışlıkla eklendiğim aile grubunda üç yıldır bana \"bayram asalağı\" dediklerini okudum ve sabaha kadar onlara unutamayacakları bir Noel mesajı hazırladım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2608,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T02:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939673366_1751113269740698_7224148385830434049_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M7hBi02z_HgQ7kNvwGfoad4&_nc_oc=AdrdG0Z1YHbLhnLuGyNKagRDuZR_1bleVBaFU2RSvjausWdLCECCouzjO0-gpyuB3ls&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mTtL5MpGoyzugPRNJKffOQ&_nc_tpa=Q5bMBQIcOg4b54lFebXFz_jv1wlz5NX64uLuW60qf_vG7H0vbDyrGVEmJ52GkHxvLOt6ov7SkzupGG5k9A&oh=00_AQZKLFXmJNkT2TuK2vxbB15T69DlsdQtZqdKeYTjrkJ30Q&oe=6B36C85A",
@@ -24862,7 +24936,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-0200-ru.jpg"
    },
    "source_key": "post:100045261260562_1751113379740687",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26018,7 +26092,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 02:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751420999709925": {
    "fingerprint": "97fadf5eaea0e6a7505c",
