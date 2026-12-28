@@ -47140,6 +47140,11 @@
        "publish_ts": 1798485180,
        "status": "scheduled"
       },
+      "1058598924006917": {
+       "attempts": 0,
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
+      },
       "1079295351933311": {
        "attempts": 0,
        "error": "не удалось скачать изображение: ConnectionError",
