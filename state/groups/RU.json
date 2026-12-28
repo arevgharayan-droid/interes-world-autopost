@@ -41,6 +41,7 @@
   "448928106bbcd18f0262": "2026-12-23T23:14:15+00:00",
   "45ae82b1615493d86b0d": "2026-12-15T09:51:54+00:00",
   "4806cb87700990c2df25": "2026-12-26T11:35:11+00:00",
+  "4c67d9c4cc5809a0ccf8": "2026-12-28T00:50:22+00:00",
   "5059e1a0cd40902c1b43": "2026-12-17T01:01:19+00:00",
   "5175b12e4ead2bb9e86b": "2026-12-15T16:35:21+00:00",
   "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
@@ -118,6 +119,7 @@
   "e75e14e45804c40ee2cc": "2026-12-17T22:34:43+00:00",
   "eb36df6baff6f4d9fa99": "2026-12-27T11:36:21+00:00",
   "ecc9bb09f9cb4191d632": "2026-12-20T23:11:08+00:00",
+  "ed053e2f85ce842685ca": "2026-12-28T00:50:22+00:00",
   "f2b5064af208c0ac3d89": "2026-12-23T23:15:07+00:00",
   "f332c73b9bef7103b474": "2026-12-27T11:40:00+00:00",
   "f94478f5863a89a0a64c": "2026-12-18T22:31:50+00:00",
@@ -26302,7 +26304,79 @@
   },
   "2026-12-28 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Семь лет я не видела семью, а на запуске компании кузена сестра высмеяла моё платье, отец вызвал охрану, но всё изменил один вопрос моего мужа",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2662,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Yedi yıl sonra girdiğim davette kız kardeşim elbisemle alay etti, babam beni güvenliğe çıkarttırdı, ama kocam içeri girip tek bir soru sorunca babamın yüzü bembeyaz oldu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2663,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/971901785_122161910019170576_7018563706755757178_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mj8LerU02oEQ7kNvwHaeuMW&_nc_oc=AdoEWiDQz7ZMc-L5efX9WnGPXBEl5eIL6ib0T24DsLHj8Ah2ShZPNSsWWYqSep_aB3o&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=XQzbQsXSg4yhKdGcraZOfg&_nc_tpa=Q5bMBQLJUJOpreXeWBSgqZVXRl6EZ1K_BluA_wOWSYdfJi6xXTYEM5yPotFR1Lou_GU7_pAp28sE_5F4ew&oh=00_AQZbvFB3SOkIBydgcI1bC4N9JGUwlt83lSGnl79QkUJRpA&oe=6B37944E",
@@ -26314,7 +26388,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1530-ru.jpg"
    },
    "source_key": "post:61585117295331_122161910037170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28666,7 +28740,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-28 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
