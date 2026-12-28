@@ -1125,7 +1125,7 @@
   "914823471720372_122153150511209718": "2026-12-27T16:56:38+00:00",
   "914823471720372_122153154261209718": "2026-12-27T19:42:23+00:00",
   "914823471720372_122153156685209718": "2026-12-27T21:27:52+00:00",
-  "914823471720372_122153157051209718": "2026-12-27T11:58:58+00:00"
+  "914823471720372_122153157051209718": "2026-12-28T00:30:28+00:00"
  },
  "slots": {
   "2026-12-14 12:00": {
@@ -12462,13 +12462,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122351344496237583_1765521248530589",
        "error": null,
        "last_attempt": "2026-12-27T15:59:51+04:00",
        "mode": "schedule",
        "photo_id": "122351344460237583",
        "post_id": "220697507802568_122351344496237583",
        "publish_ts": 1798409280,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -12508,13 +12510,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122153157051209718_1815602103077520",
        "error": null,
        "last_attempt": "2026-12-27T15:58:54+04:00",
        "mode": "schedule",
        "photo_id": "122153157021209718",
        "post_id": "914823471720372_122153157051209718",
        "publish_ts": 1798409340,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "A week after I buried my own newborn twins, I found two babies in a laundry basket on my porch, and eighteen years later they said there was something about their birth I needed to know",
@@ -12577,7 +12581,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-0200-en.jpg"
    },
    "source_key": "post:100045261260562_1745981473587211",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
