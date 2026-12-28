@@ -2353,7 +2353,7 @@
   "994273113779575_122145067562776189": "2026-12-27T17:05:35+00:00",
   "994273113779575_122145068024776189": "2026-12-27T19:40:26+00:00",
   "994273113779575_122145068672776189": "2026-12-27T21:26:50+00:00",
-  "994273113779575_122145069284776189": "2026-12-27T11:48:12+00:00"
+  "994273113779575_122145069284776189": "2026-12-28T00:29:04+00:00"
  },
  "slots": {
   "2026-12-14 12:00": {
@@ -20720,23 +20720,27 @@
       },
       "892503027289970": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147148039219808_1643342030422419",
        "error": null,
        "last_attempt": "2026-12-27T15:49:23+04:00",
        "mode": "schedule",
        "photo_id": "122147148009219808",
        "post_id": "892503027289970_122147148039219808",
        "publish_ts": 1798410420,
-       "status": "published"
+       "status": "done"
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145069284776189_1470529958402383",
        "error": null,
        "last_attempt": "2026-12-27T15:48:09+04:00",
        "mode": "schedule",
        "photo_id": "122145069254776189",
        "post_id": "994273113779575_122145069284776189",
        "publish_ts": 1798410060,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I was the only person at my great-aunt's funeral, but when she left me $17 million, my family showed up with a lawyer and two police officers, and none of them knew about her final recording",
