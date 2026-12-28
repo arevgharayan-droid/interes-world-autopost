@@ -47,6 +47,7 @@
   "bc5dc105ee0deb3e2adb": "2026-12-17T01:00:59+00:00",
   "bebddd3e292d66ac3e8c": "2026-12-23T23:18:08+00:00",
   "c776ed68a7f88276a5ee": "2026-12-27T11:38:02+00:00",
+  "ca380e026acbf35ae30f": "2026-12-28T00:54:36+00:00",
   "cd0f9cd69eecdcb36091": "2026-12-20T23:13:14+00:00",
   "cf0cdb27878f7b6accdf": "2026-12-27T11:36:40+00:00",
   "d162fd363445a3f791bd": "2026-12-17T22:34:18+00:00",
@@ -12929,7 +12930,74 @@
   },
   "2026-12-28 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My ex-husband's 26-year-old wife walked into my mansion with eviction papers and a triumphant smile, but she had no idea what I held in my hands",
+     "warnings": [
+      "часть 2: 535 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4075,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/939722107_1749645126554179_476691849431343271_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MK_LVe8g_AkQ7kNvwEZMiOG&_nc_oc=AdofutJqhts6qI6vrnNcyiuNHs84sWYzkH92XfcBZeIQNezTDx763PeabR7tqrAkZmg&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8Mtvk82FNNEzs4htmlkz-w&_nc_tpa=Q5bMBQJyyfRiFr7X2YObeWBeehERc_3vcKE_9L6TPCb9FLAopLHtQo29tj5X81qGEJRCga80e0I1JBc_xw&oh=00_AQZPCMfyxKjrWXu8B9HAZKvo-44lSVnIWV52p9lwPZWtkA&oe=6B3770F8",
@@ -12941,7 +13009,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1930-en.jpg"
    },
    "source_key": "post:100045261260562_1749645426554149",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13918,7 +13986,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750582283127130": {
    "fingerprint": "8ecc286d6f778239af0f",
