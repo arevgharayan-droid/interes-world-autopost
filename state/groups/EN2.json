@@ -23,6 +23,7 @@
   "418502b058df4285e327": "2026-12-18T22:44:39+00:00",
   "49e534ae63478802d326": "2026-12-28T00:51:37+00:00",
   "4bb3ace0b1e59cd47c46": "2026-12-17T22:42:18+00:00",
+  "4c85bf51d42fae045841": "2026-12-28T01:04:08+00:00",
   "5a6dc89541d54b2d2f65": "2026-12-20T13:38:34+00:00",
   "5b5b836ee917d86b880d": "2026-12-20T23:16:47+00:00",
   "60123a18b11b9c1d95ac": "2026-12-20T11:36:29+00:00",
@@ -21488,7 +21489,72 @@
   },
   "2026-12-28 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The day my divorce was signed I canceled my ex-mother-in-law's platinum card, and at dawn she was pounding on my door, but what I found out next changed everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4110,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/936536177_1750476329804392_8113027139568257546_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=f22dsAQHtLoQ7kNvwGBIc_7&_nc_oc=AdoLLXwsbnjnLEpCzp-k0TFgqtZymwTToU2DkgcXUh0Vac91ygu_NMalcOUwRkwABf4&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=3spQmH-sOZcZC4sJ0r6NDA&_nc_tpa=Q5bMBQJHPgleQRjrGoU0P-3Dx0uIySb6igDBCc9so059YQ_jaEgrJ1vft_Wp11jCkiqxlH-f8V9q2TCDUQ&oh=00_AQYvz1eC4HtQu9l0KdSAM-9FhLQB3v6ZN8jR-i5j9Q7i5g&oe=6B376CE1",
@@ -21500,7 +21566,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-2300-en2.jpg"
    },
    "source_key": "post:100045261260562_1750476366471055",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22481,7 +22547,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750664113118947": {
    "fingerprint": "e7a1fdfd6cef0a103e80",
