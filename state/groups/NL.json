@@ -20931,6 +20931,11 @@
      "gen_error": null,
      "generated": true,
      "pages": {
+      "1138572272664180": {
+       "attempts": 0,
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
+      },
       "1326260617244165": {
        "attempts": 1,
        "error": null,
@@ -20940,6 +20945,11 @@
        "post_id": "1326260617244165_122129432547498184",
        "publish_ts": 1798479540,
        "status": "scheduled"
+      },
+      "1338630212673029": {
+       "attempts": 0,
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1384241228111675": {
        "attempts": 1,
