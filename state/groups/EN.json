@@ -18,6 +18,7 @@
   "35e9c4ced29ec420a13a": "2026-12-20T22:43:37+00:00",
   "3bd3015e883f6a2f5e55": "2026-12-14T11:03:04+00:00",
   "4192f93447e941354cb5": "2026-12-16T19:28:53+00:00",
+  "4c58ab68210170fef78a": "2026-12-28T00:50:25+00:00",
   "56354f06cf4810c710d1": "2026-12-23T23:16:13+00:00",
   "581a1bddc563715730b7": "2026-12-23T23:14:56+00:00",
   "614f165e4e47dcd56615": "2026-12-15T09:51:21+00:00",
@@ -12646,7 +12647,72 @@
   },
   "2026-12-28 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "In the mess hall a sergeant grabbed my ponytail and laughed when I warned him he was making the worst mistake of his career",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4050,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/984438835_122161936611170576_4236679020765648264_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Codc7IB0YGkQ7kNvwFmZVUM&_nc_oc=Adr7TBhPIY-wBFwr3U82zCG8bIt8kPN6ZXJ030mwQXtH894sK8WkdJnGuMJUvLy7TPk&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=5u_xxta1fvtyhXKlGUwJbw&_nc_tpa=Q5bMBQL6zJoz5G-Np_KCCSWl4mHeInHzUjZWoPLERq22inpxYQzJvZgCvdjWLBT_i-mWd1_tXlNvOwBLnw&oh=00_AQbVRrHqDaKq8UKa2p3M567GBQXE-5xZg-CWtWBpAJKbcg&oe=6B378C8B",
@@ -12658,7 +12724,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1530-en.jpg"
    },
    "source_key": "post:61585117295331_122161936641170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -14672,7 +14738,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-28 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122144249169210709": {
    "fingerprint": "e5d68479642997b336d5",
