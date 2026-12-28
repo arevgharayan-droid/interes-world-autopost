@@ -13,6 +13,7 @@
   "16b6942cb2bae74cf516": "2026-12-20T23:13:41+00:00",
   "17f8e24f686b6c9ed95a": "2026-12-18T22:32:30+00:00",
   "1bf11df9bb34d0b23640": "2026-12-25T18:48:02+00:00",
+  "1d817d202283431432ae": "2026-12-28T00:57:13+00:00",
   "2e8a32b518f04a0a5fa7": "2026-12-26T11:34:03+00:00",
   "35391da0fd1e5020e8db": "2026-12-23T23:11:58+00:00",
   "355cbfa967a6ddea6dc6": "2026-12-27T11:40:57+00:00",
@@ -21156,7 +21157,74 @@
   },
   "2026-12-28 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My husband sent my stepdaughter to Aspen with his ex-wife and told me I was never her real mother, so I signed the papers, took the job in Seattle, and sent one email that destroyed them",
+     "warnings": [
+      "часть 1: 699 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4090,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/939721909_1749626966555995_7051247760054845588_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NXKVGRqaoFkQ7kNvwELVR-U&_nc_oc=AdqIJR4xGlM4Hi-LZGl97SsYd0E6HlYsDBMy73OKvpizeOSyD-psfRfifW41kEH45H4&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OZUhT5vAiPKMabhrBsHs6w&_nc_tpa=Q5bMBQJ64-wSDuKE-o8q77FB_uqwYXu1IpRtCwi_i8PgBXmhYl2GIgsVTzBN1X4lHnwTMNt0NWYYpYXQLg&oh=00_AQat_M4KhRfnZ83DvDKpp--kIkNT--caRxFT-dQQ4CiXUg&oe=6B376B04",
@@ -21168,7 +21236,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1930-en2.jpg"
    },
    "source_key": "post:100045261260562_1749627439889281",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22125,7 +22193,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749632489888776": {
    "fingerprint": "39358e608fdb6160b4a7",
