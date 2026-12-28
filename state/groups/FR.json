@@ -115,6 +115,7 @@
   "9a6f465e0569da4613c5": "2026-12-26T11:49:12+00:00",
   "9aa2fcad2f9695b1e19b": "2026-12-17T22:36:23+00:00",
   "9bb649557720821bf03b": "2026-12-16T12:00:15+00:00",
+  "9f6d5c7fa3e23c9ef64e": "2026-12-28T00:52:56+00:00",
   "9f93ebaa0c36de2066fd": "2026-12-23T23:26:29+00:00",
   "a043f8ca32098dfffcd9": "2026-12-20T23:16:07+00:00",
   "a0ee0c24ab4abf1df387": "2026-12-20T17:37:28+00:00",
@@ -123,6 +124,7 @@
   "a37029ffdeb8d4cc2cbf": "2026-12-23T10:22:45+00:00",
   "a4777ca7ecbc8de967f7": "2026-12-20T23:20:32+00:00",
   "a5737b8e26e9bb426b9a": "2026-12-17T22:40:19+00:00",
+  "a7dc3c7701c4ffe1a74d": "2026-12-28T00:52:56+00:00",
   "a89ffcb89f780dbd188e": "2026-12-23T09:52:24+00:00",
   "a90c1a3a47906bd1560a": "2026-12-14T11:06:32+00:00",
   "a99c2eedd27fcee5f8e8": "2026-12-17T22:36:23+00:00",
@@ -174,6 +176,7 @@
   "e6772b8bc9936dd57b28": "2026-12-23T23:22:10+00:00",
   "e678f1e332c8bb81b8f1": "2026-12-15T16:37:26+00:00",
   "e7e09b2774573e32ecef": "2026-12-14T10:01:32+00:00",
+  "e87cbd9a4cd1d4e4fb63": "2026-12-28T00:52:56+00:00",
   "ed9e2ecdb8f68978232a": "2026-12-20T23:16:07+00:00",
   "f1f8c80c043a43b8eb3c": "2026-12-27T11:37:58+00:00",
   "f6030b534a80c87ff056": "2026-12-27T11:37:58+00:00",
@@ -45211,7 +45214,104 @@
   },
   "2026-12-28 15:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "ذهبتُ لأفاجئ ابنتي التوأم بزيارتها، فوجدتُ حبيبها هو نفسه حبيب أختها، وعندما رنّ جرس بيتي علمتُ أن الحقيقة ستنفجر",
+     "warnings": [
+      "часть 2: 260 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2676,
+     "wp_media_id": 2672,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mis gemelas estudiaban en estados distintos y ambas me presentaron a su novio, pero cuando abrí la puerta vi al mismo hombre dos veces",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2673,
+     "wp_media_id": 2672,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1530-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mes jumelles étudiaient dans deux États différents, mais quand j'ai rencontré le petit ami de chacune, c'était le même homme, et j'ai su que ma famille allait voler en éclats",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4064,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T15:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/939740166_1756648329187192_757727736382420341_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fnnPo9j6RXUQ7kNvwHmrIgL&_nc_oc=Ado8KJgXtFFEKovv3OOU9qjVJM1-AH33SCha5rsTJfyTVkYpMbxWt5IebOoqWhibtU4&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0VOXkfkvAosq8NqAWLqmFg&_nc_tpa=Q5bMBQIXrLR2Nv_lpY2nRbCJ2laZmkoPtIHqfWd7alu6jRUz-wtvh5NphuCdqT1QuogPVyM5VfF7wWRRTg&oh=00_AQYBxjFRhRekduuIspNcXngBJXvagpacHSfDAEwoS5YiRQ&oe=6B37729C",
@@ -45223,7 +45323,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1530-fr.jpg"
    },
    "source_key": "post:100045261260562_1756648435853848",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -46406,7 +46506,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 15:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1757256479126377": {
    "fingerprint": "1785ef8efcf970cd74a6",

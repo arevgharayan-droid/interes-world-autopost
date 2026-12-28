@@ -20,6 +20,7 @@
   "189f055f5a1902c4801a": "2026-12-20T17:37:37+00:00",
   "1900d81a99daa04a3219": "2026-12-17T01:01:15+00:00",
   "19127e51bbfce73f3785": "2026-12-17T01:01:15+00:00",
+  "1a2324394f07882efb35": "2026-12-28T00:52:56+00:00",
   "1cdb4411865c2bdbfc7c": "2026-12-18T22:30:46+00:00",
   "1cdebe9807c677b478a8": "2026-12-17T22:38:29+00:00",
   "1ddaea025357864db33c": "2026-12-23T10:12:24+00:00",
@@ -47,6 +48,7 @@
   "37ab19c4fb6a527aa304": "2026-12-26T11:37:46+00:00",
   "38f69015a2eba85aad67": "2026-12-20T23:12:23+00:00",
   "39c74e16033c5f0a7cd4": "2026-12-14T11:04:11+00:00",
+  "3a3cdfa0d6b30e229c22": "2026-12-28T00:52:56+00:00",
   "3b5291fe342d53dd4f7a": "2026-12-14T09:54:32+00:00",
   "3cc15539ec3a008ff28f": "2026-12-17T22:36:47+00:00",
   "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
@@ -130,6 +132,7 @@
   "a9562ebbfb874099240c": "2026-12-20T23:10:08+00:00",
   "a9cf1b3abfe9b14e60bd": "2026-12-27T11:36:24+00:00",
   "aaee9d041f07890e6b64": "2026-12-17T22:33:29+00:00",
+  "acbc954f64019b4eef4b": "2026-12-28T00:52:56+00:00",
   "ad56054f5475d678d3fe": "2026-12-27T11:37:27+00:00",
   "adf7cf85f997b790cb0c": "2026-12-14T09:53:12+00:00",
   "ae3e4fd6f85b323d6154": "2026-12-27T11:39:27+00:00",
@@ -20317,7 +20320,94 @@
   },
   "2026-12-28 17:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Vater verlangte ab meinem 18. Geburtstag 250 Dollar Miete für mein Kinderzimmer, doch nach seiner Beerdigung drückte mir sein bester Freund eine Kiste in die Hand, die alles veränderte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4066,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Toen ik achttien werd, eiste mijn vader 250 dollar per maand voor mijn kamer, maar na zijn begrafenis gaf zijn beste vriend me een doos die me op de grond deed zakken",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4065,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quando fiz 18 anos, meu pai passou a me cobrar 250 dólares por mês pelo quarto, mas depois do enterro o melhor amigo dele me entregou uma caixa que me fez desabar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2675,
+     "wp_media_id": 2674,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1730-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/939705480_1754595292725829_8538701910143868274_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DfsMjq1SKAUQ7kNvwFWbIwB&_nc_oc=AdpsRc4g6o_I_RgBAQpjg_0dvIEitZ5G9IsiDF8R_RD9Le32OucyDpN9APDAgyr3gv0&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=vHYRrP_Gxp5LY9MpcsQJug&_nc_tpa=Q5bMBQIDoN10cc0ZSPf7cKZ7Shv6IbyY2zpmm76b3PxBtJiX2dv8iMapdmW-PY7HKg5fzdPnidbjKuBMPg&oh=00_AQacfHglK08xqbXO9ujy4gr2dJ1gm_7CBWV5O4NDdZD4jg&oe=6B37798B",
@@ -20329,7 +20419,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1730-nl.jpg"
    },
    "source_key": "post:100045261260562_1754595469392478",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21941,7 +22031,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 17:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754856772699681": {
    "fingerprint": "417f20b202a0f03a495d",
