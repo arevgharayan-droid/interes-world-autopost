@@ -22020,6 +22020,11 @@
    "note": "пропущен по просьбе",
    "slot_iso": "2026-12-29T00:00:00+04:00",
    "status": "cancelled"
+  },
+  "2026-12-29 12:00": {
+   "langs": {},
+   "slot_iso": "2026-12-29T12:00:00+04:00",
+   "status": "no_source"
   }
  },
  "source_cutoff": "2026-10-29T16:39:48+00:00",
@@ -22333,6 +22338,7 @@
   "link:dea188a3b81cd7a28496": {},
   "link:df6ee92cc71f44e99934": {},
   "link:dff23f4fdb67092d8f23": {},
+  "link:e139ab380f179b2c58ec": {},
   "link:e1a78fb3e2d71f8a757a": {},
   "link:e20958b9f0b04b65f140": {},
   "link:e22265b73e0da4eb906e": {},
