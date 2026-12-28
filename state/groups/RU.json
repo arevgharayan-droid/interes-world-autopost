@@ -32,6 +32,7 @@
   "2944898422659137e120": "2026-12-16T19:29:17+00:00",
   "2a97c1d97a86209083c6": "2026-12-28T00:52:54+00:00",
   "2ba26c2c63bc048f69e1": "2026-12-18T22:38:50+00:00",
+  "2c72ba709e06119171e7": "2026-12-28T00:55:35+00:00",
   "2fc7c24a6903e1854ec3": "2026-12-20T11:36:46+00:00",
   "300654f76928f0da750d": "2026-12-18T22:38:02+00:00",
   "3333b6733abcd3b6bc4f": "2026-12-23T10:15:16+00:00",
@@ -75,6 +76,7 @@
   "81f19c6505524ed6174e": "2026-12-15T01:08:05+00:00",
   "85eaa6794e39a2cce853": "2026-12-26T11:36:48+00:00",
   "86a7ed637dce4ce41c34": "2026-12-23T10:16:16+00:00",
+  "8c710cf7e5ed90b03d0e": "2026-12-28T00:55:35+00:00",
   "8e5d0d7ddb3ce01aa5bd": "2026-12-25T09:19:06+00:00",
   "8ed7593bf5a4d4428456": "2026-12-16T14:01:31+00:00",
   "8f15c7105065f853a786": "2026-12-27T11:36:21+00:00",
@@ -26752,7 +26754,79 @@
   },
   "2026-12-28 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "В день свадьбы брат утопил в озере мою машину за 150 тысяч долларов и бросил мне ключи, но после одного моего вопроса про багажник отец перестал смеяться",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2683,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Düğün günümde kardeşim 150 bin dolarlık klasik arabamı göle batırdı, babam kahkaha attı ama ona bagajı kontrol edip etmediğini sorunca ikisinin de yüzü değişti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2684,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939704963_1757926215726070_8013034320921925191_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DfzeP818u_IQ7kNvwETyT4w&_nc_oc=AdpM-2BdYyKFWKtASgXYhlW6xH5m-I5cvlusUE5BifKqJ8Gk3dzTlvva_6WKTte1_wE&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xxeHZLlvwiNeLlndzWUw2w&_nc_tpa=Q5bMBQI7HPrIZkfqwbLVuV9shmKlkPVBBIox0DdQwZxOJJEvvusSvVgxfLlNDpNnJFc5etj0JgiHAfl6eg&oh=00_AQbLP5UojTOcPGxITFsKqn1VctZ8bnJ88HNaiP3FbznpeQ&oe=6B379D34",
@@ -26764,7 +26838,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-2300-ru.jpg"
    },
    "source_key": "post:100045261260562_1757926349059390",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28071,7 +28145,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1758150879036937": {
    "fingerprint": "d81482f0b9cf670ecb26",
