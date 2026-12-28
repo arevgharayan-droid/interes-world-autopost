@@ -33,6 +33,7 @@
   "85c159207dea6389b2b3": "2026-12-27T11:39:42+00:00",
   "87780c138652afb6f301": "2026-12-26T11:38:41+00:00",
   "8c0e01f4275a0bfca30a": "2026-12-18T22:39:17+00:00",
+  "92faba4c3d748ed12e06": "2026-12-28T00:56:45+00:00",
   "93d5d73870be1df686ac": "2026-12-28T00:48:57+00:00",
   "9bb69b6d925679c6c698": "2026-12-17T22:31:50+00:00",
   "a1ebacc8f2fea8640394": "2026-12-23T10:12:11+00:00",
@@ -13074,7 +13075,72 @@
   },
   "2026-12-28 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I came home after five years and my sister mocked my rank, my parents called me a disgrace, then police came for me until a four-star general walked in",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4087,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/984460490_122161940427170576_8894900531495271295_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pjlx0DZaK_wQ7kNvwEteEwv&_nc_oc=AdoVNgROAy5qnuzQf1V2bpW_f1mAuT1DKCLg08iUB7ptdKK8dpb0g7yu1lLKIVg0NSA&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=yfh6Q81d-TQriH7GDsbp8g&_nc_tpa=Q5bMBQKc3wmyI1VEJcHvdVlKqzn0up702mHVIdeKNN9nkUZNthdvrQF7WLvy3QlW63MhneJ2putID7Y2RQ&oh=00_AQYyLbA8Ij33bRG9-FgpW27asaSH67yn2kNFIvHuBkLOKw&oe=6B37874C",
@@ -13086,7 +13152,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-2130-en.jpg"
    },
    "source_key": "post:61585117295331_122161940457170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -15097,7 +15163,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-28 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122144249169210709": {
    "fingerprint": "e5d68479642997b336d5",
