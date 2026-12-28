@@ -30,6 +30,7 @@
   "2496954f5fe300b3d25a": "2026-12-14T11:03:51+00:00",
   "274468f1d387002fc47a": "2026-12-17T22:34:43+00:00",
   "2944898422659137e120": "2026-12-16T19:29:17+00:00",
+  "2a97c1d97a86209083c6": "2026-12-28T00:52:54+00:00",
   "2ba26c2c63bc048f69e1": "2026-12-18T22:38:50+00:00",
   "2fc7c24a6903e1854ec3": "2026-12-20T11:36:46+00:00",
   "300654f76928f0da750d": "2026-12-18T22:38:02+00:00",
@@ -91,6 +92,7 @@
   "a38e2e48ca9dc916f275": "2026-12-23T10:15:16+00:00",
   "a4c50937690039d760bf": "2026-12-18T22:31:50+00:00",
   "a9723d8385372a5d8874": "2026-12-16T14:01:31+00:00",
+  "afe247e4c46baa919879": "2026-12-28T00:52:54+00:00",
   "b5bc3fc2e57e99339efd": "2026-12-23T10:12:40+00:00",
   "b5d329d5ea23d40f09ea": "2026-12-18T22:38:02+00:00",
   "b7156538a2e216c1c973": "2026-12-15T19:51:05+00:00",
@@ -26526,7 +26528,81 @@
   },
   "2026-12-28 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я пришёл в элитный клуб в старой куртке, чтобы проверить семью невесты сына, и после одного вопроса про восемнадцать миллионов лицо её отца изменилось",
+     "warnings": [
+      "часть 1: 329 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2670,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Oğlumu kızlarına yakıştırmayan zengin aile beni kulüpte aşağıladı, ama onlara şirketlerinin onlarca milyonluk kurtuluşunun benim elimde olduğunu söyleyince babanın yüzü değişti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2671,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/941147857_1486134496980751_1473766966341643859_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WepZpfrgYNgQ7kNvwHnSkXB&_nc_oc=AdpuLGkyeL5GHHE7zCEzXNRxPl1rW2z_pRIa2ahKNzm6uApvsQc2JdYlOCHkWakufqw&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=R2_ffiIARtJDrh_vLcmu2g&_nc_tpa=Q5bMBQLTUEb69vkMCc5ozPlMx1NCPcz1_LqtLzm_TDy86gNfJ-_kYmhEChHOvKiEsA1yj2XMCgDGAmpodA&oh=00_AQYvktT_aKfdlpI7-ZAsU9k1ZHyE8Das3cJV1Iu1EhVu-Q&oe=6B377439",
@@ -26538,7 +26614,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1930-ru.jpg"
    },
    "source_key": "post:100067526447776_1486136520313882",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28341,7 +28417,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-28 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1486984200229114": {
    "fingerprint": "6eb64bd25a51d2ef16ba",
