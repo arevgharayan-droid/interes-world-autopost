@@ -20475,7 +20475,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-28T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/939769013_1763105508541474_4369768878019040520_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GQc7RaFmmSUQ7kNvwEAtci8&_nc_oc=AdpBbgq7E0WGoecW5F81sXTbJcvIpj6giuewWQhCchldD1-wFwvm5Zt23ihXMZCFops&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=UpSgVRUte75m6UIj7QjFRw&_nc_tpa=Q5bMBQLeWh2iPTBfOauHNUq7aW95b3X0kVQue2WuJygDTD1xerwanP3hzDkljEVsGaMSaO9M0BwTY86v2Q&oh=00_AQY4ZBlnmmH_eHYFyYqBAaQBOyySAYyWR1vPoqCvj31Usw&oe=6B377A67",
+    "link": "https://www.facebook.com/story.php?story_fbid=1763106831874675&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "Only weeks after giving birth, my MIL asked me to leave the family photo, saying, \"Otherwise, no one else will fit in the frame\" — but 10 minutes later, she came rushing toward me, her face pale, crying, \"You didn't... Tell me you didn't!\"\n\nI never expected my mother-in-law's birthday party to make me feel like an outsider in my own family.\n\nI'd welcomed our daughter, Aria, just three weeks earlier and was still completely exhausted.\n\nMy husband, Jesse, had been an amazing father, but his mother, Layla, was another matter.\n\nShe'd never particularly liked me, and becoming a mother seemed to give her even more reasons to criticize me.\n\n\"Have you thought about wearing something that hides your stomach a little better?\" she'd ask.\n\nOther times, she'd talk about women she knew who'd regained their figures almost immediately after childbirth.\n\nI tried brushing off her remarks, but they genuinely hurt.\n\nSo when Layla invited us to her birthday celebration, I wasn't particularly enthusiastic.\n\n\"Do we really have to go?\" I asked Jesse.\n\n\"It's Mom's birthday. We'll just stay for a little while,\" he promised.\n\nI reluctantly said yes.\n\nSurprisingly, the party was going quite well.\n\nThen Layla announced that she wanted a family picture.\n\n\"Everyone, come over here! Let's get a picture!\"\n\nI lifted Aria into my arms and stood beside Jesse as everyone crowded together.\n\nBut just before the picture was taken, Layla interrupted.\n\n\"Oh, honey, could you move out of the picture?\"\n\nI stared at her in confusion.\n\n\"Me?\"\n\n\"Yes, dear. Otherwise, no one else will fit in the frame.\"\n\nSeveral relatives laughed awkwardly.\n\nMy cheeks burned when I realized she genuinely wanted me out of the photo.\n\nI looked at Jesse, expecting him to defend me.\n\nInstead, he simply stood there, smiling at his mother.\n\nRight then, I knew I'd reached my limit.\n\nWithout protesting, I stepped aside and watched Layla proudly pose with her family, as if I wasn't part of it.\n\nBut while everyone was occupied, I quietly made a decision.\n\nTen minutes later, I was sitting in an armchair holding Aria when someone called out to me.\n\nIt was Layla.\n\nShe hurried toward me, her face filled with horror.\n\n\"You didn't... Tell me you didn't!\"",
+    "wp_media_id": 4073,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1930-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1763106831874675",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-28 21:00": {
    "langs": {},
@@ -20606,6 +20622,7 @@
    "resolved": "https://www.facebook.com/story.php?story_fbid=122138887658778778&id=61573363363721"
   },
   "link:4edc1b2d4e588a9c425d": {},
+  "link:4f6232c94bd593241c72": {},
   "link:508aed0066c0259497ee": {},
   "link:51049169e3d2474337de": {},
   "link:510c90ec3bfcb8d3d4b8": {},
@@ -22190,6 +22207,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-28 15:30",
    "status": "used"
+  },
+  "post:100045261260562_1763106831874675": {
+   "fingerprint": "eebd93278e57e43d201d",
+   "link": "https://www.facebook.com/story.php?story_fbid=1763106831874675&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-28 19:30",
+   "status": "reserved"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",

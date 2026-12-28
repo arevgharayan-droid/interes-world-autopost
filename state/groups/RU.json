@@ -35,6 +35,7 @@
   "2fc7c24a6903e1854ec3": "2026-12-20T11:36:46+00:00",
   "300654f76928f0da750d": "2026-12-18T22:38:02+00:00",
   "3333b6733abcd3b6bc4f": "2026-12-23T10:15:16+00:00",
+  "346be130cd4c596e9714": "2026-12-28T00:54:10+00:00",
   "3a888478bd2c786d469d": "2026-12-18T22:30:54+00:00",
   "3af4f99d45d0d1ee6a8d": "2026-12-20T23:12:01+00:00",
   "3b7161c8d9f491e68f13": "2026-12-14T11:04:37+00:00",
@@ -118,6 +119,7 @@
   "dfaa92c5d90b4989bf93": "2026-12-25T09:18:20+00:00",
   "e0c687f27b2e85dec94d": "2026-12-27T11:38:07+00:00",
   "e136b5b1c6a7238c82de": "2026-12-23T23:12:17+00:00",
+  "e2690b7804e2247ddb42": "2026-12-28T00:54:10+00:00",
   "e602536e27df397e697d": "2026-12-20T11:36:46+00:00",
   "e6de197cd12fae77b8c7": "2026-12-14T11:04:37+00:00",
   "e75e14e45804c40ee2cc": "2026-12-17T22:34:43+00:00",
@@ -26643,7 +26645,79 @@
   },
   "2026-12-28 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я вернулся домой на два дня раньше и нашёл 82-летнего отца спящим на ледяной веранде, а когда зять засмеялся мне в лицо, я пошёл к машине за болторезом",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2678,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Babamı Noel'de donan verandada, kendi odasının kapısı kilitliyken buldum; eniştem gülüp geçince sessizce kamyonuma yürüdüm ve kesiciyi alıp geri döndüm",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2679,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/981905367_122162086425170576_2611967028583001501_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hQDFHAOo3_sQ7kNvwFtMEDV&_nc_oc=AdoKV2ctQCXXs5TWTppCqXo7B6efx36yV_5Ksk3ZMBoQeliiUQtQ3WqNKEyFWPWPQ7U&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6SGmNZViDeElwb11zvET-w&_nc_tpa=Q5bMBQJ-FWXhcUekNbNSFW3hFrCIJBI6mYEpnU0xwbqnok0x5QcwTBl2IzXxeO4lJuj_iaF52vTd7vh13w&oh=00_AQZ8bAVLS7JkVosJxi6P21POrdfBDCR78ZSGLgrK4269Dg&oe=6B37780C",
@@ -26655,7 +26729,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-2130-ru.jpg"
    },
    "source_key": "post:61585117295331_122162086443170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -29004,7 +29078,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-28 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
