@@ -53,6 +53,7 @@
   "d2bcb9c414d83124a1d6": "2026-12-16T14:01:18+00:00",
   "d6c04c9e47aba5056606": "2026-12-26T11:34:00+00:00",
   "d810d9f3f23d5b3b1e24": "2026-12-20T23:09:52+00:00",
+  "df1f1a984e861c3bf527": "2026-12-28T00:52:30+00:00",
   "dffb878e538f1be65b8d": "2026-12-17T22:36:02+00:00",
   "e08dd17e999499b3bd15": "2026-12-17T22:30:22+00:00",
   "e3030b968db6a4c2bda8": "2026-12-27T11:44:05+00:00",
@@ -12783,7 +12784,75 @@
   },
   "2026-12-28 17:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My parents hid my passport, accused me of theft at the airport and demanded my arrest, until a customs officer looked at me and said my name",
+     "warnings": [
+      "часть 1: 802 слов",
+      "часть 2: 555 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4063,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/939604812_1749637413221617_61877696405568002_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=D5KzDmMWz3wQ7kNvwEgnRvL&_nc_oc=Adr_6OI-3aFrxpu9KMTD93-TdRpCgnwu9kirrGC5XAjkwIf2RFHiuP0lXmouqO5Rg84&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=RGG46KcLAHyaf0s_LB9c7w&_nc_tpa=Q5bMBQIsBwXBeRyG3EPYVsj5lPRpv5bgtfd2Hzs6Q01qA3URbeDnN0BYS2vEjhQ1OBRiDDc3d5LHI9w2lg&oh=00_AQZH1BiAG3Y1yG7WLxKDY1dGOaYkLJog0MvY8GEoDAPtug&oe=6B379858",
@@ -12795,7 +12864,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1730-en.jpg"
    },
    "source_key": "post:100045261260562_1749637669888258",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13767,7 +13836,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 17:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749642939887731": {
    "fingerprint": "8040b321606102e1ecc2",
