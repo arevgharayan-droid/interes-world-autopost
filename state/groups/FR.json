@@ -49,6 +49,7 @@
   "3b76480354d949edf102": "2026-12-25T18:51:19+00:00",
   "3d8849ada2397af022d5": "2026-12-23T10:15:30+00:00",
   "3ef3639d12eefc620a84": "2026-12-27T11:44:28+00:00",
+  "3f71b8330cef0e6018c2": "2026-12-28T00:56:19+00:00",
   "3fbd4fb5255edf117116": "2026-12-17T22:36:23+00:00",
   "40b88c05f507b6b05cb9": "2026-12-23T10:18:32+00:00",
   "41a8211ee55305fadc38": "2026-12-26T11:49:12+00:00",
@@ -118,6 +119,7 @@
   "9f6d5c7fa3e23c9ef64e": "2026-12-28T00:52:56+00:00",
   "9f93ebaa0c36de2066fd": "2026-12-23T23:26:29+00:00",
   "a043f8ca32098dfffcd9": "2026-12-20T23:16:07+00:00",
+  "a089b50fd57dcfd9e339": "2026-12-28T00:56:19+00:00",
   "a0ee0c24ab4abf1df387": "2026-12-20T17:37:28+00:00",
   "a14a2117f89957cbbc17": "2026-12-18T22:30:53+00:00",
   "a2dfc9dbe340b130e826": "2026-12-17T22:46:15+00:00",
@@ -165,6 +167,7 @@
   "da2a42fc7b9062e079fe": "2026-12-15T19:51:42+00:00",
   "daaa9d75baa262f98fd3": "2026-12-15T15:30:51+00:00",
   "dc91a04d385000563f74": "2026-12-23T10:26:43+00:00",
+  "dcbbbf003ae8c434163b": "2026-12-28T00:56:19+00:00",
   "dce4c3df9c5bce337377": "2026-12-25T09:18:33+00:00",
   "de353d075ab42f918099": "2026-12-23T10:18:32+00:00",
   "e095b55db3e682ad93f2": "2026-12-19T11:30:10+00:00",
@@ -45419,7 +45422,104 @@
   },
   "2026-12-28 17:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قبل عشر سنوات تزوجت أختي خطيبي وأنا أجلس في الصف الأول حاملاً بسرّي، واليوم في محاكمة أبي صرخ برعب حين نادوا على شاهدة الادعاء الأولى",
+     "warnings": [
+      "часть 3: 359 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2687,
+     "wp_media_id": 2685,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1730-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hermana se casó con mi prometido mientras yo, embarazada en secreto, miraba desde el banco, pero diez años después, en el juicio de mi padre, él gritó de terror al oír mi nombre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2686,
+     "wp_media_id": 2685,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1730-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dix ans après le mariage de ma sœur avec mon fiancé, je suis entrée au procès de mon père, et quand le procureur a prononcé mon nom, il a hurlé de terreur",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4085,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/984439111_122161945275170576_6342319182465108253_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hl93WCktUYgQ7kNvwGiWS3o&_nc_oc=Adrv9TVYNOiRAsPZZMFhLppqnBskKoo3zMiVSj6iht9S-_cLE0X7XJ35-7x9C8kfikk&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=g3btdX7v9KBtogmmC3Yzxw&_nc_tpa=Q5bMBQIhftsDqsjryo-DWqELgTgmUTnnVfKBq-5CAJKgOqzMso4PTgEsi6jMQeYXP9eooYOTTOgFrRP6IQ&oh=00_AQZAicdiO1_NI5lHso4esw77ELG68e2Y_PnRI9Nlmzc_WA&oe=6B376E7F",
@@ -45431,7 +45531,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1730-fr.jpg"
    },
    "source_key": "post:61585117295331_122161945305170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47774,7 +47874,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-28 17:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122162071773170576": {
    "fingerprint": "fd09c8449c6108e62e51",

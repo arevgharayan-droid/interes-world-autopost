@@ -25830,7 +25830,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152171097987054": {
+       "attempts": 1,
+       "last_attempt": "2026-12-28T04:56:22+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798473300,
+       "status": "sending"
+      }
+     },
      "title": "Mio figlio è morto due giorni dopo la nascita, ma diciotto anni dopo ho donato un rene a un ragazzo che somigliava a lui, e quando qualcuno ha bussato alla mia porta ho capito tutto",
      "warnings": [],
      "wp_error": null,
