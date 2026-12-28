@@ -3,6 +3,7 @@
  "fb_block_until": "2026-11-14T14:14:26+04:00",
  "output_fps": {
   "017a7596ae19e50e03a0": "2026-12-17T22:30:41+00:00",
+  "022e4e7dfe33019033f6": "2026-12-28T00:51:37+00:00",
   "02cf12e26de97757c2b4": "2026-12-23T23:15:52+00:00",
   "03b6577a339b15544dd9": "2026-12-17T22:32:42+00:00",
   "06acbe20966835af8089": "2026-12-16T19:29:17+00:00",
@@ -19,6 +20,7 @@
   "1ad29275984a50b06e5a": "2026-12-14T09:53:25+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
   "1e807872d661fd3acf45": "2026-12-23T23:15:52+00:00",
+  "20c3d79b4ec4e3349b76": "2026-12-28T00:51:37+00:00",
   "2136b6d98cb6973de2b0": "2026-12-18T22:30:54+00:00",
   "21acfbad350ec9905ade": "2026-12-14T11:02:46+00:00",
   "2341d0575c521c5ab0c8": "2026-12-15T01:08:05+00:00",
@@ -26411,7 +26413,75 @@
   },
   "2026-12-28 17:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Незнакомка украла бензин, который я оплатила, и бросила мне в лицо, что старухе некуда ездить, но через минуту её крик слышала вся заправка",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2667,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Benzin istasyonunda ödediğim yakıtı çalıp bana \"Senin yaşında biri benzini ne yapsın?\" diyen kadın, ben içeri girip geri çıkınca bağıra bağıra ortalığı inletti",
+     "warnings": []
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-28T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/939769245_1752276949624330_8434861555169101446_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ckOem7TKRpAQ7kNvwGPsPYp&_nc_oc=AdrlgOS7IYPy3ijCD3z4iSy77yRSvWZhtEYHvooD8VBPCb_7LpFF5H1ciuOyw2oWb4E&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=qIZzqBJrj_mnB9rZK3xYjA&_nc_tpa=Q5bMBQJNBhhdUHF1GPV1Nq442brTaA6qHv9KXp6jqiY1xDF3luAiNV1lfA8-rtGpUfYEZdsRye3h7tYzDQ&oh=00_AQY0NyrAVYZ6YORFyCLYRL9t45TpjUXs-_eFUAvkRp7ItQ&oe=6B377E5B",
