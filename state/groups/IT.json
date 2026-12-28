@@ -25643,7 +25643,10 @@
      "generated": true,
      "pages": {},
      "title": "Macecha na mě před celým sálem zavolala ochranku, otec mlčel, a tak jsem v hale hotelu klidně zavolala právníkovi a přepsala na sebe všechno",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4072,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -25708,6 +25711,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-28T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/939740606_1763183965200295_5263225658742132663_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=42q15YjYF9QQ7kNvwEZBI7m&_nc_oc=AdrZKfKMrDBYcUk6n79rx5RkWdjS_4-MxqihhFWzlIwBEfTnN9-mGQcSoRKKg_dofx8&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vjGwvOoo0g4jVqgqvEz8DQ&_nc_tpa=Q5bMBQLVuEZlq-KyNSDLX8yGh4gy_UGMA2zASx_ktYmHfAGnmjC6cwhLq-ppYph553ELKwxwNLGakaEPjg&oh=00_AQbIt6M3tVy71A-INQ0ObVnn2SHc-pjNRU4N7gMr8jDzJg&oe=6B377E90",
@@ -25719,7 +25723,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1730-it.jpg"
    },
    "source_key": "post:100045261260562_1763184208533604",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -27025,7 +27029,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 17:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
