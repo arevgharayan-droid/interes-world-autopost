@@ -89,6 +89,7 @@
   "6fa2c46881877cd88bf3": "2026-12-20T22:43:49+00:00",
   "702fd0019281496d4958": "2026-12-16T12:00:12+00:00",
   "739f08a3606579df8bfd": "2026-12-23T09:52:18+00:00",
+  "7704921774f03ea23804": "2026-12-28T00:56:48+00:00",
   "78fdd5fdd95ab999360d": "2026-12-26T11:35:08+00:00",
   "794fc32cd8d90ed01ba9": "2026-12-28T00:49:15+00:00",
   "7ad5bdbd57c73678532c": "2026-12-17T22:36:47+00:00",
@@ -138,6 +139,7 @@
   "ad56054f5475d678d3fe": "2026-12-27T11:37:27+00:00",
   "adf7cf85f997b790cb0c": "2026-12-14T09:53:12+00:00",
   "ae3e4fd6f85b323d6154": "2026-12-27T11:39:27+00:00",
+  "b26fc580c78b4009bf56": "2026-12-28T00:56:48+00:00",
   "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
   "b599f8a0cec40cd927a5": "2026-12-17T22:35:33+00:00",
   "b5c3595c1c606689a900": "2026-12-23T23:16:07+00:00",
@@ -170,6 +172,7 @@
   "de764b1ecc4e71dafe11": "2026-12-16T14:01:34+00:00",
   "de8e533a29d11f93722a": "2026-12-27T11:39:27+00:00",
   "deb958ca669c4be54b4d": "2026-12-26T11:36:40+00:00",
+  "e01324a30bc52fd442f6": "2026-12-28T00:56:48+00:00",
   "e379718a66f783b67b64": "2026-12-16T12:00:12+00:00",
   "e396599cf8a30c5c5cd0": "2026-12-26T11:36:40+00:00",
   "e3d8f25ef43b89a27287": "2026-12-28T00:51:12+00:00",
@@ -20629,7 +20632,94 @@
   },
   "2026-12-28 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich wollte meinen Mann im Krankenhaus mit einem Mittagessen überraschen, doch sein Kollege sah mich mit Tränen in den Augen an und fragte, ob Ben mir nichts erzählt habe",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4089,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik wilde mijn man verrassen op zijn werk, maar zijn collega keek me met betraande ogen aan en vroeg: \"Hij heeft je niets verteld, hè?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4088,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fui surpreender meu marido no hospital com o almoço favorito dele, mas o colega dele me olhou com os olhos cheios de lágrimas e perguntou se ele não tinha me contado nada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2689,
+     "wp_media_id": 2688,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-2130-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/939641226_1750267769825248_8667221287540395789_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hecb7wU26fUQ7kNvwFLYecC&_nc_oc=AdrQrBmtS6-UB_oykkBOFq513_jGBs47OZH6FjigLA1YZd4tzZF8wGLHlrDLvacPk_E&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8pXnjEzVR8blKJIJZBJLzA&_nc_tpa=Q5bMBQJFNjp2its1enxCn-1x4ZZ5FSmsq38UPySpLj-k9dIDiAPvUpZCYZQWKUV_OFhtk3iLPf06vusXNw&oh=00_AQbEEZWa7Q2HfMvr6DBgGjzsKp77qGRHgruo3FzeULDohA&oe=6B377CE2",
@@ -20641,7 +20731,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-2130-nl.jpg"
    },
    "source_key": "post:100045261260562_1750268013158557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22095,7 +22185,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750374363147922": {
    "fingerprint": "0963fb62ab7c47ab5c50",
