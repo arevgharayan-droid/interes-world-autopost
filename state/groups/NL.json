@@ -2127,7 +2127,7 @@
   "1492912853905085_122113915197573161": "2026-12-28T00:56:08+00:00",
   "1492912853905085_122113915671573161": "2026-12-28T00:58:27+00:00",
   "1492912853905085_122113916307573161": "2026-12-28T01:00:35+00:00",
-  "1503596986158848_122117911089556035": "2026-12-28T01:08:10+00:00",
+  "1503596986158848_122117911089556035": "2026-12-28T10:47:13+00:00",
   "1503596986158848_122117912523556035": "2026-12-28T01:16:04+00:00",
   "1503596986158848_122117913585556035": "2026-12-28T01:22:49+00:00",
   "1503596986158848_122117919687556035": "2026-12-28T02:09:51+00:00",
@@ -20153,13 +20153,15 @@
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132177691505599_1772482377779917",
        "error": null,
        "last_attempt": "2026-12-28T05:06:59+04:00",
        "mode": "schedule",
        "photo_id": "122132177655505599",
        "post_id": "1448441201677530_122132177691505599",
        "publish_ts": 1798451940,
-       "status": "published"
+       "status": "done"
       },
       "1492912853905085": {
        "attempts": 1,
@@ -20175,13 +20177,15 @@
       },
       "1503596986158848": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122117911089556035_4162533830555343",
        "error": null,
        "last_attempt": "2026-12-28T05:08:06+04:00",
        "mode": "schedule",
        "photo_id": "122117911041556035",
        "post_id": "1503596986158848_122117911089556035",
        "publish_ts": 1798450260,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Meu marido disse que trabalharia o fim de semana inteiro, mas o gerente dele ligou perguntando por que ele faltou, e eu peguei o cartão preto",
@@ -20228,7 +20232,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1330-nl.jpg"
    },
    "source_key": "post:100045261260562_1746250430226982",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
