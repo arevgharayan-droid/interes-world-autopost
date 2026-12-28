@@ -62,6 +62,7 @@
   "593ba35a7fc2a6869b62": "2026-12-23T23:13:20+00:00",
   "594428da320bde3cf047": "2026-12-15T15:30:14+00:00",
   "59840a2a635624a1d783": "2026-12-24T02:29:54+00:00",
+  "59ab885625a7dcca3914": "2026-12-28T00:49:15+00:00",
   "5a95d326f698a9ca0e37": "2026-12-25T18:50:08+00:00",
   "5bcd69c02c04f072b52d": "2026-12-18T22:40:23+00:00",
   "5c30b0c7fdfb557a9d60": "2026-12-23T23:12:16+00:00",
@@ -85,6 +86,7 @@
   "702fd0019281496d4958": "2026-12-16T12:00:12+00:00",
   "739f08a3606579df8bfd": "2026-12-23T09:52:18+00:00",
   "78fdd5fdd95ab999360d": "2026-12-26T11:35:08+00:00",
+  "794fc32cd8d90ed01ba9": "2026-12-28T00:49:15+00:00",
   "7ad5bdbd57c73678532c": "2026-12-17T22:36:47+00:00",
   "7c591e2250c342db3b9d": "2026-12-20T11:36:41+00:00",
   "7cfe815fa89ae55cb3ee": "2026-12-23T23:13:20+00:00",
@@ -140,6 +142,7 @@
   "bf9fbf99a2cafa5dd6a1": "2026-12-20T11:36:41+00:00",
   "c1fce11adb9106a72c81": "2026-12-24T02:29:54+00:00",
   "c698e9d7a762d57425ff": "2026-12-14T11:03:05+00:00",
+  "c6b5bf1b4b86f392a46a": "2026-12-28T00:49:15+00:00",
   "c7067422bfe8162baeac": "2026-12-27T11:37:27+00:00",
   "c7fbbf4bcc8d8301cbe4": "2026-12-26T11:39:00+00:00",
   "c8f661a07a6d55e9165b": "2026-12-23T10:15:47+00:00",
@@ -20009,7 +20012,96 @@
   },
   "2026-12-28 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann behauptete, er müsse das ganze Wochenende arbeiten, doch dann rief sein Chef an – und ich ging mit den Kindern und seiner Kreditkarte los",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4044,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man zei dat hij het hele weekend moest werken, maar toen zijn manager belde pakte ik mijn zwarte creditcard en nam de kinderen mee",
+     "warnings": [
+      "часть 1: 686 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4043,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido disse que trabalharia o fim de semana inteiro, mas o gerente dele ligou perguntando por que ele faltou, e eu peguei o cartão preto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2657,
+     "wp_media_id": 2655,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1330-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/935089932_1746249470227078_6522851313041545951_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nS5T4twhY_oQ7kNvwGLXSon&_nc_oc=Adqq_0zcd4fBfTj8129PoL4i0DkTMAil6je2klw3aTf5hp7aqj3thGzk5IEJAqMsPpw&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=jWs0JLZcvtIXVvgNdPAdvA&_nc_tpa=Q5bMBQL_AUZespgeOwQxMmCjdQxcfvUWqbLfvk0-NZnHWo2ZLF3KCUl8I3iUi4FzHw2jNcgmWPU3yaoumg&oh=00_AQYp_RO9Z6gj7HeZEwYjVR9cq0Nc1BQh9X0iGFJ7iBTVPA&oe=6B377BB3",
@@ -20021,7 +20113,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261228-1330-nl.jpg"
    },
    "source_key": "post:100045261260562_1746250430226982",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21425,7 +21517,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746679090184116": {
    "fingerprint": "57ed5c646cbfa1cb3917",

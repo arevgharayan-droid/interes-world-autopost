@@ -35,6 +35,7 @@
   "3a888478bd2c786d469d": "2026-12-18T22:30:54+00:00",
   "3af4f99d45d0d1ee6a8d": "2026-12-20T23:12:01+00:00",
   "3b7161c8d9f491e68f13": "2026-12-14T11:04:37+00:00",
+  "3f5a2701ac90d51da217": "2026-12-28T00:49:17+00:00",
   "422e9f6a44b10d8bf46f": "2026-12-27T11:35:28+00:00",
   "43461a3531492035d50a": "2026-12-26T11:34:16+00:00",
   "448928106bbcd18f0262": "2026-12-23T23:14:15+00:00",
@@ -47,6 +48,7 @@
   "56ac526cf201659c147d": "2026-12-17T22:35:33+00:00",
   "57427b4a425935c673b5": "2026-12-27T11:40:00+00:00",
   "58542e464ef1602673c5": "2026-12-20T17:37:38+00:00",
+  "5864eb53a846204af6a5": "2026-12-28T00:49:17+00:00",
   "58d1abda0eac63c4c8a0": "2026-12-14T09:54:19+00:00",
   "5bb6381d9d0097820c79": "2026-12-26T11:36:48+00:00",
   "6039fc77965df1d8a577": "2026-12-23T10:13:28+00:00",
@@ -26187,7 +26189,79 @@
   },
   "2026-12-28 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Мой новый муж не знал, что наш дверной звонок записывает звук, но когда я услышала, что он сказал моему сыну на крыльце, я расплакалась",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2654,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Yeni kocam kapı zilimizin sesi de kaydettiğini bilmiyordu, ama oğlumla konuşurken söylediklerini duyunca gözyaşlarımı tutamadım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2656,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/937399981_1740230137495678_3830453133563751635_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_hw0nf_vqmsQ7kNvwFDOPqY&_nc_oc=AdqLRuThsr5rg9Pot9CwufA2ixbJjPE7gcI4K1DRRij834vTWDh6g5871PLIACWtvU0&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=0LXkP8cAgJ1jXZCf3QI5bQ&_nc_tpa=Q5bMBQIzYuPCL2909mAtXmbyzmwfj6ualJBTtLTrlfhoPEMZDaX11CRZXIcMB5awMj0euWIMC721R2oYbg&oh=00_AQacdy9LHlDfkVp1qwRo0BLluSDwIq0OejKrSUlXA1J_AA&oe=6B377F4B",
@@ -26199,7 +26273,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1330-ru.jpg"
    },
    "source_key": "post:100045261260562_1740230204162338",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27133,7 +27207,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740564110795614": {
    "fingerprint": "7afd6740f88468bab0b2",
