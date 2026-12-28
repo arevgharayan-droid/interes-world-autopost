@@ -57,6 +57,11 @@ languages:
       - {page_id: "1266426573217032", name: "Sguardi sul Mondo", profile_id: "61592891093894", added: "2026-11-26"}  # через Сюзанну в Interes World; autopost2
       - {page_id: "1229344506930563", name: "Momenti del Cuore", profile_id: "61592903678547", added: "2026-11-26"}  # через Сюзанну в Interes World; autopost4
       - {page_id: "1304525059401414", name: "Oltre Ogni Momento", profile_id: "61592126316973", added: "2026-11-26"}  # через Сюзанну в Interes World; autopost3
+      - {page_id: "1502830389577816", name: "Il Ventaglio della Nonna", added: "2026-12-28"}  # через Наре в Interes World; autopost3
+      - {page_id: "1454464191091795", name: "Il Vecchio Pianoforte", profile_id: "61597323111144", added: "2026-12-28"}  # через Наре в Interes World; autopost3
+      - {page_id: "1465966509936509", name: "Il Nido Vuoto", added: "2026-12-28"}  # через Наре в Interes World; autopost3
+      - {page_id: "1457516587443679", name: "Il Diario di Mia Madre", profile_id: "61596511122055", added: "2026-12-28"}  # через Наре в Interes World; autopost10
+      - {page_id: "1541750339013700", name: "La Valigia Pronta", added: "2026-12-28"}  # через Наре в Interes World; autopost10
       # Cuori in Rovina (1199303859939709, профиль 61592020480874) — добавить после 03.12.2026 03:36 (ограничение Meta)
   EN:
     name: English
@@ -150,6 +155,7 @@ languages:
       - {page_id: "1180583925128715", name: "Kalpte Kalan Hikayeler", profile_id: "61589166879771", added: "2026-11-16", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
       - {page_id: "1157031800834413", name: "Yaşamdan Kareler", added: "2026-11-26", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: портфолио Em Virals, партнёр Interes World; autopost3
       - {page_id: "1205654249300186", name: "Herkesin Hikayesi", added: "2026-11-26", group: RU, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: портфолио Em Virals, партнёр Interes World; autopost4
+      - {page_id: "1360901340450544", name: "Çay Bahçesinde", added: "2026-12-28", group: RU}  # через Наре в Interes World; autopost3
   DE:
     name: German
     # новые немецкие страницы — в группе NL (одна история на NL + DE)
@@ -166,6 +172,7 @@ languages:
       - {page_id: "1028186380387490", name: "Schweizer Herzgeschichten", profile_id: "61589639964107", added: "2026-11-26", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: через Arev в Interes World; autopost4
       - {page_id: "1343243972194882", name: "Augenblicke des Herzens", profile_id: "61592820460652", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost2
       - {page_id: "1284638831394976", name: "Geschichten von Heute", profile_id: "61592913786457", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost2
+      - {page_id: "1462155476987541", name: "Der zerbrochene Spiegel", added: "2026-12-28", group: NL}  # через Наре в Interes World; autopost3
 
   PT:
     name: Portuguese
@@ -176,6 +183,9 @@ languages:
       - {page_id: "1138572272664180", name: "Vidas em História", profile_id: "61589189490980", added: "2026-11-16", group: NL, disabled: true}  # отключена 14.12.2026 (просьба владелицы); было: 26.11.2026: из RU+TR+PT в NL+DE+PT
       - {page_id: "1384241228111675", name: "Por Trás de Cada Sorriso", profile_id: "61594946896307", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost3
       - {page_id: "1326260617244165", name: "Vidas que Surpreendem", profile_id: "61594945545842", added: "2026-11-26", group: NL}  # через Сюзанну в Interes World; autopost3
+      - {page_id: "1492912853905085", name: "Girassóis no Quintal", added: "2026-12-28", group: NL}  # через Наре в Interes World; autopost3
+      - {page_id: "1503596986158848", name: "A Carta Que Nunca Chegou", profile_id: "61596681074364", added: "2026-12-28", group: NL}  # через Наре в Interes World; autopost10
+      - {page_id: "1386883567851345", name: "Segredos que Mudam Destinos", profile_id: "61596834201070", added: "2026-12-28", group: NL}  # через Наре в Interes World; autopost10
   PL:
     name: Polish
     # группа IT (одна история на IT + PL + CS) — с 14.11.2026
@@ -184,6 +194,9 @@ languages:
       - {page_id: "1089456087587677", name: "Historie z Życia", profile_id: "61589084236835", added: "2026-11-13", group: IT, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
       - {page_id: "1107966229066828", name: "Historie, które zostają w sercu", profile_id: "61589404443231", added: "2026-11-13", group: IT}
       - {page_id: "1079800528556354", name: "Życie, które porusza", profile_id: "61589143814163", added: "2026-11-13", group: IT, disabled: true}  # отключена 14.12.2026 (просьба владелицы)
+      - {page_id: "1525052707353994", name: "Zatrzymany Zegar", profile_id: "61596783523178", added: "2026-12-28", group: IT}  # через Наре в Interes World; autopost10
+      - {page_id: "1384812514725359", name: "Sekrety, Które Łączą Losy", added: "2026-12-28", group: IT}  # через Наре в Interes World; autopost10
+      - {page_id: "1505929345932796", name: "Testament Babci", profile_id: "61596958160635", added: "2026-12-28", group: IT}  # через Наре в Interes World; autopost10
   CS:
     name: Czech
     # группа IT — с 14.11.2026
@@ -191,6 +204,7 @@ languages:
       - {page_id: "1106793902521611", name: "Příběhy ze Srdce", profile_id: "61589846932566", added: "2026-11-13", group: IT}
       - {page_id: "1220855754440320", name: "Střípky Života", added: "2026-11-26", group: IT}  # портфолио Em Virals, партнёр Interes World; autopost4
       - {page_id: "1240142009184080", name: "Jenom tohle", added: "2026-11-26", group: IT}  # через Наиру в Interes World; autopost4
+      - {page_id: "1464271766772960", name: "Jablko sváru", added: "2026-12-28", group: IT}  # через Наре в Interes World; autopost10
   # --- бывшая группа MIX (16–26.11.2026). С 26.11.2026 Mix нет: украинские страницы (текст на русском) — в RU+TR,
   #     ES, RO, AR — в FR+ES+RO+AR (статьи ES/RO/AR — на peakproductions.co, см. lang_sites в settings.yaml)
   UK:
