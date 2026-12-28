@@ -26475,13 +26475,17 @@
      "generated": true,
      "pages": {},
      "title": "Benzin istasyonunda ödediğim yakıtı çalıp bana \"Senin yaşında biri benzini ne yapsın?\" diyen kadın, ben içeri girip geri çıkınca bağıra bağıra ortalığı inletti",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2668,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-28T17:30:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/939769245_1752276949624330_8434861555169101446_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ckOem7TKRpAQ7kNvwGPsPYp&_nc_oc=AdrlgOS7IYPy3ijCD3z4iSy77yRSvWZhtEYHvooD8VBPCb_7LpFF5H1ciuOyw2oWb4E&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=qIZzqBJrj_mnB9rZK3xYjA&_nc_tpa=Q5bMBQJNBhhdUHF1GPV1Nq442brTaA6qHv9KXp6jqiY1xDF3luAiNV1lfA8-rtGpUfYEZdsRye3h7tYzDQ&oh=00_AQY0NyrAVYZ6YORFyCLYRL9t45TpjUXs-_eFUAvkRp7ItQ&oe=6B377E5B",
@@ -26493,7 +26497,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261228-1730-ru.jpg"
    },
    "source_key": "post:100045261260562_1752277582957600",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27723,7 +27727,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 17:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1752658836252808": {
    "fingerprint": "61ff86128c5fe246c3ba",
