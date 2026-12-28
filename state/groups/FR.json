@@ -45433,6 +45433,11 @@
        "publish_ts": 1798464720,
        "status": "scheduled"
       },
+      "1079295351933311": {
+       "attempts": 0,
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
+      },
       "1145306638657445": {
        "attempts": 1,
        "error": null,
