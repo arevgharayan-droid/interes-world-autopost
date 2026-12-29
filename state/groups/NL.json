@@ -26,6 +26,7 @@
   "1ddaea025357864db33c": "2026-12-23T10:12:24+00:00",
   "1de52822698e1b3492a3": "2026-12-28T00:51:12+00:00",
   "1ed1d6cadb2e7b5b125d": "2026-12-25T09:18:34+00:00",
+  "1fd546ffb54f43a6ebfd": "2026-12-29T01:45:07+00:00",
   "21c2c52cfa21fd195715": "2026-12-20T17:37:37+00:00",
   "220280a7585f64994c51": "2026-12-15T01:08:16+00:00",
   "2379fe9aac0983a3885a": "2026-12-20T11:37:49+00:00",
@@ -95,6 +96,7 @@
   "7de234188f68ce938f7a": "2026-12-18T22:40:23+00:00",
   "7eb5edd434348fc5fe62": "2026-12-23T10:14:43+00:00",
   "7ed3f2410d7e6ed8d28e": "2026-12-28T00:51:12+00:00",
+  "7f3f76b49d4e24e4dbcb": "2026-12-29T01:45:07+00:00",
   "7fc233091b2d42cf6d7c": "2026-12-15T15:30:14+00:00",
   "7fd88f850ba735e98cac": "2026-12-23T10:13:40+00:00",
   "82cda8e0d0e2f5182a7a": "2026-12-23T23:12:16+00:00",
@@ -126,6 +128,7 @@
   "a223d328144d97bacdbe": "2026-12-18T22:41:29+00:00",
   "a4ee49442e2e1d969bf5": "2026-12-23T09:52:18+00:00",
   "a58b10601e8e3f3871e8": "2026-12-20T23:13:29+00:00",
+  "a63bb3d2a2770b420f98": "2026-12-29T01:45:07+00:00",
   "a7714312a474aac6ed80": "2026-12-23T10:12:24+00:00",
   "a9562ebbfb874099240c": "2026-12-20T23:10:08+00:00",
   "a9cf1b3abfe9b14e60bd": "2026-12-27T11:36:24+00:00",
@@ -20337,7 +20340,98 @@
    "status": "cancelled"
   },
   "2026-12-29 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich brachte an Heiligabend eine einsame Patientin nach Hause und aß mit ihr zu Abend, doch am nächsten Morgen schrie mich der Chefarzt an, ich würde dafür bezahlen",
+     "warnings": [
+      "часть 1: 324 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4170,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik bracht op kerstavond een oudere patiënte naar huis en at bij haar mee omdat haar familie niet kwam, maar de volgende ochtend schreeuwde de medisch directeur dat ik ervoor zou boeten",
+     "warnings": [
+      "часть 1: 329 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4169,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Levei uma idosa do hospital para casa na véspera de Natal e jantei com ela, mas na manhã seguinte o diretor médico gritou ao telefone que eu iria pagar caro pelo que fiz",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2733,
+     "wp_media_id": 2732,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939769200_1763962685122423_7544900467822041966_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6_Suca25rGIQ7kNvwHWZOsN&_nc_oc=AdpZ6Z-P_JmZQHfDOl_DsUP8sf96XcnDPu4k7BwDMvdbw7ITLsdMXc50VTZRnmRsWDY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=4FulJnesyzHXD3OXXOqiAA&_nc_tpa=Q5bMBQKIuco5oSUTweU9FVgUXz9WQW8wPG8mzrUFSn96tU8HRA2aJa8d-YTTWEQoyV0fd55AfLBnqGRMbA&oh=00_AQY4UXxuIJi5l8MqjxaM0hFI_o2MRYgtO_YjC3DYDUMw0w&oe=6B38E70D",
@@ -20349,7 +20443,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261229-1200-nl.jpg"
    },
    "source_key": "post:100045261260562_1763962725122419",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22101,7 +22195,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
