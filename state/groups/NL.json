@@ -1727,7 +1727,7 @@
   "1284638831394976_122131355643430459": "2026-12-28T17:59:54+00:00",
   "1284638831394976_122131356501430459": "2026-12-28T19:25:48+00:00",
   "1284638831394976_122131507497430459": "2026-12-29T09:44:41+00:00",
-  "1284638831394976_122131508145430459": "2026-12-29T02:03:30+00:00",
+  "1284638831394976_122131508145430459": "2026-12-29T11:47:49+00:00",
   "1326260617244165_122126328855498184": "2026-12-15T16:34:24+00:00",
   "1326260617244165_122126343663498184": "2026-12-15T19:05:43+00:00",
   "1326260617244165_122126386545498184": "2026-12-15T20:35:59+00:00",
@@ -20188,13 +20188,15 @@
       },
       "1284638831394976": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131508145430459_1494203192915289",
        "error": null,
        "last_attempt": "2026-12-29T06:03:27+04:00",
        "mode": "schedule",
        "photo_id": "122131508091430459",
        "post_id": "1284638831394976_122131508145430459",
        "publish_ts": 1798543740,
-       "status": "scheduled"
+       "status": "done"
       },
       "1343243972194882": {
        "attempts": 1,
@@ -20313,13 +20315,15 @@
       },
       "1247269808471997": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138128347430469_1031607242842818",
        "error": null,
        "last_attempt": "2026-12-29T06:01:33+04:00",
        "mode": "schedule",
        "photo_id": "122138128293430469",
        "post_id": "1247269808471997_122138128347430469",
        "publish_ts": 1798543620,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ik kwam thuis van de kerstinkopen en zag de vriendin van mijn man haar kous aan míjn schoorsteenmantel hangen, maar toen de agente aanbelde, viel zijn glimlach weg",
@@ -20484,7 +20488,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261229-1500-nl.jpg"
    },
    "source_key": "post:100045261260562_1763227481862610",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
