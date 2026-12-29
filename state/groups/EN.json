@@ -25,6 +25,7 @@
   "70838805b6e1a1b34163": "2026-12-26T11:40:56+00:00",
   "740f94a636e7d63936a3": "2026-12-20T11:36:33+00:00",
   "746660207edde1bce34c": "2026-12-27T11:35:10+00:00",
+  "7902100f657b42915bd5": "2026-12-29T23:59:31+00:00",
   "81fd6ddfb865f6c96a7a": "2026-12-25T18:49:40+00:00",
   "85c159207dea6389b2b3": "2026-12-27T11:39:42+00:00",
   "87780c138652afb6f301": "2026-12-26T11:38:41+00:00",
@@ -11871,7 +11872,75 @@
    "status": "missed"
   },
   "2026-12-30 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Six days after my C-section my parents ignored my plea for help and posted cruise photos, then my father tried to drain my account and threatened my inheritance, not knowing what I did for a living",
+     "warnings": [
+      "часть 1: 686 слов",
+      "часть 2: 562 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4210,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939740980_1756132752572083_3120085173343036845_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OGxoP-vKSc0Q7kNvwH8A5Ir&_nc_oc=AdoZauCHrZAclRlwlqeYFIQIkf-Kq1chZcENCN-BqL6OXdZFjgp-WJuo5MXmu40dHSI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=8KCMlqlF6Zowlz_e5fvjTQ&_nc_tpa=Q5bMBQKg_Z3CoxMx0KCBGjKSkyOaUw69e3pID0fddXTulD6wJ9RwsX1JoKn5lPA8VPSm0th35zaRxXAxhw&oh=00_AQYVpMdYpGOmjLgeXyVVD43aeKgcY3ecBlwqMfqExOo8QQ&oe=6B3A123B",
@@ -11883,7 +11952,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1756133059238719",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13031,7 +13100,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1756135679238457": {
    "fingerprint": "cf998a51612098d40c1a",
