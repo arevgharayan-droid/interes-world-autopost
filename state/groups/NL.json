@@ -107,6 +107,7 @@
   "8aae7c24b3be6af65eb1": "2026-12-28T00:54:46+00:00",
   "8edda4f57660fbaca76b": "2026-12-15T19:51:25+00:00",
   "8f99bb1403d6ab82a530": "2026-12-23T23:16:07+00:00",
+  "905b6eeb43374787c883": "2026-12-29T01:47:19+00:00",
   "908364aa4e95a82c3c38": "2026-12-15T09:51:37+00:00",
   "910786f46543f56cd95c": "2026-12-25T18:51:38+00:00",
   "91ad35bcfdd6a33b26ec": "2026-12-15T16:35:51+00:00",
@@ -129,6 +130,7 @@
   "a4ee49442e2e1d969bf5": "2026-12-23T09:52:18+00:00",
   "a58b10601e8e3f3871e8": "2026-12-20T23:13:29+00:00",
   "a63bb3d2a2770b420f98": "2026-12-29T01:45:07+00:00",
+  "a6e11bc13916e1d5ec1b": "2026-12-29T01:47:19+00:00",
   "a7714312a474aac6ed80": "2026-12-23T10:12:24+00:00",
   "a9562ebbfb874099240c": "2026-12-20T23:10:08+00:00",
   "a9cf1b3abfe9b14e60bd": "2026-12-27T11:36:24+00:00",
@@ -160,6 +162,7 @@
   "d04fad4e68a2bc3b8b9e": "2026-12-17T22:36:47+00:00",
   "d261aac7448ce9126c59": "2026-12-23T23:13:20+00:00",
   "d712a9600e4d2540942e": "2026-12-26T11:35:08+00:00",
+  "d798c38ee9ebd29dd331": "2026-12-29T01:47:19+00:00",
   "d9890e4df2a8ce1937fe": "2026-12-20T23:11:27+00:00",
   "da3ea72f06285c42f0e9": "2026-12-27T11:38:24+00:00",
   "db946e18db66e34fd2bc": "2026-12-20T11:37:49+00:00",
@@ -20490,7 +20493,101 @@
    }
   },
   "2026-12-29 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Als ich vom Weihnachtseinkauf kam, hängte die Geliebte meines Mannes ihren Strumpf an meinen Kamin und er schickte mich ins Gästezimmer, doch dann klingelte es an der Tür",
+     "warnings": [
+      "часть 1: 725 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4180,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik kwam thuis van de kerstinkopen en zag de vriendin van mijn man haar kous aan míjn schoorsteenmantel hangen, maar toen de agente aanbelde, viel zijn glimlach weg",
+     "warnings": [
+      "часть 1: 740 слов",
+      "часть 2: 569 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4179,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei das compras de Natal e encontrei a amante do meu marido pendurando a meia dela na minha lareira, mas quando a campainha tocou o sorriso dele desapareceu",
+     "warnings": [
+      "часть 1: 718 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2743,
+     "wp_media_id": 2742,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1500-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939741484_1763227075195984_1714391464371423889_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eoI_DvApN04Q7kNvwGmGP01&_nc_oc=AdpV9hZMqK_kaRSn07A7Vy1nJdCCwelIFMIZ4fd-1B0VeaygeE1scBGtXyoCuJsrKrI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=W5oj6F8TZSxZbuIVR1jmhw&_nc_tpa=Q5bMBQLwdEqdX7bv2dvkVJZANDTGp15gNt6jdxdO-HQyPxbAzuqlcusRo4I8rKl8Z5fn-5-tRDQh30gFiQ&oh=00_AQbJr3g1lqniPPA2WevCVPpsFr5fRvgjySITYbiMn4p5Xg&oe=6B38DDAA",
@@ -20502,7 +20599,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261229-1500-nl.jpg"
    },
    "source_key": "post:100045261260562_1763227481862610",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22250,7 +22347,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1763962725122419": {
    "fingerprint": "5f197fbd1f1d09f1f2b1",
