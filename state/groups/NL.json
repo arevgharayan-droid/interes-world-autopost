@@ -2027,7 +2027,7 @@
   "1503596986158848_122117920701556035": "2026-12-28T17:43:00+00:00",
   "1503596986158848_122117938467556035": "2026-12-28T19:33:09+00:00",
   "1503596986158848_122118178455556035": "2026-12-29T09:48:48+00:00",
-  "1503596986158848_122118179583556035": "2026-12-29T02:05:50+00:00"
+  "1503596986158848_122118179583556035": "2026-12-29T11:44:56+00:00"
  },
  "slots": {
   "2026-12-15 15:00": {
@@ -20423,13 +20423,15 @@
       },
       "1448441201677530": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132410263505599_1645816167317747",
        "error": null,
        "last_attempt": "2026-12-29T06:04:14+04:00",
        "mode": "schedule",
        "photo_id": "122132410203505599",
        "post_id": "1448441201677530_122132410263505599",
        "publish_ts": 1798542360,
-       "status": "published"
+       "status": "done"
       },
       "1492912853905085": {
        "attempts": 1,
@@ -20445,13 +20447,15 @@
       },
       "1503596986158848": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122118179583556035_1187124914067536",
        "error": null,
        "last_attempt": "2026-12-29T06:05:47+04:00",
        "mode": "schedule",
        "photo_id": "122118179529556035",
        "post_id": "1503596986158848_122118179583556035",
        "publish_ts": 1798542960,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Voltei das compras de Natal e encontrei a amante do meu marido pendurando a meia dela na minha lareira, mas quando a campainha tocou o sorriso dele desapareceu",
