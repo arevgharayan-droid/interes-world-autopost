@@ -8,6 +8,7 @@
   "03339ba70aa67d600e81": "2026-12-27T11:52:51+00:00",
   "04aa5a852f7bb332a85f": "2026-12-17T22:30:48+00:00",
   "0584d261cd840b90d9e7": "2026-12-17T22:40:19+00:00",
+  "060f6710beabbcedc2a1": "2026-12-29T01:49:45+00:00",
   "07418ecddcd50d34b043": "2026-12-15T19:51:42+00:00",
   "0a9935ab0772aa9cb77e": "2026-12-25T18:48:30+00:00",
   "0c60ca9374a7107db08c": "2026-12-17T01:01:53+00:00",
@@ -59,6 +60,7 @@
   "48196a759a0c14829dca": "2026-12-19T11:26:46+00:00",
   "491d71326980f3779621": "2026-12-20T23:20:32+00:00",
   "496175f3ea0610fb9a6c": "2026-12-16T12:00:15+00:00",
+  "4aca6e349e8f95bc58cc": "2026-12-29T01:49:45+00:00",
   "4b0923fc3b0c34c8d19a": "2026-12-17T22:45:22+00:00",
   "4b45fca9222d9ead0dfa": "2026-12-25T18:51:19+00:00",
   "4c3822ca717c16adf49d": "2026-12-18T22:38:02+00:00",
@@ -134,6 +136,7 @@
   "b65f5059e09498808b81": "2026-12-28T01:08:44+00:00",
   "b75964a97db1d0824b37": "2026-12-26T11:44:47+00:00",
   "b84c20858c854fe193a9": "2026-12-25T09:18:33+00:00",
+  "bc43fb6e224f2092b370": "2026-12-29T01:49:45+00:00",
   "bd4fbaaeaf0873dd2187": "2026-12-28T00:49:24+00:00",
   "bf187e505ea9008fa82f": "2026-12-23T23:15:05+00:00",
   "bf42d85e9e1c9e510ac8": "2026-12-16T14:02:49+00:00",
@@ -45291,7 +45294,106 @@
    }
   },
   "2026-12-29 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قطع جيراني شجرة التنوب التي زرعها زوجي الراحل ونصبوها في بيتهم، فقلت لهم كلمة واحدة هادئة، وفي ليلة الميلاد جاؤوا يطرقون بابي مذعورين",
+     "warnings": [
+      "часть 1: 254 слов",
+      "часть 2: 232 слов",
+      "часть 3: 365 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2746,
+     "wp_media_id": 2744,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1500-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mis vecinos talaron el abeto que plantó mi difunto esposo y lo usaron de árbol de Navidad, pero en Nochebuena golpearon mi puerta gritando asustados",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2745,
+     "wp_media_id": 2744,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1500-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mes voisins ont abattu le sapin que mon mari avait planté pour en faire leur arbre de Noël, mais le soir du réveillon, ils ont tambouriné à ma porte en hurlant de panique",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4187,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939767781_1764143741770984_6652817344027552811_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cOmmAFZWGxoQ7kNvwEuUGTm&_nc_oc=AdoitcsnhsFDColIaMQfMBm4Hpf8Z_nYJ01fi3MI_RCsFJOkS6uMZeP_28Yb1EgrgIY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3ocT8I_wPOU7luFxDIwEzw&_nc_tpa=Q5bMBQKvrRgSn7VttGNP2jNHvA0Sh4kXKPhm7fkX1vVoR9f8m0RX6J7HQ5eDRpKwuTaEZ6UUCc0S6WmZPw&oh=00_AQa3UOtTv7pmg16wgR-qhVbbdfkHVhOjYfkdZp81GaeC1Q&oe=6B38D878",
@@ -45303,7 +45405,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261229-1500-fr.jpg"
    },
    "source_key": "post:100045261260562_1764143788437646",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -46569,7 +46671,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1764274898424535": {
    "fingerprint": "8de7b6e94fa48252033e",
