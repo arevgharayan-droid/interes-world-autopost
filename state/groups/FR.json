@@ -45293,7 +45293,23 @@
   "2026-12-29 15:00": {
    "langs": {},
    "slot_iso": "2026-12-29T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939767781_1764143741770984_6652817344027552811_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cOmmAFZWGxoQ7kNvwEuUGTm&_nc_oc=AdoitcsnhsFDColIaMQfMBm4Hpf8Z_nYJ01fi3MI_RCsFJOkS6uMZeP_28Yb1EgrgIY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3ocT8I_wPOU7luFxDIwEzw&_nc_tpa=Q5bMBQKvrRgSn7VttGNP2jNHvA0Sh4kXKPhm7fkX1vVoR9f8m0RX6J7HQ5eDRpKwuTaEZ6UUCc0S6WmZPw&oh=00_AQa3UOtTv7pmg16wgR-qhVbbdfkHVhOjYfkdZp81GaeC1Q&oe=6B38D878",
+    "link": "https://www.facebook.com/story.php?story_fbid=1764143788437646&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My neighbors cut down the fir tree my late husband had planted in our backyard and used it as their Christmas tree—when I confronted them, they said, \"\"You live alone. What do you need a Christmas tree for?\"\" I didn't argue, but on Christmas Eve, they pounded on my front door, shouting, \"\"Open up! What were you thinking?!\"\"\n\nI'm Norah, sixty-seven years old, and I lost my husband after twenty years of marriage.\n\nGrief makes you hold on to certain things.\n\nFor me, that was a fir tree.\n\nI still remember the afternoon he planted it.\n\nOur son was already grown, and my husband stood with a shovel, proudly looking at the little tree.\n\n\"\"I've done everything I was supposed to do,\"\" he said.\n\nI laughed softly.\n\n\"\"Oh, have you?\"\"\n\n\"\"I married the best woman on earth. We raised a good son. And now I've planted a tree.\"\"\n\nHe wiped his forehead and smiled.\n\n\"\"Life well spent.\"\"\n\nAfter he passed away, I watched that tree grow.\n\nEvery Christmas, I covered it with lights.\n\nNot because it was beautiful.\n\nBecause he'd touched it with his own hands.\n\nThen, two weeks before Christmas, I came home to discover a freshly cut stump in my backyard.\n\nI stood frozen in disbelief.\n\nThen I noticed my tree through my neighbors' window.\n\nInside their living room.\n\nCovered in Christmas ornaments.\n\nI marched next door.\n\nSherlyn, my thirty-three-year-old neighbor, opened the door.\n\n\"\"That tree was in my yard.\"\"\n\nShe didn't look ashamed.\n\n\"\"It was getting too big for your yard anyway.\"\"\n\n\"\"You cut down my husband's tree.\"\"\n\nShe shrugged indifferently.\n\n\"\"You live alone. What do you need a Christmas tree for?\"\"\n\nI looked at her.\n\nThen I glanced at my husband's illuminated tree behind her.\n\nI didn't raise my voice.\n\nI didn't threaten her.\n\nI simply said,\n\n\"\"All right.\"\"\n\nSherlyn smirked as I walked away.\n\nShe thought I'd let it go.\n\nOn Christmas Eve, someone suddenly began pounding on my front door.\n\n\"\"Norah! Open up!\"\"\n\nSherlyn and her husband stood outside.\n\nPanic filled their voices.\n\n\"\"What were you thinking?!\"\"\"",
+    "wp_media_id": 4186,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261229-1500-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1764143788437646",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 18:00": {
    "langs": {},
@@ -45629,6 +45645,7 @@
   "link:de27e456813f741530ba": {},
   "link:dea188a3b81cd7a28496": {},
   "link:e0567956e7586836197a": {},
+  "link:e0bec3cc08035d2bef77": {},
   "link:e20958b9f0b04b65f140": {},
   "link:e22265b73e0da4eb906e": {},
   "link:e33882b931ccdb5d50a8": {},
@@ -46545,6 +46562,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-27 20:30",
    "status": "used"
+  },
+  "post:100045261260562_1764143788437646": {
+   "fingerprint": "306b93d30e4bccd0376f",
+   "link": "https://www.facebook.com/story.php?story_fbid=1764143788437646&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 15:00",
+   "status": "reserved"
   },
   "post:100045261260562_1764274898424535": {
    "fingerprint": "8de7b6e94fa48252033e",
