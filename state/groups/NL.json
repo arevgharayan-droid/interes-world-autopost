@@ -20339,7 +20339,23 @@
   "2026-12-29 12:00": {
    "langs": {},
    "slot_iso": "2026-12-29T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939769200_1763962685122423_7544900467822041966_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6_Suca25rGIQ7kNvwHWZOsN&_nc_oc=AdpZ6Z-P_JmZQHfDOl_DsUP8sf96XcnDPu4k7BwDMvdbw7ITLsdMXc50VTZRnmRsWDY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=4FulJnesyzHXD3OXXOqiAA&_nc_tpa=Q5bMBQKIuco5oSUTweU9FVgUXz9WQW8wPG8mzrUFSn96tU8HRA2aJa8d-YTTWEQoyV0fd55AfLBnqGRMbA&oh=00_AQY4UXxuIJi5l8MqjxaM0hFI_o2MRYgtO_YjC3DYDUMw0w&oe=6B38E70D",
+    "link": "https://www.facebook.com/story.php?story_fbid=1763962725122419&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"I took an elderly woman home from the hospital on Christmas Eve and joined her for dinner when her family failed to visit — the following morning, the Chief Medical Officer called me, saying, \"\"I can't believe what you did to that woman. Get to the hospital right now. You're going to pay for this.\"\"\n\nI'd been a doctor for years, so working at the hospital on Christmas Eve was nothing new.\n\nThat evening, one of my patients, Linda, was finally discharged.\n\nShe was in her seventies and had been hospitalized for almost a week.\n\n\"\"Who's picking you up?\"\" I asked.\n\nShe glanced at her phone.\n\n\"\"No one, apparently.\"\"\n\n\"\"What about a taxi?\"\"\n\n\"\"I've been trying for an hour. Nobody wants to come out this late on Christmas Eve.\"\"\n\nMy shift was nearly over anyway.\n\n\"\"I'll drive you.\"\"\n\nWhen we arrived at her little house, Linda paused at the door.\n\n\"\"Would you stay for dinner? I have a few things in the fridge. It's nothing fancy.\"\"\n\nI couldn't help noticing how silent the house was.\n\n\"\"Your family isn't coming?\"\"\n\nShe managed a forced smile.\n\n\"\"They said they would. But everyone's busy.\"\"\n\nSo I decided to stay.\n\nLinda peeled the potatoes while I helped prepare the chicken and vegetables. Then I gathered plates and glasses and arranged the table while she finished cooking.\n\nIt was a modest meal, but it smelled delicious.\n\nHalfway through dinner, she asked,\n\n\"\"Won't your wife be wondering where you are?\"\"\n\n\"\"My wife died years ago.\"\"\n\nHer smile disappeared.\n\n\"\"I'm sorry.\"\"\n\n\"\"And my kids live abroad now. They rarely come home.\"\"\n\nLinda gently squeezed my hand.\n\n\"\"Then neither of us should be alone tonight.\"\"\n\nFor the first time in years, I experienced the warmth of a family Christmas again.\n\nWe shared dinner, stories, laughter, and tea until late.\n\nThe following morning was meant to be my day off.\n\nI was preparing coffee when my phone rang.\n\nIt was the Chief Medical Officer.\n\nAs soon as I picked up, he yelled,\n\n\"\"I can't believe what you did to that woman. Get to the hospital right now. You're going to pay for this!\"\"\"",
+    "wp_media_id": 4166,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261229-1200-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1763962725122419",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 15:00": {
    "langs": {},
@@ -22078,6 +22094,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-28 19:30",
    "status": "used"
+  },
+  "post:100045261260562_1763962725122419": {
+   "fingerprint": "5f197fbd1f1d09f1f2b1",
+   "link": "https://www.facebook.com/story.php?story_fbid=1763962725122419&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 12:00",
+   "status": "reserved"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
