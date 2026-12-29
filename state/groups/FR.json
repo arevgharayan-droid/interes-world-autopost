@@ -7,6 +7,7 @@
   "01b8d9fb5cce63a15e71": "2026-12-25T09:18:33+00:00",
   "03339ba70aa67d600e81": "2026-12-27T11:52:51+00:00",
   "04aa5a852f7bb332a85f": "2026-12-17T22:30:48+00:00",
+  "04ba46a4eecc85584903": "2026-12-29T23:59:43+00:00",
   "0584d261cd840b90d9e7": "2026-12-17T22:40:19+00:00",
   "060f6710beabbcedc2a1": "2026-12-29T01:49:45+00:00",
   "0a9935ab0772aa9cb77e": "2026-12-25T18:48:30+00:00",
@@ -124,6 +125,7 @@
   "b27c7ab146a3da14f2c2": "2026-12-19T11:30:10+00:00",
   "b29f46c877aaeca818cb": "2026-12-26T11:49:12+00:00",
   "b65f5059e09498808b81": "2026-12-28T01:08:44+00:00",
+  "b6c503b2df2b976b7c65": "2026-12-29T23:59:43+00:00",
   "b75964a97db1d0824b37": "2026-12-26T11:44:47+00:00",
   "b84c20858c854fe193a9": "2026-12-25T09:18:33+00:00",
   "bc43fb6e224f2092b370": "2026-12-29T01:49:45+00:00",
@@ -168,6 +170,7 @@
   "f6030b534a80c87ff056": "2026-12-27T11:37:58+00:00",
   "f63bce640d835296de23": "2026-12-17T22:46:15+00:00",
   "f7400d7225f426eea55a": "2026-12-16T19:29:26+00:00",
+  "f801dd3f1f6468f3254d": "2026-12-29T23:59:43+00:00",
   "f8df7b80b2079ca2c26e": "2026-12-25T18:48:30+00:00",
   "fb9a221b3bb37882135d": "2026-12-20T23:20:32+00:00",
   "fbb5248e2fd6f1bb448d": "2026-12-17T22:40:19+00:00",
@@ -42856,7 +42859,85 @@
    "status": "missed"
   },
   "2026-12-30 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قال زوج أختي \"الطاولة للعائلة فقط\" وأرسلني إلى قاعة الجمهور، لكن بعد عشرين دقيقة جاء رئيس مجلس الإدارة إلى طاولتي وناداني بالسيدة بينيت فشحب وجهه",
+     "warnings": []
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi cuñado me mandó a la mesa pública diciendo que solo la familia se sentaba con ellos, pero minutos después el presidente de la junta se acercó a mi mesa y lo dejó pálido",
+     "warnings": [],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon beau-frère m'a envoyée à la table du public pendant la fête de ma sœur, mais vingt minutes plus tard, le président est venu me parler d'acquisition",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4214,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-30T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935987727_1755936462591712_6558323830898019651_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KFFSz4yU8h4Q7kNvwGdJtZU&_nc_oc=AdoC0rSOl3bi8GUS7kF3AfCUIl6u2UBBCc9krI_VXrC2JX3s7x8pJgIaBvVFUI_FKU0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=-VoxigV1qZ6unN6-pG7bPg&_nc_tpa=Q5bMBQKh8_2tuTN5G4wnDI12TBIHKPpwJ34ZkyQjw7RHO1iCLuOaceZeTRCPkDuaAxdmymnxoLiIt2AYyg&oh=00_AQa7QLhWuBOFw5MByBsO6XkWVYoDZ_-IXmmmTm4j9Fj_yQ&oe=6B3A1507",
