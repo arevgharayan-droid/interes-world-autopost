@@ -76,6 +76,7 @@
   "950a6f1570c746d4b75d": "2026-12-27T11:37:08+00:00",
   "95def886a82d2ec759ca": "2026-12-20T23:12:01+00:00",
   "961b8e4239b90caf5bc6": "2026-12-26T11:35:11+00:00",
+  "97deb96ade2b9a90bf97": "2026-12-29T01:45:27+00:00",
   "984ad9ac73ba863509b0": "2026-12-16T12:00:46+00:00",
   "99687cf9b19890cbefeb": "2026-12-25T18:48:25+00:00",
   "997704ea2d27127f0f46": "2026-12-20T22:43:54+00:00",
@@ -89,6 +90,7 @@
   "b5bc3fc2e57e99339efd": "2026-12-23T10:12:40+00:00",
   "b5d329d5ea23d40f09ea": "2026-12-18T22:38:02+00:00",
   "b7156538a2e216c1c973": "2026-12-15T19:51:05+00:00",
+  "ba529cb25581e4cb43ea": "2026-12-29T01:45:27+00:00",
   "bb823eb7e3b14bb60925": "2026-12-20T23:11:08+00:00",
   "bdb2dc412e7162b8d8a6": "2026-12-17T22:31:47+00:00",
   "bdb421b115df36eba1d0": "2026-12-27T11:38:07+00:00",
@@ -26167,7 +26169,79 @@
    "status": "cancelled"
   },
   "2026-12-29 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Сразу после свадебного юбилея свекровь швырнула мне договор аренды, но когда она привезла двадцать пять родственников посмеяться над моей «конурой», консьерж назвал меня хозяйкой всего здания",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2737,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Düğünümüzün hemen ardından kayınvalidem önüme kira sözleşmesi koydu, ben ise sakince evime dönmek istediğimi söyledim; 25 akrabayla gelip kapıma dayandığında ise yüzünün rengi attı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2738,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/989424251_1763990891786269_3622335690049705210_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LBGDz_eu-aEQ7kNvwHHTLRw&_nc_oc=Adqkg563Kb0Dkjt9Q1QuQL4z1rZAq9R3o01lYJ-QMDPy8gemjI7GPZhx3qHVXLqc1Qk&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bGC6juifXyOCJYls6rLB1g&_nc_tpa=Q5bMBQJszsysyLiQfvOVpU9TH3p2ZHHNddrVbtuB_zDNK_x4bYjmqwn0ymlAZ2HNGyK1_636YqCKIpwgAA&oh=00_AQZ_Gn8NrYj4LmVOvn8PboueNpVJ7LefVwUO5UpadOlvPA&oe=6B38F21B",
@@ -26179,7 +26253,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1200-ru.jpg"
    },
    "source_key": "post:100045261260562_1763990941786264",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27565,7 +27639,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
