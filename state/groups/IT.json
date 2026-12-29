@@ -1265,7 +1265,6 @@
   "122113799019572789": "2026-12-28T07:45:30+00:00",
   "122114073705572789": "2026-12-29T01:57:30+00:00",
   "122114076411572789": "2026-12-29T02:09:19+00:00",
-  "122115666128359745": "2026-12-15T15:38:50+00:00",
   "122115668582359745": "2026-12-15T16:52:55+00:00",
   "122115673982359745": "2026-12-15T19:58:34+00:00",
   "122115711206359745": "2026-12-16T12:08:40+00:00",
@@ -1404,7 +1403,6 @@
   "122117643663564261": "2026-12-28T01:03:10+00:00",
   "122118056919564261": "2026-12-29T01:47:06+00:00",
   "122118057627564261": "2026-12-29T01:49:51+00:00",
-  "122118398211328231": "2026-12-15T15:39:02+00:00",
   "122118404277328231": "2026-12-15T16:53:35+00:00",
   "122118412581328231": "2026-12-15T19:59:21+00:00",
   "122118484431328231": "2026-12-16T12:08:59+00:00",
@@ -2022,7 +2020,6 @@
   "122134481595306132": "2026-12-19T00:33:46+00:00",
   "122134482495306132": "2026-12-19T00:43:07+00:00",
   "122134482987306132": "2026-12-19T00:48:49+00:00",
-  "122134520643399398": "2026-12-15T15:39:56+00:00",
   "122134528395399398": "2026-12-15T16:53:52+00:00",
   "122134542861300251": "2026-12-27T11:47:21+00:00",
   "122134544139300251": "2026-12-27T11:58:12+00:00",
@@ -2452,7 +2449,6 @@
   "122144251599400586": "2026-12-24T02:31:01+00:00",
   "122144252817400586": "2026-12-24T02:40:08+00:00",
   "122144253879400586": "2026-12-24T02:46:36+00:00",
-  "122144325903313481": "2026-12-15T15:38:56+00:00",
   "122144336067313481": "2026-12-15T16:53:10+00:00",
   "122144351031313481": "2026-12-15T19:58:58+00:00",
   "122144424441313481": "2026-12-16T12:08:52+00:00",
@@ -2537,7 +2533,6 @@
   "122145580455313481": "2026-12-28T07:46:18+00:00",
   "122145662727313481": "2026-12-29T01:59:22+00:00",
   "122145663543313481": "2026-12-29T02:09:59+00:00",
-  "122149585695392187": "2026-12-15T15:39:21+00:00",
   "122149595889392187": "2026-12-15T16:53:46+00:00",
   "122149624239392187": "2026-12-15T19:59:50+00:00",
   "122149731735392187": "2026-12-16T12:09:17+00:00",
@@ -2921,365 +2916,6 @@
   "1541750339013700_122114076441572789": "2026-12-29T11:44:44+00:00"
  },
  "slots": {
-  "2026-12-15 20:00": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1106793902521611": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122118398241328231_1489771143365948",
-       "error": null,
-       "last_attempt": "2026-12-15T19:38:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122118398211328231",
-       "post_id": "1106793902521611_122118398241328231",
-       "publish_ts": 1797351000,
-       "status": "done"
-      },
-      "1220855754440320": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122149585725392187_2670965173375324",
-       "error": null,
-       "last_attempt": "2026-12-15T19:39:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122149585695392187",
-       "post_id": "1220855754440320_122149585725392187",
-       "publish_ts": 1797352200,
-       "status": "done"
-      },
-      "1240142009184080": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134520673399398_1207761625159571",
-       "error": null,
-       "last_attempt": "2026-12-15T19:39:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122134520643399398",
-       "post_id": "1240142009184080_122134520673399398",
-       "publish_ts": 1797351120,
-       "status": "done"
-      }
-     },
-     "title": "Manažerka mi před dcerou řekla, že lidé jako my do téhle části restaurace nepatří, jenže po jedné mé zprávě na ústředí měla na odchod méně než dvě minuty",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2954,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1012250151981057": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137011579302250_3334775000061315",
-       "error": null,
-       "last_attempt": "2026-12-15T19:33:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122137011543302250",
-       "post_id": "1012250151981057_122137011579302250",
-       "publish_ts": 1797350640,
-       "status": "done"
-      },
-      "1068567606345452": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134179969306132_1696658798633994",
-       "error": null,
-       "last_attempt": "2026-12-15T19:34:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122134179939306132",
-       "post_id": "1068567606345452_122134179969306132",
-       "publish_ts": 1797351060,
-       "status": "done"
-      },
-      "1078100405390763": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130760395305584_1744532660375387",
-       "error": null,
-       "last_attempt": "2026-12-15T19:36:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122130760365305584",
-       "post_id": "1078100405390763_122130760395305584",
-       "publish_ts": 1797350400,
-       "status": "done"
-      },
-      "1086658774532679": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138123925308548_1159053213702905",
-       "error": null,
-       "last_attempt": "2026-12-15T19:34:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122138123895308548",
-       "post_id": "1086658774532679_122138123925308548",
-       "publish_ts": 1797350520,
-       "status": "done"
-      },
-      "1087342844462554": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125149495296683_2563909794103033",
-       "error": null,
-       "last_attempt": "2026-12-15T19:33:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122125149465296683",
-       "post_id": "1087342844462554_122125149495296683",
-       "publish_ts": 1797350820,
-       "status": "done"
-      },
-      "1093003583899107": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133406545300251_2265072311102118",
-       "error": null,
-       "last_attempt": "2026-12-15T19:36:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122133406515300251",
-       "post_id": "1093003583899107_122133406545300251",
-       "publish_ts": 1797350580,
-       "status": "done"
-      },
-      "1099258949937246": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116251152601707_2037366640292429",
-       "error": null,
-       "last_attempt": "2026-12-15T19:35:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122116251122601707",
-       "post_id": "1099258949937246_122116251152601707",
-       "publish_ts": 1797351000,
-       "status": "done"
-      },
-      "1152171097987054": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135838963401125_1129541196749224",
-       "error": null,
-       "last_attempt": "2026-12-15T19:30:35+04:00",
-       "mode": "schedule",
-       "photo_id": "122135838933401125",
-       "post_id": "1152171097987054_122135838963401125",
-       "publish_ts": 1797350400,
-       "status": "done"
-      },
-      "1159996950522974": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125383723318395_1697956901872515",
-       "error": null,
-       "last_attempt": "2026-12-15T19:35:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122125383693318395",
-       "post_id": "1159996950522974_122125383723318395",
-       "publish_ts": 1797352080,
-       "status": "done"
-      },
-      "1160223747182678": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122142589023400586_3412414602292244",
-       "error": null,
-       "last_attempt": "2026-12-15T19:31:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122142588993400586",
-       "post_id": "1160223747182678_122142589023400586",
-       "publish_ts": 1797352200,
-       "status": "done"
-      },
-      "1160240797163045": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132393175300955_1696530098796907",
-       "error": null,
-       "last_attempt": "2026-12-15T19:32:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122132393139300955",
-       "post_id": "1160240797163045_122132393175300955",
-       "publish_ts": 1797350940,
-       "status": "done"
-      },
-      "1174674892385169": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129083833301482_1926108331890839",
-       "error": null,
-       "last_attempt": "2026-12-15T19:36:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122129083803301482",
-       "post_id": "1174674892385169_122129083833301482",
-       "publish_ts": 1797351360,
-       "status": "done"
-      },
-      "1191480207389219": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129763777405175_2592613021223142",
-       "error": null,
-       "last_attempt": "2026-12-15T19:31:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122129763747405175",
-       "post_id": "1191480207389219_122129763777405175",
-       "publish_ts": 1797351660,
-       "status": "done"
-      },
-      "1229344506930563": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133404697430122_1513982300639740",
-       "error": null,
-       "last_attempt": "2026-12-15T19:37:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122133404661430122",
-       "post_id": "1229344506930563_122133404697430122",
-       "publish_ts": 1797351780,
-       "status": "done"
-      },
-      "1266426573217032": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134127331429703_1210622981638344",
-       "error": null,
-       "last_attempt": "2026-12-15T19:37:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122134127301429703",
-       "post_id": "1266426573217032_122134127331429703",
-       "publish_ts": 1797350760,
-       "status": "done"
-      },
-      "1304525059401414": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128258005404210_1322556253358967",
-       "error": null,
-       "last_attempt": "2026-12-15T19:38:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122128257975404210",
-       "post_id": "1304525059401414_122128258005404210",
-       "publish_ts": 1797351180,
-       "status": "done"
-      }
-     },
-     "title": "Mentre tagliavo il pollo a mia figlia, la direttrice del ristorante disse che quelli come noi non c'entravano nulla lì, ma con un solo messaggio la sua carriera finì in due minuti",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2952,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1083785318156771": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115666158359745_991890850382224",
-       "error": null,
-       "last_attempt": "2026-12-15T19:38:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122115666128359745",
-       "post_id": "1083785318156771_122115666158359745",
-       "publish_ts": 1797351180,
-       "status": "done"
-      },
-      "1107966229066828": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122144325933313481_3321483774705676",
-       "error": null,
-       "last_attempt": "2026-12-15T19:38:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122144325903313481",
-       "post_id": "1107966229066828_122144325933313481",
-       "publish_ts": 1797351960,
-       "status": "done"
-      }
-     },
-     "title": "Kierowniczka kazała mi opuścić restaurację przy córce, bo nie pasowałem do jej „premium” sali, ale jedna wiadomość do centrali odebrała jej stanowisko w dwie minuty",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 2953,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-15T20:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/940719756_1748494956669196_6810116512331488078_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=q3fvZyL4p2cQ7kNvwGkkjvj&_nc_oc=AdpCL9Q9NR6MR5Acu2GOGKsU6PgLgDRyWXrQpFSGtckKprJVGYRlfGqlKl5fPL2HtUE&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=KEZ3_rghrttuRhKSyNHxQA&_nc_tpa=Q5bMBQK89dvPybv4xPWhOP4FLk57C1BusTK5R_Y6hj17x4y1P9c-WmUY34aOAPR-fV3Ys8yLsnWHqpp98Q&oh=00_AQUdfnzplXDxevtaGSTc5MRxQA9E--bsxlZcH8sodojVpw&oe=6B274114",
-    "link": "https://www.facebook.com/story.php?story_fbid=1748495173335841&id=100045261260562",
-    "origin": "manual",
-    "page_id": "100045261260562",
-    "text": "I was calmly cutting my daughter’s chicken when the manager approached our table and scoffed, “People like you don’t belong in this section.” My little girl glanced up and whispered, “Daddy, did we do something wrong?” I stayed composed—even when she summoned security. Then I sent a single message to corporate headquarters. She believed I had two minutes before being removed. Little did she know, she had less than two minutes remaining as manager.\n\nThe manager summoned security because a weary single father was taking too long to finish dinner. She never imagined that the man quietly slicing his daughter's chicken could dismiss her before security reached the dining room.\n\nDaniel Mercer caught the manager staring at him before he'd finished his first bite.\n\nHe occupied a corner booth at Bellmont House, one of the city's most expensive family restaurants, dressed in faded jeans, work boots, and a dark jacket still damp from the rain. Opposite him, his eight-year-old daughter, Sophie, colored on a paper menu.\n\n“Daddy, can I have another lemonade?”\n\nDaniel smiled. “After you finish your vegetables.”\n\nSophie groaned dramatically.\n\nFor ten peaceful seconds, Daniel nearly forgot why he'd really come.\n\nThen Vanessa Cole approached.\n\nThe restaurant manager wore a fitted black suit and the expression of someone who considered compassion a weakness.\n\n“Sir,” she said, examining Daniel from head to toe, “we need this table.”\n\nDaniel surveyed the dining room.\n\nSeven tables stood empty.\n\n“We just ordered dessert.”\n\nVanessa spoke more quietly. “This section is intended for premium guests.”\n\nDaniel's face tightened.\n\n“I paid for dinner.”\n\n“That isn’t the issue.”\n\n“Then what is?”\n\nVanessa glanced at his boots.\n\nSophie's crayon stopped moving.\n\nDaniel immediately understood.\n\nTwo months earlier, Bellmont Hospitality's corporate office had started receiving anonymous complaints: customers were judged by their appearance, staff were pressured to favor wealthy-looking diners, and servers faced punishment for assisting families who didn't purchase expensive wine.\n\nDaniel had chosen to investigate personally.\n\nVanessa had no idea that the exhausted man occupying booth seventeen was Daniel Mercer, Bellmont Hospitality's majority owner.\n\nFollowing his wife's death three years earlier, Daniel had withdrawn from public appearances, delegated most daily operations, and concentrated on raising Sophie. Most recent employees recognized his name, but few knew his face.\n\nVanessa gave him a cold smile.\n\n“I’m asking you to leave after dessert.”\n\nSophie murmured, “Daddy, did we do something wrong?”\n\nSomething shifted inside him.\n\nDaniel gently set down his fork.\n\n“No, sweetheart.”\n\nVanessa sighed. “Sir, don’t make this difficult.”\n\nDaniel examined the name badge pinned to her suit.\n\n“Vanessa Cole. General manager?”\n\nShe smiled again.\n\n“That’s right.”\n\n“And you’re asking a paying customer to leave because you don’t like how he looks?”\n\n“I’m asking someone disrupting our standards to leave.”\n\nDaniel glanced around the restaurant once more.\n\nNobody appeared bothered.\n\nExcept Vanessa.\n\nHe quietly picked up his phone.\n\nVanessa mistook his silence for defeat.\n\n“Good. I’m glad we understand each other.”\n\nDaniel accessed the company's encrypted dashboard and typed a brief message to corporate counsel.\n\nCome to Bellmont House. Bring tonight’s audit file.\n\nThen he locked his screen.\n\nVanessa remained completely unaware.\n\nIn her mind, the struggling single father had already been defeated.\n\nShe was moments away from discovering who actually owned the battlefield.\n\n\\--To be continued in C0mments 👇",
-    "wp_media_id": 2948,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261215-2000-it.jpg"
-   },
-   "source_key": "post:100045261260562_1748495173335841",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-15 21:00": {
    "langs": {},
    "note": "пропущен по просьбе",
