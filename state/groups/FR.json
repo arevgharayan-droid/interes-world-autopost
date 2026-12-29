@@ -42866,7 +42866,18 @@
      "generated": true,
      "pages": {},
      "title": "قال زوج أختي \"الطاولة للعائلة فقط\" وأرسلني إلى قاعة الجمهور، لكن بعد عشرين دقيقة جاء رئيس مجلس الإدارة إلى طاولتي وناداني بالسيدة بينيت فشحب وجهه",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2764,
+     "wp_media_id": 2762,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -42887,12 +42898,17 @@
      "pages": {},
      "title": "Mi cuñado me mandó a la mesa pública diciendo que solo la familia se sentaba con ellos, pero minutos después el presidente de la junta se acercó a mi mesa y lo dejó pálido",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2763,
+     "wp_media_id": 2762,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1200-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -42938,6 +42954,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-30T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935987727_1755936462591712_6558323830898019651_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KFFSz4yU8h4Q7kNvwGdJtZU&_nc_oc=AdoC0rSOl3bi8GUS7kF3AfCUIl6u2UBBCc9krI_VXrC2JX3s7x8pJgIaBvVFUI_FKU0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=-VoxigV1qZ6unN6-pG7bPg&_nc_tpa=Q5bMBQKh8_2tuTN5G4wnDI12TBIHKPpwJ34ZkyQjw7RHO1iCLuOaceZeTRCPkDuaAxdmymnxoLiIt2AYyg&oh=00_AQa7QLhWuBOFw5MByBsO6XkWVYoDZ_-IXmmmTm4j9Fj_yQ&oe=6B3A1507",
@@ -42949,7 +42966,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1755936495925042",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44151,7 +44168,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1756133059238719": {
    "fingerprint": "eca24f7fc7c553ed02fd",
