@@ -26277,7 +26277,23 @@
   "2026-12-29 15:00": {
    "langs": {},
    "slot_iso": "2026-12-29T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742621_1764264448425580_8378035303627755327_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NwRizE41HE8Q7kNvwE6JtO1&_nc_oc=AdqlHzqjSA17SFRhl0Atjs7-ZthUAOkVOxyPLz8krfDn84MUJqTrBvKBmYs-xO_w-ww&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=PFUATuemPSQv3CrkVTLYFw&_nc_tpa=Q5bMBQJPcUE3tI1QLTI49pvPU0qrsuswGtygKZU3U9OGi1uKk9NLVVPCeeA-G1flIpTgDOwXkURXba_pSA&oh=00_AQZrI3nAcMR66ak-PMoU_pI0xABgqR93npNO-j7kR7uNFA&oe=6B38D686",
+    "link": "https://www.facebook.com/story.php?story_fbid=1764264998425525&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My MIL gave my autistic son and me plastic plates at dinner while everyone else ate from fine china—before dessert, my husband asked the guests to look underneath their plates.\n\nMy nine-year-old son, Oliver, has autism. He's the kindest, gentlest little boy I've ever known.\n\nMy husband, Mark, isn't Oliver's biological father. He came into our lives when Oliver was two and has loved him as his own ever since.\n\nUnfortunately, Mark's mother, Debra, has never truly accepted us.\n\nLast Sunday, she invited the entire family to celebrate her 65th birthday.\n\nOliver was excited. He'd spent two evenings making Grandma Debra a birthday card, carefully drawing her favorite flowers.\n\nWhen we sat down for dinner, the table looked beautiful. Debra had brought out her treasured fine china, silverware, and crystal glasses.\n\nBut Oliver and I were given disposable plastic plates, forks, and knives.\n\nOliver looked around.\n\n\"Mommy, did Grandma run out of the pretty plates?\"\n\nBefore I could answer, Debra chuckled.\n\n\"No, sweetheart. Grandma just doesn't want anything broken.\"\n\nI looked at her.\n\n\"Debra, Oliver knows how to handle a regular plate.\"\n\nShe shrugged.\n\n\"Well, perhaps if you'd been a more responsible mother from the beginning, we wouldn't have these problems with him.\"\n\nMy heart sank.\n\n\"Excuse me?\"\n\n\"Oh, don't be so sensitive. Children don't just turn out this way for no reason. I'm certainly not risking my expensive china.\"\n\nSeveral relatives looked down.\n\nMark clenched his jaw so tightly that a muscle twitched. Under the table, he gently squeezed Oliver's hand once. But he said nothing.\n\nI was heartbroken.\n\nOliver silently picked up his plastic fork.\n\n\"It's okay, Mommy. I like this one.\"\n\nHearing those words nearly shattered me.\n\nAfter dinner, Debra suggested everyone get some fresh air on the patio before dessert.\n\nMark and Oliver were nowhere outside. I assumed they were washing their hands.\n\nAbout fifteen minutes later, we returned to the dining room.\n\nOnce everyone was seated, Mark stood up.\n\n\"Before we have dessert, I'd like everyone to do something for me.\"\n\nDebra smiled broadly.\n\n\"What is it, honey?\"\n\n\"Please lift your plates and look underneath them.\"\n\nMy heart started pounding, though I didn't know why.\n\nOne by one, the guests lifted their fine china plates.\n\nThe room fell silent.\n\nDebra was the last to raise hers.\n\nHer hands started shaking.\n\n\"What the hell is this?! Mark, how dare you?!\"",
+    "wp_media_id": 2739,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1500-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1764264998425525",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 18:00": {
    "langs": {},
@@ -26447,6 +26463,7 @@
   "link:67ee329136e839d25174": {},
   "link:69b4bbf1517da6ee38d9": {},
   "link:6af6b747218c5e546b0e": {},
+  "link:6c273ddd269f0b07c41d": {},
   "link:6c59834ca3ac37f9ebc1": {},
   "link:6cde2d71cccc3db589d4": {},
   "link:6d031ce9c1fb537e4cf9": {},
@@ -27653,6 +27670,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-29 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1764264998425525": {
+   "fingerprint": "7338d4ab8df20ff1510c",
+   "link": "https://www.facebook.com/story.php?story_fbid=1764264998425525&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 15:00",
+   "status": "reserved"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
