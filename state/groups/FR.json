@@ -45084,7 +45084,18 @@
      "title": "أهانني أبي أمام ابني ذي الخمس سنوات قائلاً إنني تزوجت رجلاً فقيراً وطردني من العشاء، لكن حين قلت له جملة واحدة هادئة قبل أن أغادر ارتجفت يده",
      "warnings": [
       "часть 3: 416 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2736,
+     "wp_media_id": 2734,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -45104,7 +45115,18 @@
      "generated": true,
      "pages": {},
      "title": "Mi padre me humilló delante de mi hijo de cinco años por haberme casado con un mecánico y me echó de su mesa, pero mi respuesta de cinco palabras lo dejó helado",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2735,
+     "wp_media_id": 2734,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261229-1200-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -45112,7 +45134,10 @@
      "generated": true,
      "pages": {},
      "title": "Mon père m'a humiliée devant mon fils de cinq ans en disant que j'avais épousé un pauvre, mais cinq mots plus tard, il a compris son erreur",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4174,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -45147,6 +45172,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-29T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742008_1764274581757900_8393238543786853414_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9NNRhUcvE6gQ7kNvwFUV0Ns&_nc_oc=AdrVmbftDnDG4nJDJTlD9kryIrN3rzaJcdFoQ2X1SKRR2EFmbbxR88oYZdU_Nwz1Tos&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=aFE79xt_9sijyXPPwX_vVA&_nc_tpa=Q5bMBQI4Lks9neKSWTMsIpSNdTE2yNeFZt6FunoSSCS2dgfhegkNyL5a9Z9NH3cPafGy9KmW5nlhSmj6Bg&oh=00_AQbQqCy2ZhL6mN1g8_4inLxAJvjwuo2BX6f2rVLzpzO2qA&oe=6B38DEF1",
@@ -45158,7 +45184,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261229-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1764274898424535",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -46428,7 +46454,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
