@@ -28,6 +28,7 @@
   "2c72ba709e06119171e7": "2026-12-28T00:55:35+00:00",
   "2fc7c24a6903e1854ec3": "2026-12-20T11:36:46+00:00",
   "300654f76928f0da750d": "2026-12-18T22:38:02+00:00",
+  "31d1219a8e4a3d5febe0": "2026-12-30T00:03:52+00:00",
   "3333b6733abcd3b6bc4f": "2026-12-23T10:15:16+00:00",
   "346be130cd4c596e9714": "2026-12-28T00:54:10+00:00",
   "3592903a712a5fe3dba8": "2026-12-30T00:02:32+00:00",
@@ -94,6 +95,7 @@
   "c16b30e70c1d3947ea8b": "2026-12-20T17:37:38+00:00",
   "c2de9ec253c2fd3ac23d": "2026-12-23T09:52:23+00:00",
   "c36799fd2bb6ed611415": "2026-12-18T22:32:49+00:00",
+  "c3b0cc348924f344692e": "2026-12-30T00:03:52+00:00",
   "c41417bf7b485530f844": "2026-12-23T10:16:16+00:00",
   "c7b464a9010a483d7ad4": "2026-12-20T23:12:50+00:00",
   "c8d00bd8ba73ff4aacbf": "2026-12-17T01:01:19+00:00",
@@ -25200,7 +25202,79 @@
   },
   "2026-12-30 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Бывший муж на своей свадьбе высмеял меня и моего «парня», но коллега принёс ему подарок, от которого Макс побагровел",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2777,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eski kocamın düğününe iş arkadaşımı sahte sevgilim diye götürdüm, \"Senin gibisiyle kimse çıkmaz\" diye güldü ama Edward'ın getirdiği hediye kutusunu açınca yüzü kızardı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2778,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939771597_1763859568466068_2828391408882335703_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QoiDMA-xpycQ7kNvwFA9ec0&_nc_oc=AdrdrkuWZVHQTvyFNFnxUHvGI_CRLLUJgT7NTiVcfUQ6rjMfnbgBP00UMoCpxPGZAe0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kLPo2H22S2Bxu83o1o2Cdg&_nc_tpa=Q5bMBQJkfsbFbgJBO5UQLjiUdMMrDgCXqdVFveshi6EPYZHsgJY_EppxKcNLfAzFC2qfw2AHbMOb1RQoxw&oh=00_AQalvfp-Dk7xizk58_1aB98uNOrgSkkL9B52wGeHZBeDKw&oe=6B3A041C",
@@ -25212,7 +25286,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1930-ru.jpg"
    },
    "source_key": "post:100045261260562_1763860518465973",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26615,7 +26689,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1763990941786264": {
    "fingerprint": "250d11fa9d5543ff5c9f",
