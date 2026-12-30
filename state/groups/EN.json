@@ -58,6 +58,7 @@
   "dffb878e538f1be65b8d": "2026-12-17T22:36:02+00:00",
   "e08dd17e999499b3bd15": "2026-12-17T22:30:22+00:00",
   "e3030b968db6a4c2bda8": "2026-12-27T11:44:05+00:00",
+  "e5959eb53b9dfe0b04ba": "2026-12-30T23:58:34+00:00",
   "e5f53e2711525178e8f9": "2026-12-18T22:37:41+00:00",
   "e7ec815d69eeb8f60845": "2026-12-26T11:35:22+00:00",
   "e990850a0a4041791ed3": "2026-12-25T09:19:11+00:00",
@@ -12624,7 +12625,72 @@
   },
   "2026-12-31 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I married my dying high school sweetheart after 45 years apart to grant her last wish, but at her funeral her son handed me a sealed envelope and whispered that I never knew the truth",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4345,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/932562473_1733513828167309_9095628947169340631_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=C-1GfCee3jYQ7kNvwFuhw05&_nc_oc=AdoW1AsVeUvZq99H_uuIoZ2xpavtGcQKWHM6Hvi8K2eV5WA71WGHaLaprYbAvm6GhI0&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=TFIt7p9lAu8Rf6wvzf9C2Q&_nc_tpa=Q5bMBQIrxV0uCpNZ202-UUIpG8V4_LptFlQz_iw87K9inFA4LmXMzbKmJksgUx3YzF1s3r6tIJlhnhTSgg&oh=00_AQavBhOsi5N6jSytiUJUzJ04L27dpoPHnn1SvmhUfwLtIA&oe=6B3B7DDA",
@@ -12636,7 +12702,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1330-en.jpg"
    },
    "source_key": "post:100045261260562_1733513884833970",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13349,7 +13415,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1734261284759230": {
    "fingerprint": "4f641e8928c39d33ccfb",
