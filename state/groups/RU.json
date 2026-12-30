@@ -25368,7 +25368,10 @@
      "generated": true,
      "pages": {},
      "title": "Пять лет мы с братом растили троих младших после смерти мамы, а когда отец вернулся и приказал нам убираться из дома, я улыбнулась и назначила ему встречу",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2782,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -25378,13 +25381,17 @@
      "title": "Babam beş yıl sonra kapıya gelip kardeşlerimle birlikte evimizden çıkmamızı isteyince sakince gülümsedim, çünkü yarın saat ikide onu bekleyen bir sürpriz vardı",
      "warnings": [
       "часть 1: 231 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2783,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-30T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939742673_1765125601672798_5296994474151073599_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OhHSb3PBUCkQ7kNvwFLaqIT&_nc_oc=AdrpM9qbrD22stvqYEUHxoA4-NKFBm2FBTCXQCqgW2Lq4dmd3KsI8d-wBAwtBY6_WZ0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wjT3lvcw2rTcPmJSjdhn-w&_nc_tpa=Q5bMBQIqNqrzn_EAD40lmMq7e9z3vjWcTTMu5VMP2YerWW3I3TotnE-aM1xPlAlAJjQCzH-qcOP5I92W_Q&oh=00_AQa1MVeA8IcyoGr_0EzCAhAyDUpELSgPGOzld9ZxbzvTSw&oe=6B3A073D",
@@ -25396,7 +25403,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-2200-ru.jpg"
    },
    "source_key": "post:100045261260562_1765125675006124",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26812,7 +26819,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 22:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1765357371649621": {
    "fingerprint": "3ed83acd9599a4b11353",
