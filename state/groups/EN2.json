@@ -48,6 +48,7 @@
   "b5f9f0b77ba4207a2804": "2026-12-23T10:18:32+00:00",
   "bed6e74d60d9d914ff62": "2026-12-30T00:07:34+00:00",
   "c4076bf15aa051417d70": "2026-12-27T11:44:18+00:00",
+  "c4ee4115cab3523cbf92": "2026-12-30T00:14:03+00:00",
   "c8d0906c632b4de6b7e2": "2026-12-23T10:21:56+00:00",
   "cc405b0a173f8d232941": "2026-12-23T23:21:28+00:00",
   "d05784b8536c6a967ae9": "2026-12-17T22:38:42+00:00",
@@ -20511,7 +20512,72 @@
   },
   "2026-12-31 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My husband made me cancel a doctor's appointment to pay for his mother's designer shopping spree, so I smiled, dropped them at the mall, and drove away with my credit card",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4277,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939722109_1757509002434458_6916071138589171572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_mLXTLXYxpwQ7kNvwE5mClS&_nc_oc=AdqNlwtj5cOaY3Ml7zGqAxmO8BAcsBkI8h6FSszVBCvJks9burvZIQ1P799zmQJJK-A&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=e_qDTdjw0kGijtkZBHYjdg&_nc_tpa=Q5bMBQLiR41ehEk5aHgu_pghIbhFBb0mxhzz-btuSYJrXrevauvXJdnuWI4NS6J91-ASf-gcJjL3cM-S5A&oh=00_AQbuLMUeQR0g7u2Wf0yAW_5rpbyWzJgIH472FlEA6QryMQ&oe=6B3A1DE7",
@@ -20523,7 +20589,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-0030-en2.jpg"
    },
    "source_key": "post:100045261260562_1757509499101075",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21690,7 +21756,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1758538635664828": {
    "fingerprint": "5cf1d1ad436c683438fa",
