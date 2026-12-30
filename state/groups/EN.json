@@ -1054,7 +1054,7 @@
   "914823471720372_122153332113209718": "2026-12-29T11:38:51+00:00",
   "914823471720372_122153428473209718": "2026-12-30T09:41:24+00:00",
   "914823471720372_122153428863209718": "2026-12-30T10:54:13+00:00",
-  "914823471720372_122153429199209718": "2026-12-30T00:17:00+00:00",
+  "914823471720372_122153429199209718": "2026-12-30T13:41:49+00:00",
   "914823471720372_122153429529209718": "2026-12-30T00:19:18+00:00",
   "914823471720372_122153429787209718": "2026-12-30T00:21:39+00:00",
   "914823471720372_122153430051209718": "2026-12-30T00:24:02+00:00"
@@ -12199,13 +12199,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122351879576237583_1182531747861446",
        "error": null,
        "last_attempt": "2026-12-30T04:17:21+04:00",
        "mode": "schedule",
        "photo_id": "122351879546237583",
        "post_id": "220697507802568_122351879576237583",
        "publish_ts": 1798636740,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -12245,13 +12247,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122153429199209718_1186253037384602",
        "error": null,
        "last_attempt": "2026-12-30T04:16:58+04:00",
        "mode": "schedule",
        "photo_id": "122153429169209718",
        "post_id": "914823471720372_122153429199209718",
        "publish_ts": 1798635960,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "At 2 a.m. I found my paralyzed husband walking around the kitchen, and what I heard him tell his father on the phone made me start recording",
@@ -12314,7 +12318,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1700-en.jpg"
    },
    "source_key": "post:100067526447776_1485732693687598",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
