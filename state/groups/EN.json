@@ -1038,7 +1038,7 @@
   "914823471720372_122153428473209718": "2026-12-30T09:41:24+00:00",
   "914823471720372_122153428863209718": "2026-12-30T10:54:13+00:00",
   "914823471720372_122153429199209718": "2026-12-30T13:41:49+00:00",
-  "914823471720372_122153429529209718": "2026-12-30T00:19:18+00:00",
+  "914823471720372_122153429529209718": "2026-12-30T16:04:40+00:00",
   "914823471720372_122153429787209718": "2026-12-30T00:21:39+00:00",
   "914823471720372_122153430051209718": "2026-12-30T00:24:02+00:00"
  },
@@ -12230,13 +12230,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122153429529209718_1678197004063923",
        "error": null,
        "last_attempt": "2026-12-30T04:19:16+04:00",
        "mode": "schedule",
        "photo_id": "122153429499209718",
        "post_id": "914823471720372_122153429529209718",
        "publish_ts": 1798646160,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My husband threw me out for his secret new wife with only three suitcases, but the next morning he called in panic because of what I took from his safe",
@@ -12299,7 +12301,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1930-en.jpg"
    },
    "source_key": "post:100045261260562_1750659363119422",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
