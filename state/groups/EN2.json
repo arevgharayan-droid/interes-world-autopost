@@ -9,6 +9,7 @@
   "15597179380c9f73fc85": "2026-12-27T11:47:43+00:00",
   "16b6942cb2bae74cf516": "2026-12-20T23:13:41+00:00",
   "17f8e24f686b6c9ed95a": "2026-12-18T22:32:30+00:00",
+  "1844e73c56dce2e99c19": "2026-12-30T00:01:46+00:00",
   "1bf11df9bb34d0b23640": "2026-12-25T18:48:02+00:00",
   "1d817d202283431432ae": "2026-12-28T00:57:13+00:00",
   "2e8a32b518f04a0a5fa7": "2026-12-26T11:34:03+00:00",
@@ -19843,7 +19844,72 @@
   },
   "2026-12-30 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I pretended to sleep while my mother-in-law hid something in my carry-on and told my husband to call airport security at six, but she had no idea who was watching",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4222,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939738608_1754003989451626_3710640276950200937_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=V4ZxnE3UA3MQ7kNvwEE7weB&_nc_oc=Adql6uqBpQN4rgOr_zhZUQsTQUTYE0-dqGyIurnRBAzM7dvgyZ-52qkuLqtsVUtMWCM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Z8PTXluI0HEMm3DpQRHTDw&_nc_tpa=Q5bMBQLcVeDiI285suuoudP_dIzq9rKWw1oieOYAEoCNtlZXtbfDvW_1kXd5iX8WHdxP5T_2oW4zxqAe7A&oh=00_AQYIaZaUUPT50NV4MUitnGLkWRcXMPeaW2GtMCJgghF6KQ&oe=6B3A24A6",
@@ -19855,7 +19921,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1430-en2.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -20970,7 +21036,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754009292784429": {
    "fingerprint": "74b9d90e2d2ef84f22fa",
