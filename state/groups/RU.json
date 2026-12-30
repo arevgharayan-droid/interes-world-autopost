@@ -49,6 +49,7 @@
   "58cf62b4d443fce5b02f": "2026-12-29T23:59:41+00:00",
   "5b179ed6c0f5f06684e9": "2026-12-29T01:46:50+00:00",
   "5bb6381d9d0097820c79": "2026-12-26T11:36:48+00:00",
+  "5bcebc9e4ce6c77cde1c": "2026-12-30T00:04:58+00:00",
   "5e79095f1b7c88f849e5": "2026-12-29T23:59:41+00:00",
   "6039fc77965df1d8a577": "2026-12-23T10:13:28+00:00",
   "617ae12ff0d4e863e385": "2026-12-20T23:12:50+00:00",
@@ -83,6 +84,7 @@
   "a1be330ebd021c6366cc": "2026-12-17T22:32:42+00:00",
   "a38e2e48ca9dc916f275": "2026-12-23T10:15:16+00:00",
   "a4c50937690039d760bf": "2026-12-18T22:31:50+00:00",
+  "a5e17b665f76a3545b55": "2026-12-30T00:04:58+00:00",
   "a9723d8385372a5d8874": "2026-12-16T14:01:31+00:00",
   "afe247e4c46baa919879": "2026-12-28T00:52:54+00:00",
   "b5bc3fc2e57e99339efd": "2026-12-23T10:12:40+00:00",
@@ -25315,7 +25317,74 @@
   },
   "2026-12-30 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Пять лет мы с братом растили троих младших после смерти мамы, а когда отец вернулся и приказал нам убираться из дома, я улыбнулась и назначила ему встречу",
+     "warnings": []
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Babam beş yıl sonra kapıya gelip kardeşlerimle birlikte evimizden çıkmamızı isteyince sakince gülümsedim, çünkü yarın saat ikide onu bekleyen bir sürpriz vardı",
+     "warnings": [
+      "часть 1: 231 слов"
+     ]
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-30T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939742673_1765125601672798_5296994474151073599_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OhHSb3PBUCkQ7kNvwFLaqIT&_nc_oc=AdrpM9qbrD22stvqYEUHxoA4-NKFBm2FBTCXQCqgW2Lq4dmd3KsI8d-wBAwtBY6_WZ0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wjT3lvcw2rTcPmJSjdhn-w&_nc_tpa=Q5bMBQIqNqrzn_EAD40lmMq7e9z3vjWcTTMu5VMP2YerWW3I3TotnE-aM1xPlAlAJjQCzH-qcOP5I92W_Q&oh=00_AQa1MVeA8IcyoGr_0EzCAhAyDUpELSgPGOzld9ZxbzvTSw&oe=6B3A073D",
