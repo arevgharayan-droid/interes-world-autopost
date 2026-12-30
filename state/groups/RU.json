@@ -25317,7 +25317,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-30T22:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939742673_1765125601672798_5296994474151073599_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OhHSb3PBUCkQ7kNvwFLaqIT&_nc_oc=AdrpM9qbrD22stvqYEUHxoA4-NKFBm2FBTCXQCqgW2Lq4dmd3KsI8d-wBAwtBY6_WZ0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wjT3lvcw2rTcPmJSjdhn-w&_nc_tpa=Q5bMBQIqNqrzn_EAD40lmMq7e9z3vjWcTTMu5VMP2YerWW3I3TotnE-aM1xPlAlAJjQCzH-qcOP5I92W_Q&oh=00_AQa1MVeA8IcyoGr_0EzCAhAyDUpELSgPGOzld9ZxbzvTSw&oe=6B3A073D",
+    "link": "https://www.facebook.com/story.php?story_fbid=1765125675006124&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"After losing our mother, my brother and I took responsibility for raising our three younger siblings — five years later, our father showed up and declared, \"\"get out Of my house!\"\"\n\nI'm one of five children, and my twin brother, Daniel, and I are the eldest.\n\nWhen we were 18, Mom was diagnosed with cancer. Within days, our father walked out on us.\n\nHe said he wasn't ready for such a life and admitted he'd met another woman who gave him nothing but \"\"love and joy.\"\"\n\nJust like that, Mom was left fighting her illness while raising five children alone.\n\nShe passed away less than a year later.\n\nI clearly remember holding her hand and promising that Daniel and I would care for our younger siblings.\n\nWe honored that promise.\n\nAt only 18, we became legal guardians of Liam (9), Maya (7), and Sophie (5).\n\nBetween work and school, we did everything we could to keep our siblings fed and our home warm and lit.\n\nYears slipped by. We graduated, secured steady jobs, and finally found some stability after losing Mom.\n\nWe honestly believed our troubles were over.\n\nThen, one Saturday morning, a heavy knock echoed through the house.\n\nI opened the door — and couldn't believe my eyes.\n\nIt was our father.\n\nHe gave an awkward smile, looked around the house, and said:\n\n\"\"Oh, my dear, you've done such an incredible job. You've managed everything so well.\"\"\n\nHis smile widened.\n\n\"\"I'll be frank. You all have to leave my house. Your mother and I acquired it together, so after her passing, it now belongs to me. And my girlfriend... well, we’re going to reside here.\"\"\n\nRage burned inside me. After abandoning us and everything we'd been through, he now wanted to take the roof over his five children's heads.\n\nShutting the door in his face wouldn't be enough. He deserved a lesson.\n\nSo I smiled and responded:\n\n\"\"Of course, Dad. You're absolutely right. Return tomorrow at 2:00 p.m., and I will have all the paperwork prepared.\"\"\n\nHe left, rubbing his hands together, convinced he'd finally reclaimed the house.\n\nHe never realized he'd walked right into our trap.\n\nAre you curious about what happened next? If so, read the full story in the comments 😉👇\"",
+    "wp_media_id": 2781,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-2200-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1765125675006124",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 00:00": {
    "langs": {},
@@ -25653,6 +25669,7 @@
   },
   "link:e5d7e84ca65642d937aa": {},
   "link:e8019c52e314562a18fc": {},
+  "link:eb32cdd2ff35bac233ba": {},
   "link:eb86b7f9196400edcde6": {},
   "link:ec2750fe1101fdd2a9cb": {},
   "link:ed03e5d786224fedf7cf": {},
@@ -26719,6 +26736,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
    "status": "used"
+  },
+  "post:100045261260562_1765125675006124": {
+   "fingerprint": "dedd2ed47e4ee5a7f4d3",
+   "link": "https://www.facebook.com/story.php?story_fbid=1765125675006124&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-30 22:00",
+   "status": "reserved"
   },
   "post:100045261260562_1765357371649621": {
    "fingerprint": "3ed83acd9599a4b11353",
