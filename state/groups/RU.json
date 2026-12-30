@@ -113,12 +113,14 @@
   "e136b5b1c6a7238c82de": "2026-12-23T23:12:17+00:00",
   "e2690b7804e2247ddb42": "2026-12-28T00:54:10+00:00",
   "e602536e27df397e697d": "2026-12-20T11:36:46+00:00",
+  "e748c49edf9929e68cda": "2026-12-30T23:58:26+00:00",
   "e75e14e45804c40ee2cc": "2026-12-17T22:34:43+00:00",
   "eb36df6baff6f4d9fa99": "2026-12-27T11:36:21+00:00",
   "ecc9bb09f9cb4191d632": "2026-12-20T23:11:08+00:00",
   "ed053e2f85ce842685ca": "2026-12-28T00:50:22+00:00",
   "f2b5064af208c0ac3d89": "2026-12-23T23:15:07+00:00",
   "f332c73b9bef7103b474": "2026-12-27T11:40:00+00:00",
+  "f6e152963a4b72419293": "2026-12-30T23:58:26+00:00",
   "f94478f5863a89a0a64c": "2026-12-18T22:31:50+00:00",
   "f9918d60e5a26d04d4ea": "2026-12-20T11:37:48+00:00",
   "ff32854a36e254f829c4": "2026-12-30T23:57:05+00:00"
@@ -26368,7 +26370,79 @@
   },
   "2026-12-31 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Когда директор похоронного бюро посмотрел на мой комбинезон и предложил самую дешёвую кремацию для моей жены, молодой уборщик догнал мой грузовик и сказал, что в 1998 году она уже приходила сюда",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2844,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Altmış bir yıllık eşimi kaybettiğim gün cenaze evinin müdürü tulumuma bakıp bana en ucuz yolu gösterdi, ama çıkışta temizlikçi çocuk kamyonumun peşinden koşup eşimin 1998'den kalma dosyasından söz etti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2845,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/984566989_122162488989170576_2339306268926831674_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OoyPviMhPS0Q7kNvwF4s5Nw&_nc_oc=AdrPT7Bk2wvzJJAvark9KH_YLEgD2gPEasjDHuES2hX0wO7RxH5n5pX5Vu3W1zpj1lA&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5mYpttjElPQoFhfCMgVhSA&_nc_tpa=Q5bMBQKAvnoH0JLJG3pvMJe8zUdrS9Jop8ab6PoxQTJhQrlZvDPwN7NSgBLogjsvPTv5oyV4pnT7xSTi6w&oh=00_AQZOBZv1AewH6XggkV1mwxHC7OJZ8U1vn5lfTmz-q9A_Qw&oe=6B3B7DE1",
@@ -26380,7 +26454,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1330-ru.jpg"
    },
    "source_key": "post:61585117295331_122162489007170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28857,7 +28931,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-31 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586321290305_122143810737210709": {
    "fingerprint": "5b16116dc7df14500fc7",
