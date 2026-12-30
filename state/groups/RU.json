@@ -15,6 +15,7 @@
   "15ae670ec170a92453c7": "2026-12-30T00:02:32+00:00",
   "180e93c17bbefcfef55d": "2026-12-25T18:49:27+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
+  "1cd430fe7e28029c1045": "2026-12-30T23:59:37+00:00",
   "1e807872d661fd3acf45": "2026-12-23T23:15:52+00:00",
   "20c3d79b4ec4e3349b76": "2026-12-28T00:51:37+00:00",
   "2136b6d98cb6973de2b0": "2026-12-18T22:30:54+00:00",
@@ -79,6 +80,7 @@
   "9aad417100d7e90abcda": "2026-12-25T09:18:20+00:00",
   "9fdd02233ddb6b2d6476": "2026-12-23T23:14:15+00:00",
   "a1be330ebd021c6366cc": "2026-12-17T22:32:42+00:00",
+  "a2fbcfe433c75605b4d2": "2026-12-30T23:59:37+00:00",
   "a38e2e48ca9dc916f275": "2026-12-23T10:15:16+00:00",
   "a4c50937690039d760bf": "2026-12-18T22:31:50+00:00",
   "a5e17b665f76a3545b55": "2026-12-30T00:04:58+00:00",
@@ -26483,7 +26485,83 @@
   },
   "2026-12-31 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через четыре дня после похорон сына к нам пришёл его напарник с двумя свёртками и сказал, что Гарретт просил не показывать их, пока он не закончит",
+     "warnings": [
+      "часть 1: 284 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2849,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Oğlumu toprağa verdikten dört gün sonra kapıya itfaiyeci arkadaşı geldi, elinde iki hediye paketiyle: \"Bunları ikizler onu özlediğinde açsın diye bıraktı",
+     "warnings": [
+      "часть 1: 227 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2850,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/939767206_1739260010926024_6401426979847833111_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gousLXwldjYQ7kNvwFKJmCw&_nc_oc=AdpcMfVYzSdbMNRmuLqH_0faE5GpAZh6vAfBVEKKa-vHJFPyjtWQbo3uXrYT-KeO4Qc&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=veXEqeuJDguqeZpSXCnDsQ&_nc_tpa=Q5bMBQJ-fucxdHiyBVZfugtLo8g40ORUzhnbNutdEXsYMvZzDNaMdWxfxVzchQ0eTr5VJYNSsRQErJ2TNQ&oh=00_AQYRr9JfmZGcsWL923bokNFS8pRFL9J6aBx3fT7eF6AMMA&oe=6B3B78DA",
@@ -26495,7 +26573,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1600-ru.jpg"
    },
    "source_key": "post:100045261260562_1739323660919659",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27396,7 +27474,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739418950910130": {
    "fingerprint": "31b687dab685280175a2",
