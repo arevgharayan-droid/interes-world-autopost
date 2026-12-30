@@ -43,6 +43,7 @@
   "b524646de6df6ca3a6f5": "2026-12-23T10:13:38+00:00",
   "bc5dc105ee0deb3e2adb": "2026-12-17T01:00:59+00:00",
   "bebddd3e292d66ac3e8c": "2026-12-23T23:18:08+00:00",
+  "bff0dfffaceab64de791": "2026-12-30T00:01:33+00:00",
   "c776ed68a7f88276a5ee": "2026-12-27T11:38:02+00:00",
   "ca380e026acbf35ae30f": "2026-12-28T00:54:36+00:00",
   "cd0f9cd69eecdcb36091": "2026-12-20T23:13:14+00:00",
@@ -12011,7 +12012,75 @@
   },
   "2026-12-30 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I told my three children I was broke and owed the IRS, and only one of them showed up, but on Christmas Day the envelopes I handed out changed everything",
+     "warnings": [
+      "часть 1: 734 слов",
+      "часть 2: 566 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4220,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/957389902_1703816291412399_52863796141903627_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OBnB2j-YrbcQ7kNvwFAklQl&_nc_oc=AdovrxFBfTX5oS93aB50PzCahpmqflGsGKJvttiKCSQs3QUciLoIFJhdPcFwfbP8zJ4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=uasKf1FT-zFiw4_SsWUfWQ&_nc_tpa=Q5bMBQLu2DVNXru00B-opDYBEOy6v_IHhhSPbm-MCQMK85TwpatWhJc5RKzOHYY4crHYQabmBUXLT9Eytg&oh=00_AQbYGDDHInlc_sCHMCyijFcfxi1Jip0QiEW1OxMWIAoh2Q&oe=6B3A36D8",
@@ -12023,7 +12092,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1430-en.jpg"
    },
    "source_key": "post:100053521322779_1703816581412370",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13294,7 +13363,7 @@
    "origin": "manual",
    "page_id": "100053521322779",
    "slot": "2026-12-30 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1656469956175059": {
    "fingerprint": "b8d5bc2930304d16e95f",
