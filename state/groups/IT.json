@@ -3023,7 +3023,7 @@
   "1464271766772960_122112284445575646": "2026-12-28T19:18:22+00:00",
   "1464271766772960_122112513453575646": "2026-12-29T09:50:57+00:00",
   "1464271766772960_122112515583575646": "2026-12-29T11:48:00+00:00",
-  "1464271766772960_122112821013575646": "2026-12-30T00:28:40+00:00",
+  "1464271766772960_122112821013575646": "2026-12-30T09:49:28+00:00",
   "1464271766772960_122112915903575646": "2026-12-30T07:48:22+00:00",
   "1464271766772960_122112919059575646": "2026-12-30T08:03:50+00:00",
   "1464271766772960_122112921063575646": "2026-12-30T08:11:27+00:00",
@@ -25550,23 +25550,27 @@
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136716475399398_4525733524354629",
        "error": null,
        "last_attempt": "2026-12-30T04:28:03+04:00",
        "mode": "schedule",
        "photo_id": "122136716415399398",
        "post_id": "1240142009184080_122136716475399398",
        "publish_ts": 1798618380,
-       "status": "published"
+       "status": "done"
       },
       "1464271766772960": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122112821013575646_1493589496219215",
        "error": null,
        "last_attempt": "2026-12-30T04:28:37+04:00",
        "mode": "schedule",
        "photo_id": "122112820977575646",
        "post_id": "1464271766772960_122112821013575646",
        "publish_ts": 1798618080,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Manžel koupil dvě sedadla vedle sebe pro sebe a milenku, jenže když se zeptal, co tu dělám, ukázala jsem mu letenku na sedadlo 7C",
@@ -25967,7 +25971,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1764272485091443",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
