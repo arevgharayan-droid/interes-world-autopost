@@ -4,6 +4,7 @@
  "output_fps": {
   "0194d547f023e5808133": "2026-12-23T10:15:17+00:00",
   "0da23ae529d919915529": "2026-12-27T11:41:30+00:00",
+  "0e40ac75abcc15a6008f": "2026-12-30T00:03:12+00:00",
   "102924898869b0622378": "2026-12-18T22:30:29+00:00",
   "15ef3bf96482e78838fc": "2026-12-26T11:36:55+00:00",
   "183f32abc8b8d5069261": "2026-12-18T22:31:59+00:00",
@@ -12157,7 +12158,72 @@
   },
   "2026-12-30 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "At 2 a.m. I found my paralyzed husband walking around the kitchen, and what I heard him tell his father on the phone made me start recording",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4231,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938450984_1485053490422185_3210842098465386706_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5JTBmHB3_84Q7kNvwGN2qD4&_nc_oc=AdqwL0et_abq991I8AomYumWb_0uaaNA-YYPq5v9oOiti-d2S5jgiotKEhWHhhkavg0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8WJYrw3JU_0xP_4yEWnInw&_nc_tpa=Q5bMBQJLcKa8ZZeKBx6YoP6uYD3wK5ManhFM8uq3a2qy08O53JQXdFLYVyhP4Xn15pQEUhiKMs70gSRXvQ&oh=00_AQYzEniAHtq_OFd-Rtd8R-nBuOsY8iIcuKxmWbqOqtCI3Q&oe=6B3A148A",
@@ -12169,7 +12235,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1700-en.jpg"
    },
    "source_key": "post:100067526447776_1485732693687598",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13813,7 +13879,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-30 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1485922873668580": {
    "fingerprint": "7bf87c064f1bf11fa4a3",
