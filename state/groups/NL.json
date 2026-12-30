@@ -50,6 +50,7 @@
   "3a3cdfa0d6b30e229c22": "2026-12-28T00:52:56+00:00",
   "3cc15539ec3a008ff28f": "2026-12-17T22:36:47+00:00",
   "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
+  "410384cecbd3e736b0b9": "2026-12-30T00:07:55+00:00",
   "41828d959db23fd603c9": "2026-12-23T10:13:40+00:00",
   "45aa951d68326a8421fb": "2026-12-23T10:16:59+00:00",
   "4980774fe0264b2e5a2e": "2026-12-18T22:32:07+00:00",
@@ -104,6 +105,7 @@
   "850c3c19861d26fad808": "2026-12-26T11:35:08+00:00",
   "86b7106443399c6e7e19": "2026-12-20T22:43:49+00:00",
   "8aae7c24b3be6af65eb1": "2026-12-28T00:54:46+00:00",
+  "8d590ab7a07dd6b41a17": "2026-12-30T00:07:55+00:00",
   "8f99bb1403d6ab82a530": "2026-12-23T23:16:07+00:00",
   "905b6eeb43374787c883": "2026-12-29T01:47:19+00:00",
   "910786f46543f56cd95c": "2026-12-25T18:51:38+00:00",
@@ -114,6 +116,7 @@
   "992411479f3cb2109f55": "2026-12-23T23:17:26+00:00",
   "993b6848c51c5b4e16e5": "2026-12-18T22:41:29+00:00",
   "9d0950dc85cb8c4012b6": "2026-12-23T23:12:16+00:00",
+  "9d222771698cac1df94a": "2026-12-30T00:07:55+00:00",
   "9eea4fb76fa07ffba403": "2026-12-25T18:51:38+00:00",
   "9f23393ea9e27fea339b": "2026-12-20T23:10:08+00:00",
   "9f827825c672790f10e3": "2026-12-20T11:37:49+00:00",
@@ -20179,7 +20182,94 @@
   },
   "2026-12-30 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Im Krankenhausflur hörte ich, dass meine siebenjährige Ehe nie existiert hatte, und fünf Tage später war ich auf dem Weg nach Dänemark",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4258,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vijf dagen voor mijn vertrek hoorde ik in een ziekenhuisgang dat mijn man en mijn broer me zeven jaar lang een huwelijk hadden voorgespiegeld dat nooit bestond",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4257,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ouvi meu marido jurar à minha melhor amiga grávida que nunca fomos casados de verdade, e em vez de confrontá-los aceitei um emprego na Dinamarca em cinco dias",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2793,
+     "wp_media_id": 2792,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-2200-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939770376_1764080155110676_4788275650417017033_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Z-2UZNnhTZAQ7kNvwGRVqbm&_nc_oc=AdpLN-hmP-XrnbMypYDKKMSw3F1Psniy8TRBcwZxO4x_7GIutQgALDwZubAErHLCXJ4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=TfTQ4w_WCActFUFGw9_Zkg&_nc_tpa=Q5bMBQLCVyv2HglzPk8Gq4Cu6lKYJAfdXpwt1tAY_z0E-iFKBeXNDLnc-Xp-12WWIHHuegJRrYEiexC0bQ&oh=00_AQYGLaufMya_LfzTtHmCxSGNO10aM0a3xIupkmAarhuVnw&oe=6B3A242E",
@@ -20191,7 +20281,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-2200-nl.jpg"
    },
    "source_key": "post:100045261260562_1764080228444002",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21965,7 +22055,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 22:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1765174958334529": {
    "fingerprint": "544c98d4457a3554012c",
