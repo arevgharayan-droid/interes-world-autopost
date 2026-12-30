@@ -45232,6 +45232,8 @@
      "pages": {},
      "title": "وقّعتُ على التنازل عن نفقتي الشهرية أمام الجميع في مقهى فاخر بابتسامة هادئة، وبعد ثلاثة أيام نطق محاميه باسمي في اجتماع مجلس الإدارة فشحب وجه طليقي",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 2842,
      "wp_media_id": 2838,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1100-fr.jpg",
      "wp_site": {
@@ -45239,7 +45241,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -45316,6 +45319,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-31T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/932445529_1741382077380484_506335474157231254_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PJcbNr9a-7oQ7kNvwFGXrNV&_nc_oc=AdqkyifKsDYwEKjzxfvCZfa-ltdhF8kPoNhFtDWCTNZYUzEBEn4PjBBQppcGq4K5dD4&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FSHSKdZR8IicTNSUjeI3FA&_nc_tpa=Q5bMBQLyFlk-lHJQRTHQNnNVWkO6kOw1EDTlUKaYZj-uVKwtSD6AHkGDusLjf3FxHrBML65xkaZbreNtEg&oh=00_AQYyig3tja0ARQIfUc-OiG7VpG5Gftupda_AdADEfGFoFA&oe=6B3B7FBD",
@@ -45327,7 +45331,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1100-fr.jpg"
    },
    "source_key": "post:100045261260562_1741382110713814",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -46230,7 +46234,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1741428184042540": {
    "fingerprint": "27d1daea0e91e413c277",
