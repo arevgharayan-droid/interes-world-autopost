@@ -43167,8 +43167,11 @@
        "status": "new"
       },
       "1234716479729330": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2026-12-30T11:39:02+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798618860,
+       "status": "sending"
       },
       "1236104599583009": {
        "attempts": 0,
