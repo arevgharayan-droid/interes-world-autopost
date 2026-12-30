@@ -21,6 +21,7 @@
   "16c249e88d8ff494cca2": "2026-12-27T11:52:51+00:00",
   "17c7b833022f802e0877": "2026-12-17T22:30:48+00:00",
   "17f581ac677a7964adc1": "2026-12-17T22:30:48+00:00",
+  "18e5cac84c8f3f10b48b": "2026-12-30T00:03:28+00:00",
   "1b158d15b38142fa254c": "2026-12-18T22:30:53+00:00",
   "1bd8942984940c0570ec": "2026-12-19T11:33:29+00:00",
   "1d820c27e8609a222cd4": "2026-12-23T23:26:29+00:00",
@@ -29,6 +30,7 @@
   "1ebadf9e4bcb0321c12f": "2026-12-23T23:12:19+00:00",
   "2176a8bf504f84172265": "2026-12-18T22:38:02+00:00",
   "25082f0963fab6d4685c": "2026-12-23T10:12:29+00:00",
+  "252627670952d638a258": "2026-12-30T00:03:28+00:00",
   "290bfc692458727a4f0c": "2026-12-20T11:36:53+00:00",
   "2bbd2f41eec87aefc138": "2026-12-19T11:26:46+00:00",
   "2c3a7e651bad5a37f3ae": "2026-12-26T11:34:17+00:00",
@@ -78,6 +80,7 @@
   "6b3a00fad59a8d179e12": "2026-12-20T23:12:39+00:00",
   "6c5f1ae8f7b69bab0c2b": "2026-12-26T11:34:17+00:00",
   "6d816685e732d9a4d109": "2026-12-27T11:35:26+00:00",
+  "6f2b531d026ab319d225": "2026-12-30T00:03:28+00:00",
   "70344fd766c52e9f7d1a": "2026-12-27T11:48:34+00:00",
   "707a02114461131bce70": "2026-12-20T23:16:07+00:00",
   "70af82a1fc4c1910cf7e": "2026-12-27T11:35:26+00:00",
@@ -43074,7 +43077,102 @@
   },
   "2026-12-30 14:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "قالوا لي في بهو فندقي الذي أملكه إن عليّ أن آخذ ابنتي النائمة إلى نزل رخيص، لكن بعد أن ظهر حجزي على الشاشة تغيّرت وجوه موظفيه",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2776,
+     "wp_media_id": 2774,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me dijeron que llevara a mi hija dormida a un motel barato porque no parecía pertenecer al hotel del que yo era dueña, y a la mañana siguiente entendieron su error",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2775,
+     "wp_media_id": 2774,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1430-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le réceptionniste de mon propre hôtel m'a conseillé d'aller dormir dans un motel bon marché avec ma fille endormie, sans savoir qui j'étais vraiment",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4232,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T14:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939720878_1750663866452305_4453816679487798960_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=012ckDNNy2IQ7kNvwFNgqX4&_nc_oc=AdrzzLfQrHAhoJ0nI6GOzpJ1AoDQgd93uSwAGq_m_oX6x5zkw9i6phEEGBU2_MWC2p8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=J43UjyeQUWB145wNRGJKrg&_nc_tpa=Q5bMBQJgGzrjFXITKfPK6dFkRQiDQds9W7-nA4fpAoG9YhDT6OtxcrOYwBEahVqUJjt1l9ZMfa35ffNVBA&oh=00_AQbbmMCsAod5It1bAgczz5VVO2TKw6p6lDWM9Qz_frV2lg&oe=6B3A1E62",
@@ -43086,7 +43184,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1430-fr.jpg"
    },
    "source_key": "post:100045261260562_1750664113118947",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44179,7 +44277,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 14:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751420999709925": {
    "fingerprint": "97fadf5eaea0e6a7505c",
