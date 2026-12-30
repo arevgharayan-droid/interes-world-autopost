@@ -118,6 +118,7 @@
   "a0ee0c24ab4abf1df387": "2026-12-20T17:37:28+00:00",
   "a14a2117f89957cbbc17": "2026-12-18T22:30:53+00:00",
   "a2dfc9dbe340b130e826": "2026-12-17T22:46:15+00:00",
+  "a32528a67b82e02fff1d": "2026-12-30T00:11:59+00:00",
   "a37029ffdeb8d4cc2cbf": "2026-12-23T10:22:45+00:00",
   "a4777ca7ecbc8de967f7": "2026-12-20T23:20:32+00:00",
   "a5737b8e26e9bb426b9a": "2026-12-17T22:40:19+00:00",
@@ -136,6 +137,7 @@
   "b84c20858c854fe193a9": "2026-12-25T09:18:33+00:00",
   "bc43fb6e224f2092b370": "2026-12-29T01:49:45+00:00",
   "bd4fbaaeaf0873dd2187": "2026-12-28T00:49:24+00:00",
+  "be632f3c5b649037da6a": "2026-12-30T00:11:59+00:00",
   "bf187e505ea9008fa82f": "2026-12-23T23:15:05+00:00",
   "bf42d85e9e1c9e510ac8": "2026-12-16T14:02:49+00:00",
   "bf90eeb158fb54a16d1c": "2026-12-26T11:40:38+00:00",
@@ -146,6 +148,7 @@
   "c5e6985dacd0f9ee5917": "2026-12-17T22:46:15+00:00",
   "c68d15aa583247d0699a": "2026-12-20T22:43:49+00:00",
   "c72ab507f59d9ab38670": "2026-12-20T23:12:39+00:00",
+  "c9eabf526049e0b37b45": "2026-12-30T00:11:59+00:00",
   "ca158a3f2077902c9e28": "2026-12-23T10:12:29+00:00",
   "ca34ca55145d2218d1f1": "2026-12-23T23:12:19+00:00",
   "cba0032eec6968d30c8f": "2026-12-23T10:26:43+00:00",
@@ -43526,7 +43529,102 @@
   },
   "2026-12-30 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "اكتشفت خيانة زوجي بعد أحد عشر شهراً، فحملت أطفالي الثلاثة إلى بيت أبي، لكنه أغلق الباب في وجوهنا، وفي صباح اليوم التالي انكشف سرّ كانوا جميعاً يخفونه عني",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2798,
+     "wp_media_id": 2796,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padre me cerró la puerta con mis tres hijos detrás, mi hermano se rio y mi hermana me llamó egoísta, pero a la mañana siguiente descubrí un secreto que todos me ocultaban",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2797,
+     "wp_media_id": 2796,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1930-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon père m'a fermé la porte au nez avec mes trois enfants après l'infidélité de mon mari, mais le lendemain matin, une découverte a révélé le secret que tous me cachaient",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4272,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/913176295_1733225518196140_6167871696172939783_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8VoXcx9IDqQQ7kNvwFibuZ5&_nc_oc=AdqRi5kWGHGnpW0sxo1oMoCVNEotZ56bBxxXjPwKG3LXLidn2e6LpYA0ts4KBn_nAFA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=DcCpN9ULqC40BREzER3tmA&_nc_tpa=Q5bMBQJzVFssJlES8hC5nFkPC4PgB4vdfQp_c2qPiGF1vSsexr21ngCLhkzIorLIAY12Uav8j63ICyo8Iw&oh=00_AQadGZFv09Sfb5KoAqNrouW0fsuCtrbwttJ2cbhAXvEDZA&oe=6B3A374F",
@@ -43538,7 +43636,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1930-fr.jpg"
    },
    "source_key": "post:100045261260562_1733226034862755",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44257,7 +44355,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1733800031472022": {
    "fingerprint": "4fce03416724e2fb7cd0",
