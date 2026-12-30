@@ -2146,7 +2146,7 @@
   "1462155476987541_122116457643567857": "2026-12-29T09:38:10+00:00",
   "1462155476987541_122116458243567857": "2026-12-29T11:35:58+00:00",
   "1462155476987541_122116826229567857": "2026-12-30T08:40:36+00:00",
-  "1462155476987541_122116826607567857": "2026-12-30T00:02:16+00:00",
+  "1462155476987541_122116826607567857": "2026-12-30T11:10:16+00:00",
   "1462155476987541_122116827141567857": "2026-12-30T00:04:22+00:00",
   "1462155476987541_122116827687567857": "2026-12-30T00:06:08+00:00",
   "1462155476987541_122116828101567857": "2026-12-30T00:08:31+00:00",
@@ -20230,13 +20230,15 @@
       },
       "1462155476987541": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122116826607567857_3014987112194123",
        "error": null,
        "last_attempt": "2026-12-30T04:02:14+04:00",
        "mode": "schedule",
        "photo_id": "122116826553567857",
        "post_id": "1462155476987541_122116826607567857",
        "publish_ts": 1798628400,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Auf der Beerdigung meines einzigen Sohnes kam sein bester Freund in einem knallroten Kleid, mein Mann wollte ihn hinauswerfen, doch dann sagte der Junge einen Satz, der alles veränderte",
@@ -20503,7 +20505,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1430-nl.jpg"
    },
    "source_key": "post:61585117295331_122162414025170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
