@@ -82,6 +82,7 @@
   "6a8bdf83001801a3bec8": "2026-12-23T10:16:59+00:00",
   "6bcd257158b42efffb1a": "2026-12-18T22:30:46+00:00",
   "6db08612b7e0fc23503b": "2026-12-29T23:59:38+00:00",
+  "6e0c56f5769fb9926822": "2026-12-30T00:10:15+00:00",
   "6f81a2fb11385b2c9968": "2026-12-18T22:32:07+00:00",
   "6fa2c46881877cd88bf3": "2026-12-20T22:43:49+00:00",
   "702fd0019281496d4958": "2026-12-16T12:00:12+00:00",
@@ -180,11 +181,13 @@
   "e8a1e6936aa6225d86c4": "2026-12-27T11:39:27+00:00",
   "eabe8c19d8a14fe5e0a3": "2026-12-20T23:11:27+00:00",
   "eca7a5fadcf0ef586677": "2026-12-20T23:13:29+00:00",
+  "ee7b17cf6b4f3bd67193": "2026-12-30T00:10:15+00:00",
   "f06219e83e37fbb331af": "2026-12-23T23:16:07+00:00",
   "f1013af254cca408da6d": "2026-12-25T09:18:34+00:00",
   "f34fb9a89ab61f8496c8": "2026-12-27T11:35:26+00:00",
   "f3d89e41ff90d5024553": "2026-12-17T22:35:33+00:00",
   "f5ca293f3832c3675e98": "2026-12-17T22:30:30+00:00",
+  "f613c4a94b8058c73be2": "2026-12-30T00:10:15+00:00",
   "f6f76acf68e759b3afcc": "2026-12-18T22:39:11+00:00",
   "f825f85f527a1c2bae7a": "2026-12-28T00:59:09+00:00",
   "fa3c745b1c73baa67b0a": "2026-12-16T19:29:11+00:00",
@@ -20335,7 +20338,94 @@
   },
   "2026-12-31 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Tochter befahl mir vor allen Leuten an der Kasse, ihren Einkauf von 980 Dollar zu bezahlen, doch am selben Abend hörte ich auf, etwas viel Wichtigeres für sie zu bezahlen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4267,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn dochter eiste in de supermarkt dat ik haar boodschappen van 980 dollar betaalde, maar nadat ik nee zei, veranderde die avond alles in huis",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4266,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha filha encheu três carrinhos e me mandou pagar R$ 980 na frente de todos, mas quando fechei minha carteira e saí, ela não imaginava o que eu deixaria de pagar naquela noite",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2795,
+     "wp_media_id": 2794,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-0030-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939767604_1764276328424392_2596763259790112981_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aX3_CpeZCTYQ7kNvwF_joJ4&_nc_oc=AdoWQfH-gqK-gzO9IHZ37peXhr8bV4NPP8JpKLlbaplrsvGHs-R58D1B-exFKA4Mx3U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=V87jYkEBNQm7INi_ZbJTQg&_nc_tpa=Q5bMBQK3_o0Ih-LaF2jtvE2661sD1SVN9RDJv4HKKPCFT6sXz4m1jx0DuI2Nj1bCcN7hfhSGPHNdCO4ycg&oh=00_AQbngRGVtgrhdThVuSf1NBdnCvNNSYexB-TH7wCK3uIkfw&oe=6B3A0693",
@@ -20347,7 +20437,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-0030-nl.jpg"
    },
    "source_key": "post:100045261260562_1764276551757703",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22118,7 +22208,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1765174958334529": {
    "fingerprint": "544c98d4457a3554012c",
