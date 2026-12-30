@@ -71,10 +71,12 @@
   "5b1e789fd1544ece8f39": "2026-12-27T11:37:58+00:00",
   "5d3f8a7787654b73c5ea": "2026-12-18T22:38:02+00:00",
   "6187e50b511cf9c7efdb": "2026-12-20T17:37:28+00:00",
+  "6218418f753070c8d91c": "2026-12-30T00:07:30+00:00",
   "62b3a5290b4fb42b89ad": "2026-12-28T01:04:37+00:00",
   "63bbd4557400aefd8a38": "2026-12-28T01:04:37+00:00",
   "652f0a8d1280b345c42f": "2026-12-28T01:00:19+00:00",
   "66ee04975ed538fb0bb4": "2026-12-25T18:48:30+00:00",
+  "6863f09b51ec9647a719": "2026-12-30T00:07:30+00:00",
   "68afae499fe63945f459": "2026-12-26T11:34:17+00:00",
   "6ad4ae5ca77bda84e181": "2026-12-23T23:17:56+00:00",
   "6b3a00fad59a8d179e12": "2026-12-20T23:12:39+00:00",
@@ -95,6 +97,7 @@
   "7eec7cb23693a8cfb32a": "2026-12-26T11:37:01+00:00",
   "7ef1c44a91c6393574fc": "2026-12-23T23:12:19+00:00",
   "82b6237ad67411b91a44": "2026-12-17T22:33:26+00:00",
+  "87f32d9eeb8fc30ad28e": "2026-12-30T00:07:30+00:00",
   "88eee0c3d01975d671a6": "2026-12-28T01:00:19+00:00",
   "8cd3e783b702c8bad7a6": "2026-12-28T01:08:44+00:00",
   "8ce4acf700cff7a64ae1": "2026-12-18T10:43:48+00:00",
@@ -43298,7 +43301,106 @@
   },
   "2026-12-30 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "أمام المحكمة قال لي طليقي اذهبي ونامي تحت جسر الطريق السريع، وبعد أربعين دقيقة رُفضت بطاقات عائلته الخمس في المطار وسألني بصوت مرتجف: من يملك شركتي؟",
+     "warnings": [
+      "часть 3: 402 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2791,
+     "wp_media_id": 2789,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi exmarido se burló de mí en las escaleras del juzgado y me mandó a dormir bajo un puente, pero cuarenta minutos después sus tarjetas fallaron en el aeropuerto y él preguntó quién era el dueño de su empresa",
+     "warnings": [
+      "часть 1: 743 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2790,
+     "wp_media_id": 2789,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1700-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Après le divorce, mon ex m'a lancé d'aller dormir sous un pont d'autoroute, mais quarante minutes plus tard, les cartes de toute sa famille étaient refusées à l'aéroport",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4255,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939650979_1749621406556551_443596650748377297_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xzalO4cmdlwQ7kNvwGj3XdK&_nc_oc=AdqC6xc29F7NnhZ6ECWF9xP3euDW5W0rxxUAQcWnN7Vuf6sYk6MRVHw_-9nY6JBDMqY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=oAVjUXwLFVKw_QOo4Y4x7Q&_nc_tpa=Q5bMBQIOQnJkHRy_OBzbvQiSeiViRxrIxEcxAEQzmpGf5euFLy-cSUP6WdZDtJdL0pnYhDJCBvziECmxDQ&oh=00_AQbx2KT2D0fNiG0k0QTLpWNns99_34H7HNLlWf3z63Wu2Q&oe=6B3A208A",
@@ -43310,7 +43412,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1700-fr.jpg"
    },
    "source_key": "post:100045261260562_1749621619889863",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44336,7 +44438,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1749627439889281": {
    "fingerprint": "47bc1f80c7250016e868",

@@ -45,6 +45,7 @@
   "a8bff39d0afff3084bec": "2026-12-23T09:52:02+00:00",
   "b0623cbfdd5267d10afa": "2026-12-25T09:20:10+00:00",
   "b5f9f0b77ba4207a2804": "2026-12-23T10:18:32+00:00",
+  "bed6e74d60d9d914ff62": "2026-12-30T00:07:34+00:00",
   "c4076bf15aa051417d70": "2026-12-27T11:44:18+00:00",
   "c8d0906c632b4de6b7e2": "2026-12-23T10:21:56+00:00",
   "cc405b0a173f8d232941": "2026-12-23T23:21:28+00:00",
@@ -20177,7 +20178,72 @@
   },
   "2026-12-30 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My mother-in-law walked into our tiny apartment and asked how her son could leave us like this, but the $20,000 receipt I put on the table that night changed everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4256,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/932783556_1479574147636786_8702887846277563237_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=m6c1jS2-2q4Q7kNvwETPNGJ&_nc_oc=AdqFgsSRfX-wk3dli4Tbv79cqtM9XLi56geDgljO6gL5IEkADQpWg6dpYGtTEh6eEVM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Gnl5hhw-DwSGnrLMqU0V2Q&_nc_tpa=Q5bMBQK8MIVnWECy8QJQNioH6QYWSxaIAh8bE9TlaWBnzbLJi72oWWl6D41r0DGchLIp5qEoA-eP3K1qLw&oh=00_AQZPgjSZc2utqQTTKTnBkFlZJgn-97AqCPd5YDykeq5CcA&oe=6B3A2B8C",
@@ -20189,7 +20255,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1930-en2.jpg"
    },
    "source_key": "post:100067526447776_1479574384303429",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21794,7 +21860,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-30 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1482895790637955": {
    "fingerprint": "0accfa35869874e5d9e5",
