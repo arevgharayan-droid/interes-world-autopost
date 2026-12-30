@@ -35,6 +35,7 @@
   "290bfc692458727a4f0c": "2026-12-20T11:36:53+00:00",
   "2bbd2f41eec87aefc138": "2026-12-19T11:26:46+00:00",
   "2c3a7e651bad5a37f3ae": "2026-12-26T11:34:17+00:00",
+  "2c43b57573744e5b7ec7": "2026-12-30T00:21:38+00:00",
   "2ca56f7c7baae24141c0": "2026-12-26T11:37:01+00:00",
   "2efcd624d23235ff89f8": "2026-12-23T10:22:45+00:00",
   "2f727f130eb839927cb9": "2026-12-29T01:45:19+00:00",
@@ -90,6 +91,7 @@
   "70d883776c9bb7a8388e": "2026-12-23T10:12:29+00:00",
   "711c6f7f8dcf1ba0d542": "2026-12-23T23:17:56+00:00",
   "7164094cd9690113c044": "2026-12-27T11:44:28+00:00",
+  "72f25293d3e390998b64": "2026-12-30T00:21:38+00:00",
   "77a1fe2dea3bbc5d4627": "2026-12-20T23:10:07+00:00",
   "77b5044cca5e67135604": "2026-12-20T11:40:27+00:00",
   "7917defe1f65709cbfcd": "2026-12-19T11:33:29+00:00",
@@ -175,6 +177,7 @@
   "e5ca155273a896588092": "2026-12-16T14:02:49+00:00",
   "e6772b8bc9936dd57b28": "2026-12-23T23:22:10+00:00",
   "e87cbd9a4cd1d4e4fb63": "2026-12-28T00:52:56+00:00",
+  "ecd92d7e3d51e1961eb4": "2026-12-30T00:21:38+00:00",
   "ed04cdb5faae3362e112": "2026-12-28T01:00:19+00:00",
   "ed9e2ecdb8f68978232a": "2026-12-20T23:16:07+00:00",
   "ef34f95f8343243de7fd": "2026-12-28T01:04:37+00:00",
@@ -43974,7 +43977,102 @@
   },
   "2026-12-31 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد يومين فقط من انتقال ابني إلى شقته مع صديق طفولته عاد باكياً وأغلق الباب وهمس لا تتصلي ببن ثم سلّمني ورقة وجدها في بيته كادت تقتلني",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2804,
+     "wp_media_id": 2802,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-0030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo de dieciocho años volvió llorando a casa a los dos días de mudarse con su mejor amigo, cerró la puerta con llave y me entregó un papel que encontró en casa de Ben",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2803,
+     "wp_media_id": 2802,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-0030-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deux jours après avoir emménagé avec son meilleur ami d'enfance, mon fils de dix-huit ans est rentré en larmes, a verrouillé la porte et m'a tendu une feuille trouvée chez Ben",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4281,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935309814_1733400941511931_5747876442197080053_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6U7jaRQOxnQQ7kNvwHIWVH-&_nc_oc=Ado9xmWT0pnkCTz7oQ1Mhy5QmPB3aSnf_rvRgdL8SMVruSOWlKBzRv3r0HnV90gkeJU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=icqprnhMC8z0lOPr7ohUMw&_nc_tpa=Q5bMBQInETOhpOsK3hdhdcxiqxjTvHE4ZF-rOXDhJJss3qC3ORDTZn1pPh-fgxFgOZpje6R2H06IJ_ukEw&oh=00_AQbfVM8fsvH8MvOm6t6v8ogFIpQCCDDilF-el0wMLiuqTA&oe=6B3A094F",
@@ -43986,7 +44084,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-0030-fr.jpg"
    },
    "source_key": "post:100045261260562_1733400988178593",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -44691,7 +44789,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1733800031472022": {
    "fingerprint": "4fce03416724e2fb7cd0",
