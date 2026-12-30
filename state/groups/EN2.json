@@ -2207,7 +2207,7 @@
   "994273113779575_122145455420776189": "2026-12-30T10:40:19+00:00",
   "994273113779575_122145455810776189": "2026-12-30T13:40:57+00:00",
   "994273113779575_122145456476776189": "2026-12-30T16:08:39+00:00",
-  "994273113779575_122145457514776189": "2026-12-30T00:11:29+00:00",
+  "994273113779575_122145457514776189": "2026-12-30T19:40:33+00:00",
   "994273113779575_122145458060776189": "2026-12-30T00:14:37+00:00"
  },
  "slots": {
@@ -20581,23 +20581,27 @@
       },
       "892503027289970": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147373063219808_1497464881810392",
        "error": null,
        "last_attempt": "2026-12-30T04:12:37+04:00",
        "mode": "schedule",
        "photo_id": "122147373003219808",
        "post_id": "892503027289970_122147373063219808",
        "publish_ts": 1798655340,
-       "status": "published"
+       "status": "done"
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145457514776189_1504143997714397",
        "error": null,
        "last_attempt": "2026-12-30T04:11:27+04:00",
        "mode": "schedule",
        "photo_id": "122145457460776189",
        "post_id": "994273113779575_122145457514776189",
        "publish_ts": 1798654920,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I let an arrogant sheriff handcuff me without a fight to see how far he would abuse his power, but when a young deputy opened my wallet, panic swept through the station",
