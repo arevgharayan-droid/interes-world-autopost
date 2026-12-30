@@ -42,6 +42,7 @@
   "4c67d9c4cc5809a0ccf8": "2026-12-28T00:50:22+00:00",
   "5059e1a0cd40902c1b43": "2026-12-17T01:01:19+00:00",
   "517ab9d8766bcb7b4f70": "2026-12-16T12:00:46+00:00",
+  "56a8578746e56bb10b52": "2026-12-30T00:06:18+00:00",
   "56ac526cf201659c147d": "2026-12-17T22:35:33+00:00",
   "57427b4a425935c673b5": "2026-12-27T11:40:00+00:00",
   "58542e464ef1602673c5": "2026-12-20T17:37:38+00:00",
@@ -77,6 +78,7 @@
   "961b8e4239b90caf5bc6": "2026-12-26T11:35:11+00:00",
   "97deb96ade2b9a90bf97": "2026-12-29T01:45:27+00:00",
   "984ad9ac73ba863509b0": "2026-12-16T12:00:46+00:00",
+  "994b149d1d74387eac6e": "2026-12-30T00:06:18+00:00",
   "99687cf9b19890cbefeb": "2026-12-25T18:48:25+00:00",
   "997704ea2d27127f0f46": "2026-12-20T22:43:54+00:00",
   "9aad417100d7e90abcda": "2026-12-25T09:18:20+00:00",
@@ -25432,7 +25434,79 @@
   },
   "2026-12-31 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Муж поцеловал любовницу в аэропорту и усмехнулся: «Что ты мне сделаешь?», но я спокойно сказала юристу одну фразу, и к посадке в Лондоне его мир уже рушился",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2787,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kocam metresiyle Londra'ya uçarken \"Bana ne yapabilirsin ki?\" diye güldü, ben ise sakince avukatımı arayıp \"Anlaşmayı devreye sok\" dedim",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2788,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939771050_1765348838317141_8919890060990750970_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4tZEgBXX6gMQ7kNvwGdZ-XB&_nc_oc=Adpll6cSjCghmSaq97QZIlRM3_TL4xvrc3G9caEmBwcoxrxUkLoiGsVCbxfutwcvULk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=FmSDjBKTxlwWHgpYfv9_Mw&_nc_tpa=Q5bMBQL-Gi5E61wBuML2261q5GlsvVWSjOS73O54-q9UFZ5uhmWGEhyhbI-SQh_OVSsBPHjhfWBA2QEOVQ&oh=00_AQb9bWrkHHEri5BZTNvXR7OMh_DDNoav0ay1XE0iJU9AfA&oe=6B3A374B",
@@ -25444,7 +25518,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-0030-ru.jpg"
    },
    "source_key": "post:100045261260562_1765349204983771",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26857,7 +26931,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1765357371649621": {
    "fingerprint": "3ed83acd9599a4b11353",
