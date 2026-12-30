@@ -44,6 +44,7 @@
   "ad33f38328bd612fa807": "2026-12-23T23:13:25+00:00",
   "b4e8c99810dc2cbb4bd9": "2026-12-23T10:18:35+00:00",
   "b524646de6df6ca3a6f5": "2026-12-23T10:13:38+00:00",
+  "b7ae6489247eb0053f90": "2026-12-30T00:09:46+00:00",
   "bc5dc105ee0deb3e2adb": "2026-12-17T01:00:59+00:00",
   "bebddd3e292d66ac3e8c": "2026-12-23T23:18:08+00:00",
   "bff0dfffaceab64de791": "2026-12-30T00:01:33+00:00",
@@ -12586,7 +12587,72 @@
   },
   "2026-12-31 00:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My toddler crawled out from under our bed holding the ring I buried with my dead fiancé, and when I showed my husband, he said he had been terrified of this moment since the day we met",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4265,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T00:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/936173448_1754856702699688_471304571852365161_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=QChGpAdCDa4Q7kNvwFUkgCl&_nc_oc=Adoal-80WuZDqWygHr-e2VqKUIGSyRqmBwuPmWERO34UL4q3sx4LtbMJjz5ppoRpt6o&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=uVegIwyRb5QE5gyybALYMQ&_nc_tpa=Q5bMBQI-u9XBGUgsLmcY13lw7mTFkNrUiW09EpSDWS1FPi9Ie07_foIZ6V66EF4gV-MwK_DC__o00lSdJw&oh=00_AQZF4aeYpGFgdyZxJcr_T51Ycolp7h0Qip5D2XjO7p6KEA&oe=6B3A052F",
@@ -12598,7 +12664,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-0030-en.jpg"
    },
    "source_key": "post:100045261260562_1754856772699681",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13673,7 +13739,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 00:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754899622695396": {
    "fingerprint": "9f4f201df126237ff626",
