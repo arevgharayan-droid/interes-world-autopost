@@ -2933,7 +2933,7 @@
   "1384812514725359_122125494405550602": "2026-12-30T13:49:56+00:00",
   "1384812514725359_122125495785550602": "2026-12-30T15:38:41+00:00",
   "1384812514725359_122125513029550602": "2026-12-30T19:48:27+00:00",
-  "1384812514725359_122125514457550602": "2026-12-30T10:03:20+00:00",
+  "1384812514725359_122125514457550602": "2026-12-30T22:45:22+00:00",
   "1454464191091795_122111751993577437": "2026-12-28T10:38:39+00:00",
   "1454464191091795_122111752749577437": "2026-12-28T11:46:11+00:00",
   "1454464191091795_122111753631577437": "2026-12-28T13:38:29+00:00",
@@ -27057,13 +27057,14 @@
       "1541750339013700": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122114502747572789_1735136068244062",
        "error": null,
        "last_attempt": "2026-12-30T14:01:00+04:00",
        "mode": "schedule",
        "photo_id": "122114502717572789",
        "post_id": "1541750339013700_122114502747572789",
        "publish_ts": 1798664400,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Alla cena di prova la futura nuora ha fuso la fede di mio marito defunto, ma la sera dopo, quando ha aperto la busta davanti a tutti, si è bloccata",
@@ -27108,13 +27109,15 @@
       },
       "1384812514725359": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125514457550602_1758965949349644",
        "error": null,
        "last_attempt": "2026-12-30T14:03:18+04:00",
        "mode": "schedule",
        "photo_id": "122125514427550602",
        "post_id": "1384812514725359_122125514457550602",
        "publish_ts": 1798664220,
-       "status": "scheduled"
+       "status": "done"
       },
       "1505929345932796": {
        "attempts": 1,
@@ -27181,7 +27184,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-0030-it.jpg"
    },
    "source_key": "post:61585117295331_122162183991170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
