@@ -34,6 +34,7 @@
   "7919fe769b557bb46d01": "2026-12-20T23:11:47+00:00",
   "7bda908e28924eb3c8be": "2026-12-23T23:13:59+00:00",
   "89caab3b22e92fe9e5a7": "2026-12-26T11:37:32+00:00",
+  "8e5dbec00fb771e41b4b": "2026-12-30T00:04:32+00:00",
   "8fb8523ec15def37a72d": "2026-12-20T22:43:32+00:00",
   "97b6331d0360bbde7d9b": "2026-12-27T11:38:45+00:00",
   "9c9a9be1a8602be9883f": "2026-12-27T11:37:03+00:00",
@@ -20010,7 +20011,72 @@
   },
   "2026-12-30 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I married a woman with five children, she vanished the next morning, and five years later she stood at my new front door with a demand I never saw coming",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4238,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938590072_1753847299467295_5539625719720629269_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uic5vM9N6ZMQ7kNvwHJAh1v&_nc_oc=Adr7aNGAjhDSEWTPaOx-3PYAgUtqW9bj5em5C1DiJJpdvsZKiwclinH8-vbdmc9YHdA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1ybr9NpvOLb8L4fZgPw8Gw&_nc_tpa=Q5bMBQICjEOAfpb_nWaGHEWEgyrNlzuOl3dOxc9MsqeWOeynYXXHbAjcYiLNtnGmytKa9v7XrqeaHZuteQ&oh=00_AQYgHPFgKU9Ch5jUDn6BbYgBONKEtZsEUB370a6MksIMOw&oe=6B3A2B94",
@@ -20022,7 +20088,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1700-en2.jpg"
    },
    "source_key": "post:100045261260562_1753847372800621",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21118,7 +21184,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1753998092785549": {
    "fingerprint": "a5fd956e1c0b86a89be7",
