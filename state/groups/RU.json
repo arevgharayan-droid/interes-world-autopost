@@ -26209,13 +26209,14 @@
       "1360901340450544": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122120673195562396_1013096188188936",
        "error": null,
        "last_attempt": "2026-12-30T04:06:47+04:00",
        "mode": "schedule",
        "photo_id": "122120673141562396",
        "post_id": "1360901340450544_122120673195562396",
        "publish_ts": 1798664340,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Kocam metresiyle Londra'ya uçarken \"Bana ne yapabilirsin ki?\" diye güldü, ben ise sakince avukatımı arayıp \"Anlaşmayı devreye sok\" dedim",
@@ -26242,7 +26243,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-0030-ru.jpg"
    },
    "source_key": "post:100045261260562_1765349204983771",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
