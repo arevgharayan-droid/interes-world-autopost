@@ -1023,7 +1023,7 @@
   "914823471720372_122153429199209718": "2026-12-30T13:41:49+00:00",
   "914823471720372_122153429529209718": "2026-12-30T16:04:40+00:00",
   "914823471720372_122153429787209718": "2026-12-30T19:41:47+00:00",
-  "914823471720372_122153430051209718": "2026-12-30T00:24:02+00:00"
+  "914823471720372_122153430051209718": "2026-12-30T20:41:40+00:00"
  },
  "slots": {
   "2026-12-17 12:00": {
@@ -12347,13 +12347,14 @@
       "220697507802568": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122351881280237583_1160496366775688",
        "error": null,
        "last_attempt": "2026-12-30T04:24:24+04:00",
        "mode": "schedule",
        "photo_id": "122351881250237583",
        "post_id": "220697507802568_122351881280237583",
        "publish_ts": 1798662780,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -12389,13 +12390,14 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-30T04:24:00+04:00",
        "mode": "schedule",
        "photo_id": "122153430021209718",
        "post_id": "914823471720372_122153430051209718",
        "publish_ts": 1798662720,
-       "status": "scheduled"
+       "status": "published"
       }
      },
      "title": "My toddler crawled out from under our bed holding the ring I buried with my dead fiancé, and when I showed my husband, he said he had been terrified of this moment since the day we met",
