@@ -73,6 +73,7 @@
   "63d35314e4d82514687f": "2026-12-23T23:17:26+00:00",
   "63dc3dd1d27eff733b38": "2026-12-23T23:14:31+00:00",
   "64e268a8a4e7a22e4b14": "2026-12-17T22:34:20+00:00",
+  "64f19d6d106bedf9d55e": "2026-12-30T00:05:37+00:00",
   "65e3c30402a65675c25e": "2026-12-28T00:59:09+00:00",
   "66318b4fc3f384330ca7": "2026-12-27T11:36:24+00:00",
   "66798a83e5ce1eacd589": "2026-12-27T11:35:26+00:00",
@@ -116,6 +117,7 @@
   "9eea4fb76fa07ffba403": "2026-12-25T18:51:38+00:00",
   "9f23393ea9e27fea339b": "2026-12-20T23:10:08+00:00",
   "9f827825c672790f10e3": "2026-12-20T11:37:49+00:00",
+  "9fa54412f95147671846": "2026-12-30T00:05:37+00:00",
   "9fbeef726c5a8245ce9b": "2026-12-30T00:03:54+00:00",
   "9fda6b21297e33d4bc7e": "2026-12-25T18:50:08+00:00",
   "a223d328144d97bacdbe": "2026-12-18T22:41:29+00:00",
@@ -142,6 +144,7 @@
   "bcd297d37fd9d737b7c4": "2026-12-26T11:36:40+00:00",
   "bf9fbf99a2cafa5dd6a1": "2026-12-20T11:36:41+00:00",
   "c1fce11adb9106a72c81": "2026-12-24T02:29:54+00:00",
+  "c65c02999af6ebdd1d78": "2026-12-30T00:05:37+00:00",
   "c6b5bf1b4b86f392a46a": "2026-12-28T00:49:15+00:00",
   "c7067422bfe8162baeac": "2026-12-27T11:37:27+00:00",
   "c7fbbf4bcc8d8301cbe4": "2026-12-26T11:39:00+00:00",
@@ -20021,7 +20024,96 @@
   },
   "2026-12-30 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Zwölf Jahre lang verschwand mein Mann jeden Heiligabend für genau eine Stunde, doch als ich ihm diesmal heimlich folgte, sah ich durch das Garagenfenster etwas, das mir den Boden unter den Füßen wegzog",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4245,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Twaalf jaar lang verdween mijn man elke kerstavond precies een uur, maar toen ik hem dit jaar volgde naar een oude garage, zakte mijn maag in elkaar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4244,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante doze anos, meu marido sumiu por exatamente uma hora na noite de Natal, e quando o segui até uma garagem velha, o que vi pela janela me deixou sem ar",
+     "warnings": [
+      "часть 1: 319 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2786,
+     "wp_media_id": 2785,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261230-1930-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742122_1763863111799047_2869639473243226392_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QPevVO0qW-UQ7kNvwGnZ5iW&_nc_oc=Adp07qzFenKUgTz_fXXZiGrOz4eUjoBHMlXWBl8H4b2vZRo6pev56eeLNPHkFzDqiDQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=U1lp71f3d-vllC2cRBlDSQ&_nc_tpa=Q5bMBQIMKsOFfOTGFJSXjwKXAJAfxwBAy38vh63vq6UMtSykLW_OfVZLBJnLI-BgSN5k3PXN8KjB-OLM-w&oh=00_AQb2cq3oXgG2hLBVuGOvr24nOS729SVIE2CJNF-lK52JjQ&oe=6B3A20E0",
@@ -20033,7 +20125,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1930-nl.jpg"
    },
    "source_key": "post:100045261260562_1763863391799019",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21802,7 +21894,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1763962725122419": {
    "fingerprint": "5f197fbd1f1d09f1f2b1",
