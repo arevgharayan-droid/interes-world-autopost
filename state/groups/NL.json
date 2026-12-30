@@ -1780,7 +1780,7 @@
   "1247269808471997_122137909707430469": "2026-12-28T19:15:00+00:00",
   "1247269808471997_122138127849430469": "2026-12-29T09:43:00+00:00",
   "1247269808471997_122138128347430469": "2026-12-29T11:47:18+00:00",
-  "1247269808471997_122138473377430469": "2026-12-30T00:15:44+00:00",
+  "1247269808471997_122138473377430469": "2026-12-30T08:42:15+00:00",
   "1247269808471997_122138476137430469": "2026-12-30T00:25:53+00:00",
   "1247269808471997_122138477187430469": "2026-12-30T00:33:49+00:00",
   "1247269808471997_122138617035430469": "2026-12-30T07:47:37+00:00",
@@ -19981,13 +19981,15 @@
       },
       "1247269808471997": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138473377430469_2331948320918295",
        "error": null,
        "last_attempt": "2026-12-30T04:15:41+04:00",
        "mode": "schedule",
        "photo_id": "122138473341430469",
        "post_id": "1247269808471997_122138473377430469",
        "publish_ts": 1798619340,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mijn ouders zeiden dat ze oma meenamen naar de lunch, maar drie uur later belde een verpleeghuis mij, en oma zei in mijn auto: bel hen niet, ik wijs je de weg",
@@ -20147,7 +20149,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1200-nl.jpg"
    },
    "source_key": "post:100045261260562_1765222478329777",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
