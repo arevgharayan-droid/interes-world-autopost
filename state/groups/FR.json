@@ -5747,7 +5747,7 @@
   "1373965575792725_122146601211471071": "2026-12-29T09:53:08+00:00",
   "1373965575792725_122146602903471071": "2026-12-29T11:51:00+00:00",
   "1373965575792725_122146863075471071": "2026-12-30T09:51:49+00:00",
-  "1373965575792725_122146866207471071": "2026-12-30T08:00:55+00:00",
+  "1373965575792725_122146866207471071": "2026-12-30T11:10:10+00:00",
   "1373965575792725_122146903317471071": "2026-12-30T09:53:37+00:00",
   "1373965575792725_122146904535471071": "2026-12-30T10:02:57+00:00",
   "1373965575792725_122146905873471071": "2026-12-30T10:09:20+00:00",
@@ -44468,13 +44468,15 @@
       },
       "1373965575792725": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146866207471071_1160496589944021",
        "error": null,
        "last_attempt": "2026-12-30T12:00:53+04:00",
        "mode": "schedule",
        "photo_id": "122146866177471071",
        "post_id": "1373965575792725_122146866207471071",
        "publish_ts": 1798628220,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Me dijeron que llevara a mi hija dormida a un motel barato porque no parecía pertenecer al hotel del que yo era dueña, y a la mañana siguiente entendieron su error",
@@ -44718,7 +44720,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261230-1430-fr.jpg"
    },
    "source_key": "post:100045261260562_1750664113118947",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
