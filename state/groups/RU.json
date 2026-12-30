@@ -26485,7 +26485,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-31T16:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/939767206_1739260010926024_6401426979847833111_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gousLXwldjYQ7kNvwFKJmCw&_nc_oc=AdpcMfVYzSdbMNRmuLqH_0faE5GpAZh6vAfBVEKKa-vHJFPyjtWQbo3uXrYT-KeO4Qc&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=veXEqeuJDguqeZpSXCnDsQ&_nc_tpa=Q5bMBQJ-fucxdHiyBVZfugtLo8g40ORUzhnbNutdEXsYMvZzDNaMdWxfxVzchQ0eTr5VJYNSsRQErJ2TNQ&oh=00_AQYRr9JfmZGcsWL923bokNFS8pRFL9J6aBx3fT7eF6AMMA&oe=6B3B78DA",
+    "link": "https://www.facebook.com/story.php?story_fbid=1739323660919659&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My son was a firefighter who struggled every time he had to leave his newborn twin girls for another overnight shift — but only days after we buried him, one of the babies' godfathers, who worked alongside him, appeared at the door carrying two wrapped presents and explained, \"He wanted them to have these whenever they missed him.\"\n\nMy son, Garrett, frequently called me from the fire station around two in the morning, afraid that his newborn daughters might grow up barely recognizing their father.\n\n\"Mom, I swear they're going to know their pediatrician better than their own dad.\"\n\nGarrett and his wife, Maren, had spent nearly four years hoping to have children.\n\nWhen they finally discovered they were expecting twin girls, Garrett personally painted the nursery and assembled both cribs in just one afternoon.\n\nBut his firefighting duties often kept him away from home during those precious early weeks, and he hated missing even the smallest moments with his daughters.\n\nMaren frequently sent him videos of Willa and June stretching their little arms, yawning, or making sweet expressions in their sleep.\n\nWhenever he had a break between emergency calls, Garrett watched those clips over and over.\n\nOn his last evening at home, he remained beside the twins' cribs longer than usual.\n\nHe was already wearing his firefighter uniform, but he couldn't bring himself to walk away.\n\n\"Just two more shifts, sweetheart,\" Maren told him. \"Then you've got three whole days with us.\"\n\nBefore leaving, he leaned down and softly kissed each of his daughters.\n\nAt 4:37 the following morning, my phone rang.\n\nGarrett had been critically injured while responding to a residential fire.\n\nBy the time we reached the hospital, my beloved son was gone.\n\nHis daughters were only seven weeks old.\n\nFour days after Garrett's funeral, I was helping Maren fold the twins' tiny clothes when we heard a knock at the front door.\n\nIt was Reid, Garrett's colleague at the fire station and Willa's godfather.\n\nHe stood on the doorstep holding two carefully wrapped packages.\n\n\"I've been keeping these in my locker,\" he said. \"Garrett didn't want anyone at home to see them until he was finished.\"\n\nMaren paused while preparing a bottle for one of the babies and slowly placed it on the counter.\n\nShe stared at Reid, puzzled.\n\n\"Finished with what?\"\n\n**To be continued in C0mments 👇**",
+    "wp_media_id": 2846,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1600-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1739323660919659",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 18:00": {
    "langs": {},
@@ -26785,6 +26801,7 @@
   "link:b7c6541777d3543a0e08": {},
   "link:ba36757830401eb6b291": {},
   "link:bc590231f30707b0ca84": {},
+  "link:bd5baaaf04658deda03d": {},
   "link:bed21888164e8549ad8c": {},
   "link:bf5c4b7ffe1d43c783a2": {},
   "link:bfc0a7015d89982b9cef": {},
@@ -27372,6 +27389,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-08 21:00",
    "status": "used_before"
+  },
+  "post:100045261260562_1739323660919659": {
+   "fingerprint": "d06bb4e68d1feb782b1d",
+   "link": "https://www.facebook.com/story.php?story_fbid=1739323660919659&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-31 16:00",
+   "status": "reserved"
   },
   "post:100045261260562_1739418950910130": {
    "fingerprint": "31b687dab685280175a2",
