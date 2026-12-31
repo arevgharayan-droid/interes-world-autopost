@@ -13,6 +13,7 @@
   "119a797263753a8766ca": "2026-12-29T01:46:50+00:00",
   "11ac02dec705da7f05ae": "2026-12-17T22:35:33+00:00",
   "15ae670ec170a92453c7": "2026-12-30T00:02:32+00:00",
+  "16c63c543ac999da4007": "2026-12-31T00:03:56+00:00",
   "180e93c17bbefcfef55d": "2026-12-25T18:49:27+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
   "1cd430fe7e28029c1045": "2026-12-30T23:59:37+00:00",
@@ -105,6 +106,7 @@
   "c7b464a9010a483d7ad4": "2026-12-20T23:12:50+00:00",
   "c8d00bd8ba73ff4aacbf": "2026-12-17T01:01:19+00:00",
   "ca8d85dd05b3b0e163a0": "2026-12-23T10:13:28+00:00",
+  "d03129807fbbe49cc383": "2026-12-31T00:03:56+00:00",
   "d23327454bacb5aa5b73": "2026-12-20T22:43:54+00:00",
   "d51f115d84f81a98492c": "2026-12-25T18:49:27+00:00",
   "d8f54c130c7cd65778b3": "2026-12-17T22:33:44+00:00",
@@ -26819,7 +26821,81 @@
   },
   "2026-12-31 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я провёл выходные с любовницей, но в полночь мать сообщила, что жена забрала сына и подала на развод, а в офисе меня ждали коробки и проверка",
+     "warnings": [
+      "часть 1: 799 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2865,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hafta sonunu metresimle geçirirken annem aradı, karım oğlumla gitmişti, şirketimde ise beni soruşturma bekliyordu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2866,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/933500639_1746015260250499_1658717676268067323_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Bx-5hdwRYqMQ7kNvwGMA0wU&_nc_oc=AdrU6auX0GmLLuH_mY0uoVvOfR0TbL49FvGNdYdDlcBZP0FfGxqAOoiLVzVIuF04tVg&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=a8U0Sh-ZM9pVFVCWVgOgdQ&_nc_tpa=Q5bMBQLGkYCV4ep2eIpv3tczV2qpMQy-HxtsA4VzD6P5iW4vpqqh5Kht0fQTFWgTszMpXhJFIHyhdn8Fdg&oh=00_AQbj-x1SNKvZzWMIyEqoV8Q5meLkIovc2CgjI-psFfibDw&oe=6B3B6875",
@@ -26831,7 +26907,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2330-ru.jpg"
    },
    "source_key": "post:100045261260562_1746015286917163",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27904,7 +27980,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1746250430226982": {
    "fingerprint": "6c9e75ef9857d85a2cc9",
