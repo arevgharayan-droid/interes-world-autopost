@@ -55,6 +55,7 @@
   "d162fd363445a3f791bd": "2026-12-17T22:34:18+00:00",
   "d6c04c9e47aba5056606": "2026-12-26T11:34:00+00:00",
   "d810d9f3f23d5b3b1e24": "2026-12-20T23:09:52+00:00",
+  "dee34beb45e28c8d2de8": "2026-12-31T00:02:15+00:00",
   "df1f1a984e861c3bf527": "2026-12-28T00:52:30+00:00",
   "dffb878e538f1be65b8d": "2026-12-17T22:36:02+00:00",
   "e08dd17e999499b3bd15": "2026-12-17T22:30:22+00:00",
@@ -12912,7 +12913,72 @@
   },
   "2026-12-31 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My 72-year-old mom fell for a younger man who always left dinner before 7:30, and when my daughter followed him and came back in tears, we opened his briefcase",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4369,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/926158912_1694474698722611_351179464721476586_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QFyQMmCGFZ8Q7kNvwEBtI_8&_nc_oc=AdrPwAdy9ILCLx06c_X6jfgvO3hn05idBUKWgKvGFmMuf3rBF10GJ5GWxrrCaGcQRvM&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8M040dEz0RfQkh1kPPhNlQ&_nc_tpa=Q5bMBQIT8FHiXCfWnh4NOgLKslTuOK09_jqp8CkXrnjc4ffImetbTYt6fjQ3HTrocyOk8CZktSOI32Do8Q&oh=00_AQZ7A_4qZpw6rlKZiRkpwXRMnDjxDRNsJxiz58lyp54boQ&oe=6B3B6399",
@@ -12924,7 +12990,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1830-en.jpg"
    },
    "source_key": "post:100044802900629_1694474785389269",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13430,7 +13496,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-31 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100044802900629_1696348295201918": {
    "fingerprint": "627ccde14d2c376572bf",
