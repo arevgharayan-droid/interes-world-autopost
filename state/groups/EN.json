@@ -1120,7 +1120,7 @@
   "914823471720372_122153429529209718": "2026-12-30T16:04:40+00:00",
   "914823471720372_122153429787209718": "2026-12-30T19:41:47+00:00",
   "914823471720372_122153430051209718": "2026-12-30T20:41:40+00:00",
-  "914823471720372_122153519349209718": "2026-12-31T00:08:05+00:00",
+  "914823471720372_122153519349209718": "2026-12-31T07:41:39+00:00",
   "914823471720372_122153519577209718": "2026-12-31T00:10:10+00:00",
   "914823471720372_122153519907209718": "2026-12-31T00:12:34+00:00",
   "914823471720372_122153520249209718": "2026-12-31T00:15:20+00:00",
@@ -12639,13 +12639,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122352067742237583_2678357662666852",
        "error": null,
        "last_attempt": "2026-12-31T04:08:31+04:00",
        "mode": "schedule",
        "photo_id": "122352067712237583",
        "post_id": "220697507802568_122352067742237583",
        "publish_ts": 1798701960,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -12685,13 +12687,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122153519349209718_1747310500236293",
        "error": null,
        "last_attempt": "2026-12-31T04:08:02+04:00",
        "mode": "schedule",
        "photo_id": "122153519319209718",
        "post_id": "914823471720372_122153519349209718",
        "publish_ts": 1798701720,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I gave birth alone after my ex-husband said my baby was not his problem, but minutes later the doctor looked at my son and went pale",
@@ -12754,7 +12758,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1100-en.jpg"
    },
    "source_key": "post:100045261260562_1748497660002259",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
