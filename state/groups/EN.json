@@ -59,6 +59,7 @@
   "df1f1a984e861c3bf527": "2026-12-28T00:52:30+00:00",
   "dffb878e538f1be65b8d": "2026-12-17T22:36:02+00:00",
   "e08dd17e999499b3bd15": "2026-12-17T22:30:22+00:00",
+  "e0bfc98af675a1a1d321": "2026-12-31T00:04:29+00:00",
   "e3030b968db6a4c2bda8": "2026-12-27T11:44:05+00:00",
   "e5959eb53b9dfe0b04ba": "2026-12-30T23:58:34+00:00",
   "e5f53e2711525178e8f9": "2026-12-18T22:37:41+00:00",
@@ -13048,7 +13049,72 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My husband secretly cancelled our sick children's health insurance to make me beg him to come back, but two hours after one quiet move of mine, he was at my door shouting",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4377,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/935907166_1730125111839514_6397558912927819627_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=xOZqsueSQlYQ7kNvwH0toti&_nc_oc=AdqukM2DZL-P5Y_EWskgr-FfMeCPNWYNJ6D028pSJ4bEowRU39faN2kbTGlio4jg36k&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9kphI2004UxpFO0OJyrMAg&_nc_tpa=Q5bMBQL2Ncu4jVceYuimir2Myq8AItiOc3uJMmBdAEy0THRLvKYMOg9EldXv7tvdywGGDYMnwtkK_sARmg&oh=00_AQZRxoBJoPPdBMsNxPlNXOjiYB62OJzg-AYhn7I3ZyWKQw&oe=6B3B5BD0",
@@ -13060,7 +13126,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1730125208506171",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -13715,7 +13781,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1730981955087163": {
    "fingerprint": "ad9918e23d61dc69f607",
