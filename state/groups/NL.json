@@ -21609,7 +21609,23 @@
   "2026-12-31 21:00": {
    "langs": {},
    "slot_iso": "2026-12-31T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/936059208_1743619930490032_358901851669405416_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PWF8hTgAGZwQ7kNvwFOMc5y&_nc_oc=AdpMzbP1Y1YsgiU_RPPqx1G9vNQPmFkkcm2K-DXho2Ee4vi6Kp5n5EuQyOrVDR__qYU&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ycrYEIOIUdFs41wlEv_vFQ&_nc_tpa=Q5bMBQK4VE8Lm-U5Toqc_SoEOotwMi6yaB9pEgsUed9vC3WJZBjMU9UqQCIYCynG5AyPwCQ8CXRtX4lE1Q&oh=00_AQYYosAK5YSrI0LpycYrnEOlGCXm5WUzKxOFcxKMXZn7Tw&oe=6B3B64DC",
+    "link": "https://www.facebook.com/story.php?story_fbid=1743619967156695&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My husband raised my son with Down syndrome as his own but refused to adopt him for 10 years—on my son's 16th birthday, I finally learned the heartbreaking reason why.\n\nMy son Ethan was six when I met David. His biological father had left shortly after Ethan was born, and for a long time, I was afraid no man would want to take on the responsibility of raising a child with special needs.\n\nThen David came along and proved me wrong.\n\nI remember coming home from work one evening to find the two of them sitting on the kitchen floor. David had taken the laces out of his own sneakers to teach Ethan how to tie his shoes. They'd been at it for almost an hour, and David was just as patient as when they'd started.\n\nEthan absolutely adored him. He started calling him Dad even before we got married.\n\nNaturally, I thought adoption would be the next step in our relationship. But the first time I brought it up, David said something that really confused me.\n\n\"\"Why can't we just leave things the way they are? Everything's going so well.\"\"\n\nAt first, I thought he needed more time, which was understandable. But even after years of marriage, his answer hadn't changed.\n\nOnce, when Ethan was out of the room, I finally asked him outright:\n\n\"\"David, are you embarrassed to have a son with Down syndrome?\"\"\n\nHe looked genuinely hurt.\n\n\"\"How could you even ask me that?\"\"\n\n\"\"Then help me understand! What is it about adopting him that scares you so much?\"\"\n\n\"\"Please, honey. Just drop it.\"\"\n\nI can't tell you how many nights I lay beside that man wondering whether he truly saw us as his forever family or simply wanted to keep a door open in case things got too difficult.\n\nAnd yet, this was the same man who kept every Father's Day card Ethan had ever made him in his bedside drawer.\n\nLast Saturday was Ethan's 16th birthday. We'd invited a few of his friends and relatives, and David had spent most of the morning decorating the living room.\n\nAfter blowing out his candles, Ethan surprised us by pulling a little homemade card out of his pocket.\n\n\"\"This is for you, Dad.\"\"\n\nDavid laughed. \"\"It's your birthday, buddy, not mine!\"\"\n\n\"\"I know. You've been my dad for ten years. That's worth celebrating, too!\"\"\n\nDavid opened the card, and I watched his smile slowly disappear. He tried to say something, but his chin began to tremble.\n\nThen Ethan asked him innocently:\n\n\"\"Dad, am I old enough to ask you to adopt me now?\"\"\n\nDavid covered his face with both hands and started sobbing.\n\n\"\"Buddy, there's something I should've told you and your mom a long time ago.\"\"\n\n…FULL STORY IN THE COMMENT 👇👇👇\"",
+    "wp_media_id": 4375,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-2100-nl.jpg"
+   },
+   "source_key": "post:100045261260562_1743619967156695",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 23:30": {
    "adhoc": true,
@@ -21727,6 +21743,7 @@
   "link:48a64904ca00b0b6f4ec": {},
   "link:49d1cb33fb299affcce2": {},
   "link:4a22b2f22fcd4dc5752d": {},
+  "link:4b21c13ea561beab2eb2": {},
   "link:4cd147884290124c880b": {
    "link": "https://www.facebook.com/share/p/1QCJNFSLrk/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122138887658778778&id=61573363363721"
@@ -22943,6 +22960,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-11 12:00",
    "status": "used_before"
+  },
+  "post:100045261260562_1743619967156695": {
+   "fingerprint": "c5f6a5309575469bb6ff",
+   "link": "https://www.facebook.com/story.php?story_fbid=1743619967156695&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-31 21:00",
+   "status": "reserved"
   },
   "post:100045261260562_1744036900448335": {
    "fingerprint": "3ced3d1e470096513ae4",
