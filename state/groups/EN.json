@@ -1105,7 +1105,7 @@
   "914823471720372_122153430051209718": "2026-12-30T20:41:40+00:00",
   "914823471720372_122153519349209718": "2026-12-31T07:41:39+00:00",
   "914823471720372_122153519577209718": "2026-12-31T10:05:40+00:00",
-  "914823471720372_122153519907209718": "2026-12-31T00:12:34+00:00",
+  "914823471720372_122153519907209718": "2026-12-31T12:41:37+00:00",
   "914823471720372_122153520249209718": "2026-12-31T00:15:20+00:00",
   "914823471720372_122153520471209718": "2026-12-31T00:18:11+00:00",
   "914823471720372_122153520771209718": "2026-12-31T00:20:18+00:00"
@@ -12815,13 +12815,15 @@
       },
       "220697507802568": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122352068912237583_1936516531048470",
        "error": null,
        "last_attempt": "2026-12-31T04:13:08+04:00",
        "mode": "schedule",
        "photo_id": "122352068882237583",
        "post_id": "220697507802568_122352068912237583",
        "publish_ts": 1798718820,
-       "status": "published"
+       "status": "done"
       },
       "236129656261330": {
        "attempts": 1,
@@ -12861,13 +12863,15 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122153519907209718_1192416866496431",
        "error": null,
        "last_attempt": "2026-12-31T04:12:32+04:00",
        "mode": "schedule",
        "photo_id": "122153519877209718",
        "post_id": "914823471720372_122153519907209718",
        "publish_ts": 1798718580,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My mother-in-law slid a wire form across my table demanding $100K of my bonus for my sister-in-law's house, and when my husband said \"give it or we divorce,\" I took him at his word",
@@ -12932,7 +12936,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1600-en.jpg"
    },
    "source_key": "post:100045261260562_1717835236401835",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
