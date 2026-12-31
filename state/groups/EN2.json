@@ -2346,7 +2346,7 @@
   "994273113779575_122145602960776189": "2026-12-31T07:40:53+00:00",
   "994273113779575_122145603326776189": "2026-12-31T09:57:59+00:00",
   "994273113779575_122145604016776189": "2026-12-31T12:40:41+00:00",
-  "994273113779575_122145604652776189": "2026-12-31T00:05:28+00:00",
+  "994273113779575_122145604652776189": "2026-12-31T15:06:12+00:00",
   "994273113779575_122145605114776189": "2026-12-31T00:09:02+00:00",
   "994273113779575_122145605858776189": "2026-12-31T00:12:23+00:00"
  },
@@ -21644,13 +21644,15 @@
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145604652776189_2249508869294107",
        "error": null,
        "last_attempt": "2026-12-31T04:05:25+04:00",
        "mode": "schedule",
        "photo_id": "122145604592776189",
        "post_id": "994273113779575_122145604652776189",
        "publish_ts": 1798729140,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I came home a day early and found a strange pink toothbrush, and when I watched my security footage at 3 a.m., I saw my own sister walk in with a key",
@@ -21715,7 +21717,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1830-en2.jpg"
    },
    "source_key": "post:100045261260562_1766429868209038",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
