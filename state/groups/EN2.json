@@ -2348,7 +2348,7 @@
   "994273113779575_122145604016776189": "2026-12-31T12:40:41+00:00",
   "994273113779575_122145604652776189": "2026-12-31T15:06:12+00:00",
   "994273113779575_122145605114776189": "2026-12-31T17:18:55+00:00",
-  "994273113779575_122145605858776189": "2026-12-31T00:12:23+00:00"
+  "994273113779575_122145605858776189": "2026-12-31T19:49:24+00:00"
  },
  "slots": {
   "2026-12-18 00:00": {
@@ -22202,13 +22202,15 @@
       },
       "994273113779575": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145605858776189_1116790711385405",
        "error": null,
        "last_attempt": "2026-12-31T04:12:20+04:00",
        "mode": "schedule",
        "photo_id": "122145605804776189",
        "post_id": "994273113779575_122145605858776189",
        "publish_ts": 1798746360,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Three days after our divorce, my ex-husband called me 36 times to beg me to donate bone marrow to his mistress, my former best friend, never knowing I owned the empire he needed",
