@@ -1108,7 +1108,7 @@
   "914823471720372_122153519907209718": "2026-12-31T12:41:37+00:00",
   "914823471720372_122153520249209718": "2026-12-31T14:40:25+00:00",
   "914823471720372_122153520471209718": "2026-12-31T17:13:50+00:00",
-  "914823471720372_122153520771209718": "2026-12-31T00:20:18+00:00"
+  "914823471720372_122153520771209718": "2026-12-31T19:39:41+00:00"
  },
  "slots": {
   "2026-12-18 00:00": {
@@ -13401,13 +13401,14 @@
       },
       "914823471720372": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-31T04:20:15+04:00",
        "mode": "schedule",
        "photo_id": "122153520717209718",
        "post_id": "914823471720372_122153520771209718",
        "publish_ts": 1798745580,
-       "status": "scheduled"
+       "status": "published"
       }
      },
      "title": "While I recovered from surgery, my parents sold my late husband's family heirloom ring to buy my brother a BMW, and when my mother smirked about it on Christmas Eve, I laughed and told her the police were already on their way",
