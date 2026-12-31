@@ -38,6 +38,7 @@
   "8fb8523ec15def37a72d": "2026-12-20T22:43:32+00:00",
   "916bea21ca6b1f82a2a3": "2026-12-30T00:10:57+00:00",
   "97b6331d0360bbde7d9b": "2026-12-27T11:38:45+00:00",
+  "98569c2737156dff2462": "2026-12-31T00:05:00+00:00",
   "9c9a9be1a8602be9883f": "2026-12-27T11:37:03+00:00",
   "9f0b82c4b2043e894466": "2026-12-23T10:14:09+00:00",
   "a26f0dc9acf48c622ba2": "2026-12-25T09:18:08+00:00",
@@ -21163,7 +21164,74 @@
   },
   "2026-12-31 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I came home a day early and found a strange pink toothbrush, and when I watched my security footage at 3 a.m., I saw my own sister walk in with a key",
+     "warnings": [
+      "часть 1: 762 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4384,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/989385125_1766429374875754_4826648354006041847_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jFUJnvUcTS4Q7kNvwFCmol5&_nc_oc=AdqUEppv-mEx-KVt4Vvf0R7ZibrFEhsyLXLLZiHDEX5KpSz0Deh7OJAxEvoxn1A5tFU&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2Az1dIcC7ucpI4l6eTJ4ag&_nc_tpa=Q5bMBQL3-YjRKOJbgb7_Z-9vQ4YX1-0zH_aZInwS28APuCIJggZa3gNOlU-GJRIar4MNwKwlvFU47b8OLA&oh=00_AQZjLeuq12hziOyr1Y2C3NyfKRQRmVkrgXzINYuV-8HPWg&oe=6B3B8AA0",
@@ -21175,7 +21243,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1830-en2.jpg"
    },
    "source_key": "post:100045261260562_1766429868209038",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22435,7 +22503,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
