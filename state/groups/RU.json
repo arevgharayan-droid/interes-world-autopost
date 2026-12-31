@@ -28085,13 +28085,15 @@
       },
       "1360901340450544": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122120984247562396_3427314364324575",
        "error": null,
        "last_attempt": "2026-12-31T04:02:52+04:00",
        "mode": "schedule",
        "photo_id": "122120984217562396",
        "post_id": "1360901340450544_122120984247562396",
        "publish_ts": 1798738200,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Hastanede eski kocam, kısırlığım yüzünden benden kurtulmanın en akıllıca karar olduğunu söyledi, ama iki dakika sonra asansörden inen adamı görünce eski en iyi arkadaşımın elindeki biberon yere düştü",
@@ -28118,7 +28120,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1739373580914667",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
