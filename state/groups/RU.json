@@ -28695,6 +28695,11 @@
    "note": "пропущен по просьбе",
    "slot_iso": "2027-01-01T00:00:00+04:00",
    "status": "cancelled"
+  },
+  "2027-01-01 12:00": {
+   "langs": {},
+   "slot_iso": "2027-01-01T12:00:00+04:00",
+   "status": "no_source"
   }
  },
  "source_cutoff": "2026-10-29T16:40:38+00:00",
@@ -28739,6 +28744,7 @@
   "link:20ba3c8efb52131291f2": {},
   "link:213538921ec074ed57e9": {},
   "link:235be320017a40f1079d": {},
+  "link:23ad97af03a46a2fc0b8": {},
   "link:23bfd53c96eef336be01": {},
   "link:24b1b4dca92971efeb88": {},
   "link:253cd815c99bba241afe": {},
