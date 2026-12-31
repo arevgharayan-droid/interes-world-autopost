@@ -50,6 +50,7 @@
   "38f69015a2eba85aad67": "2026-12-20T23:12:23+00:00",
   "3a3cdfa0d6b30e229c22": "2026-12-28T00:52:56+00:00",
   "3cc15539ec3a008ff28f": "2026-12-17T22:36:47+00:00",
+  "3ed85d6c62eaf367dfb7": "2026-12-31T00:02:39+00:00",
   "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
   "410384cecbd3e736b0b9": "2026-12-30T00:07:55+00:00",
   "41828d959db23fd603c9": "2026-12-23T10:13:40+00:00",
@@ -96,6 +97,7 @@
   "7dc7e77e643333119207": "2026-12-27T11:40:38+00:00",
   "7de234188f68ce938f7a": "2026-12-18T22:40:23+00:00",
   "7eb5edd434348fc5fe62": "2026-12-23T10:14:43+00:00",
+  "7ec78ba7d6c2700d7ff5": "2026-12-31T00:02:39+00:00",
   "7ed3f2410d7e6ed8d28e": "2026-12-28T00:51:12+00:00",
   "7f3f76b49d4e24e4dbcb": "2026-12-29T01:45:07+00:00",
   "7fd88f850ba735e98cac": "2026-12-23T10:13:40+00:00",
@@ -112,6 +114,7 @@
   "905b6eeb43374787c883": "2026-12-29T01:47:19+00:00",
   "910786f46543f56cd95c": "2026-12-25T18:51:38+00:00",
   "91ba71427eb5ac341e50": "2026-12-25T09:20:25+00:00",
+  "96a8a8ae5d642d4dfd17": "2026-12-31T00:02:39+00:00",
   "96b2be985e654d4b045f": "2026-12-17T22:35:33+00:00",
   "9767eabe79c6c9cb8209": "2026-12-27T11:40:38+00:00",
   "988e7c40071004942cd2": "2026-12-30T23:59:04+00:00",
@@ -21458,7 +21461,94 @@
   },
   "2026-12-31 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich adoptierte einen kleinen Jungen mit Down-Syndrom, den jede andere Familie abgelehnt hatte, doch ein Jahr später stand ein Anwalt vor meiner Tür und sagte: Es gibt etwas, das ich über Jamie nicht wusste",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4371,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik adopteerde een jongetje met het syndroom van Down dat geen enkel gezin wilde, en precies een jaar later stond er een advocaat voor mijn deur met een waarheid die alles veranderde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4370,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Adotei um menino com síndrome de Down que nenhuma família quis, e um ano depois um advogado bateu à minha porta dizendo que havia algo sobre ele que eu não sabia",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2863,
+     "wp_media_id": 2862,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1830-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939604967_1734783401373685_7798196257517163152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dJTHfOr58A4Q7kNvwEH2SZP&_nc_oc=AdrErXz2B8Xb_IPQdP4T1oxfzznDQ3Yxj_OhKBzSYPBm4q_Ke30RmL0kkgIuF97gCds&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FgL_1MNnDax8b2jqnaGQqA&_nc_tpa=Q5bMBQLMV8Ki2jgdUuebKOIUDp6JIKrBaKQEHTgnQFzcxUNzn_Lb16CHvPD46JZeECy8OJZfkxT5N2n5XQ&oh=00_AQbP9Ths4VOsSsIJtpeMqEs9TUwNOoScdfZfmanaCJojnw&oe=6B3B7CAC",
@@ -21470,7 +21560,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1830-nl.jpg"
    },
    "source_key": "post:100045261260562_1734872941364731",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22574,7 +22664,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1735115734673785": {
    "fingerprint": "d815167676ca5cfb4f98",
