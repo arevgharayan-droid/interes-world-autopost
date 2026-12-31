@@ -46,6 +46,7 @@
   "35e7fec3f4a21c9390ad": "2026-12-26T11:40:29+00:00",
   "3760c69a4e632a176cd3": "2026-12-20T17:37:37+00:00",
   "37ab19c4fb6a527aa304": "2026-12-26T11:37:46+00:00",
+  "38a0eeb715fabf3c8e8a": "2026-12-31T00:01:03+00:00",
   "38f69015a2eba85aad67": "2026-12-20T23:12:23+00:00",
   "3a3cdfa0d6b30e229c22": "2026-12-28T00:52:56+00:00",
   "3cc15539ec3a008ff28f": "2026-12-17T22:36:47+00:00",
@@ -125,6 +126,7 @@
   "9fbeef726c5a8245ce9b": "2026-12-30T00:03:54+00:00",
   "9fda6b21297e33d4bc7e": "2026-12-25T18:50:08+00:00",
   "a223d328144d97bacdbe": "2026-12-18T22:41:29+00:00",
+  "a2366b7f2a4e0692d530": "2026-12-31T00:01:03+00:00",
   "a4ee49442e2e1d969bf5": "2026-12-23T09:52:18+00:00",
   "a58b10601e8e3f3871e8": "2026-12-20T23:13:29+00:00",
   "a63bb3d2a2770b420f98": "2026-12-29T01:45:07+00:00",
@@ -146,6 +148,7 @@
   "b85d883b1c6448346466": "2026-12-20T11:36:41+00:00",
   "b9dcfe390a805546edcd": "2026-12-23T23:17:26+00:00",
   "bcd297d37fd9d737b7c4": "2026-12-26T11:36:40+00:00",
+  "bf33d425d2c7625c96bd": "2026-12-31T00:01:03+00:00",
   "bf9fbf99a2cafa5dd6a1": "2026-12-20T11:36:41+00:00",
   "c1fce11adb9106a72c81": "2026-12-24T02:29:54+00:00",
   "c65c02999af6ebdd1d78": "2026-12-30T00:05:37+00:00",
@@ -21302,7 +21305,94 @@
   },
   "2026-12-31 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein zehnjähriger Sohn flüsterte im Flugzeug, sein toter Vater sitze ein paar Reihen vor uns, und als ich die Narbe an seinem Handgelenk sah, wusste ich, dass mein Mann drei Jahre lang gelogen hatte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4359,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn tienjarige zoon fluisterde in het vliegtuig dat zijn vader, die drie jaar geleden officieel dood was verklaard, een paar rijen voor ons zat, en toen zag ik zelf het litteken",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4358,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "No avião, meu filho de dez anos sussurrou que o pai, declarado morto há três anos, estava sentado algumas fileiras à frente, e quando vi a cicatriz no pulso dele, entendi que meu marido tinha escolhido desaparecer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2853,
+     "wp_media_id": 2852,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1600-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/939768590_1766274824891209_5983317344907090728_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=knK0ASyQyJcQ7kNvwEXQmFJ&_nc_oc=AdojISCApJ8Fjcr1o7sMUdqMqeOU2uvLTbdNo7W8lqT0Z5G_i1Iln_juNIdv9WX1Fs8&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ouhf_BLlVnIDpEvMq5JIUA&_nc_tpa=Q5bMBQJwlAKNoc1MeDG1iVVIAYOczN3OzPCEHxcAcJDS_3nUgdShtp59SHLuahTGSUkBv_y7y_AUNAzfIg&oh=00_AQbd-HTOm-UjeF-wDHZL993ZXcNW_lAx1q2BffuTAgDwPQ&oe=6B3B720F",
@@ -21314,7 +21404,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1600-nl.jpg"
    },
    "source_key": "post:100045261260562_1766274874891204",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23149,7 +23239,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1766366784882013": {
    "fingerprint": "9c788148a7cdaf263e73",
