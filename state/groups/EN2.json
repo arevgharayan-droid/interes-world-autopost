@@ -66,6 +66,7 @@
   "f0305c74d6b8315945c0": "2026-12-18T22:40:21+00:00",
   "f387b9b19f8a2811fef3": "2026-12-17T22:35:59+00:00",
   "f71464dc62b8a7e00194": "2026-12-26T11:43:55+00:00",
+  "fa9f4bb115a9c34d6f65": "2026-12-31T00:08:30+00:00",
   "fc9aaab3108ea2abf028": "2026-12-17T01:00:59+00:00",
   "fe20e9067c5d856372f8": "2026-12-30T23:59:12+00:00"
  },
@@ -21325,7 +21326,74 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My father threw me out for choosing baking school and lied about it for years, but when my name was announced at his gala, his smile disappeared",
+     "warnings": [
+      "часть 1: 742 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4395,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/907318056_1714463100072382_1868385950418580922_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=I2_ZsXy-YMQQ7kNvwHTOojr&_nc_oc=Adqn6K7iO85LjtT7iKM9YrQqQQpO4ocO0rMgsjHVkIDhKA-9Ce05ItyGoJWzUs0Pmy8&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kBb1w4VjGrGsN5dlNQPtxg&_nc_tpa=Q5bMBQLit_PntK5dcITVcCeGn1AS_LPNUUP_mmmr7T_C9pCArCvEl-yiMzbGViWq7-GzIefBJgf0VkK8NQ&oh=00_AQaVS2wV7ymzjEoHU91pW9jDSPWYkQ78e-L8r_HUUQjxZw&oe=6B3B6DF8",
@@ -21337,7 +21405,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-2100-en2.jpg"
    },
    "source_key": "post:100045261260562_1714549336730425",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -21953,7 +22021,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1714796810039011": {
    "fingerprint": "a4d2c5ad11b31222403c",
