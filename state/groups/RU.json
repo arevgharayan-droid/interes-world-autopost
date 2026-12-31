@@ -69,6 +69,7 @@
   "8c710cf7e5ed90b03d0e": "2026-12-28T00:55:35+00:00",
   "8e5d0d7ddb3ce01aa5bd": "2026-12-25T09:19:06+00:00",
   "8f15c7105065f853a786": "2026-12-27T11:36:21+00:00",
+  "8f69acdd34fa24f63d40": "2026-12-31T00:01:16+00:00",
   "91f9863d5612f0a6df84": "2026-12-18T22:40:12+00:00",
   "950a6f1570c746d4b75d": "2026-12-27T11:37:08+00:00",
   "95def886a82d2ec759ca": "2026-12-20T23:12:01+00:00",
@@ -78,6 +79,7 @@
   "99687cf9b19890cbefeb": "2026-12-25T18:48:25+00:00",
   "997704ea2d27127f0f46": "2026-12-20T22:43:54+00:00",
   "9aad417100d7e90abcda": "2026-12-25T09:18:20+00:00",
+  "9ad8e0ba03a8789c0ff7": "2026-12-31T00:01:16+00:00",
   "9fdd02233ddb6b2d6476": "2026-12-23T23:14:15+00:00",
   "a1be330ebd021c6366cc": "2026-12-17T22:32:42+00:00",
   "a2fbcfe433c75605b4d2": "2026-12-30T23:59:37+00:00",
@@ -26602,7 +26604,79 @@
   },
   "2026-12-31 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я случайно услышала, как муж по телефону обещает другой развод со мной, и через шесть дней усадила за наш стол обе семьи с планшетом в кармане фартука",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2857,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Bebeğimi kucağıma almışken kocamın telefonu kapatmayı unuttuğunu fark ettim, başka bir kadına beni boşayacağını söylerken duydum ve yıldönümü yemeğine iki aileyi çağırdım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2858,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939769899_1766184981566860_3632989761461075998_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Y7h0fJi5Eh8Q7kNvwF8cIrj&_nc_oc=AdqkOkVOk24nfaO7s25xlRAvadQdKbTgVmIObwLueaS6jQr-geMLujy6TJJaaFiaEt4&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aGYi8QTU1Wo64NrRT_mmYA&_nc_tpa=Q5bMBQKMbF2VwdJwjh66bQVqjeLooCjF3LCAskd02UJW-aX4IgR3HwnCKhZ1UyTLi3HqBU-cdSd9s6E53w&oh=00_AQYp1Wzxg6LB0Tuceqc_V8qxUJoXFnIEIWOKbfyVBw5q-g&oe=6B3B6428",
@@ -26614,7 +26688,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1830-ru.jpg"
    },
    "source_key": "post:100045261260562_1766185034900188",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -28088,7 +28162,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
