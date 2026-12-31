@@ -21,6 +21,7 @@
   "2136b6d98cb6973de2b0": "2026-12-18T22:30:54+00:00",
   "23c8eb910367ebd2101a": "2026-12-23T23:15:07+00:00",
   "247949ce83ddefde014f": "2026-12-18T22:40:12+00:00",
+  "26ff113cd28d07cd1b0f": "2026-12-31T00:02:26+00:00",
   "274468f1d387002fc47a": "2026-12-17T22:34:43+00:00",
   "2a97c1d97a86209083c6": "2026-12-28T00:52:54+00:00",
   "2ba26c2c63bc048f69e1": "2026-12-18T22:38:50+00:00",
@@ -33,6 +34,7 @@
   "3592903a712a5fe3dba8": "2026-12-30T00:02:32+00:00",
   "3a888478bd2c786d469d": "2026-12-18T22:30:54+00:00",
   "3af4f99d45d0d1ee6a8d": "2026-12-20T23:12:01+00:00",
+  "3c9fabc5e420ae7448b5": "2026-12-31T00:02:26+00:00",
   "3f5a2701ac90d51da217": "2026-12-28T00:49:17+00:00",
   "422e9f6a44b10d8bf46f": "2026-12-27T11:35:28+00:00",
   "43461a3531492035d50a": "2026-12-26T11:34:16+00:00",
@@ -26710,7 +26712,79 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через год после развода бывший муж при всех назвал меня бесплодной в больнице, но через две минуты к нам вышел человек с конвертом, и подруга уронила бутылочку",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2860,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hastanede eski kocam, kısırlığım yüzünden benden kurtulmanın en akıllıca karar olduğunu söyledi, ama iki dakika sonra asansörden inen adamı görünce eski en iyi arkadaşımın elindeki biberon yere düştü",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2861,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/939605029_1739243280927697_4022338132421854901_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AL7UjOic2rIQ7kNvwGW626R&_nc_oc=AdozG09ASi7BQtgozoV3Spw7EJk7O8728rp8ham6m9oSOdWx26vpA3pfbMNh8Zd08CQ&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=rq_9kSppPr-Y19E7nnVOEg&_nc_tpa=Q5bMBQJAVpuRqk0nJEj4ZH2qfnbtOipF07W2YzLZ2tSVKBGgLZYIru_AYcP8Lh4zpdUdNndcVOuJq-F10g&oh=00_AQYwS3CpJSES2PJZ19JXGjU37aP_OLYYioX_jgX1rLKc2A&oe=6B3B70ED",
@@ -26722,7 +26796,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1739373580914667",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27616,7 +27690,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739418950910130": {
    "fingerprint": "31b687dab685280175a2",
