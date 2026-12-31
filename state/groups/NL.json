@@ -55,6 +55,7 @@
   "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
   "410384cecbd3e736b0b9": "2026-12-30T00:07:55+00:00",
   "41828d959db23fd603c9": "2026-12-23T10:13:40+00:00",
+  "42ec1ad57433ef6a947c": "2026-12-31T00:07:01+00:00",
   "45aa951d68326a8421fb": "2026-12-23T10:16:59+00:00",
   "4980774fe0264b2e5a2e": "2026-12-18T22:32:07+00:00",
   "4e66f31b8c46bdfec9eb": "2026-12-17T22:38:29+00:00",
@@ -84,6 +85,7 @@
   "6871853c7ea993ca1c64": "2026-12-20T22:43:49+00:00",
   "6a8bdf83001801a3bec8": "2026-12-23T10:16:59+00:00",
   "6bcd257158b42efffb1a": "2026-12-18T22:30:46+00:00",
+  "6c13f808e64e6770bb2e": "2026-12-31T00:07:01+00:00",
   "6db08612b7e0fc23503b": "2026-12-29T23:59:38+00:00",
   "6e0c56f5769fb9926822": "2026-12-30T00:10:15+00:00",
   "6f81a2fb11385b2c9968": "2026-12-18T22:32:07+00:00",
@@ -185,6 +187,7 @@
   "e63358d640a8edda690e": "2026-12-30T23:56:57+00:00",
   "e643a0607d498193187f": "2026-12-18T22:32:07+00:00",
   "e773c87df0d6fe44371b": "2026-12-23T10:14:43+00:00",
+  "e7b70533ae1fc62102f2": "2026-12-31T00:07:01+00:00",
   "e8a1e6936aa6225d86c4": "2026-12-27T11:39:27+00:00",
   "eabe8c19d8a14fe5e0a3": "2026-12-20T23:11:27+00:00",
   "eca7a5fadcf0ef586677": "2026-12-20T23:13:29+00:00",
@@ -21757,7 +21760,94 @@
   },
   "2026-12-31 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Weihnachtstag schenkte mein Vater meiner Schwester eine Designertasche und mir eine halb abgebrannte Kerze, doch am Abend beendete ich still alles, was ich heimlich für ihn bezahlte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4390,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op eerste kerstdag kreeg mijn zus een designertas van vijfhonderd dollar en ik een half opgebrande kaars, maar die avond stopte ik met alles wat ik stiekem voor mijn vader betaalde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4389,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "No Natal, meu pai me deu uma vela pela metade e riu de mim diante de todos, mas bastou um telefonema para ele descobrir quem realmente pagava a sua vida",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2873,
+     "wp_media_id": 2872,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2330-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939769050_1765953084923383_1081261625267078420_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bUuErOmmiREQ7kNvwEUEASq&_nc_oc=AdrkA20dyhUSqH7OzfI2AoN619ZzVgJtxfeLC7t7isaI1DhOhcxCqyWvA0POZRFA1Vw&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cP8KKiUZTAZwT4-jkwBq_g&_nc_tpa=Q5bMBQIhz1vqrN-_CJFhbZWuZqeXxNGzzsTdco_OEjyQ-dDu_edqX0FPSunG45vIoqE6WM-FiMp8b1K-Ig&oh=00_AQZVjzusZdS4-2msNmSRXTtIbe2YDQMhhdEHfLZeFJFXqw&oe=6B3B85FB",
@@ -21769,7 +21859,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-2330-nl.jpg"
    },
    "source_key": "post:100045261260562_1765953281590030",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23600,7 +23690,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1766274874891204": {
    "fingerprint": "f6c54859e83c65d463d0",
