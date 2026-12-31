@@ -46,6 +46,7 @@
   "2efcd624d23235ff89f8": "2026-12-23T10:22:45+00:00",
   "2f727f130eb839927cb9": "2026-12-29T01:45:19+00:00",
   "2fa6be5863865178a341": "2026-12-23T23:26:29+00:00",
+  "32941d2e6833c7d13738": "2026-12-31T00:14:46+00:00",
   "35a65cf1b0854fb6c33f": "2026-12-31T00:01:08+00:00",
   "360e8d7b496c4f110a29": "2026-12-20T23:12:39+00:00",
   "36dc7a38d7511f8eb68f": "2026-12-17T22:33:26+00:00",
@@ -61,6 +62,7 @@
   "42e4e7fee0d5ba020a46": "2026-12-23T10:15:30+00:00",
   "4483dedc73ee8ca1aa2c": "2026-12-23T09:52:24+00:00",
   "45b6a9ae8d5b15715a7d": "2026-12-19T11:26:46+00:00",
+  "460d214ad563a4994b36": "2026-12-31T00:14:46+00:00",
   "48196a759a0c14829dca": "2026-12-19T11:26:46+00:00",
   "491d71326980f3779621": "2026-12-20T23:20:32+00:00",
   "4977f90202e6c1f86a32": "2026-12-31T00:04:47+00:00",
@@ -178,6 +180,7 @@
   "e3cdb615fdd05a51054b": "2026-12-30T00:17:39+00:00",
   "e3cec75b37fb2082c9a6": "2026-12-20T23:10:07+00:00",
   "e6772b8bc9936dd57b28": "2026-12-23T23:22:10+00:00",
+  "e71900af161f4cb779d9": "2026-12-31T00:14:46+00:00",
   "e87cbd9a4cd1d4e4fb63": "2026-12-28T00:52:56+00:00",
   "ecd92d7e3d51e1961eb4": "2026-12-30T00:21:38+00:00",
   "ed04cdb5faae3362e112": "2026-12-28T01:00:19+00:00",
@@ -46116,7 +46119,102 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "على مائدة عيد الشكر اكتشف جدي أنني أدفع إيجاراً لأهلي بينما تعيش أختي مع طفليها مجاناً، وحين وضع شوكته قال جملة لم يتوقعها أحد",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2879,
+     "wp_media_id": 2877,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi abuelo dejó de comer al enterarse de que yo pagaba alquiler a mis padres mientras mi hermana vivía gratis, y lo que dijo dejó a todos helados",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2878,
+     "wp_media_id": 2877,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Au dîner de Thanksgiving, mon grand-père a appris que je payais un loyer à mes parents pendant que ma sœur vivait gratuitement chez eux, et sa réaction a fait taire toute la table",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4405,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/932201541_1746257713559587_5882831525955162648_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Pzm8ruqBCwEQ7kNvwE-UR10&_nc_oc=AdoinpkIiQUMyut1-YioGmfaCy6AtR-MgJFQv9opHY3TyA3f7bIQflD913mgybxgizQ&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=T67Ov6YJVc74sQIFJCWsnA&_nc_tpa=Q5bMBQLMCRZpSyxHVOZ-UU4FE8NKUgXdcL8Qz5Gs-Zrc2LUGAKfERZ7WTFPD5S3Uw42hnkO8MCVvx2S1cQ&oh=00_AQZBbd86GlOCbr7zsHDWW_Is8qCzqwRadUzKeJnzUBZMnw&oe=6B3B8707",
@@ -46128,7 +46226,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-2100-fr.jpg"
    },
    "source_key": "post:100045261260562_1746257936892898",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47130,7 +47228,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1747103350141690": {
    "fingerprint": "b8066cbdbf9372a9373b",
