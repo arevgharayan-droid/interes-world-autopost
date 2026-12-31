@@ -48404,6 +48404,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2882,
+     "wp_live": true,
      "wp_media_id": 2880,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2330-fr.jpg",
      "wp_site": {
@@ -48659,13 +48660,15 @@
       },
       "1277107925482426": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132200185420354_4735465063395431",
        "error": null,
        "last_attempt": "2026-12-31T12:43:12+04:00",
        "mode": "schedule",
        "photo_id": "122132200155420354",
        "post_id": "1277107925482426_122132200185420354",
        "publish_ts": 1798745460,
-       "status": "published"
+       "status": "done"
       },
       "1285042228018768": {
        "attempts": 1,
