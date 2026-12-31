@@ -4,6 +4,7 @@
  "output_fps": {
   "0008b934991d55bf3b45": "2026-12-18T22:30:46+00:00",
   "0341d9566cf3b215aaf1": "2026-12-26T11:39:00+00:00",
+  "03e3534c44e62bd7443a": "2026-12-31T00:04:45+00:00",
   "040e97be753a6eb28e7f": "2026-12-30T23:56:57+00:00",
   "0497aecc9e317cb25cee": "2026-12-30T23:59:04+00:00",
   "082de3fbb9645dc8901f": "2026-12-27T11:37:27+00:00",
@@ -114,6 +115,7 @@
   "905b6eeb43374787c883": "2026-12-29T01:47:19+00:00",
   "910786f46543f56cd95c": "2026-12-25T18:51:38+00:00",
   "91ba71427eb5ac341e50": "2026-12-25T09:20:25+00:00",
+  "9222e8daa8bc470c25b7": "2026-12-31T00:04:45+00:00",
   "96a8a8ae5d642d4dfd17": "2026-12-31T00:02:39+00:00",
   "96b2be985e654d4b045f": "2026-12-17T22:35:33+00:00",
   "9767eabe79c6c9cb8209": "2026-12-27T11:40:38+00:00",
@@ -163,6 +165,7 @@
   "ca898d76c24df6053645": "2026-12-18T22:39:11+00:00",
   "ca9e103e71a2b3fc2a0c": "2026-12-25T09:20:25+00:00",
   "ccc2da28ea8ca60dbc44": "2026-12-26T11:37:46+00:00",
+  "ccf10eb8a8dcc25bf220": "2026-12-31T00:04:45+00:00",
   "d04fad4e68a2bc3b8b9e": "2026-12-17T22:36:47+00:00",
   "d261aac7448ce9126c59": "2026-12-23T23:13:20+00:00",
   "d606882d660f440bc05a": "2026-12-30T23:59:04+00:00",
@@ -21607,7 +21610,94 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann zog meinen Sohn mit Down-Syndrom zehn Jahre lang wie sein eigenes Kind groß, doch eine Adoption lehnte er stets ab – an Ethans 16. Geburtstag erfuhr ich endlich den Grund",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4382,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man voedde mijn zoon met het syndroom van Down tien jaar lang als zijn eigen kind op, maar weigerde hem te adopteren, en op Ethans zestiende verjaardag hoorde ik eindelijk waarom",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4380,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido criou meu filho com síndrome de Down como se fosse dele, mas se recusou a adotá-lo por dez anos, e no aniversário de 16 anos do Ethan descobri o motivo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2868,
+     "wp_media_id": 2867,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2100-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg4-1.xx.fbcdn.net/v/t39.30808-6/936059208_1743619930490032_358901851669405416_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PWF8hTgAGZwQ7kNvwFOMc5y&_nc_oc=AdpMzbP1Y1YsgiU_RPPqx1G9vNQPmFkkcm2K-DXho2Ee4vi6Kp5n5EuQyOrVDR__qYU&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ycrYEIOIUdFs41wlEv_vFQ&_nc_tpa=Q5bMBQK4VE8Lm-U5Toqc_SoEOotwMi6yaB9pEgsUed9vC3WJZBjMU9UqQCIYCynG5AyPwCQ8CXRtX4lE1Q&oh=00_AQYYosAK5YSrI0LpycYrnEOlGCXm5WUzKxOFcxKMXZn7Tw&oe=6B3B64DC",
@@ -21619,7 +21709,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-2100-nl.jpg"
    },
    "source_key": "post:100045261260562_1743619967156695",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -22967,7 +23057,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1744036900448335": {
    "fingerprint": "3ced3d1e470096513ae4",
