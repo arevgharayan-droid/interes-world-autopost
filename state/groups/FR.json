@@ -18,9 +18,11 @@
   "0dced456d516f3db655f": "2026-12-26T11:40:38+00:00",
   "0fb064fa67be0acc6357": "2026-12-31T00:04:47+00:00",
   "113d6eb30984334c724d": "2026-12-28T00:49:24+00:00",
+  "12e037bd4f1abb698471": "2026-12-31T00:09:56+00:00",
   "12f673f1b0169defaf3d": "2026-12-20T11:40:27+00:00",
   "14390897ed4feac776f6": "2026-12-23T23:22:10+00:00",
   "15339f376a20501cc049": "2026-12-30T00:17:39+00:00",
+  "15724f19ed02ef4177e0": "2026-12-31T00:09:56+00:00",
   "16c249e88d8ff494cca2": "2026-12-27T11:52:51+00:00",
   "17c7b833022f802e0877": "2026-12-17T22:30:48+00:00",
   "17f581ac677a7964adc1": "2026-12-17T22:30:48+00:00",
@@ -193,7 +195,8 @@
   "fd0b252c0e00e63f368c": "2026-12-20T11:36:53+00:00",
   "fda8e0ced3c50f631143": "2026-12-25T18:51:19+00:00",
   "fe0b518ec5754cdd458f": "2026-12-23T23:15:05+00:00",
-  "fef1fc3e8ca3f4391cd5": "2026-12-23T23:30:32+00:00"
+  "fef1fc3e8ca3f4391cd5": "2026-12-23T23:30:32+00:00",
+  "ffdda47407946c76afab": "2026-12-31T00:09:56+00:00"
  },
  "outputs": {
   "1001274173065766": "2026-12-17T01:16:25+00:00",
@@ -45897,7 +45900,104 @@
   },
   "2026-12-31 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "دخلت حماتي بيتي وصرخت تسأل عن أموال شقة أمي، وحين أعلن زوجي أن سبعة ملايين ستذهب لديون أخيه، قلت له إن عندي مفاجأة لهما",
+     "warnings": [
+      "часть 3: 382 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2876,
+     "wp_media_id": 2874,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1830-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegra irrumpió en mi casa exigiendo los 7 millones de la venta del piso de mi madre, y mi marido ya los había regalado, pero no sabían la sorpresa que les esperaba",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2875,
+     "wp_media_id": 2874,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-1830-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma belle-mère a fait irruption chez moi pour exiger les 7 millions de l'appartement de ma mère, mais la surprise que je leur avais préparée a fait pâlir mon mari",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4398,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939720828_1743402480511777_3434089763730627559_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kU-qatQJJjcQ7kNvwGYn-_K&_nc_oc=AdowIqrfKz-XpML5NAakKrH5D92qmDz6jNp3OW7VRfvyQef-ulDrYAghRjIvl1Kw2JQ&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sPAHoyxfprp2Ak5zYQ9vbg&_nc_tpa=Q5bMBQJdrXHQBFTwuNepBfDYbEEWOmdGOUkXlAmKPgblDCixWvCePpFYTn9Ks0oW2sIxPEdcbzMRgfUx8Q&oh=00_AQZrjA_k4ZpDvao06Tr0EeqGiQzk7kOjS10MKOnQUbiZ6A&oe=6B3B67D3",
@@ -45909,7 +46009,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-1830-fr.jpg"
    },
    "source_key": "post:100045261260562_1743421083843250",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -46819,7 +46919,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1743619967156695": {
    "fingerprint": "c5f6a5309575469bb6ff",
