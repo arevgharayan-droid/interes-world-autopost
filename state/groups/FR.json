@@ -51,6 +51,7 @@
   "360e8d7b496c4f110a29": "2026-12-20T23:12:39+00:00",
   "36dc7a38d7511f8eb68f": "2026-12-17T22:33:26+00:00",
   "39ca6d6df77ef887df9e": "2026-12-20T23:10:07+00:00",
+  "3b69505c54f94218c827": "2026-12-31T00:18:55+00:00",
   "3b76480354d949edf102": "2026-12-25T18:51:19+00:00",
   "3cf8d20302b928bb2534": "2026-12-28T01:08:44+00:00",
   "3d8849ada2397af022d5": "2026-12-23T10:15:30+00:00",
@@ -84,6 +85,7 @@
   "6187e50b511cf9c7efdb": "2026-12-20T17:37:28+00:00",
   "6218418f753070c8d91c": "2026-12-30T00:07:30+00:00",
   "62b3a5290b4fb42b89ad": "2026-12-28T01:04:37+00:00",
+  "62df165324e3d27fb9e8": "2026-12-31T00:18:55+00:00",
   "634f478ba62319b67fc3": "2026-12-31T00:01:08+00:00",
   "63bbd4557400aefd8a38": "2026-12-28T01:04:37+00:00",
   "652f0a8d1280b345c42f": "2026-12-28T01:00:19+00:00",
@@ -175,6 +177,7 @@
   "dce4c3df9c5bce337377": "2026-12-25T09:18:33+00:00",
   "de353d075ab42f918099": "2026-12-23T10:18:32+00:00",
   "e095b55db3e682ad93f2": "2026-12-19T11:30:10+00:00",
+  "e1ccaf79ba9634f5277a": "2026-12-31T00:18:55+00:00",
   "e2109435c96d491fb069": "2026-12-23T23:17:56+00:00",
   "e3897d167421d4265420": "2026-12-19T11:30:10+00:00",
   "e3cdb615fdd05a51054b": "2026-12-30T00:17:39+00:00",
@@ -46334,7 +46337,104 @@
   },
   "2026-12-31 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "عندما زارني ابني في فيلتي الجديدة لم يهنئني، بل قرر أن يأخذ البيت الرئيسي ويرسلني إلى بيت الضيوف، لكن كلمة واحدة مني غيّرت ملامحه",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2882,
+     "wp_media_id": 2880,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo entró en mi villa nueva sin tocar y dijo que su esposa viviría en la casa principal mientras yo me quedaba en la casita de huéspedes, pero lo que habían planeado era mucho peor",
+     "warnings": [
+      "часть 1: 709 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2881,
+     "wp_media_id": 2880,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2026/12/interes-20261231-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils est entré dans ma villa en disant que sa femme adorerait y vivre et m'a ordonné de partir dans la maison d'amis, mais ce qu'il avait déjà préparé m'a glacée",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4407,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-hkg1-1.xx.fbcdn.net/v/t39.30808-6/939719745_1739239487594743_5978677449432013996_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wB4ubqIywPUQ7kNvwFCh2cg&_nc_oc=AdrxrMtmYsq4so6TNOR3Y5TZw9IDx3qYz1aPS9HlYW3Bd4KJrHeMHEiTlyEMIE9vdUE&_nc_zt=23&_nc_ht=scontent-hkg1-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VhxmIFfjifo2tZOF06pdAA&_nc_tpa=Q5bMBQI6ksA-uFprOhndsG66Pkx3zzYbuflV2ftqPYQm9MeJ0T7Jrnep9AFbRKhwEYwrFNu1dV8V3KshnA&oh=00_AQaK4degjshkz0XT-K8kj4h6EFuBgL03KTF3KBBuqfDtSQ&oe=6B3B76B2",
@@ -46346,7 +46446,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261231-2330-fr.jpg"
    },
    "source_key": "post:100045261260562_1739503147568377",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -47167,7 +47267,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1739856967532995": {
    "fingerprint": "20a581b6bf2bad45f948",
