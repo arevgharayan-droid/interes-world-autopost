@@ -24,6 +24,7 @@
   "18e5cac84c8f3f10b48b": "2026-12-30T00:03:28+00:00",
   "1b158d15b38142fa254c": "2026-12-18T22:30:53+00:00",
   "1bd8942984940c0570ec": "2026-12-19T11:33:29+00:00",
+  "1bf3a091d632945d6dfb": "2027-01-01T01:09:14+00:00",
   "1d820c27e8609a222cd4": "2026-12-23T23:26:29+00:00",
   "1e6b16967442ad8b2286": "2026-12-27T11:40:26+00:00",
   "1ea9d38e54a98398b1a1": "2026-12-23T10:26:43+00:00",
@@ -87,6 +88,7 @@
   "6b3a00fad59a8d179e12": "2026-12-20T23:12:39+00:00",
   "6c5f1ae8f7b69bab0c2b": "2026-12-26T11:34:17+00:00",
   "6d816685e732d9a4d109": "2026-12-27T11:35:26+00:00",
+  "6e088a3930d1dedbb1ea": "2027-01-01T01:09:14+00:00",
   "6f2b531d026ab319d225": "2026-12-30T00:03:28+00:00",
   "70344fd766c52e9f7d1a": "2026-12-27T11:48:34+00:00",
   "707a02114461131bce70": "2026-12-20T23:16:07+00:00",
@@ -120,6 +122,7 @@
   "a32528a67b82e02fff1d": "2026-12-30T00:11:59+00:00",
   "a37029ffdeb8d4cc2cbf": "2026-12-23T10:22:45+00:00",
   "a4777ca7ecbc8de967f7": "2026-12-20T23:20:32+00:00",
+  "a7ac318f36131e66428d": "2027-01-01T01:09:14+00:00",
   "a7dc3c7701c4ffe1a74d": "2026-12-28T00:52:56+00:00",
   "a89ffcb89f780dbd188e": "2026-12-23T09:52:24+00:00",
   "af2c1aa8339ba4b269ba": "2026-12-23T10:15:30+00:00",
@@ -48954,7 +48957,89 @@
   },
   "2027-01-01 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "بعد ستة أيام من ولادتي أخذ زوجي سيارتي إلى عشاء عائلته وتركني مع رضيعتي، فاتصلت بأبي الذي لم أكلمه منذ عامين، وحين رأوا من جاء ليأخذنا توقف الضحك على مائدتهم",
+     "warnings": []
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Seis días después de dar a luz, mi marido se llevó mi coche a una cena familiar, pero cuando vio quién había venido a buscarme, la risa se le acabó",
+     "warnings": [
+      "часть 2: 584 слов"
+     ],
+     "wp_media_id": 2918,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Six jours après mon accouchement, mon mari est parti dîner chez sa mère avec ma voiture, et quand mon père a envoyé son chauffeur, le rire a cessé autour de la table",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4465,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2027-01-01T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939739159_1758150725703619_467315556847536175_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=13ibF1ZxoJAQ7kNvwES9iHd&_nc_oc=AdptMMzJS-_w5t6uANbE4ZG3Fpo3sTGbuzmwHWNMGRA4wFGvjSAeRbYdfrj7oBw_zFU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ro4MQSToLENbYB2WtsrXwQ&_nc_tpa=Q5bMBQLGEqKFj8mLF00iZyCPgDFhX_NnhBgf9X5dlzMfCIvcM66bWnZWMDHUDtsnudgHpbyBCqY4CnA9-w&oh=00_AQbU2Jo2vcnM4hJ67wV4UO7dJ7E_lofK5Rd6oT1S0MM_Cw&oe=6B3CD6B0",

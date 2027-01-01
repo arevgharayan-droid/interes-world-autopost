@@ -106,9 +106,11 @@
   "8b17640fc26770ba56c2": "2026-12-23T09:52:18+00:00",
   "8c97dcbd03704e4a0805": "2026-12-20T23:13:10+00:00",
   "8cc1e338f4c78f86d0a8": "2026-12-18T22:32:03+00:00",
+  "931c75c2fbf462e2da53": "2027-01-01T01:09:15+00:00",
   "9334216bd71d10db5ba3": "2026-12-30T23:57:01+00:00",
   "93976598c791089d2aae": "2026-12-28T00:49:22+00:00",
   "93e357e17597e1f372cc": "2026-12-30T00:02:17+00:00",
+  "94d53308317f4d75804d": "2027-01-01T01:09:15+00:00",
   "96a102bcf7e665e74e58": "2026-12-25T09:19:23+00:00",
   "9c85f45d07fc81abd7ee": "2026-12-28T00:54:03+00:00",
   "9d50c971fa08906da21e": "2026-12-20T23:12:12+00:00",
@@ -122,6 +124,7 @@
   "a74aea3601d84a3f5107": "2026-12-23T23:16:45+00:00",
   "a75d53206827c9d34825": "2026-12-23T10:17:18+00:00",
   "a7813449eead016a7bc6": "2026-12-28T00:58:15+00:00",
+  "ae35cc2e4ac2ee2e86e6": "2027-01-01T01:09:15+00:00",
   "b0adc46cbbd855d1588b": "2026-12-27T11:41:24+00:00",
   "b11bbc9697c60f244298": "2026-12-23T10:13:57+00:00",
   "b750eeaea85745c22532": "2026-12-26T11:34:20+00:00",
@@ -29909,7 +29912,90 @@
   },
   "2027-01-01 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Snacha tři měsíce schovávala dvojčata v zapnutých overalech a nikomu je nedovolila svléknout, na Štědrý den jsem jim je rozepnula a s pláčem jí volala, jestli to můj syn ví",
+     "warnings": [
+      "часть 1: 262 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4468,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia nuora teneva i gemelli coperti da capo a piedi da tre mesi, ma la vigilia di Natale ho tolto loro le tutine e ho dovuto chiederle: mio figlio lo sa?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4466,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Synowa przez trzy miesiące nie pozwalała nikomu rozebrać swoich bliźniaków, a gdy w Wigilię zdjęłam im kombinezony, zadzwoniłam do niej z płaczem",
+     "warnings": [
+      "часть 1: 261 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4467,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/990460477_1767376064781085_2805860466615692453_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=33FOWjVR6woQ7kNvwGgw0hZ&_nc_oc=AdqNm5sBPnfYKbV-cCZb6IBNz7yIPLUVZgWv0BG1nU06ZsKkmsIXbiXpsGAU8pD7zZc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YbN3-pQHdGlUAN7TsyZcTg&_nc_tpa=Q5bMBQL1-WSxsWd8klHalT1l52DRPXZ8YJMfI4KKdAI2OBequWFH2NXu73m7JHhwWddteHR24Kkyxp1MfQ&oh=00_AQYaMPlBg7Upn4YXL_AJIVcnEusU8M_4FutER39IpTuCiQ&oe=6B3CDBD9",
@@ -29921,7 +30007,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1100-it.jpg"
    },
    "source_key": "post:100045261260562_1767376118114413",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -31390,7 +31476,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",
