@@ -16,6 +16,7 @@
   "1e807872d661fd3acf45": "2026-12-23T23:15:52+00:00",
   "20c3d79b4ec4e3349b76": "2026-12-28T00:51:37+00:00",
   "2136b6d98cb6973de2b0": "2026-12-18T22:30:54+00:00",
+  "21da81465a15e89fe17c": "2027-01-01T01:13:02+00:00",
   "23c8eb910367ebd2101a": "2026-12-23T23:15:07+00:00",
   "247949ce83ddefde014f": "2026-12-18T22:40:12+00:00",
   "26ff113cd28d07cd1b0f": "2026-12-31T00:02:26+00:00",
@@ -123,6 +124,7 @@
   "f6e152963a4b72419293": "2026-12-30T23:58:26+00:00",
   "f94478f5863a89a0a64c": "2026-12-18T22:31:50+00:00",
   "f9918d60e5a26d04d4ea": "2026-12-20T11:37:48+00:00",
+  "fbbd2cbb72a3bf20af5b": "2027-01-01T01:13:02+00:00",
   "ff32854a36e254f829c4": "2026-12-30T23:57:05+00:00"
  },
  "outputs": {
@@ -28805,7 +28807,81 @@
   },
   "2027-01-01 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Через три минуты после развода я увезла дочерей, а в роддоме восемь родственников мужа праздновали рождение «наследника», пока врач не вынес новость, от которой Грант рухнул на колени",
+     "warnings": [
+      "часть 1: 765 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2932,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Boşanma kararından üç dakika sonra kızlarımla yola çıktım, eski kocamın ailesi hastanede oğlunu kutlarken bir doktor koşarak çıktı ve Grant'in çığlıkları başladı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2933,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939740531_1761913188660706_1909858354324999760_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JxXfa_l2rRwQ7kNvwEUpluM&_nc_oc=AdpEh39FDxwZRpSpVmvr3LK6QHWqADDuQQgzRIuOP0iSHoIZjEOpHsxvnga0uSACdbY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RMN04O2KyFje_ndVPK2OVQ&_nc_tpa=Q5bMBQJpjW_BBwx4twNHrW8grb_jPjnHUrL2ncH2IJNGK6satokVAikgk9Ik0ad99wLfstBKmFbd2cVutg&oh=00_AQYTV2t2H2HGj_I2PIbwHDkAWI5cE3ejMuALtjWKDLfa2Q&oe=6B3CD2CA",
@@ -28817,7 +28893,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1830-ru.jpg"
    },
    "source_key": "post:100045261260562_1761913525327339",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30265,7 +30341,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1761923565326335": {
    "fingerprint": "919eeb7e82c5511e701c",
