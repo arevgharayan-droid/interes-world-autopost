@@ -11,6 +11,7 @@
   "18b2bb20872c14de470d": "2027-01-01T01:11:28+00:00",
   "1bf11df9bb34d0b23640": "2026-12-25T18:48:02+00:00",
   "1d817d202283431432ae": "2026-12-28T00:57:13+00:00",
+  "1dc780860d79a4145a9a": "2027-01-01T01:16:50+00:00",
   "2e8a32b518f04a0a5fa7": "2026-12-26T11:34:03+00:00",
   "35391da0fd1e5020e8db": "2026-12-23T23:11:58+00:00",
   "355cbfa967a6ddea6dc6": "2026-12-27T11:40:57+00:00",
@@ -22736,7 +22737,72 @@
   },
   "2027-01-01 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My whole family skipped my Harvard graduation for my brother's backyard barbecue, but three days later my father called me seventeen times begging for help",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4504,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939720283_1754507109401314_6180936753492289464_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6P2x0MoygJ8Q7kNvwGrhNJA&_nc_oc=AdqmRNwFz-ZnlwWP2NgNVQmX1jdBTCaNjggvI7MokXCE5PLOmmcgu10vEhMzYhWVMN0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yhZFFtM6hiXDvDLkBKIprw&_nc_tpa=Q5bMBQKIHgfFbJu1yytVucBK28cIyTWjF8wqtmpfiedpn-bCIAxe0Twq-1SRRdYVq6lxS1gFukY4AYkl0A&oh=00_AQa-Sx_2VjgNF0L7nQ940ki-aXNugS__rA9BtSJZ24hGgg&oe=6B3CE6C6",
@@ -22748,7 +22814,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1830-en2.jpg"
    },
    "source_key": "post:100045261260562_1754507346067957",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23902,7 +23968,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754621369389888": {
    "fingerprint": "25fb9f9a9fc02b9251c0",
