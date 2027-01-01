@@ -56,6 +56,7 @@
   "3b76480354d949edf102": "2026-12-25T18:51:19+00:00",
   "3cf8d20302b928bb2534": "2026-12-28T01:08:44+00:00",
   "3d8849ada2397af022d5": "2026-12-23T10:15:30+00:00",
+  "3e35d28c90f78c8e65a9": "2027-01-01T01:31:34+00:00",
   "3ef3639d12eefc620a84": "2026-12-27T11:44:28+00:00",
   "3f71b8330cef0e6018c2": "2026-12-28T00:56:19+00:00",
   "40b88c05f507b6b05cb9": "2026-12-23T10:18:32+00:00",
@@ -77,6 +78,7 @@
   "54b4f749f74c958dc60e": "2026-12-27T11:48:34+00:00",
   "57f0e9f9f307c9760da8": "2026-12-28T00:49:24+00:00",
   "580ee0e2afc886471f5f": "2026-12-30T23:57:02+00:00",
+  "583481a7fcb89b315db8": "2027-01-01T01:31:34+00:00",
   "59152b7c9d3397a24ab9": "2026-12-29T01:45:19+00:00",
   "5b1e789fd1544ece8f39": "2026-12-27T11:37:58+00:00",
   "5d3f8a7787654b73c5ea": "2026-12-18T22:38:02+00:00",
@@ -144,6 +146,7 @@
   "b65f5059e09498808b81": "2026-12-28T01:08:44+00:00",
   "b6c503b2df2b976b7c65": "2026-12-29T23:59:43+00:00",
   "b75964a97db1d0824b37": "2026-12-26T11:44:47+00:00",
+  "b7bdd78d07ab962f0d4e": "2027-01-01T01:31:34+00:00",
   "b84c20858c854fe193a9": "2026-12-25T09:18:33+00:00",
   "bc43fb6e224f2092b370": "2026-12-29T01:49:45+00:00",
   "bd2975f72ada3883c5b9": "2026-12-30T00:17:39+00:00",
@@ -50095,9 +50098,126 @@
   },
   "2027-01-01 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "زوجتي قضت ليلتين بلا نوم لتطبخ ٣٨ طبقاً لحفل حفيدتنا، وعندما قالت كنتي أمام الجميع إن الطعام بسيط وأخذت الضيوف إلى مطعم، التقطتُ صورة واحدة واتخذتُ قراراً غيّر كل شيء",
+     "warnings": [
+      "часть 3: 352 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2960,
+     "wp_media_id": 2958,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposa pasó dos noches sin dormir cocinando 38 platos para 75 invitados, y mi nuera se llevó a todos a un restaurante delante de ella, pero yo tomé una decisión",
+     "warnings": [
+      "часть 1: 705 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2959,
+     "wp_media_id": 2958,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-2330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma femme a passé deux nuits blanches à préparer 38 plats pour 75 invités, et quand ma belle-fille a tout balayé d'un mot, ma décision du soir a fait sonner le téléphone dès l'aube",
+     "warnings": [
+      "часть 1: 793 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4533,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T23:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939768764_1759797045538987_6077812745704819253_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XgjMbX2aJsIQ7kNvwF059br&_nc_oc=AdpRUJIFizj3EkgP36u-FohmSVIf4YLz72YSlP6J6agW8Sf7BHTAjJovP-8yPsKeoE4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Sp-HGZUdCL-Aj-Y2jv-CVg&_nc_tpa=Q5bMBQI_6s1qDEGbWbgsyxVlfTodZW18Dl8RSbez0fK9sqslfPwHz3enl32ePwN9cTmZysjSy2XSvMxeeA&oh=00_AQbVxSzUdC5i3kwaExg0Jzf1andX-NMeGv49CO0ICtYUmw&oe=6B3CE618",
+    "link": "https://www.facebook.com/story.php?story_fbid=1759797535538938&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My wife spent two sleepless nights preparing 38 dishes for 75 relatives attending our granddaughter’s birthday party. Despite her aching hands, she carefully arranged every plate. My daughter-in-law glanced at the food and said, “This is too simple. Let’s take everyone to a restaurant instead.” I didn't protest. I silently snapped a photo and made one decision. By the following morning, they were calling repeatedly, begging me to reverse it...\n\nThe list landed on our kitchen table less than twenty-four hours before the celebration.\n\nMy daughter-in-law, Tiffany, unfolded a sheet of paper and pushed it toward my wife as casually as handing her a shopping receipt.\n\n“Mom, I just need you to handle the food.”\n\nGloria adjusted her reading glasses and examined the list.\n\nThirty-eight dishes.\n\nRoast chicken without garlic. Beef stew with extra onions. Gluten-free cornbread. Dairy-free macaroni and cheese. Vegan stuffed peppers. Homemade croissants. Three macaron flavors. Red velvet cake. Peach cobbler. Fresh lemonade.\n\nAlmost every dish came with specific instructions.\n\nGloria raised her eyes.\n\n“How many guests?”\n\n“Seventy-five,” Tiffany said. “It’s Kayla’s eighteenth birthday. You run a restaurant. This shouldn’t be that difficult.”\n\nMy son, Kevin, stood behind his wife, holding his phone. He briefly examined the list before returning his attention to the screen.\n\nI expected him to say something.\n\nHe didn't.\n\nGloria neatly folded the paper.\n\n“Okay.”\n\nThat single word had sustained our family for forty years.\n\nOkay when bills came early.\n\nOkay when Kevin wanted something we could scarcely afford.\n\nOkay when Gloria's small restaurant struggled and I worked additional driving shifts across Chicago to keep the electricity on.\n\nBut this time, something sounded different.\n\nTiffany smiled.\n\n“I knew we could count on you.”\n\nShe and Kevin departed ten minutes later.\n\nAs soon as the door shut, I picked up the list.\n\n“We don’t have to do this.”\n\nGloria was already checking the refrigerator and counting eggs.\n\n“It’s Kayla’s birthday.”\n\n“That doesn’t make this reasonable.”\n\n“No,” she said softly. “But Kayla didn’t make the list.”\n\nAn hour later, we drove north along rain-soaked streets, visiting three grocery stores for specialty flour, puff pastry, fresh basil, and other ingredients Tiffany considered essential.\n\nThe groceries cost $587.\n\nI knew precisely where the money came from.\n\nGloria had been collecting her restaurant tips in a coffee can under the register to repair the oven at Gloria’s Corner.\n\nShe folded the receipt and passed it to me without mentioning the repairs.\n\nWe arrived home just before midnight.\n\nGloria put on her apron.\n\nI made coffee.\n\nFor hours, our kitchen operated like a silent production line. She kneaded dough, seasoned meat, made custard, rotated baking trays, and labeled everything according to the dietary requirements.\n\nI peeled potatoes and cleaned mixing bowls while sitting beside the kitchen island because twenty years of driving had made standing for extended periods painful for my lower back.\n\nAt one in the morning, another message arrived from Tiffany.\n\nShe'd forgotten two guests who didn't eat red meat and another vegan guest.\n\nCould Gloria prepare additional options?\n\n“Nothing fancy,” the message said.\n\nGloria placed her phone facedown and kept kneading.\n\nAt 4:07, a sudden gasp woke me.\n\nI'd fallen asleep in the chair.\n\nGloria stood near the oven, clutching one hand with the other. Two fingers bore a red mark from touching a hot rack.\n\n“Sit down,” I said.\n\n“The croissants—”\n\n“Can wait.”\n\n“They can’t.”\n\nFor five minutes, I pressed a cold towel against her fingers while she monitored the stove.\n\nHer exhausted eyes were red.\n\n“Why didn’t you wake me?”\n\n“You looked peaceful, Hank.”\n\nThose words stayed with me.\n\nShe'd spent the entire night fulfilling an unreasonable demand, yet she was still concerned about my rest.\n\nBy sunrise, almost every kitchen surface was covered with something she'd prepared.\n\nThen Gloria made two additional dishes that weren't on Tiffany's list.\n\nTomato soup for Kevin, because it was all he'd eat whenever he was sick as a child.\n\nPeach cobbler, because he'd made his first one in that same kitchen at fourteen.\n\nShe positioned the soup near our son's seat.\n\nThat afternoon, six folding tables filled our backyard beneath balloons and simple string lights. We'd borrowed chairs from the church hall and neighbors on our block.\n\nThirty-eight dishes sat beneath lids and aluminum foil.\n\nGloria stood next to me, a thin bandage wrapped around her fingers.\n\n“It’s beautiful,” I told her.\n\nShe rested her head against my shoulder for a brief, peaceful moment.\n\nKevin and Tiffany came early.\n\nTiffany photographed the backyard before bothering to greet Gloria. Her parents arrived shortly afterward, calling the arrangement “homey” with deliberately polite smiles.\n\nKayla appeared with several friends. One girl raised her phone and recorded the tables as though our backyard were something entertaining to share.\n\nBy three-fifteen, all seventy-five guests were there.\n\nChildren wandered between chairs. Relatives congregated near the garage. The aroma of roasted chicken, butter, herbs, and warm cobbler drifted through the October air.\n\nFor a few minutes, I believed everything would be fine.\n\nThen Tiffany raised an empty glass and struck it with a spoon.\n\nThe backyard fell silent.\n\n“I have a little announcement,” she said.\n\nShe announced that she'd booked a private dining room at Rosewood. The restaurant was more sophisticated, and Kayla deserved “something special” for her eighteenth birthday.\n\nThen she turned toward Gloria.\n\n“You can keep the food, of course. Don’t let it go to waste.”\n\nNobody said a word.\n\nA chair scraped against the concrete.\n\nThen another.\n\nGuests started collecting their handbags, coats, and children. Some avoided looking at us. Others offered hurried farewells that sounded awkward rather than genuine.\n\nKevin passed the tomato soup without noticing.\n\nHe didn't even glance at his mother.\n\nKayla followed her friends out the side gate without looking back.\n\nWithin minutes, our backyard was deserted.\n\nSix tables.\n\nSeventy-five chairs.\n\nThirty-eight untouched dishes.\n\nThe balloons swayed softly against the chain-link fence as steam continued rising beneath the foil.\n\nGloria stood in the kitchen doorway clutching a—\n\nRead the rest of this story in 1st comment ⬇️",
+    "wp_media_id": 4532,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-2330-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1759797535538938",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 00:00": {
    "langs": {},
@@ -50262,6 +50382,7 @@
    "link": "https://www.facebook.com/share/p/1KXpQz6j2s/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122174330132405793&id=61562173791276"
   },
+  "link:6752d1542a75782772bc": {},
   "link:67cf9c66305439afa942": {},
   "link:68e5d18949d174dc1c96": {},
   "link:69a12aa0f1250e7cd565": {},
@@ -51445,6 +51566,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 13:17",
+   "status": "used"
+  },
+  "post:100045261260562_1759797535538938": {
+   "fingerprint": "371614b27f798a71d60a",
+   "link": "https://www.facebook.com/story.php?story_fbid=1759797535538938&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2027-01-01 23:30",
    "status": "used"
   },
   "post:100045261260562_1760178808834144": {
