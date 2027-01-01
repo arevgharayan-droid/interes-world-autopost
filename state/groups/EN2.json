@@ -22358,6 +22358,13 @@
        "publish_ts": 1798787220,
        "status": "scheduled"
       },
+      "530022363528890": {
+       "attempts": 1,
+       "last_attempt": "2027-01-01T05:27:33+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798787340,
+       "status": "sending"
+      },
       "625664190627160": {
        "attempts": 1,
        "error": null,
