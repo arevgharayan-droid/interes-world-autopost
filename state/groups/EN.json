@@ -20,6 +20,7 @@
   "4c58ab68210170fef78a": "2026-12-28T00:50:25+00:00",
   "56354f06cf4810c710d1": "2026-12-23T23:16:13+00:00",
   "581a1bddc563715730b7": "2026-12-23T23:14:56+00:00",
+  "5e6c6f1afdb32599066c": "2027-01-01T01:14:09+00:00",
   "63eb03f7214d476b563f": "2026-12-20T23:11:34+00:00",
   "650402ffbf07532a4c52": "2026-12-25T09:18:02+00:00",
   "6bca8bd469f7538eced2": "2026-12-20T17:37:15+00:00",
@@ -13872,7 +13873,72 @@
   },
   "2027-01-01 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I married my wealthy 72-year-old employer so my daughter and I would have a home, and after he died his lawyer said he knew I would fall for it",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4492,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939767300_1758259132359445_6264565607568369741_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=N1soDn08UEYQ7kNvwGCRHNg&_nc_oc=AdpMjsafUeoJSpzmcU7DoZe6wWca8Zaky5EKgme5C0NS6Aen_OftBGgRfpqEGMvTFCI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yRPpET_7IOQRBntz5TIOBg&_nc_tpa=Q5bMBQK7I0XrxGNzWjPxNfK-j5iScf295GxXnHnUiI6xAUrx6J5SEuBD-o4qw1f14QVtp6__CN_2s_5hPw&oh=00_AQY2aAVKJoHlrkL77wxgAFQUSzoWbJDVbdmZ6oGs9JCZvA&oe=6B3CD745",
@@ -13884,7 +13950,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1830-en.jpg"
    },
    "source_key": "post:100045261260562_1758259415692750",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -15122,7 +15188,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1758439445674747": {
    "fingerprint": "65c423fed364e4d950d1",

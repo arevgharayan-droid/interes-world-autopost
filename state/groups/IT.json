@@ -120,6 +120,7 @@
   "a1c08aa31360ca0b9baf": "2026-12-25T09:19:23+00:00",
   "a26518f665e2a5a79045": "2026-12-26T11:34:20+00:00",
   "a2b4bf42e9def92ec0b5": "2026-12-23T23:15:42+00:00",
+  "a463094d338dc72900e5": "2027-01-01T01:14:09+00:00",
   "a4d71fc072a28112e159": "2026-12-27T11:35:32+00:00",
   "a56da5ae6d7006443479": "2026-12-27T11:36:53+00:00",
   "a5f1c02bb50a3643f1a7": "2027-01-01T01:11:46+00:00",
@@ -136,6 +137,7 @@
   "bc37a5ed75f0e3c81398": "2026-12-30T23:57:01+00:00",
   "bd721062b0a0e4224ce6": "2026-12-28T01:01:06+00:00",
   "c055b57295ccb8b7ddd0": "2026-12-30T00:12:27+00:00",
+  "c154d896cacd6b60f1aa": "2027-01-01T01:14:09+00:00",
   "c1cd8ac6b0e44215f064": "2026-12-27T11:39:13+00:00",
   "c1d6dc52f3eadcd5a5a6": "2026-12-18T22:32:03+00:00",
   "c25f2005b37ef426f8cb": "2026-12-20T11:36:41+00:00",
@@ -169,6 +171,7 @@
   "df34eb69bc738b94a057": "2026-12-23T23:14:46+00:00",
   "df4cc36e12fd60109872": "2026-12-20T17:37:25+00:00",
   "e3b395ce7e88a746a5d4": "2026-12-29T01:45:17+00:00",
+  "e4f8ee3e31745ec6a875": "2027-01-01T01:14:09+00:00",
   "e67bdc16727b4b46856e": "2026-12-20T23:11:09+00:00",
   "e700ee145fb6d8282517": "2026-12-28T01:01:06+00:00",
   "e946d892dfd16c89e870": "2026-12-18T22:41:02+00:00",
@@ -30231,7 +30234,76 @@
   },
   "2027-01-01 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na svatbě mě sestra před všemi hosty nazvala ubohým svobodným tátou a máma k tomu křičela, že jsem k ničemu, ale pak ženich vzal mikrofon",
+     "warnings": []
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Al matrimonio di mia sorella mi hanno deriso davanti a tutti perché sono un padre single, ma quando lo sposo ha preso il microfono nessuno ha più riso",
+     "warnings": []
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na weselu siostra wskazała na mnie palcem i wyśmiała mnie jako samotnego ojca, ale gdy pan młody chwycił mikrofon, w sali zapadła cisza",
+     "warnings": []
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2027-01-01T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/990460587_1766440661541292_6233975341178974085_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VYbRoQrza70Q7kNvwF9TBSz&_nc_oc=AdpYhS1GxVan7Fn203fmcu90bJvsALrD-IVVXZ-7rDiXUltGfRkaEE9OCKYUk8QoT78&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=EIg-VLOoVCfc7jvvXkB9UQ&_nc_tpa=Q5bMBQKyMuPUk_Jc9OiEK7Kb6M3-mDfl6nu1NnIzAfsa9Eh5A3cQS1wKeXBrFDcjbGyIDrpvLCwFkhXM2Q&oh=00_AQaRrdg4CtuXnSXBdG0SvLE7-80BSweQzowWUpQazSB2-w&oe=6B3CE214",
