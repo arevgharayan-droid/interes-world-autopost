@@ -40,6 +40,7 @@
   "38a0eeb715fabf3c8e8a": "2026-12-31T00:01:03+00:00",
   "38f69015a2eba85aad67": "2026-12-20T23:12:23+00:00",
   "3a3cdfa0d6b30e229c22": "2026-12-28T00:52:56+00:00",
+  "3d6793716c0f34a2e5ed": "2027-01-01T01:09:02+00:00",
   "3ed85d6c62eaf367dfb7": "2026-12-31T00:02:39+00:00",
   "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
   "410384cecbd3e736b0b9": "2026-12-30T00:07:55+00:00",
@@ -130,6 +131,7 @@
   "ad56054f5475d678d3fe": "2026-12-27T11:37:27+00:00",
   "ae3e4fd6f85b323d6154": "2026-12-27T11:39:27+00:00",
   "b26fc580c78b4009bf56": "2026-12-28T00:56:48+00:00",
+  "b46bb94800d0e5f298a1": "2027-01-01T01:09:02+00:00",
   "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
   "b5c3595c1c606689a900": "2026-12-23T23:16:07+00:00",
   "b650e51ee9b0c65aa579": "2026-12-27T11:38:24+00:00",
@@ -171,6 +173,7 @@
   "e7b70533ae1fc62102f2": "2026-12-31T00:07:01+00:00",
   "e8a1e6936aa6225d86c4": "2026-12-27T11:39:27+00:00",
   "eabe8c19d8a14fe5e0a3": "2026-12-20T23:11:27+00:00",
+  "ec0f8cf7ca0c8553ed09": "2027-01-01T01:09:02+00:00",
   "eca7a5fadcf0ef586677": "2026-12-20T23:13:29+00:00",
   "ee7b17cf6b4f3bd67193": "2026-12-30T00:10:15+00:00",
   "f06219e83e37fbb331af": "2026-12-23T23:16:07+00:00",
@@ -22997,7 +23000,94 @@
   },
   "2027-01-01 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Einen Monat vor der Geburt hörte ich meinen Mann, einen Hauptmann der Spezialkräfte, seine schwangere Geliebte in unser Haus holen planen, doch am Tag der Geburt brachte ein Kurier einen Befehl, der alles zerstörte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4464,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een maand voor de bevalling hoorde ik mijn man, een kapitein van de special forces, zijn zwangere minnares in ons huis halen, maar toen de koerier kwam, stortte zijn hele plan in",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4463,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ouvi meu marido, capitão das forças especiais, planejar levar a amante grávida para nossa casa no dia em que nossa filha nascesse, mas o envelope que chegou naquele dia destruiu tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2915,
+     "wp_media_id": 2914,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1100-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/944783196_1498834639044070_1002273964929281671_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6G-pDxUE0roQ7kNvwHS_qzZ&_nc_oc=AdrW46z11DJ_7adanCqsBC8DbKAgldLidZi12dV0DqCSbr10Hq7Icnpz_pEDnDn9HIU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=6io7OjV5b-r8KtssAAjjUw&_nc_tpa=Q5bMBQK-E62sAbffswf1oVdOfgUhfTQ9_ds0ft8KQ_OnOhQzuAfEe9qFqf1qUcVFTCXHurmw0jkXGbWXuQ&oh=00_AQZj4vLnEAX4KV_JjFstlU7CXcfmEeHOAOhg7JtRYtHD6A&oe=6B3CE8C2",
@@ -23009,7 +23099,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1100-nl.jpg"
    },
    "source_key": "post:100067526447776_1500479528879581",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25394,7 +25484,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2027-01-01 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100069122846749_1463262675987813": {
    "fingerprint": "bb02176043329ab66fc7",
