@@ -31,6 +31,7 @@
   "7919fe769b557bb46d01": "2026-12-20T23:11:47+00:00",
   "7bda908e28924eb3c8be": "2026-12-23T23:13:59+00:00",
   "89caab3b22e92fe9e5a7": "2026-12-26T11:37:32+00:00",
+  "8da25ae4c225d6a46599": "2027-01-01T01:14:01+00:00",
   "8e5dbec00fb771e41b4b": "2026-12-30T00:04:32+00:00",
   "8fb8523ec15def37a72d": "2026-12-20T22:43:32+00:00",
   "916bea21ca6b1f82a2a3": "2026-12-30T00:10:57+00:00",
@@ -22569,7 +22570,72 @@
   },
   "2027-01-01 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "For nine summers my parents took only my brother on vacation, so the night I graduated I left an envelope on my bed and vanished without a word",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4491,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939768671_1766878841497474_5020852769144536789_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k4ZWasMHFjsQ7kNvwH9hvY4&_nc_oc=Adp9aukVblfebcw9EnSokFBwUn4kEAydnEAHrGVshH28IZCvWPXzaslw-nEccaafDt4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=b_uV5GIfcTtgw2Nur0HwrQ&_nc_tpa=Q5bMBQIonBCtNGdBFrN-EDnUBlI2BDOKs2PIu_7SQJN93yhOSQIbv6w6zeO5W2xmUKjzfkzBUChOo3ErSA&oh=00_AQYnNNGk-cMSOThMz9yzOzSrl9RkPGiiVGkbA6cfishA_w&oe=6B3CBBFB",
@@ -22581,7 +22647,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1600-en2.jpg"
    },
    "source_key": "post:100045261260562_1766879031497455",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23882,7 +23948,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1767479548104070": {
    "fingerprint": "c7b07e645ab3ea3e2323",
