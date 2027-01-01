@@ -30245,7 +30245,10 @@
      "generated": true,
      "pages": {},
      "title": "Na svatbě mě sestra před všemi hosty nazvala ubohým svobodným tátou a máma k tomu křičela, že jsem k ničemu, ale pak ženich vzal mikrofon",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4495,
+     "wp_status": "future"
     },
     "DE": {
      "pages": {},
@@ -30269,7 +30272,10 @@
      "generated": true,
      "pages": {},
      "title": "Al matrimonio di mia sorella mi hanno deriso davanti a tutti perché sono un padre single, ma quando lo sposo ha preso il microfono nessuno ha più riso",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4493,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -30281,7 +30287,10 @@
      "generated": true,
      "pages": {},
      "title": "Na weselu siostra wskazała na mnie palcem i wyśmiała mnie jako samotnego ojca, ale gdy pan młody chwycił mikrofon, w sali zapadła cisza",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4494,
+     "wp_status": "future"
     },
     "PT": {
      "pages": {},
@@ -30304,6 +30313,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-01T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/990460587_1766440661541292_6233975341178974085_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VYbRoQrza70Q7kNvwF9TBSz&_nc_oc=AdpYhS1GxVan7Fn203fmcu90bJvsALrD-IVVXZ-7rDiXUltGfRkaEE9OCKYUk8QoT78&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=EIg-VLOoVCfc7jvvXkB9UQ&_nc_tpa=Q5bMBQKyMuPUk_Jc9OiEK7Kb6M3-mDfl6nu1NnIzAfsa9Eh5A3cQS1wKeXBrFDcjbGyIDrpvLCwFkhXM2Q&oh=00_AQaRrdg4CtuXnSXBdG0SvLE7-80BSweQzowWUpQazSB2-w&oe=6B3CE214",
@@ -30315,7 +30325,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1600-it.jpg"
    },
    "source_key": "post:100045261260562_1766440931541265",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -31762,7 +31772,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1767037661481592": {
    "fingerprint": "c95234acf0771e0310ba",
