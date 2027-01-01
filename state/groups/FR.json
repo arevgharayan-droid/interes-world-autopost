@@ -52688,6 +52688,11 @@
    "note": "пропущен по просьбе",
    "slot_iso": "2027-01-02T00:00:00+04:00",
    "status": "cancelled"
+  },
+  "2027-01-02 12:00": {
+   "langs": {},
+   "slot_iso": "2027-01-02T12:00:00+04:00",
+   "status": "no_source"
   }
  },
  "source_cutoff": "2026-10-29T16:35:35+00:00",
@@ -52708,6 +52713,7 @@
    "resolved": "https://www.facebook.com/61587321322233/posts/122140366857244044/?rdid=xGphCNERh1HFmtYg&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HqbGUgGhL%2F"
   },
   "link:0a3550f1220ad3010b65": {},
+  "link:0ad2c621aea3f004eb2d": {},
   "link:0bc1e19d8bf8bcc76c2f": {},
   "link:0cba424030cc88a2f7c6": {},
   "link:0f06eb53f09ce3956fc4": {},
