@@ -56,6 +56,7 @@
   "6c09fec68aa74d1f8d3b": "2026-12-23T10:12:40+00:00",
   "6d7879e746087f32b317": "2026-12-27T11:39:03+00:00",
   "70ac5ce473fbe8647020": "2026-12-23T10:14:19+00:00",
+  "75ec584fa9cd4223be74": "2027-01-01T01:11:39+00:00",
   "7988bff0772970427dfb": "2026-12-25T09:19:06+00:00",
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
   "80f2ebc747584ee13b95": "2026-12-27T11:35:28+00:00",
@@ -81,6 +82,7 @@
   "a41f9b985b9d1f593020": "2027-01-01T01:09:07+00:00",
   "a4c50937690039d760bf": "2026-12-18T22:31:50+00:00",
   "a5e17b665f76a3545b55": "2026-12-30T00:04:58+00:00",
+  "ab9c562daf8cc94df2d0": "2027-01-01T01:11:39+00:00",
   "afe247e4c46baa919879": "2026-12-28T00:52:54+00:00",
   "b402a8d969ed0370f7ad": "2027-01-01T01:10:21+00:00",
   "b5bc3fc2e57e99339efd": "2026-12-23T10:12:40+00:00",
@@ -28688,7 +28690,81 @@
   },
   "2027-01-01 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я вернулся из Сингапура на два дня раньше и увидел, как моя беременная жена на коленях моет ноги моей матери, но то, что я нашёл в банковских выписках, изменило всё",
+     "warnings": [
+      "часть 3: 411 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2927,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hamile karımın mermer zeminde annemin ayaklarını yıkamaya zorlandığını görünce sessizce iki bavul hazırladım, ama banka hesaplarındaki gerçek her şeyi değiştirdi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2928,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741976_1760446178807407_7312536126027845378_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9p8_2X2F1jEQ7kNvwEc3tkf&_nc_oc=Adq2Ykd0QxXOhrtEv6Tg0vtyArEtxb9xlgjja2YKpDMC4TPQV1Qxn5c_9DngzytJ7Qg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=KG7UvHWpNKK13SGWhcAMUg&_nc_tpa=Q5bMBQLhIEzx1WRypKQrIIV3QH-wwyMEL-K9c3HPN0NPZysB2J_OYL0AJ1epNTZC8pPaqRTeWaXXbLhfIQ&oh=00_AQZcMzt11VSoMPSla4wxV-B0_cEA139SqdYHfmZTLQROPg&oe=6B3CC2A6",
@@ -28700,7 +28776,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1600-ru.jpg"
    },
    "source_key": "post:100045261260562_1760446398807385",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30135,7 +30211,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1760641418787883": {
    "fingerprint": "5e80d33fe492345c68ea",
