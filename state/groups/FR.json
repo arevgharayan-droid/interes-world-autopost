@@ -48964,7 +48964,18 @@
      "generated": true,
      "pages": {},
      "title": "بعد ستة أيام من ولادتي أخذ زوجي سيارتي إلى عشاء عائلته وتركني مع رضيعتي، فاتصلت بأبي الذي لم أكلمه منذ عامين، وحين رأوا من جاء ليأخذنا توقف الضحك على مائدتهم",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2920,
+     "wp_media_id": 2918,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -48987,6 +48998,8 @@
      "warnings": [
       "часть 2: 584 слов"
      ],
+     "wp_error": null,
+     "wp_id": 2919,
      "wp_media_id": 2918,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1100-fr.jpg",
      "wp_site": {
@@ -48994,7 +49007,8 @@
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -49040,6 +49054,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-01T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939739159_1758150725703619_467315556847536175_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=13ibF1ZxoJAQ7kNvwES9iHd&_nc_oc=AdptMMzJS-_w5t6uANbE4ZG3Fpo3sTGbuzmwHWNMGRA4wFGvjSAeRbYdfrj7oBw_zFU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ro4MQSToLENbYB2WtsrXwQ&_nc_tpa=Q5bMBQLGEqKFj8mLF00iZyCPgDFhX_NnhBgf9X5dlzMfCIvcM66bWnZWMDHUDtsnudgHpbyBCqY4CnA9-w&oh=00_AQbU2Jo2vcnM4hJ67wV4UO7dJ7E_lofK5Rd6oT1S0MM_Cw&oe=6B3CD6B0",
@@ -49051,7 +49066,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1100-fr.jpg"
    },
    "source_key": "post:100045261260562_1758150879036937",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50392,7 +50407,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1758245619027463": {
    "fingerprint": "533cd2d7cb737dd79616",
