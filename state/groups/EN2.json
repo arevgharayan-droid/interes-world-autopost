@@ -36,6 +36,7 @@
   "97b6331d0360bbde7d9b": "2026-12-27T11:38:45+00:00",
   "98569c2737156dff2462": "2026-12-31T00:05:00+00:00",
   "9c9a9be1a8602be9883f": "2026-12-27T11:37:03+00:00",
+  "9e266dd1e91ac2ccbf0a": "2027-01-01T01:08:54+00:00",
   "9f0b82c4b2043e894466": "2026-12-23T10:14:09+00:00",
   "a26f0dc9acf48c622ba2": "2026-12-25T09:18:08+00:00",
   "a29ce3adc3d7e26aaab3": "2026-12-25T18:49:50+00:00",
@@ -22230,7 +22231,75 @@
   },
   "2027-01-01 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My daughter-in-law told me there was no room for me in the beach house I bought after 38 years at a sewing machine, and after one phone call to my attorney, two sheriff's cruisers changed her whole weekend",
+     "warnings": [
+      "часть 1: 700 слов",
+      "часть 2: 532 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4462,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939771416_1767479434770748_7638641640404547780_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fWDMWGBMP_wQ7kNvwHBYE7t&_nc_oc=AdpqQy9yKIcIVczH-VsX-pjWJF_Va9kuzyqsIgvhx29lnZql0XdExiTwfTtHn3zq6LY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=66vue6fYgNlLUrkHfKF7eg&_nc_tpa=Q5bMBQIKTzwZzlOEAeKivZzaXP2Tcf5D2JeMCW2rUBC1uboTua3gDWhtqkBhsorJqKlEckJwnl1zaYLbEQ&oh=00_AQYadibpQm0MIe-zekI_CTzPSJ_grHZVEJ1immUSgGg-MQ&oe=6B3CBEDE",
@@ -22242,7 +22311,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1100-en2.jpg"
    },
    "source_key": "post:100045261260562_1767479548104070",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23557,7 +23626,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1716204673402384": {
    "fingerprint": "1af7da8547af99cafa74",
