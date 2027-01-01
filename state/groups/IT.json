@@ -30214,13 +30214,15 @@
       },
       "1464271766772960": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122113525737575646_3385495848307470",
        "error": null,
        "last_attempt": "2027-01-01T05:38:17+04:00",
        "mode": "schedule",
        "photo_id": "122113525707575646",
        "post_id": "1464271766772960_122113525737575646",
        "publish_ts": 1798788540,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Snacha tři měsíce schovávala dvojčata v zapnutých overalech a nikomu je nedovolila svléknout, na Štědrý den jsem jim je rozepnula a s pláčem jí volala, jestli to můj syn ví",
@@ -30625,7 +30627,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1100-it.jpg"
    },
    "source_key": "post:100045261260562_1767376118114413",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
