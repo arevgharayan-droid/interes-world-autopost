@@ -2116,7 +2116,7 @@
   "1326260617244165_122130152109498184": "2026-12-31T14:42:16+00:00",
   "1326260617244165_122130152529498184": "2026-12-31T17:24:11+00:00",
   "1326260617244165_122130152895498184": "2026-12-31T19:51:37+00:00",
-  "1326260617244165_122130357669498184": "2027-01-01T01:09:47+00:00",
+  "1326260617244165_122130357669498184": "2027-01-01T07:38:27+00:00",
   "1326260617244165_122130358035498184": "2027-01-01T01:11:38+00:00",
   "1326260617244165_122130358509498184": "2027-01-01T01:13:16+00:00",
   "1326260617244165_122130359247498184": "2027-01-01T01:15:41+00:00",
@@ -23290,13 +23290,15 @@
       },
       "1462155476987541": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122117573709567857_1767080858116097",
        "error": null,
        "last_attempt": "2027-01-01T05:09:16+04:00",
        "mode": "schedule",
        "photo_id": "122117573649567857",
        "post_id": "1462155476987541_122117573709567857",
        "publish_ts": 1798787100,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Einen Monat vor der Geburt hörte ich meinen Mann, einen Hauptmann der Spezialkräfte, seine schwangere Geliebte in unser Haus holen planen, doch am Tag der Geburt brachte ein Kurier einen Befehl, der alles zerstörte",
@@ -23421,7 +23423,7 @@
        "photo_id": "122130357609498184",
        "post_id": "1326260617244165_122130357669498184",
        "publish_ts": 1798787400,
-       "status": "scheduled"
+       "status": "published"
       },
       "1338630212673029": {
        "attempts": 1,
@@ -23488,6 +23490,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 2915,
+     "wp_live": true,
      "wp_media_id": 2914,
      "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1100-nl.jpg",
      "wp_site": {
