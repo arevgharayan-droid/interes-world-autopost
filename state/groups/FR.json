@@ -49196,7 +49196,18 @@
      "title": "منعتني عائلة زوج ابنتي من دخول فندق فاخر وسألوني إن كنت أستطيع تحمّل تكلفة الحضور، وحين اقترب مدير الأمن منّي تلاشت ابتساماتهم",
      "warnings": [
       "часть 3: 405 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 2936,
+     "wp_media_id": 2934,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -49219,12 +49230,17 @@
      "warnings": [
       "часть 2: 544 слов"
      ],
+     "wp_error": null,
+     "wp_id": 2935,
+     "wp_media_id": 2934,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1330-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -49270,6 +49286,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-01T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939738734_1751246903060668_5949646302893668823_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k1z6SMq7BLYQ7kNvwGpFP_1&_nc_oc=Adp38wxLiI08W2W956w8JBYqegWQbuuf_2FBBw05z22qkBe9VPnmH8M8YOMK26lkhdA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=29_J2vnM8iukspZrsxUaDg&_nc_tpa=Q5bMBQLRZpPy9dUYk-TGXTFXfs05JOiXgJthvraJvhpTgM3g-XoENeMH1xRobPZHq-2sc4QbeD6XsWNNJQ&oh=00_AQbU8F-Ns40JVlEFbzLyTeZ6BeO4TvJpX2o854cf_ywg1w&oe=6B3CC3D5",
@@ -49281,7 +49298,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1330-fr.jpg"
    },
    "source_key": "post:100045261260562_1751247096393982",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50459,7 +50476,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1751420999709925": {
    "fingerprint": "97fadf5eaea0e6a7505c",
