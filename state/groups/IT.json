@@ -30544,7 +30544,23 @@
   "2027-01-01 21:00": {
    "langs": {},
    "slot_iso": "2027-01-01T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767992_1767409244777767_8335846779300355360_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=FGN8DWwS_UAQ7kNvwH54bxZ&_nc_oc=AdpkLuc9-NFWuVUJ0mGYkKfcNj70PB67y3sWtoJ9oFE5jZNUFOvv7v0BVikqGcmjD9Y&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=rmjCSsITTRmqR8QVMRY-7g&_nc_tpa=Q5bMBQIViCIVAM_KlKTLoDy8QI9tDKrOc2fy1Ns9sEI6YaRwSf0FIMg85ZClEHQDqnSqw3tkJRb2kjDWww&oh=00_AQb2Ig1-uUueI8LcZ0dtxzJ5Bgaj_jGndZgHKNON1d-GwQ&oe=6B3CE0DE",
+    "link": "https://www.facebook.com/story.php?story_fbid=1767409284777763&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My son excluded me from his wedding, then demanded $150,000 to cover his extravagant reception and honeymoon. “Be grateful I’m even allowing you to contribute!” he sneered. I looked at the invoice and smiled. He assumed I was a helpless widow desperate to buy his affection. But he'd overlooked one little secret: I owned the hotel where his dream wedding was scheduled. And I had a surprise waiting for him.\n\nMy son banned me from his wedding, then handed me a $150,000 bill for the reception and honeymoon.\n\nWhen I refused to thank him for the opportunity, he laughed and said, “Be grateful I’m even allowing you to contribute.”\n\nI stared at his message before quietly smiling.\n\nI'm Margaret Whitmore, sixty-four, a widow, and apparently an embarrassment to my son, Ethan.\n\nAt least, that's what his fiancée, Vanessa, wanted people to believe.\n\nThree months earlier, Ethan and Vanessa visited me to discuss their wedding plans.\n\nThey envisioned a luxurious ceremony at the Grand Bellamy Hotel, followed by a two-week honeymoon in the Maldives.\n\nI congratulated them and offered to contribute $20,000.\n\nVanessa laughed.\n\n“Margaret, that barely covers the flowers.”\n\nEthan squeezed her hand.\n\n“Mom, Vanessa’s family has expectations. We need something sophisticated.”\n\nI glanced around my living room, at the furniture my late husband had made and photographs from Ethan's childhood.\n\n“Sophisticated enough to forget where you came from?”\n\nEthan rolled his eyes.\n\n“Please don’t start.”\n\nTwo weeks later, I was removed from the guest list.\n\nVanessa called to explain.\n\n“The guest list is extremely exclusive. We’re prioritizing people who fit the atmosphere.”\n\n“And I don’t?”\n\nShe paused.\n\n“Your presence might make certain guests uncomfortable.”\n\nI heard Ethan laughing behind her.\n\nThat hurt most of all.\n\nAfter my husband died, I'd worked sixteen-hour days, cleaned offices, sacrificed vacations, and sold my jewelry to put Ethan through college.\n\nApparently, those sacrifices hadn't earned me a seat at his wedding.\n\nThen the invoice arrived.\n\nReception: $112,000.\n\nHoneymoon: $38,000.\n\nTotal: $150,000.\n\nIt included a payment deadline and a cheerful message from Ethan.\n\n“Consider it your contribution to our future. You should be grateful.”\n\nI didn't shed a tear.\n\nInstead, I opened my laptop and contacted my attorney, Daniel Mercer.\n\n“Daniel, remember the family trust we discussed?”\n\n“Of course.”\n\n“And the commercial property arrangements?”\n\n“Yes. Margaret, what happened?”\n\nI sent him the invoice.\n\nHe remained silent for several seconds.\n\nThen he asked, “Does Ethan understand who owns the Grand Bellamy?”\n\nI glanced at my late husband's photograph.\n\n“No,” I replied. “And I think it’s time he learned.”\n\nMy son had overlooked one important detail.\n\nI'd spent twenty years quietly building a business empire.\n\nAnd the hotel where he planned to celebrate his dream wedding?\n\nIt was mine.\n\nTo be continued in C0mments 👇\"",
+    "wp_media_id": 4514,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-2100-it.jpg"
+   },
+   "source_key": "post:100045261260562_1767409284777763",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-01 23:30": {
    "adhoc": true,
@@ -30586,6 +30602,7 @@
   "link:0d080614bc9d2ba8fb21": {},
   "link:0ea45fc1457424f4e162": {},
   "link:0f06eb53f09ce3956fc4": {},
+  "link:0fb45b40d5942c689548": {},
   "link:10bda57122fa5b194a1f": {},
   "link:1151e9df87dad7647350": {
    "link": "https://www.facebook.com/share/p/18TYMGMswu/",
@@ -31994,6 +32011,14 @@
    "page_id": "100045261260562",
    "slot": "2027-01-01 11:00",
    "status": "used"
+  },
+  "post:100045261260562_1767409284777763": {
+   "fingerprint": "f86755c3fc785fde4114",
+   "link": "https://www.facebook.com/story.php?story_fbid=1767409284777763&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2027-01-01 21:00",
+   "status": "reserved"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",

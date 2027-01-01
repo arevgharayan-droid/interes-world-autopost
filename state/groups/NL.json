@@ -48,6 +48,7 @@
   "41828d959db23fd603c9": "2026-12-23T10:13:40+00:00",
   "42ec1ad57433ef6a947c": "2026-12-31T00:07:01+00:00",
   "45aa951d68326a8421fb": "2026-12-23T10:16:59+00:00",
+  "46cfdde4ca2370de00ca": "2027-01-01T01:19:01+00:00",
   "4980774fe0264b2e5a2e": "2026-12-18T22:32:07+00:00",
   "512cdb0f12ec987ccff0": "2026-12-20T23:13:29+00:00",
   "5314dfa21a85f0f8223e": "2026-12-23T10:16:59+00:00",
@@ -59,6 +60,7 @@
   "5a95d326f698a9ca0e37": "2026-12-25T18:50:08+00:00",
   "5bcd69c02c04f072b52d": "2026-12-18T22:40:23+00:00",
   "5c30b0c7fdfb557a9d60": "2026-12-23T23:12:16+00:00",
+  "5d0d32449a4063630c37": "2027-01-01T01:19:01+00:00",
   "5dac76fb05bf2ec37c16": "2027-01-01T01:10:58+00:00",
   "5f6a1440eb33068eecbc": "2026-12-26T11:39:00+00:00",
   "5fa2601d2b9e1365375c": "2026-12-23T09:52:18+00:00",
@@ -103,6 +105,7 @@
   "88c90f87cd2c5f69e9e9": "2026-12-30T23:56:57+00:00",
   "8aae7c24b3be6af65eb1": "2026-12-28T00:54:46+00:00",
   "8d590ab7a07dd6b41a17": "2026-12-30T00:07:55+00:00",
+  "8dae4b9a752e07b38461": "2027-01-01T01:19:01+00:00",
   "8f99bb1403d6ab82a530": "2026-12-23T23:16:07+00:00",
   "905b6eeb43374787c883": "2026-12-29T01:47:19+00:00",
   "910786f46543f56cd95c": "2026-12-25T18:51:38+00:00",
@@ -23772,7 +23775,99 @@
   },
   "2027-01-01 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Schwiegermutter feierte mein Scheitern mit einer Party für 30.000 Dollar und stellte die Geliebte als neue Schwiegertochter vor, doch dann zeigte ihr Konto null Dollar",
+     "warnings": [
+      "часть 1: 804 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4516,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn schoonmoeder gaf een feest van dertigduizend dollar om mijn ex te vieren, maar toen haar pinpas werd geweigerd en haar saldo op nul stond, veranderde één telefoontje alles",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4515,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Assim que o divórcio saiu, bloqueei 35 milhões; minha sogra deu uma festa de 30 mil dólares para a amante do meu marido, mas um telefonema transformou a comemoração em pesadelo",
+     "warnings": [
+      "часть 1: 875 слов",
+      "часть 2: 542 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2951,
+     "wp_media_id": 2950,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-2330-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939767949_1760957688756256_1080704519586669370_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KLHanvfZn-sQ7kNvwFhXdkX&_nc_oc=AdpEhD0gb9roeHvqf3ZsL2S1TMkP8GcSBnD0VZobhJ7N2wkb-w_JdtDrQD0XWliM5eE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4dU_N3JbpZZICU4F7oWLoQ&_nc_tpa=Q5bMBQKf4CWBsjIDU12HivMPFhSZddOiMydJV9IuFBt1l2Zj2j2ISbk2q-3-VoUXovoEeOgvpUkYUSALKA&oh=00_AQYsVAqoiNDTJ2QjbOHtnu2h2Y-JBGdVp5M2oYGnLzjxAg&oe=6B3CD45A",
@@ -23784,7 +23879,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-2330-nl.jpg"
    },
    "source_key": "post:100045261260562_1760958012089557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25533,7 +25628,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1761261648725860": {
    "fingerprint": "fcba9e548ab446a697c2",
