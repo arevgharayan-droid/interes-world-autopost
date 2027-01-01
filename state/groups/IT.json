@@ -30558,8 +30558,11 @@
        "status": "scheduled"
       },
       "1093003583899107": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2027-01-01T05:45:24+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798797180,
+       "status": "sending"
       },
       "1099258949937246": {
        "attempts": 1,
