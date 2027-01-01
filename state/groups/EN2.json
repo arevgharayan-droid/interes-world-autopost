@@ -55,6 +55,7 @@
   "cc405b0a173f8d232941": "2026-12-23T23:21:28+00:00",
   "d0e6f293860810f13214": "2026-12-23T23:15:46+00:00",
   "d73a9d729c237f5542a4": "2026-12-23T10:15:48+00:00",
+  "da160261ae06bdb43535": "2027-01-01T01:23:18+00:00",
   "dd6b6f863586a56c126e": "2026-12-18T22:42:09+00:00",
   "e4e49682f8ff5a46b933": "2026-12-28T01:00:37+00:00",
   "e53faebb66b4dc73e371": "2026-12-27T11:35:06+00:00",
@@ -23059,7 +23060,72 @@
   },
   "2027-01-01 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "At our anniversary dinner my son toasted his wife as the only family he needed and she told me I was no longer welcome, but when I asked for separate checks, their perfect evening began to fall apart",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4529,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939739002_1761261522059206_3235393191737043752_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bsYXJ0-n5FYQ7kNvwE5wzm0&_nc_oc=AdpSxcQbeS9Io7X6ofYOgpTWe0LIpaPWhfATTojaJDT0eqvuAduA1BlKbkAfVk9vi8E&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bjroFyK17lTE5DEGfH_kVA&_nc_tpa=Q5bMBQLIGT5X9yKP5Br6Jw6tlVdeOaY-J8w_0q5W_tttg9lS6uP6z4YOFdkYv7g6qYfkRBFYzp_yyDzymQ&oh=00_AQYAenn_YPX5C0KwC-L_T-LUrBP6tq-RgK7zrdvd_bTZxw&oe=6B3CD925",
@@ -23071,7 +23137,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-2330-en2.jpg"
    },
    "source_key": "post:100045261260562_1761261648725860",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -24336,7 +24402,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1761909305327761": {
    "fingerprint": "daa0a6679a6a84b8cbe0",
