@@ -29,6 +29,7 @@
   "7902100f657b42915bd5": "2026-12-29T23:59:31+00:00",
   "7e297c0fa88c40b21ef1": "2026-12-30T00:04:57+00:00",
   "81fd6ddfb865f6c96a7a": "2026-12-25T18:49:40+00:00",
+  "84be9ad862d6986f441b": "2027-01-01T01:09:54+00:00",
   "85c159207dea6389b2b3": "2026-12-27T11:39:42+00:00",
   "87780c138652afb6f301": "2026-12-26T11:38:41+00:00",
   "8c0e01f4275a0bfca30a": "2026-12-18T22:39:17+00:00",
@@ -13586,7 +13587,72 @@
   },
   "2027-01-01 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My parents threw my brother out over $200 my stepfather claimed was stolen, but ten years later he walked into their anniversary dinner and Howard screamed for him to leave",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4470,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740110_1761611555357536_6053464341130974789_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EFUD6shZ0KUQ7kNvwHJEUqH&_nc_oc=Adp_m6LxoCIFaq3yLtZBE137GYOe6m6ujas90j6wWVWN401hiTRG_BXleLP3LVQmSk8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nF5RZho5yIDjD9UHQ48YUg&_nc_tpa=Q5bMBQLUh-AFBVoTdGARSzdUjPDTDKUInhGJ8Uw9Qvpczw4ivzPMjlxqu8uqIubZY_oN_wWIVvsWaqH1bQ&oh=00_AQZL5JLitu_ntRQLmWAA5O_i0h_Mp9G9kRLPBRofTDjrAw&oe=6B3CD575",
@@ -13598,7 +13664,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1330-en.jpg"
    },
    "source_key": "post:100045261260562_1761611625357529",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -14906,7 +14972,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1765741528277872": {
    "fingerprint": "c04b46bf8cffbb404b77",
