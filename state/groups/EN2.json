@@ -8,6 +8,7 @@
   "16b6942cb2bae74cf516": "2026-12-20T23:13:41+00:00",
   "17f8e24f686b6c9ed95a": "2026-12-18T22:32:30+00:00",
   "1844e73c56dce2e99c19": "2026-12-30T00:01:46+00:00",
+  "18b2bb20872c14de470d": "2027-01-01T01:11:28+00:00",
   "1bf11df9bb34d0b23640": "2026-12-25T18:48:02+00:00",
   "1d817d202283431432ae": "2026-12-28T00:57:13+00:00",
   "2e8a32b518f04a0a5fa7": "2026-12-26T11:34:03+00:00",
@@ -22400,7 +22401,74 @@
   },
   "2027-01-01 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Two days before our wedding, I overheard my fiancé tell his best man I was \"safe\" because I was thirty-seven, and what I did next changed everything",
+     "warnings": [
+      "часть 1: 707 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4476,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939705683_1750661256452566_9195980100589200311_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LboTnCPn1poQ7kNvwFB6CXs&_nc_oc=AdrlLerDfEHjoK6P2wvJqm-V8GUlWsMc0lyYe7rxq7rAnQvyq1s9McLrSXZOLesxSZA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ypKXV7BFXZr3rCV_EmPs9Q&_nc_tpa=Q5bMBQL4FloDppgAgvTP0vilVIgcGzBbRfleUSzAm8CwiLMdtpKU6rCT-eu1AMS1Xff-ECuEpIvKh3MZVQ&oh=00_AQZzJ7h7YX051ejJGInOp0253jAwPG1Y92o9Mba2lFhoxQ&oe=6B3CCD53",
@@ -22412,7 +22480,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1330-en2.jpg"
    },
    "source_key": "post:100045261260562_1750661409785884",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -23484,7 +23552,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750664113118947": {
    "fingerprint": "e7a1fdfd6cef0a103e80",
