@@ -28531,7 +28531,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1008693642337213": {
+       "attempts": 1,
+       "last_attempt": "2027-01-01T05:16:23+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798788360,
+       "status": "sending"
+      }
+     },
      "title": "Свекровь продала дом и примчалась в наш «роскошный особняк», но когда я услышала её крик в трубке, мы с мужем поняли, что всё идёт по плану",
      "warnings": [],
      "wp_error": null,
