@@ -28573,13 +28573,15 @@
       },
       "988042774402200": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141187134733774_1727134045750723",
        "error": null,
        "last_attempt": "2027-01-01T06:05:07+04:00",
        "mode": "schedule",
        "photo_id": "122141187104733774",
        "post_id": "988042774402200_122141187134733774",
        "publish_ts": 1798824480,
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "На похоронах бывшего мужа его пьяный отец наклонился ко мне и спросил, знаю ли я, что Трой сделал для меня на самом деле",
@@ -28643,7 +28645,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1760426838809341",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
