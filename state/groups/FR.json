@@ -42,9 +42,12 @@
   "2efcd624d23235ff89f8": "2026-12-23T10:22:45+00:00",
   "2f727f130eb839927cb9": "2026-12-29T01:45:19+00:00",
   "2fa6be5863865178a341": "2026-12-23T23:26:29+00:00",
+  "313a1c4d1d40fb856da3": "2027-01-01T01:13:21+00:00",
   "32941d2e6833c7d13738": "2026-12-31T00:14:46+00:00",
+  "33f16c440ed68ec06516": "2027-01-01T01:13:21+00:00",
   "35a65cf1b0854fb6c33f": "2026-12-31T00:01:08+00:00",
   "360e8d7b496c4f110a29": "2026-12-20T23:12:39+00:00",
+  "39318f4bd57b4058617e": "2027-01-01T01:13:21+00:00",
   "39ca6d6df77ef887df9e": "2026-12-20T23:10:07+00:00",
   "3b69505c54f94218c827": "2026-12-31T00:18:55+00:00",
   "3b76480354d949edf102": "2026-12-25T18:51:19+00:00",
@@ -49184,7 +49187,89 @@
   },
   "2027-01-01 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "منعتني عائلة زوج ابنتي من دخول فندق فاخر وسألوني إن كنت أستطيع تحمّل تكلفة الحضور، وحين اقترب مدير الأمن منّي تلاشت ابتساماتهم",
+     "warnings": [
+      "часть 3: 405 слов"
+     ]
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mis suegros políticos me impidieron entrar a un hotel de lujo y preguntaron si podía pagarlo, pero cuando mi jefe de seguridad me saludó, sus sonrisas se borraron",
+     "warnings": [
+      "часть 2: 544 слов"
+     ],
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     }
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Devant l'hôtel de luxe, la famille de mon gendre m'a demandé si j'avais les moyens d'entrer, mais quand mon chef de sécurité m'a saluée, leurs sourires ont disparu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4486,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2027-01-01T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939738734_1751246903060668_5949646302893668823_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k1z6SMq7BLYQ7kNvwGpFP_1&_nc_oc=Adp38wxLiI08W2W956w8JBYqegWQbuuf_2FBBw05z22qkBe9VPnmH8M8YOMK26lkhdA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=29_J2vnM8iukspZrsxUaDg&_nc_tpa=Q5bMBQLRZpPy9dUYk-TGXTFXfs05JOiXgJthvraJvhpTgM3g-XoENeMH1xRobPZHq-2sc4QbeD6XsWNNJQ&oh=00_AQbU8F-Ns40JVlEFbzLyTeZ6BeO4TvJpX2o854cf_ywg1w&oe=6B3CC3D5",
