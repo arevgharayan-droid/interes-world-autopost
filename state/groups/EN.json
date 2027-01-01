@@ -727,7 +727,6 @@
   "122367231314234096": "2027-01-01T01:15:25+00:00",
   "122367231632234096": "2027-01-01T01:16:49+00:00",
   "122367232130234096": "2027-01-01T01:19:04+00:00",
-  "162144310308183_122265463802093350": "2026-12-18T13:38:02+00:00",
   "162144310308183_122265464138093350": "2026-12-18T15:59:29+00:00",
   "162144310308183_122265464324093350": "2026-12-18T17:46:07+00:00",
   "162144310308183_122265464612093350": "2026-12-18T20:26:41+00:00",
@@ -865,7 +864,6 @@
   "220697507802568_122352285830237583": "2027-01-01T01:26:37+00:00",
   "220697507802568_122352286310237583": "2027-01-01T01:28:44+00:00",
   "220697507802568_122352286880237583": "2027-01-01T01:31:34+00:00",
-  "236129656261330_122233284638294596": "2026-12-18T13:38:11+00:00",
   "236129656261330_122233284890294596": "2026-12-18T15:47:44+00:00",
   "236129656261330_122233285040294596": "2026-12-18T17:44:28+00:00",
   "236129656261330_122233285232294596": "2026-12-18T20:36:16+00:00",
@@ -1143,191 +1141,6 @@
   "914823471720372_122153630415209718": "2027-01-01T01:31:01+00:00"
  },
  "slots": {
-  "2026-12-18 17:00": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "108881571809093": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "1195543826485903_2027904934833263",
-       "error": null,
-       "last_attempt": "2026-12-18T02:47:45+04:00",
-       "mode": "schedule",
-       "photo_id": "1195543796485906",
-       "post_id": "108881571809093_1195543826485903",
-       "publish_ts": 1797599640,
-       "status": "done"
-      },
-      "1210639158790064": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122159092227346409_2252639238794760",
-       "error": null,
-       "last_attempt": "2026-12-18T02:48:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122159092191346409",
-       "post_id": "1210639158790064_122159092227346409",
-       "publish_ts": 1797599640,
-       "status": "done"
-      },
-      "162144310308183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122265463802093350_1855703689070398",
-       "error": null,
-       "last_attempt": "2026-12-18T02:33:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122265463772093350",
-       "post_id": "162144310308183_122265463802093350",
-       "publish_ts": 1797600120,
-       "status": "done"
-      },
-      "220697507802568": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122349487940237583_3384202388430302",
-       "error": null,
-       "last_attempt": "2026-12-18T02:46:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122349487910237583",
-       "post_id": "220697507802568_122349487940237583",
-       "publish_ts": 1797600540,
-       "status": "done"
-      },
-      "236129656261330": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122233284638294596_29822254574052703",
-       "error": null,
-       "last_attempt": "2026-12-18T02:33:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122233284608294596",
-       "post_id": "236129656261330_122233284638294596",
-       "publish_ts": 1797599220,
-       "status": "done"
-      },
-      "237939756073256": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122363411006234096_1800277671059279",
-       "error": null,
-       "last_attempt": "2026-12-18T02:33:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122363410964234096",
-       "post_id": "237939756073256_122363411006234096",
-       "publish_ts": 1797600540,
-       "status": "done"
-      },
-      "353293117873308": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122163637178416253_1921526872336939",
-       "error": null,
-       "last_attempt": "2026-12-18T02:33:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122163637148416253",
-       "post_id": "353293117873308_122163637178416253",
-       "publish_ts": 1797599040,
-       "status": "done"
-      },
-      "914823471720372": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122151983289209718_1634069065073653",
-       "error": null,
-       "last_attempt": "2026-12-18T02:46:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122151983253209718",
-       "post_id": "914823471720372_122151983289209718",
-       "publish_ts": 1797600600,
-       "status": "done"
-      }
-     },
-     "title": "Fourteen hours after our wedding, my mother-in-law threw a filthy rag at my feet before thirty relatives, but they had no idea what my thumb was about to do",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 3100,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-18T17:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938450996_1485048133756054_681597870810362665_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oJqLjFOdAOsQ7kNvwFMbn22&_nc_oc=AdrwRPKhxoasibjsu-xNCXigdAroA_xDjpF8gXlxHjoONKlYsEW8hf6o3bm6cKq2Ee0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kxdw3zGZiDE4Ach92KvEEw&_nc_tpa=Q5bMBQIu4NnORcEllo_zNpY_3hyF1u1WPP66BBrwlO7SPqx4Ouq1tFzGAZ3krTDi0Z8zqF4G7m3oZ87Jqw&oh=00_AQWJJlw7c4VyDDc9jsqBIaxpoQijbix5xHcL3NHOUVLdkg&oe=6B2A428C",
-    "link": "https://www.facebook.com/story.php?story_fbid=1485922873668580&id=100067526447776",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "Barely 14 hours after our wedding, my husband flung a filthy cleaning cloth at my feet in front of 30 members of his family. \"Get down on your knees and clean up this mess! That's what you're here for now!\" he yelled. His mother stood close by, wearing a triumphant smile as if she'd just won a battle.\n\nI didn't shed a tear or get into an argument. Instead, I quietly went upstairs, collected my passport and a bank check worth $45,000. Then my husband locked me inside the bedroom, convinced he'd finally taught me my place. What he didn't realize was that a single tap on my phone could strip away the wealthy lifestyle he took so much pride in. By the following morning, he would be the one pleading with me...\n\nPART 1\n\n\"GET DOWN ON YOUR KNEES AND WIPE THAT UP, LAUREN! You're a member of this family now! You'd better learn to do as you're told!\"\n\nMy mother-in-law, Brenda, tossed a disgusting, dirty rag onto the floor beside my spotless wedding shoes, deliberately dropping it into the sauce she had spilled there.\n\nThirty relatives stood watching the scene unfold. Not a single person came forward to defend me.\n\nI turned toward Brett, the man who had stood beside me just fourteen hours earlier and vowed to love me and cherish me for the rest of our lives.\n\n\"Are you seriously going to stand there and let your mother treat me this way?\"\n\nBrett merely shrugged, showing absolutely no concern.\n\n\"Don't assume that wearing my wedding ring gives you any say over what happens in my house!\"\n\nI didn't cry or raise my voice. Instead, I gave him a small smile.\n\n\"All right. I understand.\"\n\nOnce I reached the upstairs bedroom, I gathered my passport, our marriage certificate, and a certified cashier's check for $45,000.\n\nJust then, my phone vibrated with a new notification. It was a message from the attorneys responsible for overseeing my family's trust.\n\nAll loan guarantees and real estate credit facilities are ready to be suspended. We are waiting for your authorization.\n\nBrett had absolutely no clue that the multimillion-dollar mansion he lived in, the expensive cars he drove, and the lavish wedding we'd just celebrated had all been paid for through my personal estate.\n\nI was getting ready to walk out when the bedroom door suddenly clicked shut. Someone had locked it from the outside.\n\n\"You're staying in that room until you learn how to obey!\" Brenda shouted.\n\nI didn't plead with anyone to let me out. I simply opened the lawyers' notification again and positioned my thumb above the red button that would confirm the decision.\n\nPerhaps it was finally time for them to discover who actually owned every brick of the house beneath their feet.\n\nDo you want to know what happens next? Type 'GREAT' and you'll see the the unexpected ending in the comments 👇👇",
-    "wp_media_id": 3099,
-    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2026/12/interes-20261218-1700-en.jpg"
-   },
-   "source_key": "post:100067526447776_1485922873668580",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
-    "key_secret": "WP_API_KEY_HETAQRQIR",
-    "url": "https://hetaqrqir.com",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-18 18:00": {
    "langs": {},
    "note": "пропущен по просьбе",
