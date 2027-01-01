@@ -50547,8 +50547,11 @@
        "status": "new"
       },
       "1189173560952218": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2027-01-01T06:20:03+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798805460,
+       "status": "sending"
       },
       "1212899855244235": {
        "attempts": 0,
