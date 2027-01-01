@@ -30580,8 +30580,11 @@
        "status": "scheduled"
       },
       "1159996950522974": {
-       "attempts": 0,
-       "status": "new"
+       "attempts": 1,
+       "last_attempt": "2027-01-01T05:45:18+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798795980,
+       "status": "sending"
       },
       "1160223747182678": {
        "attempts": 1,
