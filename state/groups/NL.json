@@ -137,6 +137,7 @@
   "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
   "b5c3595c1c606689a900": "2026-12-23T23:16:07+00:00",
   "b650e51ee9b0c65aa579": "2026-12-27T11:38:24+00:00",
+  "b71ddeb9ab01b1764bce": "2027-01-01T01:12:28+00:00",
   "b7e79f760bc5b52ac485": "2026-12-27T11:40:38+00:00",
   "b85d883b1c6448346466": "2026-12-20T11:36:41+00:00",
   "b9dcfe390a805546edcd": "2026-12-23T23:17:26+00:00",
@@ -144,6 +145,7 @@
   "bf33d425d2c7625c96bd": "2026-12-31T00:01:03+00:00",
   "bf9fbf99a2cafa5dd6a1": "2026-12-20T11:36:41+00:00",
   "c1fce11adb9106a72c81": "2026-12-24T02:29:54+00:00",
+  "c2786f1853f254d6f214": "2027-01-01T01:12:28+00:00",
   "c65c02999af6ebdd1d78": "2026-12-30T00:05:37+00:00",
   "c6b5bf1b4b86f392a46a": "2026-12-28T00:49:15+00:00",
   "c7067422bfe8162baeac": "2026-12-27T11:37:27+00:00",
@@ -161,6 +163,7 @@
   "d9890e4df2a8ce1937fe": "2026-12-20T23:11:27+00:00",
   "da3ea72f06285c42f0e9": "2026-12-27T11:38:24+00:00",
   "db946e18db66e34fd2bc": "2026-12-20T11:37:49+00:00",
+  "dc40193780eaf79c525f": "2027-01-01T01:12:28+00:00",
   "dd2e83371e73f9a0f098": "2026-12-20T23:10:08+00:00",
   "dd5370d1101372b25c45": "2026-12-23T10:15:47+00:00",
   "ddbdd201708a6e9ad6d8": "2026-12-30T00:01:53+00:00",
@@ -23309,7 +23312,94 @@
   },
   "2027-01-01 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ein Wachposten flüsterte am Tor, die Geliebte meines Mannes sei in der Einheit, und mit einem einzigen Anruf bei meinem Bruder brach sein ganzes Leben zusammen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4485,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Toen de bewaker mij bij de poort van de marinebasis zei dat de vriendin van mijn man binnen was, bedekte ik de oren van mijn zoon en belde ik mijn broer met één zin die alles veranderde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4484,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Levei meu filho para ver meu marido, o comandante, mas o guarda nos barrou no portão e disse que a amante dele estava lá dentro, e então fiz uma ligação que mudou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2931,
+     "wp_media_id": 2930,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1600-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939722277_1760938552091503_2207887588010366487_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M4IjMrxwUpsQ7kNvwH-NLIL&_nc_oc=Ado9Tl3lxC7N458h99uhB8bmcJdTkkTrNwLJDBsOVz_KTGCjcDhpUh7oWmaKsS86Egk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=NQi75iQ-D1OT_Hu7hj7HpA&_nc_tpa=Q5bMBQLrIb_cuexBuEIvjx8ON8n5cu1mUM7S_K9MEdeH5ckNmDimrwUy3Cbb3HQipL7SauMb7L4Io05oFg&oh=00_AQZSUzdosKrfBiQ28IuVd3_hKoNGtk6d0BmdWfsnYTYoWA&oe=6B3CC793",
@@ -23321,7 +23411,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270101-1600-nl.jpg"
    },
    "source_key": "post:100045261260562_1760938728758152",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25082,7 +25172,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1761261648725860": {
    "fingerprint": "fcba9e548ab446a697c2",
