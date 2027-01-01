@@ -82,6 +82,7 @@
   "a4c50937690039d760bf": "2026-12-18T22:31:50+00:00",
   "a5e17b665f76a3545b55": "2026-12-30T00:04:58+00:00",
   "afe247e4c46baa919879": "2026-12-28T00:52:54+00:00",
+  "b402a8d969ed0370f7ad": "2027-01-01T01:10:21+00:00",
   "b5bc3fc2e57e99339efd": "2026-12-23T10:12:40+00:00",
   "b5d329d5ea23d40f09ea": "2026-12-18T22:38:02+00:00",
   "b7e9aa3adec57c75f967": "2026-12-30T00:00:56+00:00",
@@ -101,6 +102,7 @@
   "d51f115d84f81a98492c": "2026-12-25T18:49:27+00:00",
   "d981068bc477da12b439": "2026-12-25T18:48:25+00:00",
   "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
+  "dbc62749d07291c95a68": "2027-01-01T01:10:21+00:00",
   "dc233abc357df211a7fa": "2026-12-27T11:37:08+00:00",
   "dd8794c78aba73fb2ea3": "2026-12-30T00:00:56+00:00",
   "de5aaeddf01ea8267394": "2026-12-18T22:32:49+00:00",
@@ -28573,7 +28575,79 @@
   },
   "2027-01-01 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "На День благодарения родители потребовали, чтобы я оплатил сестре свадьбу за 82 тысячи долларов, иначе я для них умер, но они не знали, что именно я держу их крышу над головой",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2922,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Şükran Günü sofrasında ailem, kız kardeşimin 82 bin dolarlık rüya düğünü için ya ödeyecektim ya da aileden silinecektim, ben ise o gece tek bir telefon açtım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2923,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767194_1760932672092091_9039156391135932111_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CpMt0fLrAE8Q7kNvwEi9i7V&_nc_oc=Adrp-lqivk046j3j_QGPmCXi1UagGkTgl4rktahe7lA13eXSDIR1Stv1PE3vDXNtTbk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=anWSkKXT5SuHeMnmmjkoIA&_nc_tpa=Q5bMBQKo8ECN6Oo8lHtUUKpvSGIc9Bq2jUTxgSYn3GBDXYE4oiOts1KMv4Jw4nkiC5c0NzIbnIIG185UUw&oh=00_AQbuQ1isfQF_tom6EofAOKr0mCHBNeQJWakzYkNNPgCyZA&oe=6B3CC5A5",
@@ -28585,7 +28659,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-1330-ru.jpg"
    },
    "source_key": "post:100045261260562_1760933275425364",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30039,7 +30113,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1761923565326335": {
    "fingerprint": "919eeb7e82c5511e701c",
