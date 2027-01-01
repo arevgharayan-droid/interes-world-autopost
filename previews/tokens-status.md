@@ -2,6 +2,7 @@
 
 - **FR+ES+AR**
   - Au Cœur des Vies [FR] — autopost7
+  - Destins Touchants [FR] — autopost3
   - Larmes de Vie [FR] — autopost8
   - La Vie Telle Qu’elle Est [FR] — autopost3
   - Visages de la Vie [FR] — autopost6
@@ -13,6 +14,7 @@
   - Pages de Vie [FR] — autopost3
   - Fragments de Vie [FR] — autopost6
   - Récits du Quotidien [FR] — autopost9
+  - Moments Français | Paris [FR] — autopost6
   - Secretos del Destino [ES] — autopost9
   - Lágrimas de la Vida [ES] — autopost9
   - La vida tal como es [ES] — autopost8
@@ -21,7 +23,7 @@
   - El Nombre Prohibido [ES] — autopost3
   - Cuando tú estás [ES] — autopost7
   - Una vez [ES] — autopost3
-  - Me voy de nuevo. [ES] — autopost7
+  - Me voy de nuevo. [ES] — нет доступа
   - Mi tarde en paz [ES] — autopost10
   - Acontecimientos mundiales [ES] — autopost8
   - Mundo maravilloso [ES] — autopost10
@@ -61,11 +63,20 @@
   - Sguardi sul Mondo [IT] — autopost10
   - Momenti del Cuore [IT] — autopost8
   - Oltre Ogni Momento [IT] — autopost7
+  - Il Ventaglio della Nonna [IT] — autopost3
+  - Il Vecchio Pianoforte [IT] — autopost3
+  - Il Nido Vuoto [IT] — autopost3
+  - Il Diario di Mia Madre [IT] — autopost10
+  - La Valigia Pronta [IT] — autopost10
   - Serca i Sekrety [PL] — autopost8
   - Historie, które zostają w sercu [PL] — autopost10
+  - Zatrzymany Zegar [PL] — autopost10
+  - Sekrety, Które Łączą Losy [PL] — autopost10
+  - Testament Babci [PL] — autopost10
   - Příběhy ze Srdce [CS] — autopost7
   - Střípky Života [CS] — autopost8
   - Jenom tohle [CS] — autopost9
+  - Jablko sváru [CS] — autopost10
 - **EN-1**
   - Life’s Echo [EN] — autopost8
   - The Golden Touch [EN] — autopost3
@@ -105,9 +116,15 @@
   - Momente des Lebens [DE] — autopost6
   - Augenblicke des Herzens [DE] — autopost10
   - Geschichten von Heute [DE] — autopost7
+  - Der zerbrochene Spiegel [DE] — autopost3
   - Segredos que a Vida Guarda [PT] — autopost9
+  - Histórias que Ninguém Esquece [PT] — autopost10
+  - Vidas em História [PT] — autopost6
   - Por Trás de Cada Sorriso [PT] — autopost8
   - Vidas que Surpreendem [PT] — autopost3
+  - Girassóis no Quintal [PT] — autopost3
+  - A Carta Que Nunca Chegou [PT] — autopost10
+  - Segredos que Mudam Destinos [PT] — autopost10
 - **RU+TR**
   - Из глубины сердца [RU] — autopost9
   - Из глубины души [RU] — autopost9
@@ -133,5 +150,6 @@
   - Там, де говорить серце [RU] — autopost9
   - Життя без прикрас [RU] — autopost9
   - Kalpten Hikayeler [TR] — autopost7
+  - Çay Bahçesinde [TR] — autopost3
 
-Итого: autopost7: 23 · autopost8: 21 · autopost3: 19 · autopost6: 22 · autopost9: 25 · autopost10: 16 · autopost4: 1
+Итого: autopost7: 22 · autopost3: 26 · autopost8: 21 · autopost6: 24 · autopost9: 25 · нет доступа: 1 · autopost10: 25 · autopost4: 1

@@ -29907,30 +29907,64 @@
    "slot_iso": "2027-01-01T00:00:00+04:00",
    "status": "cancelled"
   },
+  "2027-01-01 11:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2027-01-01T11:00:00+04:00",
+   "status": "new"
+  },
   "2027-01-01 12:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2027-01-01T12:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2027-01-01 13:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2027-01-01T13:30:00+04:00",
+   "status": "new"
   },
   "2027-01-01 15:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2027-01-01T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2027-01-01 16:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2027-01-01T16:00:00+04:00",
+   "status": "new"
   },
   "2027-01-01 18:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2027-01-01T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2027-01-01 18:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2027-01-01T18:30:00+04:00",
+   "status": "new"
   },
   "2027-01-01 21:00": {
    "langs": {},
    "slot_iso": "2027-01-01T21:00:00+04:00",
    "status": "no_source"
   },
+  "2027-01-01 23:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2027-01-01T23:30:00+04:00",
+   "status": "new"
+  },
   "2027-01-02 00:00": {
    "langs": {},
+   "note": "пропущен по просьбе",
    "slot_iso": "2027-01-02T00:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
   }
  },
  "source_cutoff": "2026-10-29T16:36:25+00:00",
