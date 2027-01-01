@@ -9,6 +9,7 @@
   "0d840e393242c4e76ece": "2026-12-20T23:10:14+00:00",
   "119a797263753a8766ca": "2026-12-29T01:46:50+00:00",
   "15ae670ec170a92453c7": "2026-12-30T00:02:32+00:00",
+  "16552b2d40d70e4e09a1": "2027-01-01T01:14:24+00:00",
   "16c63c543ac999da4007": "2026-12-31T00:03:56+00:00",
   "180e93c17bbefcfef55d": "2026-12-25T18:49:27+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
@@ -35,6 +36,7 @@
   "3f5a2701ac90d51da217": "2026-12-28T00:49:17+00:00",
   "422e9f6a44b10d8bf46f": "2026-12-27T11:35:28+00:00",
   "43461a3531492035d50a": "2026-12-26T11:34:16+00:00",
+  "441264371fb59df5433d": "2027-01-01T01:14:24+00:00",
   "448928106bbcd18f0262": "2026-12-23T23:14:15+00:00",
   "4806cb87700990c2df25": "2026-12-26T11:35:11+00:00",
   "4c67d9c4cc5809a0ccf8": "2026-12-28T00:50:22+00:00",
@@ -28915,7 +28917,79 @@
    }
   },
   "2027-01-01 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "На похоронах бывшего мужа его пьяный отец наклонился ко мне и спросил, знаю ли я, что Трой сделал для меня на самом деле",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2938,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Otuz altı yıllık kocamdan boşandım, ama cenazesinde sarhoş babası kulağıma eğilip \"Senin için ne yaptığını bilmiyorsun, değil mi?\" deyince her şeyi sorguladım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2939,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939768401_1760426442142714_8900801045671683639_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=n4RdLBo4wf0Q7kNvwGbR1mA&_nc_oc=AdpLB8N6F4JClAEtMROwzrMg3PJGFqaSAqCkNqnalLMstHDMwu1yQ_4h-F5NbPqPoow&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=311SHzjMQR2L5ccWkYGpQg&_nc_tpa=Q5bMBQKZHn-1tw_TqvZ-dnhuyuP9-WFFb9TRnZBANH-M76m12NAG5APIQ05I-fKdBxBzOa51H0g4h32YXg&oh=00_AQbiouhOY-uZXZcWESwiJWMMkR1hgipTeutHPvcFK6Xk_Q&oe=6B3CE720",
@@ -28927,7 +29001,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270101-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1760426838809341",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30347,7 +30421,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-01 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1760446398807385": {
    "fingerprint": "31e55c825b26a25812ae",
