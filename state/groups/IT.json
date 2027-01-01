@@ -32731,6 +32731,11 @@
    "note": "пропущен по просьбе",
    "slot_iso": "2027-01-02T00:00:00+04:00",
    "status": "cancelled"
+  },
+  "2027-01-02 12:00": {
+   "langs": {},
+   "slot_iso": "2027-01-02T12:00:00+04:00",
+   "status": "no_source"
   }
  },
  "source_cutoff": "2026-10-29T16:36:25+00:00",
@@ -32762,6 +32767,7 @@
   "link:0f06eb53f09ce3956fc4": {},
   "link:0fb45b40d5942c689548": {},
   "link:10bda57122fa5b194a1f": {},
+  "link:111897b5e983f7ab2420": {},
   "link:1151e9df87dad7647350": {
    "link": "https://www.facebook.com/share/p/18TYMGMswu/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=1450160977218240&id=100066730531753"
