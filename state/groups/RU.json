@@ -28954,7 +28954,10 @@
      "generated": true,
      "pages": {},
      "title": "Через неделю после развода бывший муж в 6:30 утра привёл к моему дому тринадцать родственников с чемоданами, но пустая квартира и одно сообщение в семейном чате раскрыли их настоящий план",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3013,
+     "wp_status": "future"
     },
     "TR": {
      "backend": "subscription",
@@ -28962,13 +28965,17 @@
      "generated": true,
      "pages": {},
      "title": "Boşanmamızdan bir hafta sonra eski kocam on iki akrabasıyla kapıma dayandı, ama boş daireyi görünce ailenin sakladığı sır ortaya çıktı",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3014,
+     "wp_status": "future"
     },
     "UK": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-02T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939769995_1761930168659008_6617485205032940580_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=exBQUoEYEbsQ7kNvwFXZ_FS&_nc_oc=AdpIPbWLjZ-Np7r30_6aPZBMYSO2swTm2AzqTFJhJk8feYFsc1-lHFQYDjcmF0yoVYw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=KZNY9sVpD4wBkvP2I5hGAw&_nc_tpa=Q5bMBQKaezfXTodWOhvnFMRLqZA9wFuzp8o6F4h9Q8SpODOJ4ncQB6eZdXEsFM2s8p9EoInD7YhDdDcFUw&oh=00_AQaGibXS_qrq4wh9jgBVLDxSBp5cl2flXGpnuItflLuuBg&oe=6B3E212D",
@@ -28980,7 +28987,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1830-ru.jpg"
    },
    "source_key": "post:100045261260562_1761931078658917",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30466,7 +30473,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1762891111896247": {
    "fingerprint": "be5fcc0740539de2c531",
