@@ -49431,9 +49431,12 @@
        "status": "scheduled"
       },
       "1180769448457946": {
-       "attempts": 0,
+       "attempts": 1,
        "error": "не удалось скачать изображение: ConnectionError",
-       "status": "failed"
+       "last_attempt": "2027-01-02T09:20:14+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798874520,
+       "status": "sending"
       },
       "1183000514902787": {
        "attempts": 0,
