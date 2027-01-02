@@ -28671,7 +28671,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2027-01-02T13:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939739253_1762891081896250_9135516383234439488_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Cyel7v_enhEQ7kNvwF4GAYC&_nc_oc=AdrD0JzTPliTjBp36k3T1swjVcmLPYBM5pl0c6yT5oZjSq7vJx7cV43m1EEPWFT0Pzc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=1pr8c_9hcLH3HrBB4BTVTQ&_nc_tpa=Q5bMBQJETC6UUHVyGKZC-vcgrFbXTEK3zJZBNmZVOjJ99d85DHFWzJctBmJUUQMHfOgWgLVsA3-2olo6Vg&oh=00_AQawE_5u_2cDsYGSLQzoPobj04y5YyS149zN_2FYV8Lcqw&oe=6B3E2FBF",
+    "link": "https://www.facebook.com/story.php?story_fbid=1762891111896247&id=100045261260562",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"For 12 years, I bought and wrapped my own $7 Christmas present to hide from our five kids that their father never bought me anything—this year, they handed us identical boxes and said, \"\"Open them together.\"\"\n\nThe first Christmas it happened, my six-year-old was the one who noticed.\n\nI'd spent weeks buying presents for our five children and my husband, Richard, stuffing stockings, mailing gifts to his parents, and finding the $250 watch he'd sent me a link to.\n\nOn Christmas morning, everyone had a gift beneath the tree.\n\nEveryone except me.\n\nMy daughter searched beneath the branches.\n\n\"\"Mom, where's your present?\"\"\n\nI smiled. \"\"Maybe Santa forgot me.\"\"\n\nMy youngest looked puzzled. \"\"Were you a bad girl this year?\"\"\n\nRichard chuckled from the couch, wearing his new watch.\n\n\"\"Maybe Santa knows something we don't.\"\"\n\nThat evening, I told him how much it hurt.\n\n\"\"There wasn't one thing for me.\"\"\n\nHe shrugged. \"\"So?\"\"\n\n\"\"The kids noticed.\"\"\n\n\"\"Then buy yourself something next year. You're the one who cares about this stuff.\"\"\n\nAnd that's what I did.\n\nA $7 pair of fluffy socks.\n\nAfter everyone fell asleep, I wrapped them and wrote, \"\"To Mom, Love Dad.\"\"\n\nThe following morning, the children cheered.\n\n\"\"Dad remembered you!\"\"\n\nRichard noticed the tag and later gave me a smug smile.\n\n\"\"See? Problem solved.\"\"\n\nFor twelve years, I purchased every Christmas gift, including Richard's. He sent me links to things he wanted and complained whenever I got something wrong.\n\nMeanwhile, I bought myself inexpensive socks, wrapped them, and thanked him in front of our kids.\n\nOnce, I pleaded, \"\"Could you please buy me something yourself? Anything.\"\"\n\nHe barely glanced up from his phone.\n\n\"\"Why ruin a system that works?\"\"\n\nThis Christmas, all five children were home.\n\nOur eldest, Hannah, brought out two matching boxes tied with red bows.\n\nOne was labeled \"\"Mommy\"\".\n\nThe other read \"\"Dad\"\".\n\n\"\"These are from all of us.\"\"\n\nRichard smiled broadly. \"\"Finally. Somebody knows how to shop.\"\"\n\nNo one laughed.\n\nHannah turned to me.\n\n\"\"Open them together.\"\"\n\nMy box contained twelve smaller boxes.\n\nA note rested on top.\n\n\"\"Mom, we noticed. You spent twelve years making sure none of us knew you were being forgotten. These are for all twelve Christmases.\"\"\n\nTears blurred my vision.\n\nThen Richard removed his lid.\n\nHis grin disappeared.\n\nFor several seconds, he stared at the contents.\n\nHis face flushed crimson.\n\n\"\"What the hell is this?\"\"\n\nHe turned toward me.\n\n\"\"You put them up to this!\"\"\n\nHannah moved between us.\n\n\"\"No, Dad.\"\"\n\nI leaned closer and peered into his box.\n\nMy hand immediately covered my mouth.\"",
+    "wp_media_id": 2999,
+    "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1330-ru.jpg"
+   },
+   "source_key": "post:100045261260562_1762891111896247",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://peakproductions.co",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 15:00": {
    "langs": {},
@@ -28838,6 +28854,7 @@
   },
   "link:5429d99669be1881393e": {},
   "link:54c2949a96ebc3826362": {},
+  "link:55742218dcdf017b8ac6": {},
   "link:565218c25cff08c16119": {
    "link": "https://www.facebook.com/share/p/1MsKRMkDnm/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=1589246626568731&id=100064502274900"
@@ -30165,6 +30182,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-27 18:20",
    "status": "used"
+  },
+  "post:100045261260562_1762891111896247": {
+   "fingerprint": "be5fcc0740539de2c531",
+   "link": "https://www.facebook.com/story.php?story_fbid=1762891111896247&id=100045261260562",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2027-01-02 13:30",
+   "status": "reserved"
   },
   "post:100045261260562_1763184208533604": {
    "fingerprint": "af3bb7536f8adac2f82e",
