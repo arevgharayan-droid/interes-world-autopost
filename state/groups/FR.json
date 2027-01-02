@@ -49402,7 +49402,18 @@
      "warnings": [
       "часть 1: 318 слов",
       "часть 3: 389 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 3010,
+     "wp_media_id": 3008,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1330-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -49423,12 +49434,17 @@
      "pages": {},
      "title": "Mi padre me cobró 250 dólares al mes por mi cuarto desde los 18, pero tras su funeral su mejor amigo me entregó una caja que me hizo caer de rodillas",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 3009,
+     "wp_media_id": 3008,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1330-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "FR": {
      "backend": "subscription",
@@ -49474,6 +49490,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-02T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939705480_1754595292725829_8538701910143868274_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fChvLGr63o0Q7kNvwFUJNlj&_nc_oc=AdovY3GVSreYM5xiA2KjPO8bXe6zZPgJoENyQKXlJZgkDivYddOUWrvWvOxkwFyvFwo&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1qUwxfTV12mGxMU_o7dohg&_nc_tpa=Q5bMBQLPxr_q2EcNHbsK7lZMC1aMW71AL9n4wSfmlpGGya9-9iyJ0sOQwIXcef1_t9oeAnbIxiCTn2rLZg&oh=00_AQZylqQh-dIpUyT3GgUPorHRcmCs60_dLI7ndrzPxZ47AQ&oe=6B3E110B",
@@ -49485,7 +49502,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1330-fr.jpg"
    },
    "source_key": "post:100045261260562_1754595469392478",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50773,7 +50790,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754621369389888": {
    "fingerprint": "25fb9f9a9fc02b9251c0",
