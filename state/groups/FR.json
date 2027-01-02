@@ -43,6 +43,7 @@
   "2c4291a509dc984bb3c1": "2027-01-01T01:27:29+00:00",
   "2c43b57573744e5b7ec7": "2026-12-30T00:21:38+00:00",
   "2ca56f7c7baae24141c0": "2026-12-26T11:37:01+00:00",
+  "2e03aa7cb275fb947638": "2027-01-02T00:55:25+00:00",
   "2efcd624d23235ff89f8": "2026-12-23T10:22:45+00:00",
   "2f727f130eb839927cb9": "2026-12-29T01:45:19+00:00",
   "2fa6be5863865178a341": "2026-12-23T23:26:29+00:00",
@@ -53,6 +54,7 @@
   "360e8d7b496c4f110a29": "2026-12-20T23:12:39+00:00",
   "39318f4bd57b4058617e": "2027-01-01T01:13:21+00:00",
   "39ca6d6df77ef887df9e": "2026-12-20T23:10:07+00:00",
+  "3a45913ce4b7843ee73f": "2027-01-02T00:55:25+00:00",
   "3a73abc455e477d22e02": "2027-01-02T00:50:29+00:00",
   "3b69505c54f94218c827": "2026-12-31T00:18:55+00:00",
   "3b76480354d949edf102": "2026-12-25T18:51:19+00:00",
@@ -165,6 +167,7 @@
   "c9eabf526049e0b37b45": "2026-12-30T00:11:59+00:00",
   "ca158a3f2077902c9e28": "2026-12-23T10:12:29+00:00",
   "ca34ca55145d2218d1f1": "2026-12-23T23:12:19+00:00",
+  "ca44f8008ee9619a6bb7": "2027-01-02T00:55:25+00:00",
   "cba0032eec6968d30c8f": "2026-12-23T10:26:43+00:00",
   "cf94def25631307f5f99": "2026-12-26T11:37:01+00:00",
   "cfc33176eb3b3a46bc7b": "2026-12-23T23:15:05+00:00",
@@ -50073,7 +50076,108 @@
    }
   },
   "2027-01-02 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "سمعت زوجي يقول لضيوفه خلف الباب \"أتمنى ألا تأتي تلك الخنزيرة\"، فاتصلت بمحاميتي وقلت كلمتين فقط، وبعد عشرين دقيقة شحب وجهه",
+     "warnings": [
+      "часть 3: 408 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3035,
+     "wp_media_id": 3033,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Oí a mi marido decir detrás de la puerta que esperaba que la cerda no apareciera, pero después de dos palabras a mi abogada, su sonrisa se borró",
+     "warnings": [
+      "часть 1: 713 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3034,
+     "wp_media_id": 3033,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-2100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "J'allais payer 20 000 dollars pour l'anniversaire de mon mari quand je l'ai entendu traiter sa femme de cochonne derrière la porte, alors j'ai dit deux mots à mon avocate",
+     "warnings": [
+      "часть 1: 894 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4657,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939740566_1762412465277445_8636170004974325860_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3Ux9tZ2ZhXcQ7kNvwHJMwZS&_nc_oc=Adq31Xe9VO2drejPaLcANVHgP5NhTAJg-GFEde2l8Wnft7pzNGzpy62pV-0rZgCpZa4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ucmCZ6qV7y0eCB7QumrQzw&_nc_tpa=Q5bMBQKUDSJ-Y1KoZfCUcTBkb2z3Eqf457v0-gUou0IWLHntevhzZWQ-eqkl2OP3ipbhK6b5_aSln5JmeA&oh=00_AQYOqmpvYojUv7C-D_UCf-l7QgXIXM2mnhXOGJt_6FpWSQ&oe=6B3E1EDC",
@@ -50085,7 +50189,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-2100-fr.jpg"
    },
    "source_key": "post:100045261260562_1762412791944079",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -51531,7 +51635,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1764143788437646": {
    "fingerprint": "306b93d30e4bccd0376f",
