@@ -76,6 +76,7 @@
   "6979a37fc8ec7f4f11b7": "2026-12-31T00:07:46+00:00",
   "6982c16a400d6f474ba8": "2026-12-26T11:38:57+00:00",
   "6badadc9b9d4a05011c9": "2026-12-23T23:16:45+00:00",
+  "6c375713d04699069f65": "2027-01-02T00:37:20+00:00",
   "6f17bb440f1429b0dac4": "2026-12-27T11:40:21+00:00",
   "6fb3f3a8252121c4b769": "2026-12-23T23:16:45+00:00",
   "71b36f82feab38657bd8": "2026-12-26T11:37:38+00:00",
@@ -178,6 +179,8 @@
   "f39d3737fe5972d9cd5b": "2027-01-01T01:19:38+00:00",
   "f574371b0ed9d6b33c25": "2026-12-28T00:54:03+00:00",
   "f59a33aabc341c485852": "2026-12-27T11:36:53+00:00",
+  "f671c633e766cfaf0756": "2027-01-02T00:37:20+00:00",
+  "f6a752247cfd14655675": "2027-01-02T00:37:20+00:00",
   "f754a600310346547347": "2026-12-28T00:55:56+00:00",
   "f7dac6db65e8e953e2a8": "2026-12-30T00:07:14+00:00",
   "f87340ae9a90571f79ed": "2026-12-23T23:17:51+00:00",
@@ -30667,7 +30670,86 @@
   },
   "2027-01-02 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Švagrová uspořádala v našem domě silvestrovskou party a nechala tam chlívek, ale manžel jí na sobotní večeři přichystal překvapení, po kterém jí zmizel úsměv",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4594,
+     "wp_status": "future"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia cognata ha fatto una festa di Capodanno a casa nostra mentre eravamo via e ha distrutto tutto, ma quando mio marito ha aperto la porta il suo sorriso è sparito",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4592,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Szwagierka urządziła sylwestra w naszym domu, gdy byliśmy na wakacjach, ale mój mąż przygotował dla niej prezent, który odebrał jej pewność siebie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4593,
+     "wp_status": "future"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/989100009_1768433134675378_9218178653164502591_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yJ-nAeeHlSEQ7kNvwEI97Ru&_nc_oc=AdoAL4ex1BVyHH7A3OgxRHmwBXt55OMF2dwiDjHxEo3na3Y43yrdr3pT-wnjEib2uR0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GUwmwh3gFyTi7IHCfMIZPw&_nc_tpa=Q5bMBQJbHTdJciWzJnPJTUi01O8-VPr7j7lIe4YYVtIafHiz-8wBSCuHHzzI09J_0HBnrAVAO_Kq8koh6Q&oh=00_AQYerhWXlkDZjNfJt1bZKGHrdeNDedF8Gsi8IVfd_kMZng&oe=6B3E12ED",
@@ -30679,7 +30761,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1100-it.jpg"
    },
    "source_key": "post:100045261260562_1768433334675358",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -32202,7 +32284,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1492703076056542": {
    "fingerprint": "c1d2275ae88bb298bc7b",

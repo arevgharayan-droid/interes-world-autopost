@@ -12,6 +12,7 @@
   "16552b2d40d70e4e09a1": "2027-01-01T01:14:24+00:00",
   "16c63c543ac999da4007": "2026-12-31T00:03:56+00:00",
   "180e93c17bbefcfef55d": "2026-12-25T18:49:27+00:00",
+  "188680857228073b6abe": "2027-01-02T00:37:21+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
   "1cd430fe7e28029c1045": "2026-12-30T23:59:37+00:00",
   "1e807872d661fd3acf45": "2026-12-23T23:15:52+00:00",
@@ -99,6 +100,7 @@
   "d51f115d84f81a98492c": "2026-12-25T18:49:27+00:00",
   "d981068bc477da12b439": "2026-12-25T18:48:25+00:00",
   "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
+  "db7227f6db71fca48f3b": "2027-01-02T00:37:21+00:00",
   "dbc62749d07291c95a68": "2027-01-01T01:10:21+00:00",
   "dc233abc357df211a7fa": "2026-12-27T11:37:08+00:00",
   "dd8794c78aba73fb2ea3": "2026-12-30T00:00:56+00:00",
@@ -28554,7 +28556,79 @@
   },
   "2027-01-02 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Мачеха велела охране вывести меня с отцовского гала-приёма, но я молча ушла и той же ночью она уже колотила в мою дверь",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2997,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Üvey annem balo salonunda \"Güvenlik, çıkarın onu\" diye bağırdı, babam tek kelime etmedi; ben sessizce çıkıp oteli ve 24 milyon doları kendi adıma devrettim, gece yarısı kapıma dayandı",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2998,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939740606_1763183965200295_5263225658742132663_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Sc3PCMxftB8Q7kNvwEf0DJy&_nc_oc=AdpEM5yiFHUkIWQfVpHG5KjnveCSJWb6RlrWRwQf2dZCMqGByrso2WETj4hsBsrkdKg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=5_QgMPcGPrfG_-PsXWrqJw&_nc_tpa=Q5bMBQLpRGYkEf2jM6J_QzEoZWxitRorzAaUQLLfVW47ecRwb3Eq2IBPaoJqnl57vaHdsZQ6rShXwF16Kg&oh=00_AQZttxZvf2LveCtPJozCoHHE4TPVlBehWsdQfS4M3QPFBA&oe=6B3E1610",
@@ -28566,7 +28640,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1100-ru.jpg"
    },
    "source_key": "post:100045261260562_1763184208533604",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30085,7 +30159,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1763213251864033": {
    "fingerprint": "176fb5a491bc6781818a",

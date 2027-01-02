@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:14:29+04:00",
  "output_fps": {
+  "01f601a83fcca8d8c3cc": "2027-01-02T00:37:17+00:00",
   "0341d9566cf3b215aaf1": "2026-12-26T11:39:00+00:00",
   "03e3534c44e62bd7443a": "2026-12-31T00:04:45+00:00",
   "040e97be753a6eb28e7f": "2026-12-30T23:56:57+00:00",
@@ -36,6 +37,7 @@
   "38a0eeb715fabf3c8e8a": "2026-12-31T00:01:03+00:00",
   "38f69015a2eba85aad67": "2026-12-20T23:12:23+00:00",
   "3a3cdfa0d6b30e229c22": "2026-12-28T00:52:56+00:00",
+  "3c20557ac903408f1b01": "2027-01-02T00:37:17+00:00",
   "3d6793716c0f34a2e5ed": "2027-01-01T01:09:02+00:00",
   "3ed85d6c62eaf367dfb7": "2026-12-31T00:02:39+00:00",
   "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
@@ -149,6 +151,7 @@
   "cb4c5b55c65e6e7ff6ff": "2027-01-01T01:16:52+00:00",
   "ccc2da28ea8ca60dbc44": "2026-12-26T11:37:46+00:00",
   "ccf10eb8a8dcc25bf220": "2026-12-31T00:04:45+00:00",
+  "d0f14f7128bfc0eb8002": "2027-01-02T00:37:17+00:00",
   "d261aac7448ce9126c59": "2026-12-23T23:13:20+00:00",
   "d606882d660f440bc05a": "2026-12-30T23:59:04+00:00",
   "d712a9600e4d2540942e": "2026-12-26T11:35:08+00:00",
@@ -23504,7 +23507,94 @@
   },
   "2027-01-02 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann buchte die Plätze 7A und 7B für seine Geliebte, doch als ich mich auf 7C neben ihn setzte, wurde er kreidebleich",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4591,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man boekte stoel 7A en 7B voor zijn minnares, maar toen ik met mijn ticket voor 7C naast hem verscheen, zakte al het bloed uit zijn gezicht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4590,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido reservou os assentos 7A e 7B para viajar com a amante, mas quando perguntou o que eu fazia ali, mostrei o bilhete do 7C e respondi: viajando",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2996,
+     "wp_media_id": 2995,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1100-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939741817_1764272271758131_290010133802280585_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sVHeuzzr3lkQ7kNvwEOkhut&_nc_oc=AdotqKBTnZs1EjHB4ct7jd2dPP-0BYQifb86EW69J15SKYaqyO3xy5DfOPAMIiQvkpk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=sirbMDhrhVOO5iJsd2ZLfg&_nc_tpa=Q5bMBQLv1LgRzXQekdO9COWpa1gOu0JyJrq8noRkpjGnLNt-Kz0JIrTjOzrRoOlALRgc6IpgKPWE5flwug&oh=00_AQYRLkqv1Xf5oshA4s2pJjtag2TLiOvn_kAon_RhbdBdEA&oe=6B3E22DE",
@@ -23516,7 +23606,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1100-nl.jpg"
    },
    "source_key": "post:100045261260562_1764272485091443",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25393,7 +25483,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1764276551757703": {
    "fingerprint": "17aa50d18d1e95b194ef",
