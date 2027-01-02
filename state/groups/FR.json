@@ -8,6 +8,7 @@
   "03339ba70aa67d600e81": "2026-12-27T11:52:51+00:00",
   "04ba46a4eecc85584903": "2026-12-29T23:59:43+00:00",
   "060f6710beabbcedc2a1": "2026-12-29T01:49:45+00:00",
+  "0803c9b61f23b7df65c1": "2027-01-02T00:45:58+00:00",
   "081d1ec71ef2c9258d26": "2026-12-31T00:01:08+00:00",
   "095f694f77c538e4d947": "2027-01-01T01:17:17+00:00",
   "0a9935ab0772aa9cb77e": "2026-12-25T18:48:30+00:00",
@@ -74,6 +75,7 @@
   "517468f990e15d84d14c": "2026-12-25T09:22:42+00:00",
   "52a3fd30216c8cdd22ad": "2026-12-26T11:44:47+00:00",
   "52a46ad5703c451c7af1": "2026-12-27T11:52:51+00:00",
+  "549e0e9ff85d546a2bcb": "2027-01-02T00:45:58+00:00",
   "54b4f749f74c958dc60e": "2026-12-27T11:48:34+00:00",
   "57f0e9f9f307c9760da8": "2026-12-28T00:49:24+00:00",
   "580ee0e2afc886471f5f": "2026-12-30T23:57:02+00:00",
@@ -115,6 +117,7 @@
   "840c8226c9f067e70c56": "2027-01-01T01:22:02+00:00",
   "87f32d9eeb8fc30ad28e": "2026-12-30T00:07:30+00:00",
   "88eee0c3d01975d671a6": "2026-12-28T01:00:19+00:00",
+  "8cb8560ccd8837499438": "2027-01-02T00:45:58+00:00",
   "8cd3e783b702c8bad7a6": "2026-12-28T01:08:44+00:00",
   "90b19329bc81bea0dae6": "2026-12-25T09:22:42+00:00",
   "94e1247c69af689e4274": "2026-12-26T11:40:38+00:00",
@@ -49620,7 +49623,104 @@
   },
   "2027-01-02 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "في يوم زفافي ألقى أخي سيارة جدي النادرة في البحيرة وضحك أبي، لكن سؤالي الهادئ عن صندوق السيارة أطفأ ابتسامته",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3027,
+     "wp_media_id": 3025,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1600-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "El día de mi boda mi hermano hundió en un lago el coche de mi abuelo, pero cuando le pregunté si había revisado el maletero, su sonrisa desapareció",
+     "warnings": [
+      "часть 1: 744 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3026,
+     "wp_media_id": 3025,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1600-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le jour de mon mariage, mon frère a coulé dans un lac la voiture de mon grand-père, mais quand je lui ai demandé s'il avait vérifié le coffre, son sourire a disparu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4637,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939704963_1757926215726070_8013034320921925191_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vUMcnu1DGXUQ7kNvwFoCF82&_nc_oc=AdoxVlYolr24JYibaT-A3nsK263hIy569tqRUjx4Pphze4wMXvINz68OvH33x4H3eKI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=EtG0G6P2N7qnYDO394E46Q&_nc_tpa=Q5bMBQL9HehjwWROeZWCfkh5mnZJwT7bzJcT1r1bdrAFMqOGRZpANQQtHYnchABRFz_P05jzMBZZj7enWA&oh=00_AQZqfiwKRs9dsASrQCfeVjEEsEpQ1Sjgu1HvR_ZXg3dedA&oe=6B3E34B4",
@@ -49632,7 +49732,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1600-fr.jpg"
    },
    "source_key": "post:100045261260562_1757926349059390",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50989,7 +51089,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1758150879036937": {
    "fingerprint": "d81482f0b9cf670ecb26",
