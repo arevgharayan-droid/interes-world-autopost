@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-09T17:05:32+04:00",
  "fb_block_until": "2026-11-14T14:14:35+04:00",
  "output_fps": {
+  "002fb1af64693f01f38c": "2027-01-02T00:44:43+00:00",
   "0194d547f023e5808133": "2026-12-23T10:15:17+00:00",
   "0da23ae529d919915529": "2026-12-27T11:41:30+00:00",
   "0e40ac75abcc15a6008f": "2026-12-30T00:03:12+00:00",
@@ -14053,7 +14054,72 @@
    }
   },
   "2027-01-02 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I flew across the country to meet my daughter Sarah's boyfriend, only to find the same man who was dating her twin sister, and the dinner I planned changed everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4632,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939740166_1756648329187192_757727736382420341_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nzJbOHeWlDIQ7kNvwE6FEVP&_nc_oc=AdqyE9i6RXOAeKB5FJ_7-nkH_2JoVSPDz58WocXr97MIv0g_EDUENHvBIQjhvClqZks&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=d76yTeRqK-m_Eg2oZwJdpA&_nc_tpa=Q5bMBQKEQqODEEB3VdqyxRj8urk2oMvHmKPX6R-SqLLOIYMVQXKITDqc34ZKbAqT3HKzx5muc3v1_CgTUQ&oh=00_AQaFWAkejALidfY6JinCloqZRreN8mkHk9lMI7dOciJDcQ&oe=6B3E0A1C",
@@ -14065,7 +14131,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1756648435853848",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -15313,7 +15379,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1757116592473699": {
    "fingerprint": "79e636d5b959753b3dd1",

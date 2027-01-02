@@ -28627,7 +28627,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1008693642337213": {
+       "attempts": 1,
+       "last_attempt": "2027-01-02T04:44:41+04:00",
+       "mode": "schedule",
+       "publish_ts": 1798873620,
+       "status": "sending"
+      }
+     },
      "title": "Мачеха велела охране вывести меня с отцовского гала-приёма, но я молча ушла и той же ночью она уже колотила в мою дверь",
      "warnings": [],
      "wp_error": null,
