@@ -29,6 +29,7 @@
   "32166f1bac9b54dab795": "2026-12-27T11:38:24+00:00",
   "32ca6b81a9afe35d31b2": "2026-12-23T10:12:24+00:00",
   "32cb9795146119afc43e": "2026-12-25T18:51:38+00:00",
+  "343982267cbd71cbdb73": "2027-01-02T00:39:16+00:00",
   "35b4b6fd769224a1c2de": "2026-12-28T00:54:46+00:00",
   "35e27cea16209d0b9838": "2026-12-20T23:12:23+00:00",
   "35e7fec3f4a21c9390ad": "2026-12-26T11:40:29+00:00",
@@ -39,6 +40,7 @@
   "3a3cdfa0d6b30e229c22": "2026-12-28T00:52:56+00:00",
   "3c20557ac903408f1b01": "2027-01-02T00:37:17+00:00",
   "3d6793716c0f34a2e5ed": "2027-01-01T01:09:02+00:00",
+  "3df8fc26ab138ec13ab7": "2027-01-02T00:39:16+00:00",
   "3ed85d6c62eaf367dfb7": "2026-12-31T00:02:39+00:00",
   "3f8c37c3e9c2fdf5ba04": "2026-12-25T09:20:25+00:00",
   "410384cecbd3e736b0b9": "2026-12-30T00:07:55+00:00",
@@ -128,6 +130,7 @@
   "ad56054f5475d678d3fe": "2026-12-27T11:37:27+00:00",
   "ae3e4fd6f85b323d6154": "2026-12-27T11:39:27+00:00",
   "b26fc580c78b4009bf56": "2026-12-28T00:56:48+00:00",
+  "b40d1fd50b4308fc49f9": "2027-01-02T00:39:16+00:00",
   "b46bb94800d0e5f298a1": "2027-01-01T01:09:02+00:00",
   "b4bacfcaa75b247da274": "2026-12-23T23:14:31+00:00",
   "b5c3595c1c606689a900": "2026-12-23T23:16:07+00:00",
@@ -23660,7 +23663,94 @@
   },
   "2027-01-02 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Sohn starb zwei Tage nach der Geburt, doch 18 Jahre später spendete ich einem Jungen eine Niere, der genau so aussah, wie ich mir meinen Everett immer vorgestellt hatte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4601,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zoontje overleed twee dagen na zijn geboorte, maar 18 jaar later stond ik als verpleegster oog in oog met een patiënt die precies op mij leek",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4600,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu filho morreu dois dias depois de nascer, mas 18 anos depois doei um rim a um adolescente idêntico ao que sempre imaginei, e então alguém bateu à minha porta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3004,
+     "wp_media_id": 3003,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1330-nl.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939739489_1762584681926890_7052800588013729713_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lNCG1B0f8LgQ7kNvwEg1lJT&_nc_oc=AdoN1IeoeScx5HprM-wrWyStRYfpE4AXFTxCGMNsKl8T7IgRx9qo_6LgEFbSrji__L0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=iIvePQKvPktv8VYTblDYhg&_nc_tpa=Q5bMBQLm6W8sZiid8tL2Xso96Ab_KrPq4gPgfeVCVyG30EEDdu1USYXUx9qHDLITqkxWy0lnzM29jeL-Pw&oh=00_AQbvbQv6gmD1xR7F5nDgshcDxjD_7ib0vpK8yiM4oLJsqQ&oe=6B3E0B9D",
@@ -23672,7 +23762,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1330-nl.jpg"
    },
    "source_key": "post:100045261260562_1762584778593547",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -25490,7 +25580,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1762832218568803": {
    "fingerprint": "e876437f48390c3ab637",
