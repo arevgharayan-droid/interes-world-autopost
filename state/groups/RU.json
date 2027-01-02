@@ -99,6 +99,7 @@
   "ca8d85dd05b3b0e163a0": "2026-12-23T10:13:28+00:00",
   "d03129807fbbe49cc383": "2026-12-31T00:03:56+00:00",
   "d23327454bacb5aa5b73": "2026-12-20T22:43:54+00:00",
+  "d336bc144e1ab33fec89": "2027-01-02T00:39:53+00:00",
   "d51f115d84f81a98492c": "2026-12-25T18:49:27+00:00",
   "d981068bc477da12b439": "2026-12-25T18:48:25+00:00",
   "d9e25e8cc63f909afa64": "2026-12-20T11:37:48+00:00",
@@ -116,6 +117,7 @@
   "eb36df6baff6f4d9fa99": "2026-12-27T11:36:21+00:00",
   "ecc9bb09f9cb4191d632": "2026-12-20T23:11:08+00:00",
   "ed053e2f85ce842685ca": "2026-12-28T00:50:22+00:00",
+  "ee70723544e89ee2acdf": "2027-01-02T00:39:53+00:00",
   "f2b5064af208c0ac3d89": "2026-12-23T23:15:07+00:00",
   "f332c73b9bef7103b474": "2026-12-27T11:40:00+00:00",
   "f6e152963a4b72419293": "2026-12-30T23:58:26+00:00",
@@ -28784,7 +28786,81 @@
   },
   "2027-01-02 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Вернувшись домой к матери перед операцией, я увидел беременную жену на полу с миской объедков, а в ящике нашёл записку, от которой похолодело внутри",
+     "warnings": [
+      "часть 1 не обрывается на «…»"
+     ],
+     "wp_error": null,
+     "wp_id": 3005,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Yurt dışından annemin ameliyatı için döndüm, hamile karımı mutfakta yerde yemek yerken buldum ve annem çocuğun benim olmadığını söyledi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3006,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939742023_1765260144992677_6607234927639436481_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oGYxzV2yv_gQ7kNvwFgAzDB&_nc_oc=AdqLtCWUkvZFumIhsjn6lAGw1Kt9jeTs17pjwpedb5WoaVre2f7NKmolDQcsmfWqxEs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vuJygKzmRdo5C4JvX81JMQ&_nc_tpa=Q5bMBQJA3bSj9-29cPSqIMgwLeN4vETcRiFD4Sz8uOE0kEwcTby84-U4XHJ8iiTzzYcM8qla24XWkiMTsw&oh=00_AQbbP26lzfSye7yV5QrHcVyzf0tc3gGFJDp-qH6syoujtA&oe=6B3E1A4E",
@@ -28796,7 +28872,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1600-ru.jpg"
    },
    "source_key": "post:100045261260562_1765260164992675",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30349,7 +30425,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1765349204983771": {
    "fingerprint": "7358d89f895bc954058e",
