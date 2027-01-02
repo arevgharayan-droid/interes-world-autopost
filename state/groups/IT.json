@@ -3555,7 +3555,7 @@
   "1464271766772960_122113534443575646": "2027-01-01T14:38:30+00:00",
   "1464271766772960_122113590387575646": "2027-01-01T17:24:04+00:00",
   "1464271766772960_122113592151575646": "2027-01-01T19:44:54+00:00",
-  "1464271766772960_122113821909575646": "2027-01-02T01:04:00+00:00",
+  "1464271766772960_122113821909575646": "2027-01-02T07:50:31+00:00",
   "1464271766772960_122113869369575646": "2027-01-02T05:28:00+00:00",
   "1464271766772960_122113871343575646": "2027-01-02T05:40:32+00:00",
   "1464271766772960_122113873167575646": "2027-01-02T05:50:33+00:00",
@@ -31021,23 +31021,27 @@
       },
       "1240142009184080": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137152651399398_2239060230346080",
        "error": null,
        "last_attempt": "2027-01-02T05:03:33+04:00",
        "mode": "schedule",
        "photo_id": "122137152597399398",
        "post_id": "1240142009184080_122137152651399398",
        "publish_ts": 1798873980,
-       "status": "published"
+       "status": "done"
       },
       "1464271766772960": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122113821909575646_1005141202450013",
        "error": null,
        "last_attempt": "2027-01-02T05:03:57+04:00",
        "mode": "schedule",
        "photo_id": "122113821843575646",
        "post_id": "1464271766772960_122113821909575646",
        "publish_ts": 1798874400,
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Švagrová uspořádala v našem domě silvestrovskou party a nechala tam chlívek, ale manžel jí na sobotní večeři přichystal překvapení, po kterém jí zmizel úsměv",
@@ -31438,7 +31442,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1100-it.jpg"
    },
    "source_key": "post:100045261260562_1768433334675358",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
