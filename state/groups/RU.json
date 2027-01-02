@@ -27,6 +27,7 @@
   "2c72ba709e06119171e7": "2026-12-28T00:55:35+00:00",
   "2fc7c24a6903e1854ec3": "2026-12-20T11:36:46+00:00",
   "31d1219a8e4a3d5febe0": "2026-12-30T00:03:52+00:00",
+  "329b9083ac2d4aca3157": "2027-01-02T00:43:58+00:00",
   "3333b6733abcd3b6bc4f": "2026-12-23T10:15:16+00:00",
   "346be130cd4c596e9714": "2026-12-28T00:54:10+00:00",
   "3592903a712a5fe3dba8": "2026-12-30T00:02:32+00:00",
@@ -62,6 +63,7 @@
   "70ac5ce473fbe8647020": "2026-12-23T10:14:19+00:00",
   "740132d1d785cd16cfec": "2027-01-02T00:42:38+00:00",
   "75ec584fa9cd4223be74": "2027-01-01T01:11:39+00:00",
+  "76e753b9dcfd243089eb": "2027-01-02T00:43:58+00:00",
   "7988bff0772970427dfb": "2026-12-25T09:19:06+00:00",
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
   "80f2ebc747584ee13b95": "2026-12-27T11:35:28+00:00",
@@ -29118,7 +29120,79 @@
   },
   "2027-01-02 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Я тихо собрала вещи и уехала от дочери, услышав, как зять говорил по телефону, что я одинока и подпишу всё, что он мне подсунет",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3021,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kızımın evinde telefonda damadımın söylediklerini duyunca sessizce eşyalarımı topladım, ama asıl gerçek bir yıl öncesinin 2:14'ünde gizliydi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3022,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/982384927_1768892301296128_7536268160301979001_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PUdikhZFyB4Q7kNvwFL7_qy&_nc_oc=AdqErgo8zaIq4twS8Vj5ATSP1J5u30WpESQ2pM70xamskiZHah-aGmleGZXZM0KdGS0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=tJty8y77Zbt2Gp10HHVidw&_nc_tpa=Q5bMBQJgBLe7leMQ6PfmhPWEH4LjbJ1wX-d_VK02owQAK1HZzQINzI7tvDY1ckjWc_oBRomri8RtmjRx8A&oh=00_AQZBXQbwRHEccCqp2ftpFV3MNlHypLYTF3CI24ZgIrdiRA&oe=6B3E05F4",
@@ -29130,7 +29204,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-2330-ru.jpg"
    },
    "source_key": "post:100045261260562_1768892787962746",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30719,7 +30793,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1714848903537961": {
    "fingerprint": "49bd132ca69bce6720a2",
