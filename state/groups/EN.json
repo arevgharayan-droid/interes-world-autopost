@@ -15,6 +15,7 @@
   "2e4f4924ae4f276bf071": "2026-12-30T23:56:46+00:00",
   "35e9c4ced29ec420a13a": "2026-12-20T22:43:37+00:00",
   "3e3b0fa3d5ea68b248d5": "2027-01-01T01:12:07+00:00",
+  "416e7003e81179e2ef2e": "2027-01-02T00:46:30+00:00",
   "463182b6feddb3a7de35": "2026-12-31T00:05:26+00:00",
   "4a4fce917ab5551fbc0e": "2027-01-01T01:17:29+00:00",
   "4c58ab68210170fef78a": "2026-12-28T00:50:25+00:00",
@@ -14190,7 +14191,72 @@
   },
   "2027-01-02 23:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I surprised my husband at the hospital with his favorite lunch, but his colleague looked at me with tears in his eyes and asked if he had told me anything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4642,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939641226_1750267769825248_8667221287540395789_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cEUx4SV8EdQQ7kNvwFCq223&_nc_oc=Adqdt_yIejSVg0B6TuxUH2py1_j_CZZ4apro6moAsU1xUAA406qTMNA5Ps_VmyIv82k&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sSYIYsrp5hLQsqXF9NrhPA&_nc_tpa=Q5bMBQJEhSzX5vwKGPgwiCfUza5wYiH8yxHOwA-7plZ2ZhN_eGHLdPysJ7BSZOGteWI6By1P5adtkWlaig&oh=00_AQYs0jvglWCjZbI7Cp8XLjQ1xmU-2FA1OjBPoMl9MTKiSw&oe=6B3E1462",
@@ -14202,7 +14268,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-2330-en.jpg"
    },
    "source_key": "post:100045261260562_1750268013158557",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -15261,7 +15327,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1750434759808549": {
    "fingerprint": "007f8adac972e50ce0e0",
