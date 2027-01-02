@@ -16,6 +16,7 @@
   "0cccd48d6600f186f67a": "2026-12-23T09:52:24+00:00",
   "0dced456d516f3db655f": "2026-12-26T11:40:38+00:00",
   "0fb064fa67be0acc6357": "2026-12-31T00:04:47+00:00",
+  "105838bf96ee4462bdf6": "2027-01-02T00:37:11+00:00",
   "113d6eb30984334c724d": "2026-12-28T00:49:24+00:00",
   "12e037bd4f1abb698471": "2026-12-31T00:09:56+00:00",
   "12f673f1b0169defaf3d": "2026-12-20T11:40:27+00:00",
@@ -89,6 +90,7 @@
   "66ee04975ed538fb0bb4": "2026-12-25T18:48:30+00:00",
   "6863f09b51ec9647a719": "2026-12-30T00:07:30+00:00",
   "68afae499fe63945f459": "2026-12-26T11:34:17+00:00",
+  "6a5699b3a94f7e22695c": "2027-01-02T00:37:11+00:00",
   "6ad4ae5ca77bda84e181": "2026-12-23T23:17:56+00:00",
   "6b3a00fad59a8d179e12": "2026-12-20T23:12:39+00:00",
   "6c5f1ae8f7b69bab0c2b": "2026-12-26T11:34:17+00:00",
@@ -193,6 +195,7 @@
   "fda8e0ced3c50f631143": "2026-12-25T18:51:19+00:00",
   "fe0b518ec5754cdd458f": "2026-12-23T23:15:05+00:00",
   "fef1fc3e8ca3f4391cd5": "2026-12-23T23:30:32+00:00",
+  "ffb8fe0ee63c3d2abb5d": "2027-01-02T00:37:11+00:00",
   "ffdda47407946c76afab": "2026-12-31T00:09:56+00:00"
  },
  "outputs": {
@@ -49157,7 +49160,106 @@
   },
   "2027-01-02 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "سرقت امرأة وقود السيارة الذي دفعت ثمنه وقالت لي إن العجوز لا حاجة لها به، لكن فكرة خطرت لي في تلك اللحظة جعلت صراخها يصل إلى الشارع كله",
+     "warnings": [
+      "часть 1: 324 слов",
+      "часть 2: 265 слов",
+      "часть 3: 370 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 2994,
+     "wp_media_id": 2992,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una mujer me robó los sesenta dólares de gasolina y me dijo que una vieja no necesitaba salir, pero lo que hice después la hizo gritar en toda la gasolinera",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 2993,
+     "wp_media_id": 2992,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1100-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Une inconnue a siphonné les soixante dollars d'essence que j'avais payés en me traitant de vieille bonne à rien, mais quelques minutes plus tard, ses hurlements ont fait trembler toute la station",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4589,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939769245_1752276949624330_8434861555169101446_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RyeoIexHqxMQ7kNvwFtT61Y&_nc_oc=AdrVRR0HrYk_Gja5tdaLMVHWR5Jk7XQd1_Xad7TN6an95P4yZq3mQirZfvCpOW-GZJI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=X3jfJv3cgCwdFHiM2Mv2og&_nc_tpa=Q5bMBQLwbK7_L3T1-bt6taXCi6CwlINRpTR9nSEAVRyBR-zF3dB3I9TZNIDvRs7hGYh4P5mfx4Aphrk4sw&oh=00_AQbbmwNYXrZP5PIYZxeuuMd1xpGuzUdLF3RDdbYFSBPuKA&oe=6B3E15DB",
@@ -49169,7 +49271,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1100-fr.jpg"
    },
    "source_key": "post:100045261260562_1752277582957600",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -50412,7 +50514,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1752435039608521": {
    "fingerprint": "ab15a965e64c96c272da",
