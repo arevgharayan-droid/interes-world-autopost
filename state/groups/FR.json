@@ -50312,12 +50312,17 @@
      "pages": {},
      "title": "دفعتُ خمسة وتسعين ألف دولار لأبني شقتي بجوار بيت ابني، وعلى مائدة عيد الميلاد طردتني زوجته لتسكن أمها مكاني، فأجبتها بهدوء \"حسنًا\"، وحين وصلت شاحنة الأم كنتُ أنتظرها في الخارج",
      "warnings": [],
+     "wp_error": null,
+     "wp_id": 3038,
+     "wp_media_id": 3036,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-2330-fr.jpg",
      "wp_site": {
       "comment_link_format": "https://peakproductions.co/?p={wp_id}",
       "key_secret": "WP_API_KEY",
       "url": "https://peakproductions.co",
       "wp_auth": "make_connector"
-     }
+     },
+     "wp_status": "future"
     },
     "CS": {
      "pages": {},
@@ -50394,6 +50399,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-02T23:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939771370_1768684527983572_6160640471105790105_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Hx8KpK9qhKEQ7kNvwGS1vc2&_nc_oc=AdqMRdsfGP7K5IuacknHWdWWpfkHwc2vsJLr2Q3V38IixGVn51yaiGoB9hj88kmO9eQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=7Li6ozpt9mCvP_acS7D9Yw&_nc_tpa=Q5bMBQK_zgL40-1OtSH4Yq8bt_l7gI_iIU7YH7fKsA7_gS1Kuzyts2EjkDIdVebyBhkEI_5kv5KpBCrKoA&oh=00_AQZJbYTgGsaYzfjMJSIs0Xbxo7J1pe8_rXSulwyXWnTksg&oe=6B3E2ADA",
@@ -50405,7 +50411,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-2330-fr.jpg"
    },
    "source_key": "post:100045261260562_1768684574650234",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -51870,7 +51876,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 23:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100050386034442_1717217389967779": {
    "fingerprint": "8d1870056c456e3ef9ad",
