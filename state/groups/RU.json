@@ -60,6 +60,7 @@
   "6c09fec68aa74d1f8d3b": "2026-12-23T10:12:40+00:00",
   "6d7879e746087f32b317": "2026-12-27T11:39:03+00:00",
   "70ac5ce473fbe8647020": "2026-12-23T10:14:19+00:00",
+  "740132d1d785cd16cfec": "2027-01-02T00:42:38+00:00",
   "75ec584fa9cd4223be74": "2027-01-01T01:11:39+00:00",
   "7988bff0772970427dfb": "2026-12-25T09:19:06+00:00",
   "7c88a60de11faf8b550f": "2026-12-23T09:52:23+00:00",
@@ -97,6 +98,7 @@
   "c2de9ec253c2fd3ac23d": "2026-12-23T09:52:23+00:00",
   "c3b0cc348924f344692e": "2026-12-30T00:03:52+00:00",
   "c41417bf7b485530f844": "2026-12-23T10:16:16+00:00",
+  "c52b3901c5032103ff14": "2027-01-02T00:42:38+00:00",
   "c7b464a9010a483d7ad4": "2026-12-20T23:12:50+00:00",
   "ca8d85dd05b3b0e163a0": "2026-12-23T10:13:28+00:00",
   "d03129807fbbe49cc383": "2026-12-31T00:03:56+00:00",
@@ -29009,7 +29011,79 @@
    }
   },
   "2027-01-02 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "На свадьбе золовки свекровь посадила любовницу мужа за семейный стол, а я молча забрала свой подарок и ушла, и к полуночи он уже звонил мне в одиннадцатый раз",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3016,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Kayınvalidem kocamın metresine aile masasında yer verdi, ben tek damla gözyaşı dökmeden hediyemi alıp çıktım ve o gece avukatımı aradım",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3017,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939705669_1754620939389931_7339695668773931376_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sMS6GojVaqMQ7kNvwH2wt-H&_nc_oc=AdqONZW0yIYGRWxNQU7ZzCgy2o6pdOErWMrbFdlsK63XEqHb2D0XmjbW41wLGy-XbyI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=DfqTJbQnj8f8OBM7hQvj4A&_nc_tpa=Q5bMBQL758gmUmk1dv5llNwvF1xSeZSaUShkqwUbpkJE9FDuIX_UeyNd6J9H8SgHVcuEFOfmai94OIII1g&oh=00_AQaZ93hfWfpWrKaXFhOe3gWxw0beiq1mfulUn5UGDru_HQ&oe=6B3E1F7A",
@@ -29021,7 +29095,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-2100-ru.jpg"
    },
    "source_key": "post:100045261260562_1754621369389888",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30343,7 +30417,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1754828812702477": {
    "fingerprint": "d708d78ba298a30f72d5",
