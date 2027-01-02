@@ -298,7 +298,14 @@ class Pipeline:
         if key not in self._images:
             src = s["source"]
             url = src.get("wp_media_url") or src["image_url"]
-            self._images[key] = self._download(url)
+            try:
+                self._images[key] = self._download(url)
+            except SourceError:
+                # копия на сайте недоступна (Hostinger не пускает раннер) — то же фото из исходного поста
+                if not src.get("image_url") or url == src["image_url"]:
+                    raise
+                self.r.info(f"{key}: фото с сайта недоступно — беру из исходного поста")
+                self._images[key] = self._download(src["image_url"])
         return self._images[key]
 
     def content_path(self, dt: datetime, lang: str):
