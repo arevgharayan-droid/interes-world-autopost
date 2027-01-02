@@ -29111,7 +29111,8 @@
       },
       "1053133077892078": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1066862079844179": {
        "attempts": 1,
@@ -29287,7 +29288,8 @@
      "pages": {
       "1164575726728296": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1360901340450544": {
        "attempts": 1,
