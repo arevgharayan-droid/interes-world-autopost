@@ -1,12 +1,11 @@
-{"id":"slots-0101","cmd":"batch","args":{"steps":[
- {"cmd":"skip-slot","args":{"slot":"2027-01-01 12:00"}},
- {"cmd":"skip-slot","args":{"slot":"2027-01-01 15:00"}},
- {"cmd":"skip-slot","args":{"slot":"2027-01-01 18:00"}},
- {"cmd":"skip-slot","args":{"slot":"2027-01-02 00:00"}},
- {"cmd":"start-now","args":{"at":"2027-01-01 11:00"}},
- {"cmd":"start-now","args":{"at":"2027-01-01 13:30"}},
- {"cmd":"start-now","args":{"at":"2027-01-01 16:00"}},
- {"cmd":"start-now","args":{"at":"2027-01-01 18:30"}},
- {"cmd":"start-now","args":{"at":"2027-01-01 23:30"}},
- {"cmd":"setup-facebook","args":{}},
- {"cmd":"tokens-status","args":{}}]}}
+{"id":"slots-0201","cmd":"batch","args":{"steps":[
+ {"cmd":"skip-slot","args":{"slot":"2027-01-02 12:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2027-01-02 15:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2027-01-02 18:00"}},
+ {"cmd":"skip-slot","args":{"slot":"2027-01-03 00:00"}},
+ {"cmd":"start-now","args":{"at":"2027-01-02 11:00"}},
+ {"cmd":"start-now","args":{"at":"2027-01-02 13:30"}},
+ {"cmd":"start-now","args":{"at":"2027-01-02 16:00"}},
+ {"cmd":"start-now","args":{"at":"2027-01-02 18:30"}},
+ {"cmd":"start-now","args":{"at":"2027-01-02 23:30"}},
+ {"cmd":"setup-facebook","args":{}}]}}
