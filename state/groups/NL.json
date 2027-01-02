@@ -24454,7 +24454,8 @@
      "pages": {
       "1138572272664180": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1326260617244165": {
        "attempts": 1,
@@ -24468,19 +24469,23 @@
       },
       "1338630212673029": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1384241228111675": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1386883567851345": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1448441201677530": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       },
       "1492912853905085": {
        "attempts": 1,
@@ -24494,7 +24499,8 @@
       },
       "1503596986158848": {
        "attempts": 0,
-       "status": "new"
+       "error": "не удалось скачать изображение: ConnectionError",
+       "status": "failed"
       }
      },
      "title": "Meu marido me abandonou quando descobri um câncer grávida de sete meses, mas meses depois ele me esperou no corredor do hospital e disse: pergunte à sua mãe",
