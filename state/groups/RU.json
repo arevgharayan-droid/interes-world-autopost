@@ -6,11 +6,13 @@
   "02cf12e26de97757c2b4": "2026-12-23T23:15:52+00:00",
   "06f27070c3972a31f0c9": "2026-12-23T23:16:45+00:00",
   "0724ea777822b5da705c": "2026-12-27T11:39:03+00:00",
+  "08f743ffc6ccdcc09eca": "2027-01-02T00:38:40+00:00",
   "0d840e393242c4e76ece": "2026-12-20T23:10:14+00:00",
   "119a797263753a8766ca": "2026-12-29T01:46:50+00:00",
   "15ae670ec170a92453c7": "2026-12-30T00:02:32+00:00",
   "16552b2d40d70e4e09a1": "2027-01-01T01:14:24+00:00",
   "16c63c543ac999da4007": "2026-12-31T00:03:56+00:00",
+  "1745881d232440c798fe": "2027-01-02T00:38:40+00:00",
   "180e93c17bbefcfef55d": "2026-12-25T18:49:27+00:00",
   "188680857228073b6abe": "2027-01-02T00:37:21+00:00",
   "1c72219b68a42ebd58c0": "2026-12-23T10:14:19+00:00",
@@ -28669,7 +28671,79 @@
   },
   "2027-01-02 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Двенадцать лет я покупала себе носки за семь долларов и подписывала их «от папы», но в это Рождество дети вручили нам с мужем одинаковые коробки, и он побагровел",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3000,
+     "wp_status": "future"
+    },
+    "TR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "On iki yıl boyunca kendi aldığım 7 dolarlık hediyeyi kocamdan diye paketledim, ama bu Noel çocuklarım ikimize aynı kutuları verip birlikte açmamızı söyleyince kocamın yüzü bembeyaz oldu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3001,
+     "wp_status": "future"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939739253_1762891081896250_9135516383234439488_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Cyel7v_enhEQ7kNvwF4GAYC&_nc_oc=AdrD0JzTPliTjBp36k3T1swjVcmLPYBM5pl0c6yT5oZjSq7vJx7cV43m1EEPWFT0Pzc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=1pr8c_9hcLH3HrBB4BTVTQ&_nc_tpa=Q5bMBQJETC6UUHVyGKZC-vcgrFbXTEK3zJZBNmZVOjJ99d85DHFWzJctBmJUUQMHfOgWgLVsA3-2olo6Vg&oh=00_AQawE_5u_2cDsYGSLQzoPobj04y5YyS149zN_2FYV8Lcqw&oe=6B3E2FBF",
@@ -28681,7 +28755,7 @@
     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1330-ru.jpg"
    },
    "source_key": "post:100045261260562_1762891111896247",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://peakproductions.co/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -30189,7 +30263,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1763184208533604": {
    "fingerprint": "af3bb7536f8adac2f82e",
