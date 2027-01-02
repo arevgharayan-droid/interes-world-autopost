@@ -36,6 +36,7 @@
   "92faba4c3d748ed12e06": "2026-12-28T00:56:45+00:00",
   "93d5d73870be1df686ac": "2026-12-28T00:48:57+00:00",
   "9b3143f55eae98055614": "2026-12-30T00:07:26+00:00",
+  "9bcd721284aa607ddc45": "2027-01-02T00:40:45+00:00",
   "a1ebacc8f2fea8640394": "2026-12-23T10:12:11+00:00",
   "a28c3164159ddf962ca4": "2027-01-02T00:37:02+00:00",
   "a6de6e9083f3dae1f674": "2026-12-20T23:15:30+00:00",
@@ -13772,7 +13773,72 @@
   },
   "2027-01-02 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A man sprawled across two plane seats and dug his knees into my bruised leg for hours, so I slipped a little surprise under his pillow that made him go pale",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4610,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939721585_1742500893935269_5922430266140558222_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mopvT9ib0j4Q7kNvwH_978M&_nc_oc=AdqA9jcwW_3hDoVfKl9_f8wb87PNk8iiLpSv8tToBEyu8QOip9VFCResPpyyUmqBX_0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=u2zZXY_rA26qe_n2lpDiMw&_nc_tpa=Q5bMBQJ3dwNuZwE9syXMhg0ULEVp_FLUzS7Ot8WlxwaBVIMU2M15vTWTeB9gsIsELdNMr_neMncvLnlj0A&oh=00_AQbQ0uPQo36j39uq4GFkS_NPjIC55KJ97jQDJZzP7U6b9w&oe=6B3E04F7",
@@ -13784,7 +13850,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1600-en.jpg"
    },
    "source_key": "post:100045261260562_1742500927268599",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -14658,7 +14724,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1742671827251509": {
    "fingerprint": "4393b32c09c60a8a70a4",
