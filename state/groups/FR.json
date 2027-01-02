@@ -53,6 +53,7 @@
   "360e8d7b496c4f110a29": "2026-12-20T23:12:39+00:00",
   "39318f4bd57b4058617e": "2027-01-01T01:13:21+00:00",
   "39ca6d6df77ef887df9e": "2026-12-20T23:10:07+00:00",
+  "3a73abc455e477d22e02": "2027-01-02T00:50:29+00:00",
   "3b69505c54f94218c827": "2026-12-31T00:18:55+00:00",
   "3b76480354d949edf102": "2026-12-25T18:51:19+00:00",
   "3cf8d20302b928bb2534": "2026-12-28T01:08:44+00:00",
@@ -125,6 +126,7 @@
   "971c62c55803c299f690": "2026-12-27T11:44:28+00:00",
   "9a249e02986438092125": "2026-12-20T11:40:27+00:00",
   "9a6f465e0569da4613c5": "2026-12-26T11:49:12+00:00",
+  "9c635e3c8d5808e56134": "2027-01-02T00:50:29+00:00",
   "9c8e6c2707bd1bb358aa": "2027-01-01T01:22:02+00:00",
   "9f6d5c7fa3e23c9ef64e": "2026-12-28T00:52:56+00:00",
   "9f93ebaa0c36de2066fd": "2026-12-23T23:26:29+00:00",
@@ -190,6 +192,7 @@
   "ef34f95f8343243de7fd": "2026-12-28T01:04:37+00:00",
   "f187a623f5f8ac03ec3d": "2027-01-01T01:27:29+00:00",
   "f1f8c80c043a43b8eb3c": "2026-12-27T11:37:58+00:00",
+  "f416cd8c75f8fc96bf6a": "2027-01-02T00:50:29+00:00",
   "f571752e71799925e839": "2027-01-01T01:17:17+00:00",
   "f6030b534a80c87ff056": "2026-12-27T11:37:58+00:00",
   "f7f58fb58ef10def138b": "2026-12-30T23:57:02+00:00",
@@ -49850,9 +49853,122 @@
   },
   "2027-01-02 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "تظاهرتُ بأنني متقاعد مفلس لأكشف نوايا عائلة حبيبة ابني الثرية، وحين أهانوني أمامه سألتُ والدها عن الثمانية عشر مليون دولار فسقطت الشوكة من يده",
+     "warnings": [
+      "часть 1: 319 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 3032,
+     "wp_media_id": 3030,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1830-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fingí ser un jubilado sin dinero en el club de la familia de la novia de mi hijo, y cuando su padre lo humilló, le pregunté por los dieciocho millones que necesitaba",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 3031,
+     "wp_media_id": 3030,
+     "wp_media_url": "https://peakproductions.co/wp-content/uploads/2027/01/interes-20270102-1830-fr.jpg",
+     "wp_site": {
+      "comment_link_format": "https://peakproductions.co/?p={wp_id}",
+      "key_secret": "WP_API_KEY",
+      "url": "https://peakproductions.co",
+      "wp_auth": "make_connector"
+     },
+     "wp_status": "future"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Au club privé, les parents de la fiancée de mon fils m'ont humilié en me croyant ruiné, mais quand j'ai cité leurs dix-huit millions, le visage de son père a changé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 4653,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T18:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/941147857_1486134496980751_1473766966341643859_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ccLJk9DzPTEQ7kNvwF040Vl&_nc_oc=AdqOCcxjDEj4hH5nkKvvSsnyEMfIjsZGWl5eYLIvEX5OxdvWZJKosG4HXgMNfKCrt_Y&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=6XETriLz8-fjPa3B0EHSmg&_nc_tpa=Q5bMBQKvvG0H6MvxdJNkz_-q3U0hOiBrhZ86Kez7nUCR8kT1qwHH3A_BFtvQ3QerucjK2Ua9Uq-M9veDOg&oh=00_AQayq3BUIeReueE_I9hYAOtW_75vsRUoS0xk5aFbzXOx4Q&oe=6B3E0BB9",
+    "link": "https://www.facebook.com/story.php?story_fbid=1486136520313882&id=100067526447776",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "I never told my son that I earned $120,000 a month. When his wealthy girlfriend's family invited me to their exclusive private club, I pretended to be a broke retiree to discover their true intentions. They humiliated me in front of my son, never imagining that I was the investor their company's future depended on…\n\nThe man sitting across from me had just implied that my son was too poor to marry his daughter, without suspecting that his company needed eighteen million dollars, and the approval depended on me.\n\nMy name is Walter Callahan. I'm sixty-three years old, and that afternoon I had decided to visit an exclusive private club in Annapolis dressed like an ordinary retiree from my neighborhood.\n\nI was wearing faded jeans, old shoes, and the leather jacket my late wife had given me more than twenty years ago.\n\nMy son, Owen, seemed nervous as we parked our old car.\n\n“Dad, Tessa's parents are a little particular about these things.”\n\n“Then they'll have to get used to meeting different kinds of people.”\n\nAs we got out of the car, Bryce, Tessa's brother, burst out laughing.\n\n“Do they still make spare parts for a relic like that?”\n\nHer mother, Patricia, discreetly examined my shoes, while Gregory shook my hand without much enthusiasm.\n\nTessa was the only one who greeted me with a genuine hug.\n\nDuring lunch, I ordered chicken and water, while everyone else chose seafood, imported meat, and a bottle of wine that cost more than many workers earned in a week.\n\nGregory began questioning my son about his job as an architect, his savings, and his prospects of buying a home.\n\nOwen explained that he had recently been promoted.\n\n“That's a good start,” Patricia replied with a condescending smile.\n\nGregory put his cutlery down on his plate.\n\n“Our daughter is accustomed to a certain level of comfort, and we don't want her to have to lower her standard of living for love.”\n\n“Dad, enough,” Tessa protested.\n\nBut he continued.\n\n“Walter, I'm sure you understand that some families have much more to lose than others.”\n\nI looked at my son, who kept his eyes fixed on the tablecloth, embarrassed by a situation he should never have had to endure.\n\nFor thirty-five years, I had negotiated with businessmen who hid their desperation behind immaculate suits, and I recognized that attitude perfectly.\n\nI decided I had heard enough.\n\nI placed my napkin beside my plate and looked Gregory straight in the eye.\n\n“By the way, how do you plan to cover the eighteen million dollars your company needs before the end of the quarter?”\n\nHis expression changed immediately.\n\nThe man who had spent the entire meal looking down on our financial situation slowly dropped his fork onto his plate.\n\nPart 2 is already in the first comment 😉 Type “LAUGH” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 4652,
+    "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1830-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1486136520313882",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
+    "key_secret": "WP_API_KEY_HETAQRQIR",
+    "url": "https://hetaqrqir.com",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 21:00": {
    "langs": {},
@@ -49885,6 +50001,7 @@
   "link:0537fef7b869ae095db7": {},
   "link:070554703b2f9440de91": {},
   "link:07459bd7674bb9f73573": {},
+  "link:082b224f15d724cc3cec": {},
   "link:08dc026d2e6b8fa1aca0": {
    "link": "https://www.facebook.com/share/1HqbGUgGhL/",
    "resolved": "https://www.facebook.com/61587321322233/posts/122140366857244044/?rdid=xGphCNERh1HFmtYg&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HqbGUgGhL%2F"
@@ -51871,6 +51988,14 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-18 14:30",
+   "status": "used"
+  },
+  "post:100067526447776_1486136520313882": {
+   "fingerprint": "945d57b6c462755c90bc",
+   "link": "https://www.facebook.com/story.php?story_fbid=1486136520313882&id=100067526447776",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2027-01-02 18:30",
    "status": "used"
   },
   "post:100067526447776_1486553743605493": {
