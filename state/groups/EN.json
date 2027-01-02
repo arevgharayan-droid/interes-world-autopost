@@ -42,6 +42,7 @@
   "a6de6e9083f3dae1f674": "2026-12-20T23:15:30+00:00",
   "a98c71fd3403c75d929c": "2026-12-23T10:16:20+00:00",
   "aab917ca120941501c03": "2026-12-20T11:38:21+00:00",
+  "acb2d35b6003ab9788cd": "2027-01-02T00:42:47+00:00",
   "ad33f38328bd612fa807": "2026-12-23T23:13:25+00:00",
   "b4e8c99810dc2cbb4bd9": "2026-12-23T10:18:35+00:00",
   "b524646de6df6ca3a6f5": "2026-12-23T10:13:38+00:00",
@@ -13915,7 +13916,74 @@
   },
   "2027-01-02 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "When his manager called to ask why my husband hadn't shown up for work all weekend, I took the black credit card and gave the kids the shopping day of their lives",
+     "warnings": [
+      "часть 1: 697 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 4621,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935089932_1746249470227078_6522851313041545951_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BjC86gy0UVIQ7kNvwFqiyk7&_nc_oc=Adrwe5yIt4qU3hNSxaH3qoipSHhOjpGKBcAyWo8cvgT4SjeshY8WBaMuMssTece0JCU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=1vUd-zaBsNFSpD9YjBjOJg&_nc_tpa=Q5bMBQIStQ5zwMWi4cfVQsLXStz3RGyC5KcekHoFN6vnYtPHgaGo1mzE5FbgxPrEh4LyPv1do0ufRq5GUg&oh=00_AQZxmVU_mIYeMgEwdGsirGRP2YOjyUHa9CIjQrbwsLHbKA&oe=6B3E1333",
@@ -13927,7 +13995,7 @@
     "wp_media_url": "https://hetaqrqir.com/wp-content/uploads/2027/01/interes-20270102-1830-en.jpg"
    },
    "source_key": "post:100045261260562_1746250430226982",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://hetaqrqir.com/?p={wp_id}",
     "key_secret": "WP_API_KEY_HETAQRQIR",
@@ -14878,7 +14946,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1747203793464979": {
    "fingerprint": "2dcf9572c59e1984ffe3",
